@@ -1,0 +1,402 @@
+{
+  "|7236B6434A0387B4691E948CC00C2C29": {
+    "en": "You look pretty spooked.",
+    "uk": "Ти маєш дуже наляканий вигляд."
+  },
+  "|8461D1F742171E77A61614A852602ACB": {
+    "en": "You make it sound so easy…",
+    "uk": "Ти так кажеш, ніби це легко…"
+  },
+  "|FCA0812845A58FEC7460BCA387350930": {
+    "en": "You mean like a case file?",
+    "uk": "Ти маєш на увазі, як матеріали справи?"
+  },
+  "|41854C4E4D2E0359E69638BBB90DDFBE": {
+    "en": "You mean the OG Ronan? [|2092] I was born first, you know.",
+    "uk": "Ти про справжнього Ронана? [|2092] Я ж, знаєш, народився першим."
+  },
+  "|154A05034D552C262636C79183810E02": {
+    "en": "You might be able to look those up on the computer.",
+    "uk": "Можливо, це можна знайти на комп'ютері."
+  },
+  "|A3168611460887E1159703B085EFE182": {
+    "en": "You might, actually.",
+    "uk": "Можливо, і справді."
+  },
+  "|E2E9EF1A4FBB9AB734AB1FB5433B1114": {
+    "en": "You need to deal with this shit someday, Alyson! [|2410] Or you're going to end up just like her!",
+    "uk": "Тобі колись доведеться розібратися з цим, Елісон! [|2410] Інакше зрештою станеш такою, як вона!"
+  },
+  "|286298F044264459866E0395CEA165F2": {
+    "en": "You need to stop selling yourself short…",
+    "uk": "Не недооцінюй себе…"
+  },
+  "|9CE4DD3447AE0BCE30338FB8C93333DA": {
+    "en": "You never thought to mention it?",
+    "uk": "Ти навіть не думав згадати про це?"
+  },
+  "|53A11D574FE0FA89DCB56E8C261DA74E": {
+    "en": "You never wished we fit in a little more?  [|2761] Not at all?",
+    "uk": "Ти ніколи не хотів, щоб ми трохи краще вписувалися?  [|2761] Зовсім?"
+  },
+  "|08EFD3A749AC8E8B80BAB28AF67523B0": {
+    "en": "You really don't have to explain. [|2402] I understand what you were going through now.",
+    "uk": "Тобі справді не треба нічого пояснювати. [|2402] Тепер я розумію, через що ти проходив."
+  },
+  "|B056A58048662EE6C5B2CC8742ACC907": {
+    "en": "You really don't have to…",
+    "uk": "Тобі справді не треба…"
+  },
+  "|6E12CD264DFEDF6F15EB46B0B96C5F98": {
+    "en": "You really helped her out, huh?",
+    "uk": "Ти їй дуже допоміг, так?"
+  },
+  "|74AD2D1649A7D31824CDC9A6AE5171AC": {
+    "en": "You remember how I'd spend hours in front of the mirror just [|3184] gathering all my hair behind my head?",
+    "uk": "Пам'ятаєш, як я годинами стояв перед дзеркалом і [|3184] збирав усе волосся за головою?"
+  },
+  "|9740E9E04F43E30E0F3BBA9ABBB31ECE": {
+    "en": "You said I should remind you not to be late for your meeting. So:",
+    "uk": "Ти казав, щоб я нагадав тобі не запізнитися на зустріч. Отже:"
+  },
+  "|66E6F822445C26FC6BEAB7B6CB6759BF": {
+    "en": "You saved my life Alyson.",
+    "uk": "Ти врятувала мені життя, Елісон."
+  },
+  "|B5EC7F914E67607277903FA8A3C9A3DE": {
+    "en": "You seem pretty eager to ditch all those 'friends and family', Alyson.",
+    "uk": "Схоже, ти дуже поспішаєш позбутися всіх цих «друзів і родини», Елісон."
+  },
+  "|84C17BA143AF0E4B71846F8B51F4FB7A": {
+    "en": "You serious? [|929] Walk straight to the big tree, then look to your right.",
+    "uk": "Серйозно? [|929] Іди прямо до великого дерева, а потім подивися праворуч."
+  },
+  "|7F1EB37849C3DDF05F3B638FBEC218FB": {
+    "en": "You should get going, Tyler.",
+    "uk": "Тобі вже час, Тайлере."
+  },
+  "|DCB24F3740248BB1A788228DF181813A": {
+    "en": "You should think about quitting. [|1592] Only gets harder the longer you do it.",
+    "uk": "Тобі варто подумати про те, щоб кинути. [|1592] Що довше цим займаєшся, то важче."
+  },
+  "|913828594040326069D01FBF0E5C3661": {
+    "en": "You shouldn't. [|1009] She needed to hear all of that.",
+    "uk": "Не треба. [|1009] Їй потрібно було все це почути."
+  },
+  "|73DE1CF54C3DE8B2EAE1B2B735F2372A": {
+    "en": "You sister's gotten really tired of being treated like a child.",
+    "uk": "Твоя сестра вже втомилася від того, що з нею поводяться як із дитиною."
+  },
+  "|746B85BA42006FF99B560E94BBB43A6A": {
+    "en": "You sound surprised.",
+    "uk": "Звучиш здивовано."
+  },
+  "|01BC6B0244DE4F61564B619FAD6BFFEC": {
+    "en": "You still hurting?",
+    "uk": "Ще болить?"
+  },
+  "|798D1C3445AB38D0378C0FAD03695EBB": {
+    "en": "You stumped?",
+    "uk": "Загадка не піддається?"
+  },
+  "|705414CF4BCA264AF56D088C651D1006": {
+    "en": "You sure about that?  [|1139] He was being a complete dick.",
+    "uk": "Ти впевнений?  [|1139] Він поводився як повний придурок."
+  },
+  "|BF7473AD400F7D8525BF0197B5225818": {
+    "en": "You sure you don't need a hand?",
+    "uk": "Точно не потрібна допомога?"
+  },
+  "|19C3A0364E2C2C6F1B31F59C0AB4DFC6": {
+    "en": "You sure you gonna be okay?",
+    "uk": "Ти впевнений, що все буде гаразд?"
+  },
+  "|3B6B31DE4F78A5FD21E6F087BC86D83A": {
+    "en": "You sure?",
+    "uk": "Точно?"
+  },
+  "|6990373A4F8DEC5F2FDCD6A100217154": {
+    "en": "You swore, Alyson. [|2119] I'm gonna be okay. [|3401] Please don't worry about me.",
+    "uk": "Ти ж поклялася, Елісон. [|2119] Зі мною все буде гаразд. [|3401] Будь ласка, не хвилюйся за мене."
+  },
+  "|DF3A50B6457A0C0E270A3BBC31C95816": {
+    "en": "You think Snowball still lives in there?",
+    "uk": "Думаєш, Сніжок досі там живе?"
+  },
+  "|01AAB239484A01C5B381778DD5F7E334": {
+    "en": "You think he followed it down to the lake?",
+    "uk": "Думаєш, він пішов за нею аж до озера?"
+  },
+  "|5FAE6EE64650B40A9FF105B5E3CED776": {
+    "en": "You think he went on the ice?",
+    "uk": "Думаєш, він вийшов на кригу?"
+  },
+  "|630F8E6E4ABA642F80B2409FAC1FEDB0": {
+    "en": "You think her death kicked off Mary-Ann's… you know.",
+    "uk": "Думаєш, її смерть стала початком того, що сталося з Мері-Енн… ну, ти розумієш."
+  },
+  "|838C0FDF4A53D1DFAB3C979FF5DE3CF5": {
+    "en": "You think it's possible Michael remembered it wrong?",
+    "uk": "Думаєш, Майкл міг неправильно це запам'ятати?"
+  },
+  "|559833E04DBA214BC89BDB906F798EF2": {
+    "en": "You thinking what I'm thinking?",
+    "uk": "Думаєш про те саме, що й я?"
+  },
+  "|AFF1BDBE4B4CD0262722B08C0F8DD084": {
+    "en": "You too, sir.",
+    "uk": "І вам також, сер."
+  },
+  "|4BF710D944361C34F583E890F8FE40D4": {
+    "en": "You too.",
+    "uk": "І тобі."
+  },
+  "|457967AB49379AEE1E668A9BB1630DAC": {
+    "en": "You took control of your destiny. Own it.",
+    "uk": "Ти сам узяв кермо своєї долі. Не відступай."
+  },
+  "|57F120F4497F73913B3946AF1D09FF1D": {
+    "en": "You turned your back on her. [|1720] And now you're making excuses. Like always.",
+    "uk": "Ти відвернувся від неї. [|1720] А тепер, як завжди, шукаєш виправдання."
+  },
+  "|2ECE47C945DF7649D707D89C13015FF8": {
+    "en": "You two have a good day.",
+    "uk": "Гарного вам дня."
+  },
+  "|4957CFD644136A4C2A90E2BAE35B3D97": {
+    "en": "You two have a good day.",
+    "uk": "Гарного вам дня."
+  },
+  "|585AE2B3467B5EF2E3A5528AE3F82534": {
+    "en": "You two just can't stay away, huh?",
+    "uk": "Ви двоє ніяк не можете триматися осторонь, га?"
+  },
+  "|6139C53A4E4A17EBB95141B9B8EB36F8": {
+    "en": "You two know each other?",
+    "uk": "Ви знайомі?"
+  },
+  "|91EBAFE44DA81C0ABBADC08834BDCF7A": {
+    "en": "You two on your way out?",
+    "uk": "Ви двоє вже йдете?"
+  },
+  "|FAF277744B07B0978CB792952FA69B22": {
+    "en": "You two really are her children.",
+    "uk": "Ви двоє справді її діти."
+  },
+  "|0611D58440C1172D9C741091E83F472B": {
+    "en": "You two wanna help a brother out, spend the afternoon here working for free?",
+    "uk": "Може, допоможете братові й попрацюєте тут безкоштовно до кінця дня?"
+  },
+  "|B7D5CB064F162E72F8C1CFABD395D219": {
+    "en": "You wanna sit down for a bit?",
+    "uk": "Не хочеш трохи посидіти?"
+  },
+  "|E8A8954D4F3D64A2911549A152629E86": {
+    "en": "You want to talk about family, Eddy?",
+    "uk": "Хочеш поговорити про родину, Едді?"
+  },
+  "|820E19204781CF55984C1087AF09E173": {
+    "en": "You went through a very challenging time, [|2283] and anyone could come out the other side confused!",
+    "uk": "Ти пережив дуже складний період, [|2283] і будь-хто міг вийти з нього розгубленим!"
+  },
+  "|2F4A83E44933B2A75E27D9AE337CBCEF": {
+    "en": "You were just dealing with what happened the way that you needed to, alright?",
+    "uk": "Ти просто переживав те, що сталося, так, як тобі було потрібно, гаразд?"
+  },
+  "|57C4B2C746B1BF55CC42E6849CFAB8B1": {
+    "en": "You were right to call me out earlier. [|1966] I was being a jerk about Eddy.",
+    "uk": "Ти мав рацію, що раніше мене осадив. [|1966] Я поводився як мудак щодо Едді."
+  },
+  "|BACB39124FFE7957FA51069126979E12": {
+    "en": "You were worried. And… you did what you thought you had to. I get it.",
+    "uk": "Ти хвилювався. І… зробив те, що вважав за потрібне. Я розумію."
+  },
+  "|33E7056A4B22FD75F8663E83C64650BC": {
+    "en": "You worried about the house?",
+    "uk": "Ти хвилюєшся за будинок?"
+  },
+  "|83D1CFE44E46B9CE6DB41F8E970A3342": {
+    "en": "You wound me. Deeply.",
+    "uk": "Ти мене глибоко образив."
+  },
+  "|852A088F4309A83EAFB44B90AC0A85AE": {
+    "en": "You'd better rally. [|1387] We still have to do some cleaning before bed.",
+    "uk": "Зберися. [|1387] Нам ще треба трохи прибратися перед сном."
+  },
+  "|8977770246C804B22F008AA8C263B57C": {
+    "en": "You'd better.",
+    "uk": "Ще б пак."
+  },
+  "|E8FF78FB45D2FF28BA7897BF02D418E7": {
+    "en": "You'd rather spend the night here? Come on.",
+    "uk": "Волів би переночувати тут? Та годі."
+  },
+  "|C285FA4B4D6954D0E12B32A58C6FE0AA": {
+    "en": "You'll be fine.",
+    "uk": "Усе буде гаразд."
+  },
+  "|7D7D867F48EB91AFEC50B4B00C7E0AAC": {
+    "en": "You're a God damn hypocrite. [|2908] Get out of here.",
+    "uk": "Ти клятий лицемір. [|2908] Забирайся звідси."
+  },
+  "|9AF1461249D83B2028CF54A49660182D": {
+    "en": "You're a God damn hypocrite. [|2975] Get out of here.",
+    "uk": "Ти клятий лицемір. [|2975] Забирайся звідси."
+  },
+  "|37F857EC4F76819B21896C82ED48EA77": {
+    "en": "You're a god damn hypocrite.",
+    "uk": "Ти клятий лицемір."
+  },
+  "|3A6A0A56464FBD4FAD13F48E7C1998C2": {
+    "en": "You're doing a great job.",
+    "uk": "Ти чудово справляєшся."
+  },
+  "|497C47774EA1CC033635749DC1ADEC08": {
+    "en": "You're gonna be a positive influence for her. I know it.",
+    "uk": "Ти станеш для неї позитивним прикладом. Я знаю."
+  },
+  "|ADBB6D624B072E325AC3B091C16B371F": {
+    "en": "You're gonna work yourself to death, you know.",
+    "uk": "Ти так себе загониш, що помреш на роботі."
+  },
+  "|603A53A048D87BF6CBA551BECB2308D4": {
+    "en": "You're kidding, right?",
+    "uk": "Ти жартуєш, так?"
+  },
+  "|9C7262B540684381F62BBFADE5C2A8D0": {
+    "en": "You're literally talking inside my head. [|2831] Not sure how I could shut you out even if I tried.",
+    "uk": "Ти буквально говориш у мене в голові. [|2831] Не знаю, як я міг би тебе позбутися, навіть якби спробував."
+  },
+  "|B4B8BF394A054201E4DEBDB5087B401C": {
+    "en": "You're never going to understand what was going through her mind… I'll bet even she didn't.",
+    "uk": "Ти ніколи не зрозумієш, що коїлося в неї в голові… Б'юся об заклад, навіть вона сама не розуміла."
+  },
+  "|F8C6C7114875549A77658E8DFE078752": {
+    "en": "You're no better at insults than you were at eleven.",
+    "uk": "Ти й ображати інших не навчився краще, ніж у одинадцять років."
+  },
+  "|56F543B34090C32A45FA27905446F4F8": {
+    "en": "You're not Tessa's biggest fan?",
+    "uk": "Ти не надто шануєш Тессу?"
+  },
+  "|A41CE28A47E70EEC1453AAA9003EED8D": {
+    "en": "You're on your way to Denali, [|1610] Michael's gonna a famous chef, and what am I doing? Nothing.",
+    "uk": "Ти прямуєш до Деналі, [|1610] Майкл стане знаменитим шеф-кухарем, а я що робитиму? Нічого."
+  },
+  "|12DDADA14BA2D9D3A554F58C8D945FDF": {
+    "en": "You're pressing the wrong numbers.",
+    "uk": "Ти натискаєш не ті цифри."
+  },
+  "|D4ECBBFD45240C83EBAA0BBD62AC5C00": {
+    "en": "You're right about one thing though: [|2821] it's time we move on.",
+    "uk": "В одному ти маєш рацію: [|2821] нам час рухатися далі."
+  },
+  "|AB230D4042063DC1032F76B1BBF5588E": {
+    "en": "You're right about one thing though: [|2827] it's time we move on.",
+    "uk": "В одному ти маєш рацію: [|2827] нам час рухатися далі."
+  },
+  "|7990EAE7452543616327C59DF0786207": {
+    "en": "You're right, I was kind of being a brat.",
+    "uk": "Ти маєш рацію, я поводився як розбещена дитина."
+  },
+  "|2218B80D405DB41D59D761A8C4069738": {
+    "en": "You're right. Family. And for Alyson's sake, we should talk.",
+    "uk": "Ти маєш рацію. Родина. І заради Елісон нам варто поговорити."
+  },
+  "|43E44C834BAA89D670FBA291A688DA3F": {
+    "en": "You're right… [|1691] way better.",
+    "uk": "Ти маєш рацію… [|1691] набагато краще."
+  },
+  "|99ADB145459E3B7490743AB468B110EB": {
+    "en": "You're saying Tessa reported our mother  [|2094] because she was having supply issues?",
+    "uk": "Ти хочеш сказати, що Тесса заявила на нашу матір  [|2094] через проблеми з постачанням?"
+  },
+  "|5445F69541B0A7887D1CD29DFAF98A44": {
+    "en": "You're sure there's something to see out here?",
+    "uk": "Ти впевнений, що тут є на що подивитися?"
+  },
+  "|3457C4FC4366BA5089EE9486DD2DC85A": {
+    "en": "You're the only one.",
+    "uk": "Ти єдиний."
+  },
+  "|CD95F879470CA465EAC172BB69E0F945": {
+    "en": "You're too kind.",
+    "uk": "Ти надто люб'язний."
+  },
+  "|C152054A42F2585794675A9901A5D340": {
+    "en": "You're way more attached to this place than you let on…",
+    "uk": "Ти набагато більше прив'язаний до цього місця, ніж показуєш…"
+  },
+  "|02CBDD10456F4B52A54301B243DA4E31": {
+    "en": "You're welcome to stick your hand in there to check.",
+    "uk": "Можеш засунути туди руку й перевірити."
+  },
+  "|3F7225CC44497EB759041B9F13679441": {
+    "en": "You've been a little… all over the place lately.",
+    "uk": "Останнім часом ти трохи… сам не свій."
+  },
+  "|B24DCB474B6E0E2E836DD689026C7EE7": {
+    "en": "You've been a little… all over the place lately.",
+    "uk": "Останнім часом ти трохи… сам не свій."
+  },
+  "|510D577449CC79CA63C22C98288AAA14": {
+    "en": "You've got about 11 left in that box.",
+    "uk": "У тій коробці залишилося десь одинадцять."
+  },
+  "|ADDF7E564AB0244E3D02BFBFC43B885E": {
+    "en": "You've got about 6 left in that box.",
+    "uk": "У тій коробці залишилося десь шість."
+  },
+  "|B6FE54174F73C6EC57FF08ACEFFE23C8": {
+    "en": "You've got about 8 left in that box.",
+    "uk": "У тій коробці залишилося десь вісім."
+  },
+  "|0B65E7294BC12378FF06C68DA35B950A": {
+    "en": "You, uh… [|1779] You two look like you got this all in hand, so um…",
+    "uk": "Е-е… [|1779] Схоже, ви двоє й самі чудово даєте собі раду, тож, е-е…"
+  },
+  "|BF91098542DA7B8B69A7D8A7146D9434": {
+    "en": "Youngest officer to ever join the DCPD.",
+    "uk": "Наймолодший офіцер, який будь-коли вступав до поліції Делос-Кроссінга."
+  },
+  "|39E38F2C47CB7E5882A197BF113BA27F": {
+    "en": "Your call.",
+    "uk": "Вирішувати тобі."
+  },
+  "|87AB3F324045962485DA21A3D12D2704": {
+    "en": "Your call. [|891] I'm fixing myself a good old cuppa joe.",
+    "uk": "Вирішувати тобі. [|891] А я тим часом заварю собі добру чашку кави."
+  },
+  "|114BA1124492C81E17207E8C5FA4461C": {
+    "en": "Your mom was always just barely getting by, [|3228] and over the years, she burned a lot of goodwill.",
+    "uk": "Твоя мама завжди ледве зводила кінці з кінцями, [|3228] і з роками багато хто втратив до неї довіру."
+  },
+  "|A4E86D7F4EAAA4A3D38A9999BB665A42": {
+    "en": "Your mother never wanted to be a part of this community.",
+    "uk": "Твоя мати ніколи не хотіла бути частиною цієї громади."
+  },
+  "|EF752A5242D920F7528D92B8D8399356": {
+    "en": "Your mother was close to a few men, but whether they were your father, I... [|4790] couldn't say.",
+    "uk": "Твоя мати була близька з кількома чоловіками, але чи були вони твоїм батьком, я… [|4790] сказати не можу."
+  },
+  "|A209480445AE6BB2053FC9A357B9B7A6": {
+    "en": "Your mother, she… [|4521] I could never bring myself to leave her high and dry.",
+    "uk": "Твоя мати, вона… [|4521] Я ніяк не міг змусити себе покинути її напризволяще."
+  },
+  "|42B8EAF7486FCDF56E8B0A854E143C03": {
+    "en": "Your sister loves that shit. [|2287] She eats it straight out of the jar.",
+    "uk": "Твоя сестра обожнює цю гидоту. [|2287] Їсть просто з банки."
+  },
+  "|94742DAA400B615F93D7D2B927801333": {
+    "en": "Your sister's probably done already.",
+    "uk": "Твоя сестра, мабуть, уже закінчила."
+  },
+  "|EEBCAEDA46802CA440A03EAE4F6DEA48": {
+    "en": "Your sister's probably done already.",
+    "uk": "Твоя сестра, мабуть, уже закінчила."
+  },
+  "|95FDFFE543F8D4F75540B19BF43BED93": {
+    "en": "Your sister?",
+    "uk": "Твоя сестра?"
+  }
+}
