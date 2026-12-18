@@ -1,0 +1,334 @@
+{
+  "STB_GameTexts_E01_GEN_InputNames|Keyboard_Exclamation_2c252d34-4c3d-4b88-904a-e6a4a4def8af": {
+    "en": "!",
+    "uk": "!"
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Keyboard_Quote_7629321a-f252-4fb7-bd8b-23b90d32f5d9": {
+    "en": "\"",
+    "uk": "\""
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Keyboard_Dollar_95fbd998-d241-4017-bc50-b819add9d51a": {
+    "en": "$",
+    "uk": "$"
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Keyboard_Ampersand_107b0f83-eae9-4f8b-91db-78fa439100f4": {
+    "en": "&",
+    "uk": "&"
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Keyboard_Apostrophe_5e0b7ad4-d17c-4097-b984-cc0c5cb98ebb": {
+    "en": "'",
+    "uk": "'"
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Keyboard_LeftParantheses_42e2bca6-70ce-4a30-846f-308d7c868569": {
+    "en": "(",
+    "uk": "("
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Keyboard_RightParantheses_b6d22dd0-12f0-4fb1-959c-b32863804424": {
+    "en": ")",
+    "uk": ")"
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Keyboard_Asterisk_07745b93-2bc7-41e2-9be5-1fd7d51ca2e5": {
+    "en": "*",
+    "uk": "*"
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Keyboard_Comma_7c678c54-ba26-4e9c-b753-b553fb54c817": {
+    "en": ",",
+    "uk": ","
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Keyboard_Hyphen_4353a29e-b6bc-497a-ac55-3b1697a1629b": {
+    "en": "-",
+    "uk": "-"
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Keyboard_Period_c58726d2-0d6a-4ffa-92ee-6be0a72404c3": {
+    "en": ".",
+    "uk": "."
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Keyboard_Slash_21606892-9f3b-4bc5-a9a7-1694e6afdc6d": {
+    "en": "/",
+    "uk": "/"
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Keyboard_Colon_5d190b4d-2782-41f1-b218-4079b5fc9800": {
+    "en": ":",
+    "uk": ":"
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Keyboard_Semicolon_9d44a309-ebe3-4e5b-803a-34a984a83051": {
+    "en": ";",
+    "uk": ";"
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Keyboard_Equals_244f75f8-1b56-4673-8bdd-5b3ed669a9ae": {
+    "en": "=",
+    "uk": "="
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Keyboard_Alt_bee45964-96fc-4e00-8625-b7c77d21012f": {
+    "en": "Alt",
+    "uk": "Alt"
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Keyboard_Altgr_2ad882ff-a2eb-4b41-b315-512bc3a8b388": {
+    "en": "Altgr",
+    "uk": "AltGr"
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Keyboard_Backspace_7cb784a8-0b57-4d63-a4e4-312b29224043": {
+    "en": "Back",
+    "uk": "Backspace"
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Keyboard_Capslock_75f85f2f-cc58-49d8-a871-b669f5ebc170": {
+    "en": "Capslck",
+    "uk": "Caps Lock"
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Keyboard_Delete_856a9109-78f9-4edd-a7c3-ae9bb56fbc06": {
+    "en": "Del",
+    "uk": "Delete"
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Keyboard_End_78ce9316-f169-450e-a741-338daebf5530": {
+    "en": "End",
+    "uk": "End"
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Keyboard_Enter_8d5db75f-6113-40ca-aef7-f16b341c1436": {
+    "en": "Enter",
+    "uk": "Enter"
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Keyboard_Escape_3dac5eec-29e3-4eb9-9d48-1dc2baf5b94d": {
+    "en": "Esc",
+    "uk": "Esc"
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Keyboard_F1_fe375307-8c23-44bd-b202-1cdd8f133b22": {
+    "en": "F1",
+    "uk": "F1"
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Keyboard_F10_b3807f9a-eef4-4103-89ca-6bc18e2c498e": {
+    "en": "F10",
+    "uk": "F10"
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Keyboard_F11_536c8af6-0bb0-4cba-9e3d-ef08766e15d9": {
+    "en": "F11",
+    "uk": "F11"
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Keyboard_F12_2f660b8b-9938-491d-ad0d-15deff64c7ee": {
+    "en": "F12",
+    "uk": "F12"
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Keyboard_F2_1517435d-7e10-46c4-b86f-644084157c2a": {
+    "en": "F2",
+    "uk": "F2"
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Keyboard_F3_e1197e16-8eb7-4add-856e-ff4d0a27a93a": {
+    "en": "F3",
+    "uk": "F3"
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Keyboard_F4_f7708f2a-05a2-477f-9cbc-2d117701f337": {
+    "en": "F4",
+    "uk": "F4"
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Keyboard_F5_8a8613dd-4891-4c40-802b-1a681c1ac4dd": {
+    "en": "F5",
+    "uk": "F5"
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Keyboard_F6_9f7fcc36-8479-4a45-8b2f-26537574e63a": {
+    "en": "F6",
+    "uk": "F6"
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Keyboard_F7_f8c461df-409c-4c45-b7dd-148cf5516c9c": {
+    "en": "F7",
+    "uk": "F7"
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Keyboard_F8_7a63b54b-3b02-4375-852c-a4c972e413a8": {
+    "en": "F8",
+    "uk": "F8"
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Keyboard_F9_49e533a3-6d07-4cb5-bbbd-92dc8556236a": {
+    "en": "F9",
+    "uk": "F9"
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Keyboard_Inser_eb7ba37a-3c18-4af3-a88f-ec46d560f72c": {
+    "en": "Insert",
+    "uk": "Insert"
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Mouse_LeftBtn_e7ba19a1-2dbe-4aad-b142-1d4e014e4fac": {
+    "en": "Left Click",
+    "uk": "Ліва кнопка миші"
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Keyboard_CmdLeft_53a39049-cf8d-4b5d-bfdd-e46f4daa0baf": {
+    "en": "LeftCmd",
+    "uk": "Лівий Cmd"
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Keyboard_Control_0cd086fc-c2d5-4094-897b-2b63f9db3517": {
+    "en": "LeftCtrl",
+    "uk": "Лівий Ctrl"
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Keyboard_ShiftLeft_7e988b70-a7ed-40f5-abbf-62271c1958df": {
+    "en": "LeftShift",
+    "uk": "Лівий Shift"
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Mouse_MiddleBtn_f1ed162d-7574-493b-9368-6839a0632efa": {
+    "en": "Mouse 3",
+    "uk": "Середня кнопка миші"
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Mouse_ThumbBtn1_c6e4562e-5c2e-4e27-a4ae-e8e87763f77f": {
+    "en": "Mouse 4",
+    "uk": "Бічна кнопка миші 1"
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Mouse_ThumbBtn2_3e87c216-c74d-4689-95f2-e552734286a5": {
+    "en": "Mouse 5",
+    "uk": "Бічна кнопка миші 2"
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Keyboard_Num_1b84ec53-0544-4d0f-87d9-83873e6e49ac": {
+    "en": "Num",
+    "uk": "Num"
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Keyboard_NumAsterisk_4298e9d0-d3ef-4270-a29f-db165f45cb62": {
+    "en": "Num *",
+    "uk": "Num *"
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Keyboard_NumAdd_77b8fcd9-cf68-47b8-8666-ad0d04f723b9": {
+    "en": "Num +",
+    "uk": "Num +"
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Keyboard_NumSub_b762a4bb-69da-4d98-8bdc-58a85de6a8a5": {
+    "en": "Num -",
+    "uk": "Num -"
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Keyboard_NumPeriod_a3fbd39b-36f1-48ba-9598-7ce2c92765ef": {
+    "en": "Num .",
+    "uk": "Num ."
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Keyboard_NumSlash_2b9f676f-40e4-4617-84aa-806018bbb7be": {
+    "en": "Num /",
+    "uk": "Num /"
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Keyboard_Num0_2fd9ea69-7718-4e98-bd32-f0197a35dad8": {
+    "en": "Num 0",
+    "uk": "Num 0"
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Keyboard_Num1_b62b1f90-6e3d-448b-adb6-bf319717d10d": {
+    "en": "Num 1",
+    "uk": "Num 1"
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Keyboard_Num2_dcc11589-0c25-4233-a064-c68eec3f4104": {
+    "en": "Num 2",
+    "uk": "Num 2"
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Keyboard_Num3_f20b78ce-9061-495a-b6d6-223a248dab4c": {
+    "en": "Num 3",
+    "uk": "Num 3"
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Keyboard_Num4_6a57ae3c-03be-4eb1-bcfa-60585766f53f": {
+    "en": "Num 4",
+    "uk": "Num 4"
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Keyboard_Num5_04ff9ac6-12b3-4de7-882d-214077d58583": {
+    "en": "Num 5",
+    "uk": "Num 5"
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Keyboard_Num6_8ac72c14-8261-4fbe-be99-50971f82731c": {
+    "en": "Num 6",
+    "uk": "Num 6"
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Keyboard_Num7_5086bb64-85e1-4556-81bc-b178b308b1c7": {
+    "en": "Num 7",
+    "uk": "Num 7"
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Keyboard_Num8_64852984-d55f-4313-b348-3c83699f89db": {
+    "en": "Num 8",
+    "uk": "Num 8"
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Keyboard_Num9_95ffd241-a5f2-4b6c-801a-8aeb1c6b2bfa": {
+    "en": "Num 9",
+    "uk": "Num 9"
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Keyboard_PageDown_ceb52108-408f-4176-9b85-f1a01446b5f7": {
+    "en": "PageDown",
+    "uk": "Page Down"
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Keyboard_PageUp_7c362d1b-d7af-4728-af4f-4a3899500365": {
+    "en": "PageUp",
+    "uk": "Page Up"
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Keyboard_Pause_8b5a0347-875d-403a-abfc-0f4057579c88": {
+    "en": "Pause",
+    "uk": "Pause"
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Keyboard_Print_097093b7-f575-4b52-9b37-027174c5548c": {
+    "en": "Print",
+    "uk": "Print"
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Mouse_RightBtn_d616171e-131d-41c7-b0dc-ba2a902dd1cb": {
+    "en": "Right Click",
+    "uk": "Права кнопка миші"
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Keyboard_CmdRight_98685fbd-47bd-4856-b7f8-7bd269d06761": {
+    "en": "RightCmd",
+    "uk": "Правий Cmd"
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Keyboard_ControlRight_aa086070-4f75-48ac-ab8c-ff1b4776c680": {
+    "en": "RightCtrl",
+    "uk": "Правий Ctrl"
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Keyboard_ShiftRight_ffd03df5-330f-478b-8dfa-44a4e86aa4b1": {
+    "en": "RightShift",
+    "uk": "Правий Shift"
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Keyboard_ScrollLock_caafcad5-a7f4-4250-bff2-d4f4ec5c74d3": {
+    "en": "Scrlck",
+    "uk": "Scroll Lock"
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Keyboard_Space_cd832ea1-bfdb-4a45-8220-64744299e3a6": {
+    "en": "Space",
+    "uk": "Пробіл"
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Keyboard_Tab_3dd09883-d8b0-4b90-95c7-6b6253bbca5c": {
+    "en": "Tab",
+    "uk": "Tab"
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Mouse_WheelDown_64e502e1-8e0a-43c3-8242-b2a0c3adc778": {
+    "en": "Wheel Down",
+    "uk": "Коліщатко вниз"
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Mouse_WheelUp_3f999cd9-63ca-4dfa-88f9-a5e239fa9e6f": {
+    "en": "Wheel Up",
+    "uk": "Коліщатко вгору"
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Keyboard_LeftBracket_89476353-1dc5-45c5-8a0e-b46499693b43": {
+    "en": "[",
+    "uk": "["
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Keyboard_Backslash_4086a436-9c14-4941-bc2a-fa24a20f5fad": {
+    "en": "\\",
+    "uk": "\\"
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Keyboard_RightBracket_142f41a2-b414-4903-87e9-a31501346f9e": {
+    "en": "]",
+    "uk": "]"
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Keyboard_Caret_7611d9e1-4f35-4649-a564-8f4f44a05786": {
+    "en": "^",
+    "uk": "^"
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Keyboard_Underscore_90dc149b-57d2-4c69-af22-896853e6ea0a": {
+    "en": "_",
+    "uk": "_"
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Keyboard_ShiftLeft_263f8570-6ff4-442e-9172-53294eab154c": {
+    "en": "shift L",
+    "uk": "Лівий Shift"
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Keyboard_Left_107682eb-4d84-4af5-9a57-bc7bbbb4909b": {
+    "en": "←",
+    "uk": "←"
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Keyboard_Up_5b57c80f-212a-4758-a56b-ee7eccc2a821": {
+    "en": "↑",
+    "uk": "↑"
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Keyboard_Right_1ca896ee-09ed-4091-9347-a4133c6750b4": {
+    "en": "→",
+    "uk": "→"
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Keyboard_Down_b53eaa4a-3f98-406f-b75a-cbc930bee59f": {
+    "en": "↓",
+    "uk": "↓"
+  },
+  "STB_GameTexts_E01_GEN_InputNames|Keyboard_Home_f37125bd-dd40-432b-b46b-9f6a5ee0d35b": {
+    "en": "↖",
+    "uk": "↖"
+  }
+}
