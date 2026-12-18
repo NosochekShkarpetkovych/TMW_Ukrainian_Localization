@@ -1,0 +1,134 @@
+{
+  "STB_Choices_E01_02A|E01_02A_Reunion__TheOvercookedFood_A0B7240358F94F4BA927034EDFCBFBB4": {
+    "en": "The food",
+    "uk": "Їжа"
+  },
+  "STB_Choices_E01_02A|E01_02A_Reunion__ThePeople_2CF7F32910CA4962A0531F4DBF1DD4FC": {
+    "en": "The people",
+    "uk": "Люди"
+  },
+  "STB_Choices_E01_03A|E01_03A_FirstInspectorPartFour_SisterAskingChoice_AQuestion_E647C7A217354315953FB4B97C3A440E": {
+    "en": "Again?",
+    "uk": "Знову?"
+  },
+  "STB_Choices_E01_03A|E01_03A_FerryGuyInteraction_OriginChoice_Homecoming_10E224CF101A49BFA5ABC67025830D41": {
+    "en": "Born and bred",
+    "uk": "Народився й виріс тут"
+  },
+  "STB_Choices_E01_03A|E01_03A_FerryGuyInteraction_MakingConversationChoice_IShouldGo_A5671F4FCC0B40B0848F22EB9F717891": {
+    "en": "Enjoy the ride",
+    "uk": "Гарної подорожі"
+  },
+  "STB_Choices_E01_03A|E01_03A_GiftGiving_EddyGift_FineIllTakeIt_F51E3ACE917F437498DD23110A2AE5CF": {
+    "en": "Fine",
+    "uk": "Гаразд"
+  },
+  "STB_Choices_E01_03A|E01_03A_GiftGiving_EddyGift_ImNotReady_840722C64FE74FA194B2B9CCBBC8D84A": {
+    "en": "I can't accept this",
+    "uk": "Я не можу цього прийняти"
+  },
+  "STB_Choices_E01_03A|E01_03A_GiftGiving_EddyGift_GuessImAnAssholeThen_88F05A4EBD1148AC9F308112B8C9C1B1": {
+    "en": "I don't care",
+    "uk": "Мені байдуже"
+  },
+  "STB_Choices_E01_03A|E01_03A_FerryGuyInteraction_BoatrideChoice_ItsBeautiful_7D2F16656C2040ABBADBB7329B153058": {
+    "en": "I love it",
+    "uk": "Мені подобається"
+  },
+  "STB_Choices_E01_03A|E01_03A_FerryGuyInteraction_HuntingChoice_ILikeFishing_F1A116E1DF9448979F1AE4A9A9AAD8B4": {
+    "en": "I prefer fishing",
+    "uk": "Я більше люблю риболовлю"
+  },
+  "STB_Choices_E01_03A|E01_03A_SisterCar_Choice2_IllBeInTheCar_00D6DE7E99C04BA6B00B72F90E771D4C": {
+    "en": "I'll be in the car",
+    "uk": "Я буду в машині"
+  },
+  "STB_Choices_E01_03A|E01_03A_SisterCar_Choice2_IllStayOutHere_B2ACC7F57F334659B18B5438BAFFDFD9": {
+    "en": "I'll stay out here",
+    "uk": "Я залишуся тут"
+  },
+  "STB_Choices_E01_03A|E01_03A_SisterCar_Choice1_ImGood_21FE8A4707B744DDA49583246819C183": {
+    "en": "I'm good",
+    "uk": "Усе гаразд"
+  },
+  "STB_Choices_E01_03A|E01_03A_FerryGuyInteraction_TrunkChoice_Sure_87C8384371BE4E33A6FCF307EA571620": {
+    "en": "If you say so…",
+    "uk": "Як скажеш…"
+  },
+  "STB_Choices_E01_03A|E01_03A_CruiseTalk_ChoiceDeck_ItWasntMe_CC3310BA9A2E451DA6011D34BD9CD92E": {
+    "en": "It wasn't me!",
+    "uk": "Це не я!"
+  },
+  "STB_Choices_E01_03A|E01_03A_FerryGuyInteraction_GivingLastNameChoice_JustCallMeTyler_33D71B972C934208AECB038EAE0BE3D0": {
+    "en": "Just call me Tyler",
+    "uk": "Просто називай мене Тайлером"
+  },
+  "STB_Choices_E01_03A|E01_03A_FerryGuyInteraction_RelativesChoice1_LikeISaidShortVisit_FD5D356BFCF74120B67C2FF3EB9992BC": {
+    "en": "Just passing through",
+    "uk": "Я тут проїздом"
+  },
+  "STB_Choices_E01_03A|E01_03A_FerryGuyInteraction_OriginChoice_JustPassingThrough_2CC20E7C8DB646C2BFE5261DFD7CE0D9": {
+    "en": "Just visiting",
+    "uk": "Просто приїхав у гості"
+  },
+  "STB_Choices_E01_03A|E01_03A_CruiseTalk_ChoiceDeck_SorryAboutThat_C5A3FC69EB774330B769AB018539E5FB": {
+    "en": "Kids are dicks",
+    "uk": "Діти — ті ще придурки"
+  },
+  "STB_Choices_E01_03A|E01_03A_CruiseTalk_ChoiceReadyToGo_LetsGo_A648F2A253D3427091D9A8C70811165F": {
+    "en": "Let's go",
+    "uk": "Ходімо"
+  },
+  "STB_Choices_E01_03A|E01_03A_FerryGuyInteraction_RelativesChoice1_MySister_0C2F812BAE684AEA9E6799F00305E4A5": {
+    "en": "My sister",
+    "uk": "Моя сестра"
+  },
+  "STB_Choices_E01_03A|E01_03A_FerryGuyInteraction_RelativesChoice2_SisterWantsToMoveToo_30A73DA74A184A068B6D68DAAFE791D7": {
+    "en": "My sister wants to move",
+    "uk": "Моя сестра хоче переїхати"
+  },
+  "STB_Choices_E01_03A|E01_03A_FerryGuyInteraction_HuntingChoice_NeverHadTheChance_DF8EF0DC5E6643A182B6407BB668D3AF": {
+    "en": "Never tried it",
+    "uk": "Ніколи не пробував"
+  },
+  "STB_Choices_E01_03A|E01_03A_FerryGuyInteraction_BoatrideChoice_NotABoatPerson_3554C4C80866428E88E26A90A48130E1": {
+    "en": "Not my thing",
+    "uk": "Це не моє"
+  },
+  "STB_Choices_E01_03A|E01_03A_CruiseTalk_ChoiceReadyToGo_NotYet_BC0A898CDE104215935030A940C46F04": {
+    "en": "Not yet…",
+    "uk": "Ще ні…"
+  },
+  "STB_Choices_E01_03A|E01_03A_FirstInspectorPartTwo_DelosChoice_ThoughtYouLikedIt_0B8F1946268F42AF9B822EB5085CF0BA": {
+    "en": "Small town life…",
+    "uk": "Життя в маленькому містечку…"
+  },
+  "STB_Choices_E01_03A|E01_03A_FirstInspectorPartFour_SisterAskingChoice_OfCourse_999A9369D9C84063B1893CAEC30759FF": {
+    "en": "Sure",
+    "uk": "Авжеж"
+  },
+  "STB_Choices_E01_03A|E01_03A_FirstInspectorPartTwo_DelosChoice_ThatBad_5C6AE14BF7D14A6AABDA5A0E51BBC913": {
+    "en": "That bad?",
+    "uk": "Аж так погано?"
+  },
+  "STB_Choices_E01_03A|E01_03A_FerryGuyInteraction_GivingLastNameChoice_TylerTylerRonan_07D6B4BAE02D406B8F618E73CACC96D5": {
+    "en": "Tyler Ronan",
+    "uk": "Тайлер Ронан"
+  },
+  "STB_Choices_E01_03A|E01_03A_FerryGuyInteraction_TrunkChoice_HuntingTrip_0786A93272F146D48A4D151A6572C531": {
+    "en": "You going hunting?",
+    "uk": "Збираєшся на полювання?"
+  },
+  "STB_Choices_E01_03A|E01_03A_FerryGuyInteraction_MakingConversationChoice_WhatAboutYou_9FDB166F7722499281ADD8C246A25078": {
+    "en": "You got people here?",
+    "uk": "У тебе тут хтось є?"
+  },
+  "STB_Choices_E01_03A|E01_03A_FerryGuyInteraction_RelativesChoice2_FamilyVisit_E6AC56C169E04B2DB8BBF00AC947F065": {
+    "en": "You visiting family?",
+    "uk": "До рідних приїхав?"
+  },
+  "STB_Choices_E01_03A|E01_03A_SisterCar_Choice1_YoureRight_CF50396A8BB94AA6BDB2ECF1AFB93AFC": {
+    "en": "You're right",
+    "uk": "Ти маєш рацію"
+  }
+}
