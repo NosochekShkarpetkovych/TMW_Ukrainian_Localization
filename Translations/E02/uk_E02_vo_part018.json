@@ -1,1 +1,402 @@
-{"|07341D564D981CFBA6EBF4A4C74F4F46":{"en":"Look, I'm all for 'strong independent ladies', but uh… [|3800] we don't want anyone hurtin' themselves, right?","uk":"Слухай, я тільки за «сильних і незалежних жінок», але… [|3800] не хочеться, щоб хтось собі нашкодив, еге ж?"}}
+{
+  "|07341D564D981CFBA6EBF4A4C74F5046": {
+    "en": "Look, I'm all for 'strong independent ladies', but uh… [|3800] we don't want anyone hurtin' themselves, right?",
+    "uk": "Слухай, я тільки за «сильних і незалежних жінок», але… [|3800] не хочеться, щоб хтось собі нашкодив, еге ж?"
+  },
+  "|15D380244D2BC61494C1EC9E42ED364C": {
+    "en": "Look, I'm sorry I didn't tell you the whole story back in the store,  [|3515] but I didn't want you two to--",
+    "uk": "Послухай, мені шкода, що я не розповів вам у крамниці всього,  [|3515] але я не хотів, щоб ви двоє…"
+  },
+  "|F49EFF6542F5B65A3B60BFA6E35615FC": {
+    "en": "Look, [|1446] I'm sorry if you've felt… [|5533] resistance from people around here.",
+    "uk": "Послухайте, [|1446] мені шкода, якщо вам здавалося… [|5533] що тутешні люди чинять опір."
+  },
+  "|29E1FEE44949E85A2A47ACA85C735A94": {
+    "en": "Look, [|922] now's not the best time.",
+    "uk": "Послухай, [|922] зараз не найкращий момент."
+  },
+  "|E8B04C7C4011683B3B35F69F4948A8DF": {
+    "en": "Look, there's Michael.",
+    "uk": "Дивись, он Майкл."
+  },
+  "|C9127A6A462EFCED207362BE0E44C431": {
+    "en": "Look, we both need this money. [|2285] And, it'll take at least a few weeks, right?",
+    "uk": "Послухай, нам обом потрібні ці гроші. [|2285] А на це піде щонайменше кілька тижнів, так?"
+  },
+  "|67F8EF4647C7B29A82CE5BA9D103EC01": {
+    "en": "Looks like a step-by-step record of the investigation.",
+    "uk": "Схоже на покроковий звіт про перебіг розслідування."
+  },
+  "|906E9F1C4B8D0CDC4D5C60B63793C6D3": {
+    "en": "Looks like he's working with the Office of Child Services on a case.",
+    "uk": "Схоже, він співпрацює зі Службою захисту дітей у якійсь справі."
+  },
+  "|A69071254D38CC6FF7813ABF86BACE33": {
+    "en": "Looks like she used to cut Johanna's hair. [|2859] They disagreed about the price and… [|5044] Things escalated.",
+    "uk": "Схоже, колись вона стригла Джоанну. [|2859] Вони не зійшлися в ціні й… [|5044] Усе зайшло надто далеко."
+  },
+  "|CBCC37E14C01730BAA599B8B9331ADF9": {
+    "en": "Looks like there's something here to see.",
+    "uk": "Схоже, тут є на що подивитися."
+  },
+  "|7EF59C064ABEF3FB02072BA2C1709D66": {
+    "en": "Looks like this is where Brown keeps all his personal mail.",
+    "uk": "Схоже, тут Браун зберігає всю свою особисту пошту."
+  },
+  "|FDB37254484B550DD09897999C2CA0E4": {
+    "en": "Looks like you could use a nap.",
+    "uk": "Схоже, тобі не завадило б трохи подрімати."
+  },
+  "|526502E7466292399448DEAF53CFEEE0": {
+    "en": "Looks like you found a nice spot.",
+    "uk": "Схоже, ти знайшов затишне місце."
+  },
+  "|D670902D4DAA657AA9B054B5BFFAD6F1": {
+    "en": "Look… [|2322]  [|2904] I had to make that call.",
+    "uk": "Послухай… [|2322]  [|2904] Я мусив так учинити."
+  },
+  "|2ABE52144894222EC910B4BF85645328": {
+    "en": "Look… [|2349]  [|2830] I had to make that call. [|4855] I was following procedure! [|6963] What I'm legally required to do.",
+    "uk": "Послухай… [|2349]  [|2830] Я мусив так учинити. [|4855] Я діяв за процедурою! [|6963] Так вимагає закон."
+  },
+  "|F8B944D74C2C6E4187C48EBDB0AE60DD": {
+    "en": "Made her happy when things could be fixed instead of thrown out.",
+    "uk": "Її тішило, коли речі можна було полагодити, а не викидати."
+  },
+  "|1773A2D842AA91E3F317A28CF9E246B4": {
+    "en": "Made some enemies in the administration over that one…",
+    "uk": "Через це я нажив собі ворогів в адміністрації…"
+  },
+  "|165C75734D885915F8D407AE60C7733D": {
+    "en": "Mama and I had some words over it. [|3236] She wants us to go back to Savannah.",
+    "uk": "Ми з мамою через це посперечалися. [|3236] Вона хоче, щоб ми повернулися до Саванни."
+  },
+  "|629644F3459FCDEC76259F9768464452": {
+    "en": "Mama called the doctor, the doctor said,  [|2598] \"No more monkeys jumping on the bed!\"",
+    "uk": "Мама покликала лікаря, а той сказав:  [|2598] «Більше ніяких мавпочок, що стрибають на ліжку!»"
+  },
+  "|8CC7412445F765FB5489C08B27D0DB2C": {
+    "en": "Man, I'm so good at this.",
+    "uk": "Ох, я в цьому просто неперевершений."
+  },
+  "|DE3C5E6A496BC81CB60E289702009D63": {
+    "en": "Man, Sam's really got a problem. [|3208] His DUI card is maxed out. [|5584] He lost his captain's license.",
+    "uk": "От халепа, у Сема серйозні проблеми. [|3208] Його картка порушень за водіння напідпитку вже переповнена. [|5584] Він утратив капітанську ліцензію."
+  },
+  "|B10020394CB706A68C95FAAA0CB545A9": {
+    "en": "Man, [|1856] I pour my heart into this and this is what I get? [|6501] Cold, Tyler.  [|8272] Ice cold.",
+    "uk": "Чоловіче, [|1856] я ж вкладаю в це всю душу, а у відповідь ось це? [|6501] Жорстоко, Тайлере.  [|8272] Просто крижано."
+  },
+  "|93ABE98141A0B00D909BFC9DAAD360C8": {
+    "en": "Man, look at Brown.",
+    "uk": "Ого, тільки глянь на Брауна."
+  },
+  "|473CCAB34985D6AB0CC201B8936203CA": {
+    "en": "Man, that has to be rough.",
+    "uk": "Ох, це, мабуть, було нелегко."
+  },
+  "|A9E67BD740C204B0760F9B956E629F04": {
+    "en": "Man, that has to be rough.",
+    "uk": "Ох, це, мабуть, було нелегко."
+  },
+  "|F0CA3E1D4F32C61E508BA8B15A21B519": {
+    "en": "Man. Must be exhausting to spend your days educating these people.",
+    "uk": "Ох, мабуть, виснажливо щодня навчати цих людей."
+  },
+  "|3B5E86774EF9ACA112B72E96B46249E9": {
+    "en": "Man…",
+    "uk": "От халепа…"
+  },
+  "|C66D28034301FABDDD6424AB6E10C361": {
+    "en": "Man… I forgot how hard Mary-Ann took it when Brown's mom died…",
+    "uk": "Отакої… Я й забув, як важко Мері-Енн пережила смерть мами Брауна…"
+  },
+  "|E73E921C4D2F28C9550506A2F511B920": {
+    "en": "Man… I forgot how hard Mary-Ann took it when Eddy's mom died…",
+    "uk": "Отакої… Я й забув, як важко Мері-Енн пережила смерть мами Едді…"
+  },
+  "|9B9E9AE94C9DA935467D959B072643F4": {
+    "en": "Man… Shouldn't police reports be straight and to-the-point?",
+    "uk": "Отакої… Хіба поліцейські звіти не мають бути чіткими й лаконічними?"
+  },
+  "|4C05B42544E16BA16AB5F69D452972D6": {
+    "en": "Man… [|1332] I can't believe Brown lied.",
+    "uk": "Отакої… [|1332] Не можу повірити, що Браун збрехав."
+  },
+  "|087D4ADD43C9D5FCD3255E8F8A06D19A": {
+    "en": "Mary-Ann did leave us alone for a long time that day…",
+    "uk": "Мері-Енн і справді надовго залишила нас самих того дня…"
+  },
+  "|182A43884A9EEFDC2480BF9047693FDB": {
+    "en": "Mary-Ann hid the box under the barn… [|3171] Who was she hiding it from?",
+    "uk": "Мері-Енн сховала коробку під сараєм… [|3171] Від кого вона її ховала?"
+  },
+  "|1689012047E6EC52496172923ADFD528": {
+    "en": "Mary-Ann is gone, Tyler. [|2856] And nothing we do is gonna change that.",
+    "uk": "Мері-Енн уже немає, Тайлере. [|2856] І ніщо з того, що ми зробимо, цього не змінить."
+  },
+  "|72BF0EC64BAFE9CB6B2F0B827A7B2C79": {
+    "en": "Mary-Ann spent so long making these…",
+    "uk": "Мері-Енн стільки часу їх виготовляла…"
+  },
+  "|7D85B2894722B17375F43882E0C9F8C6": {
+    "en": "Mary-Ann the magpie.",
+    "uk": "Мері-Енн-Сорока."
+  },
+  "|6E3A1C324E121B40DA4281BBEAC19E77": {
+    "en": "Mary-Ann was *pissed*.",
+    "uk": "Мері-Енн була просто розлючена."
+  },
+  "|A632A4A54BA7DA6DBB8396A3CCE47565": {
+    "en": "Mary-Ann was anxious about rocks falling on the road. [|3347] She always assumed the worst would happen…",
+    "uk": "Мері-Енн боялася, що каміння обвалиться на дорогу. [|3347] Вона завжди чекала найгіршого…"
+  },
+  "|6E4CFBFF4905D48F0B77948561F51900": {
+    "en": "Mary-Ann was done with Delos, and Delos was done with her…",
+    "uk": "Мері-Енн покінчила з Делосом, а Делос — із нею…"
+  },
+  "|B957833144A519E83C69F081E3C48096": {
+    "en": "Mary-Ann was fine until you reported her!",
+    "uk": "Мері-Енн було добре, аж доки ти на неї не поскаржився!"
+  },
+  "|7E9006644A3B1884A37CCF93D3DA02CD": {
+    "en": "Mary-Ann…",
+    "uk": "Мері-Енн…"
+  },
+  "|3A812222480487DFE118EBB5DCE4B848": {
+    "en": "Mary-Ann… I'm sorry.",
+    "uk": "Мері-Енн… Пробач."
+  },
+  "|5DDC4F3E4E5ECBC4D31A0B8014BDC4DD": {
+    "en": "Mary-Ann… Let's open it.",
+    "uk": "Мері-Енн… Відкриймо її."
+  },
+  "|CD0E4D3E441DD4613DB77CB3FF809C36": {
+    "en": "Maybe I should pick up some for Alyson?",
+    "uk": "Може, купити трохи й для Елісон?"
+  },
+  "|F790030D493A75355E41269135D27671": {
+    "en": "Maybe because Mary-Ann was sticking a camera in your face?",
+    "uk": "Може, тому, що Мері-Енн постійно тикала тобі камерою просто в обличчя?"
+  },
+  "|3D538A914C21E28E0C6148A0EB5651EA": {
+    "en": "Maybe he didn't want to make you uncomfortable…",
+    "uk": "Може, він просто не хотів тебе бентежити…"
+  },
+  "|AC94D79E44C48AAD5C875AB07FB4C499": {
+    "en": "Maybe he tells the goblins to help the people they hurt instead?",
+    "uk": "Може, він наказує гоблінам допомагати тим, кому вони завдали шкоди?"
+  },
+  "|4BDF878946275132CB7DDD9772981FE3": {
+    "en": "Maybe it has a secret message from our past selves.",
+    "uk": "Може, там є таємне послання від нас із минулого."
+  },
+  "|648A68CA48F39BF1DB0193820FFFE820": {
+    "en": "Maybe it'd be a good way to chill out after we grill Eddy.",
+    "uk": "Може, це допоможе розслабитися після того, як ми добряче розпитаємо Едді."
+  },
+  "|CFAEE8B84DF9FD87EC059086FE19C2AF": {
+    "en": "Maybe it'll be salvageable with a deep clean?",
+    "uk": "Може, її ще можна врятувати генеральним прибиранням?"
+  },
+  "|A7E877CE4C207CB262C487A0E8487AB0": {
+    "en": "Maybe she was too proud but… She worked so hard for so long.",
+    "uk": "Може, вона й була надто горда, але… Вона так довго й наполегливо працювала."
+  },
+  "|CDBA1D47487295C6584B379456D37BCB": {
+    "en": "Maybe sit in it for a few minutes and see if you get used to the mold smell first.",
+    "uk": "Може, посидиш у ньому кілька хвилин і спершу звикнеш до запаху плісняви?"
+  },
+  "|7603596E48A24B5FC3364296E38C1C83": {
+    "en": "Maybe someone could clean it up? [|2002] It's well made…",
+    "uk": "Може, хтось міг би це відчистити? [|2002] Річ добре зроблена…"
+  },
+  "|7D7846014D8716CF62754BA11F177E94": {
+    "en": "Maybe someone would be willing to refinish it…",
+    "uk": "Може, хтось погодиться її відреставрувати…"
+  },
+  "|8CABBA4F4EB34EBE64EC10BDDFD29617": {
+    "en": "Maybe there's something in Eddy's office.",
+    "uk": "Може, щось знайдеться в кабінеті Едді."
+  },
+  "|F0ECA0AC4E053370EB0C2E8CA52A567A": {
+    "en": "Maybe they should have a say. [|1829] This is Bear Country. [|3129] The rest of us just live here.",
+    "uk": "Може, вони теж мають право голосу. [|1829] Це ж край Ведмедя. [|3129] Решта з нас тут лише живе."
+  },
+  "|DE524DA34D8020DCBCC039BE01FFA4CF": {
+    "en": "Maybe we can check out that map of the building near reception?",
+    "uk": "Може, перевіримо план будівлі біля стійки реєстрації?"
+  },
+  "|B000AA144DAA130F3F21DC85530E69F9": {
+    "en": "Maybe we could both find a cozy looking cave and just… [|3292] check out from the world for a bit.",
+    "uk": "Може, кожен із нас знайде затишну печеру й просто… [|3292] на якийсь час сховається від усього світу."
+  },
+  "|AA1AAE8C48181F6342F2449B60C51094": {
+    "en": "Maybe we could find the Old Bear's ice cave for you.",
+    "uk": "Може, пошукаємо для тебе крижану печеру Старого Ведмедя."
+  },
+  "|E10305C74BECD3C7FFF0E193E888917A": {
+    "en": "Maybe we could settle this before we move on?",
+    "uk": "Може, владнаємо це, перш ніж рушимо далі?"
+  },
+  "|CE67259846DCCF11737CE7A42031A21C": {
+    "en": "Maybe we should head back to the car?",
+    "uk": "Може, повернімося до машини?"
+  },
+  "|3639380A48C4DD6F989C33ACE27254C4": {
+    "en": "Maybe you could travel around a bit? [|2561] See what else is out there?",
+    "uk": "Може, трохи помандруєш? [|2561] Подивишся, що ще є на світі?"
+  },
+  "|21DE03CC41C2B270E8B9D9AF4DEF9A48": {
+    "en": "Maybe, yeah. [|2871] But I don't know. [|4326] I mean, most parents are scared of losing their kids.",
+    "uk": "Може, й так. [|2871] Але не знаю. [|4326] Більшість батьків бояться втратити своїх дітей."
+  },
+  "|C509B2DB42C116D08D9A1F8C5A90A1AC": {
+    "en": "Maybe?",
+    "uk": "Може?"
+  },
+  "|9407736B44E3BA8455373FB161974125": {
+    "en": "Maybe… [|973] I mean, it had to be him, right?! [|3798] They were wearing the same fishing gear!",
+    "uk": "Може… [|973] Та це ж мав бути він, правда?! [|3798] На них було однакове рибальське спорядження!"
+  },
+  "|C96AA55D40FC7848C60EA1B8C2384552": {
+    "en": "Me too.",
+    "uk": "Я теж."
+  },
+  "|63DD98DD4B2D20248E50B383F23AA41F": {
+    "en": "Me!",
+    "uk": "Я!"
+  },
+  "|EDAF1E33418FBCB8FB069290AF251B46": {
+    "en": "Me!",
+    "uk": "Я!"
+  },
+  "|C6F8B0E44C1093B392EA27A1D72E2ECB": {
+    "en": "Meaning our file is still somewhere in those boxes.",
+    "uk": "Тобто наша справа досі десь у тих коробках."
+  },
+  "|75AE575149B0D30A73ADF7B6875A5385": {
+    "en": "Meaning…?",
+    "uk": "Тобто…?"
+  },
+  "|3F09C1534671936A4BAACA8850620087": {
+    "en": "Meech always wanted us to go to Cyprus… [|3065] Might be nice to see that one through. [|5908] Even if I do it without him…",
+    "uk": "Міч завжди хотів, щоб ми поїхали на Кіпр… [|3065] Було б добре здійснити його мрію. [|5908] Навіть якщо доведеться зробити це без нього…"
+  },
+  "|485959C94BE05FEA214DD7BB01F09E45": {
+    "en": "Michael's waiting for me back at the couch.",
+    "uk": "Майкл чекає на мене біля дивана."
+  },
+  "|4614D3154CAB871BFBBD1C93AE56373B": {
+    "en": "Michael, Michael. [|1318] How do you always end up double booked?",
+    "uk": "Майкле, Майкле. [|1318] Як ти примудряєшся весь час призначати дві зустрічі на один час?"
+  },
+  "|67FF048043592A206FB95BBC3D1369ED": {
+    "en": "Michael, could you finish up the storage room and then just close up?",
+    "uk": "Майкле, закінчи, будь ласка, зі складським приміщенням, а потім зачиняй усе."
+  },
+  "|297DCFAA4C703FFE72007688BF757F0E": {
+    "en": "Michael?",
+    "uk": "Майкле?"
+  },
+  "|963D3A524BF0CB49FC10FEA196B86242": {
+    "en": "Mildew's always a problem with these doors. [|2780] They're on the north side, so no sunlight.",
+    "uk": "З цими дверима завжди проблема через плісняву. [|2780] Вони з північного боку, тож сонце на них не потрапляє."
+  },
+  "|D12274FD424E8F15C68C76AEBF0C95FB": {
+    "en": "Mint chocolate chip, two gallons. [|2323] Let's do this.",
+    "uk": "М'ятне з шоколадною крихтою, два галони. [|2323] Ну, почнімо."
+  },
+  "|AB07972C4DC39D99AD1FD5BB9751F8D1": {
+    "en": "Mission: fuse box. [|1890]  [|1890] Let's do this.",
+    "uk": "Місія: електрощиток. [|1890]  [|1890] До справи."
+  },
+  "|70466ED44437225DF505AA9E077E7A59": {
+    "en": "Mmh mmh.",
+    "uk": "М-м."
+  },
+  "|C24DADFF4EA34DFAC4F112964C63D365": {
+    "en": "Mmh, mmh.  [|1024] So good.",
+    "uk": "М-м, м-м.  [|1024] Як же смачно."
+  },
+  "|043D80404ABE6F6145E7CD9D0F089751": {
+    "en": "Mmh, nah, sorry. [|2542] I'm more of a… [|3555]  [|3570] T person.",
+    "uk": "М-м, ні, вибач. [|2542] Я більше люблю… [|3555]  [|3570] чай."
+  },
+  "|0DF6A4AA403A39BE420ABF8444788A29": {
+    "en": "Mmh, probably so.",
+    "uk": "М-м, мабуть, так."
+  },
+  "|FE3976CD49D8C243EF67EDB5EDD371E0": {
+    "en": "Mmh.",
+    "uk": "М-м."
+  },
+  "|6FE258C34B04B35327F727A3AD4415AF": {
+    "en": "Mmh. A shoplifting report from the Vecchi's…",
+    "uk": "М-м. Звіт про крадіжку з крамниці Веккі…"
+  },
+  "|5C898C5D454894B9851AF7BCAEBE4800": {
+    "en": "Mmh. Handle seems to be working just fine. [|4174] Problem must be the latch.",
+    "uk": "М-м. Ручка працює як слід. [|4174] Отже, проблема, мабуть, у засувці."
+  },
+  "|3E0062424C74CF41B325DFB5CFF1D083": {
+    "en": "Mmh. Must be the Harold kid, again.",
+    "uk": "М-м. Мабуть, знову той хлопчисько Гарольд."
+  },
+  "|79251D684E86AA04510C189D0B49BE4D": {
+    "en": "Mmh. That's what she said. [|2387] A little kid wearing stripes.",
+    "uk": "М-м. Так вона й сказала. [|2387] Маленький хлопчик у смугастому одязі."
+  },
+  "|2D14474648D77C36A2FACCBE4425CB91": {
+    "en": "Mmh. Yeah. [|2876] Okay.",
+    "uk": "М-м. Так. [|2876] Гаразд."
+  },
+  "|B860AED945F80BD95B77159E88945B4D": {
+    "en": "Mmh... [|799] I really can't say until I have a full picture of the situation.",
+    "uk": "М-м… [|799] Не можу сказати напевно, доки не матиму повної картини."
+  },
+  "|DF24DBA2479C58C75FB55A9C30783D5B": {
+    "en": "Mmh... [|994] Reference is",
+    "uk": "М-м… [|994] Посилання —"
+  },
+  "|52B670FA44B0327FBD2B61A56E27C56D": {
+    "en": "Mmhmh. [|2264] How long have you been waiting to make that joke?",
+    "uk": "Мгм. [|2264] І скільки ж ти чекав, щоб видати цей жарт?"
+  },
+  "|DED18A6C4138918C4CA9569845C9A90C": {
+    "en": "Mmhmm. [|1160] I think we've done about as much damage as we can back here.",
+    "uk": "Мгм. [|1160] Гадаю, ми вже наробили тут достатньо шкоди."
+  },
+  "|9EDD1E7C4987D11A0CE509907EC27B9B": {
+    "en": "Mmhmm. [|1166] I think we've done about as much damage as we can back here.",
+    "uk": "Мгм. [|1166] Гадаю, ми вже наробили тут достатньо шкоди."
+  },
+  "|0EDD692B4F2160C228FCD3823216C54D": {
+    "en": "Mmhmmh. [|1048] We hired this guy last year who kept asking me to get him coffee. [|4439]  Chief canned his ass that day.",
+    "uk": "Мгм. [|1048] Минулого року ми найняли одного типа, який постійно просив мене принести йому кави. [|4439]  Шеф того ж дня виставив його за двері."
+  },
+  "|A0F3CB894DAA87CAD808ED97DB39D88F": {
+    "en": "Mmhmmh… Better make a run for it.",
+    "uk": "Мгм… Краще нам звідси чкурнути."
+  },
+  "|699B68104A9CB2A827083CA366CA0632": {
+    "en": "Mmh… Mary-Ann was never really a numbers kinda person…",
+    "uk": "М-м… Мері-Енн ніколи особливо не дружила з цифрами…"
+  },
+  "|2E494A724EAEEBB710DAD6AB0DD38392": {
+    "en": "Mmh… On second thought, never mind…",
+    "uk": "М-м… Хоча, ні, забудь…"
+  },
+  "|2D0FC42C4E012B77146D1FB6BFC027C1": {
+    "en": "Mmh… Sure could go for a margarita right about now.",
+    "uk": "М-м… Зараз би не завадила маргарита."
+  },
+  "|118C3E3246D371DA378DD69AF8B4140F": {
+    "en": "Mmh… [|1173] This one.",
+    "uk": "М-м… [|1173] Оця."
+  },
+  "|1F07DFCB4D25517C1EB3F8B182C95F03": {
+    "en": "Mmh… [|918] Crummy table and wobbly chairs…",
+    "uk": "М-м… [|918] Паршивий стіл і хиткі стільці…"
+  }
+}
