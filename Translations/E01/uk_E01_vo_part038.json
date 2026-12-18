@@ -1,0 +1,402 @@
+{
+  "|6F45980C4CF4982EE201E491491177EA": {
+    "en": "She did not like us using her tools.",
+    "uk": "Їй не подобалося, коли ми користувалися її інструментами."
+  },
+  "|22DE95314CDE0ADF81EED5B71F2F050F": {
+    "en": "She didn't need anyone else, and she made that clear.",
+    "uk": "Їй ніхто більше не був потрібен, і вона давала це зрозуміти."
+  },
+  "|5ED9F92149FB151C495C88A390E3B70B": {
+    "en": "She didn't trust anyone with us. [|1813] Not completely. Not even Eddy.",
+    "uk": "Вона нікому не довіряла нас доглядати. [|1813] Не до кінця. Навіть Едді."
+  },
+  "|F5AEC8F94EC1DB3DC875CF97FBCBA2CF": {
+    "en": "She didn't want to admit what they fought about.",
+    "uk": "Вона не хотіла зізнаватися, через що вони посварилися."
+  },
+  "|0364D6F64CDE3E271405F3A85F262B4F": {
+    "en": "She didn't want to admit what they were fighting about.",
+    "uk": "Вона не хотіла зізнаватися, через що вони сварилися."
+  },
+  "|9EC28616480C1FA992CF5B9F23B0014E": {
+    "en": "She flipped out.",
+    "uk": "Вона геть зірвалася."
+  },
+  "|49D245C242458A0D449BC1848E853480": {
+    "en": "She freaked out. I-- I--",
+    "uk": "Вона просто збожеволіла. Я… я…"
+  },
+  "|C241FD604DE888231E0258A33F40DBFF": {
+    "en": "She got you on the payroll or something?",
+    "uk": "Вона тебе на роботу взяла чи що?"
+  },
+  "|D43844114177A7AB1695E2921313FBE1": {
+    "en": "She had a gun. She--",
+    "uk": "У неї була рушниця. Вона—"
+  },
+  "|69E3038A498E8A62DD8E03B96C7E067B": {
+    "en": "She had all that survivalist gear, [|2015] a mostly working generator…",
+    "uk": "У неї було все те спорядження для виживання, [|2015] майже справний генератор…"
+  },
+  "|6EBDE9EF459BF63364210694F184627C": {
+    "en": "She has such a way with words.",
+    "uk": "Вона так уміє добирати слова."
+  },
+  "|F4054A2E481641C0F22DF0900379334C": {
+    "en": "She is friends with all the animals of the forest, and has a kind and generous soul.",
+    "uk": "Вона дружить з усіма лісовими звірами й має добре та щедре серце."
+  },
+  "|6C1170D146D2ACC5838F3BA5738F6E8A": {
+    "en": "She kind of had an eye, I guess. [|1966] But it was annoying.",
+    "uk": "Мабуть, у неї було око на такі речі. [|1966] Але це дратувало."
+  },
+  "|ECCA05A14CE12C97A676A2A1D4F4379C": {
+    "en": "She knows how important this is to us-- [|2082] To you!",
+    "uk": "Вона знає, наскільки це важливо для нас— [|2082] Для тебе!"
+  },
+  "|FBD52F234D424060BECB49B3DFD69C72": {
+    "en": "She led us on a bit of a conversational snipe hunt, didn't she?",
+    "uk": "Вона трохи повела нас хибним слідом у розмові, еге ж?"
+  },
+  "|7404F7EB4AD8450972EBED84E94C07A4": {
+    "en": "She liked animals way more than people.",
+    "uk": "Вона любила тварин набагато більше, ніж людей."
+  },
+  "|AF6E31AC4DECB9FFF6D4EDA18C68F4F2": {
+    "en": "She made all our clothes. [|1810] I'm sure she needed the help.",
+    "uk": "Вона шила весь наш одяг. [|1810] Їй, певно, не завадила б допомога."
+  },
+  "|F2952F6747EE6C98F96339980D971131": {
+    "en": "She mention anything about us that might have been worrying her?",
+    "uk": "Вона казала щось про нас, що могло її непокоїти?"
+  },
+  "|E328461C4BBE93370C7FE6A924251291": {
+    "en": "She pinched every penny…",
+    "uk": "Вона рахувала кожну копійку…"
+  },
+  "|83080E004CCB66D90E480782625B33CB": {
+    "en": "She pretty much always said no to me too.",
+    "uk": "Мені вона теж майже завжди відмовляла."
+  },
+  "|582E1D144B07E50C0A8C86A2908896FB": {
+    "en": "She really didn't confide in you, at all?",
+    "uk": "Вона й справді зовсім тобі не довірялася?"
+  },
+  "|6D748C61470A8C5A8AFBACB214973CC1": {
+    "en": "She said she was 'done with you' and the whole town…",
+    "uk": "Вона сказала, що з неї досить «тебе й усього цього містечка»…"
+  },
+  "|67F7C1894993C031D94FB8B309938010": {
+    "en": "She saved every drawing we ever did.",
+    "uk": "Вона зберігала кожен малюнок, який ми коли-небудь робили."
+  },
+  "|78527E7B40CE97D08950D1BAA0C11535": {
+    "en": "She sounded like she'd had enough of Delos Crossing.",
+    "uk": "Здавалося, Делос-Кросинг їй уже добряче набрид."
+  },
+  "|48063B884EE44FB5487A6EAF5852B35C": {
+    "en": "She spent so much time making [|1837] those elaborate games and worlds for us.",
+    "uk": "Вона стільки часу витрачала на те, щоб створювати для нас [|1837] ті складні ігри й цілі світи."
+  },
+  "|FE44607A4794D69DDB56BCBE9EA99AD7": {
+    "en": "She still tried to kill me…",
+    "uk": "Вона все одно намагалася мене вбити…"
+  },
+  "|CEC9582041A2D2359DAF079EE8803AA4": {
+    "en": "She stole her entire act from me. [|1725]  [|1955] Everybody knows that.",
+    "uk": "Вона вкрала в мене весь свій номер. [|1725]  [|1955] Усі це знають."
+  },
+  "|AA4ADCD244385D8B4D825C9C70663A96": {
+    "en": "She stood up for me, Alyson.",
+    "uk": "Вона заступилася за мене, Елісон."
+  },
+  "|903CB5424A16B2B70C6274BEE832BA79": {
+    "en": "She stores all these secrets in the clouds, because nobody ever looks up when they're searching for hidden things.",
+    "uk": "Вона зберігає всі ці таємниці у хмарі, бо ніхто не дивиться вгору, коли шукає щось приховане."
+  },
+  "|6E5CE89145A848D01F5BE3A1944FCBA6": {
+    "en": "She told a new story, didn't she? [|2239] That night? It was… weird.",
+    "uk": "Тієї ночі вона розповіла нову історію, так? [|2239] Це було… дивно."
+  },
+  "|75FB4CEF403593305595D7998A622EBD": {
+    "en": "She told me right to my face: [|2610] she was willing to hurt me, to keep me from transitioning.",
+    "uk": "Вона прямо мені в обличчя сказала: [|2610] готова завдати мені болю, аби не дати мені здійснити перехід."
+  },
+  "|1E65F1F949F2F03957FCF39AB37F348A": {
+    "en": "She told me she'd been struggling with you, [|1988] and I'd heard such good things about that camp.",
+    "uk": "Вона сказала, що їй було важко з тобою, [|1988] а я стільки хорошого чув про той табір."
+  },
+  "|265F7FFB4CC64BF4D91FD39E7503EA2B": {
+    "en": "She took so many pictures…",
+    "uk": "Вона зробила стільки фотографій…"
+  },
+  "|B3589EF94EC754027484618911ABE353": {
+    "en": "She tried everything to make end's meet.",
+    "uk": "Вона робила все, щоб зводити кінці з кінцями."
+  },
+  "|4E14C95949E9E1CFBB005FB0AEF52678": {
+    "en": "She used to barter for our clothes with homemade jam.",
+    "uk": "Вона вимінювала одяг для нас на домашнє варення."
+  },
+  "|7B809E8F419BCC8129DFE8BC81110866": {
+    "en": "She was always entering photography contests.",
+    "uk": "Вона постійно брала участь у фотоконкурсах."
+  },
+  "|94EDB391452CA72D2D9D44A15714AE43": {
+    "en": "She was always on edge those last few months…",
+    "uk": "Останні кілька місяців вона постійно була на нервах…"
+  },
+  "|2ADFE3BB4C4094875C5BAA920B4334EE": {
+    "en": "She was always willing to ask for help when it came to us.",
+    "uk": "Коли справа стосувалася нас, вона завжди була готова попросити про допомогу."
+  },
+  "|6E34BB5649359F453F65A9A798F835C9": {
+    "en": "She was mad I cut my hair?",
+    "uk": "Вона розсердилася через те, що я підстригся?"
+  },
+  "|01D50BFD4814A7E495DC9A9DF5093907": {
+    "en": "She was mad, and she attacked you.",
+    "uk": "Вона розсердилася й напала на тебе."
+  },
+  "|28E3A96340DFAB28CB8AA6AFF269312D": {
+    "en": "She was mad, right?",
+    "uk": "Вона ж розсердилася, так?"
+  },
+  "|534CE22A418F0E8497E4C08705DC4618": {
+    "en": "She was more than that.  [|2223] She loved you.",
+    "uk": "Вона була не просто сердита.  [|2223] Вона тебе любила."
+  },
+  "|A3095E6C47648FEB0965FEB1B1B7E2E5": {
+    "en": "She was probably just afraid we'd hurt ourselves.",
+    "uk": "Мабуть, вона просто боялася, що ми нашкодимо собі."
+  },
+  "|98C17DFA481AFE16E39440B791E60427": {
+    "en": "She was really coming apart [|1589] those last few months, wasn't she?",
+    "uk": "Останні кілька місяців вона справді розвалювалася на частини, [|1589] правда ж?"
+  },
+  "|13AED1D441CD802F027974948B74D588": {
+    "en": "She was so obsessed with taking pictures of us.",
+    "uk": "Вона просто схибилася на наших фотографіях."
+  },
+  "|309B482848383F14CF1611A0D1808924": {
+    "en": "She was still crazy Mary-Ann, but, she saw me.",
+    "uk": "Вона все ще була тією навіженою Мері-Енн, але вона мене помічала."
+  },
+  "|AA0EEAE84F2EE327AEA51EA1923FA870": {
+    "en": "She was still fuckin' crazy.",
+    "uk": "Вона й досі була, бляха, навіженою."
+  },
+  "|753464CF45D081B59F0B759153323084": {
+    "en": "She was traumatized!",
+    "uk": "Вона була травмована!"
+  },
+  "|71A731BA43D4F8795144078130473A0C": {
+    "en": "She was trying to help…",
+    "uk": "Вона намагалася допомогти…"
+  },
+  "|F67F4B7140401947E6C7ED8F7C3B6D25": {
+    "en": "She was trying to save the planet [|1402] way before Al Gore made it cool.",
+    "uk": "Вона намагалася врятувати планету [|1402] задовго до того, як Ел Ґор зробив це модним."
+  },
+  "|59A95CC24581EAEA2E7017A9B5993910": {
+    "en": "She won't notice if we borrow this, right?",
+    "uk": "Вона ж не помітить, якщо ми це позичимо, так?"
+  },
+  "|D0A92FD648300448491CF5A0AAA26FFF": {
+    "en": "She'd rather have broken her neck than spend money on a new one.",
+    "uk": "Вона радше скрутила б собі в’язи, ніж витратила гроші на нову."
+  },
+  "|9453B7ED42DF919AC899198588ACA81F": {
+    "en": "She's a real busy bee.",
+    "uk": "Вона справжня невтомна бджілка."
+  },
+  "|8895BA66432012E25912F39CA6112617": {
+    "en": "She's gonna be so awkward.",
+    "uk": "Їй буде так ніяково."
+  },
+  "|F245B1BE4ADB13299363F6A5CD95FA91": {
+    "en": "She's gonna give me so much crap for forgetting her birthday.",
+    "uk": "Вона мені такого влаштує, що я забув про її день народження."
+  },
+  "|3C27608B4592F4CBD15188A03E964650": {
+    "en": "She's just jealous, because she couldn't catch a fish",
+    "uk": "Вона просто заздрить, бо сама не змогла впіймати рибу."
+  },
+  "|A1DD75A74B314C0BC24639B9EE5E6D60": {
+    "en": "She's never going to tell you how much that hurt her. [|2408]  [|2446] But it did.",
+    "uk": "Вона ніколи не скаже тобі, наскільки це її образило. [|2408]  [|2446] Але це справді її зачепило."
+  },
+  "|AFDEA53A4991806B0F536AA82AD6A357": {
+    "en": "She's obsessed with sled dog races, now.",
+    "uk": "Тепер вона просто схиблена на перегонах собачих упряжок."
+  },
+  "|C689AA06497624FB88C624BBD8A44CD3": {
+    "en": "She's practically running the place!",
+    "uk": "Вона тут, можна сказати, всім заправляє!"
+  },
+  "|FDF2ED73455649C6274BD89C22C9593C": {
+    "en": "She's probably already waiting for me in the parking lot.",
+    "uk": "Вона, мабуть, уже чекає на мене на парковці."
+  },
+  "|AE4BB28146D45BB2CDAC5691863C556F": {
+    "en": "She’s been scary.",
+    "uk": "Останнім часом вона лякала."
+  },
+  "|AB153EC34D156CEE880642BD6E790CA3": {
+    "en": "She’s been so sad lately.",
+    "uk": "Останнім часом їй було так сумно."
+  },
+  "|55E72EBB491DEFB1CC32EFAA15099B4C": {
+    "en": "Ship happens.",
+    "uk": "На кораблі всяке трапляється."
+  },
+  "|0A323432435701899CA00192D4EC8781": {
+    "en": "Shit!",
+    "uk": "Чорт!"
+  },
+  "|ECAEB70047D8F7ED44B740AF3E290FEA": {
+    "en": "Shit!",
+    "uk": "Чорт!"
+  },
+  "|9648268B42563C6C41F59E8780E341A3": {
+    "en": "Shoot.",
+    "uk": "От халепа."
+  },
+  "|BD5D4D8C4FC70EEA87FED7BA6687F3B7": {
+    "en": "Shot in the ass just for getting the munchies.",
+    "uk": "Підстрелили в зад за те, що захотів перекусити."
+  },
+  "|22BB2E1C4D529F8BD2743AAF09E8B61A": {
+    "en": "Should I get you anything?",
+    "uk": "Тобі щось узяти?"
+  },
+  "|0E837EF9478E4C9B157CFE98CF134DC7": {
+    "en": "Should we check this one out?",
+    "uk": "Може, перевіримо оце?"
+  },
+  "|E58A58AD4E6A0078C5FC6DAEF1FA4DB2": {
+    "en": "Should we go inside, or stand around until we become human popsicles?",
+    "uk": "Може, зайдемо всередину, а не стоятимемо тут, доки не перетворимося на людські бурульки?"
+  },
+  "|ACAAC4154D892DC9084EB6975F057CE5": {
+    "en": "Shouldn't be hard. Mary-Ann had thousands of tools…",
+    "uk": "Не має бути складно. У Мері-Енн були тисячі інструментів…"
+  },
+  "|B9B8EEE14BBBC76AB6BFB6BAFA8C8229": {
+    "en": "Shouldn't we try to find something about the pamphlet Tessa gave Mary-Ann?",
+    "uk": "Може, спробуємо знайти щось про брошуру, яку Тесса дала Мері-Енн?"
+  },
+  "|7DE3DAAE481965A3F3D67E91900CBFF5": {
+    "en": "Shut up! I used to go there all the time.",
+    "uk": "Та замовкни! Я раніше постійно туди ходив."
+  },
+  "|E97CBF5F458F720A3DB138B478A66377": {
+    "en": "Since apparently you went and changed the locks.",
+    "uk": "Оскільки ти, як виявилося, взяв і змінив замки."
+  },
+  "|0835556447E4665CD1CFBFBD253C5FD9": {
+    "en": "Slow day?",
+    "uk": "День видався тихий?"
+  },
+  "|D7E8DD674BB9108499BA02A9B1D3C2C3": {
+    "en": "Snob, much? It's not that bad.",
+    "uk": "Ну й сноб! Не все так погано."
+  },
+  "|1EB2377F4FC4D0FF39531BACAD3EFB6E": {
+    "en": "So I say we go get it ourselves.",
+    "uk": "Тож пропоную забрати це самим."
+  },
+  "|B5B96E764FEB84AF3708E3B791597472": {
+    "en": "So I'm guessing this is Michael?",
+    "uk": "То це, мабуть, Майкл?"
+  },
+  "|46E973414115C0B46CEAF490B6B1577D": {
+    "en": "So do you, Sam.",
+    "uk": "Ти теж, Семе."
+  },
+  "|7BD551D74BA09048FB47ACB2D393E3EF": {
+    "en": "So much for my dream of being a hockey star.",
+    "uk": "От і все моїй мрії стати хокейною зіркою."
+  },
+  "|B5AB9C00473A6E317DB7F796ED07E051": {
+    "en": "So much for the fairy tale mood…",
+    "uk": "Прощавай, казкова атмосфере…"
+  },
+  "|4924B2B64793E645A3269BA6BC8BD083": {
+    "en": "So she was cool with who I was?",
+    "uk": "То вона нормально ставилася до того, ким я був?"
+  },
+  "|B25FC8CB4DDF4C5E2DF56DB37B82C12B": {
+    "en": "So that is it, then? [|1787] She was crazy, nothing else to say?",
+    "uk": "То це все, виходить? [|1787] Вона була божевільною — і більше нічого сказати?"
+  },
+  "|E4B4E96C45DEA6CBD41ADCB980C491F7": {
+    "en": "So then what happened?",
+    "uk": "То що сталося далі?"
+  },
+  "|F45AC7FD48C2C4043DE94683F560B155": {
+    "en": "So was Fireweed, in its own way.",
+    "uk": "Так само й «Фаєрвід» — по-своєму."
+  },
+  "|B4B542454A28CB0EA279249BF8774755": {
+    "en": "So what now?",
+    "uk": "То що тепер?"
+  },
+  "|AA9CD27244B0B2023C266D814C3675BF": {
+    "en": "So you really hung out here a lot, huh?",
+    "uk": "То ти справді часто тут бував, еге ж?"
+  },
+  "|895512B441960B67AD9B64A6426B728E": {
+    "en": "So you were free to come and go as you pleased.",
+    "uk": "Отже, ти міг приходити й іти, коли заманеться."
+  },
+  "|52CCA82E472A721544EE99B54FAAD1A1": {
+    "en": "So! Which one of you is hiding the key, hmm?",
+    "uk": "Ну! Хто з вас ховає ключ, га?"
+  },
+  "|496C90364666EE6443A10BAE556A37EF": {
+    "en": "So, I'm a jerk.",
+    "uk": "Отже, я мудак."
+  },
+  "|48BC3C554240E649466E879B9A88F166": {
+    "en": "So, Wilson leaves her locker key in her desk, [|2130] and her password reminder in her locker…",
+    "uk": "Отже, Вілсон залишає ключ від шафки в шухляді столу, [|2130] а нагадування про пароль — у самій шафці…"
+  },
+  "|BA8015A04F372B144EB27BA43EB90EAA": {
+    "en": "So, are things going to be weird at all between you and Eddy?",
+    "uk": "То між тобою й Едді тепер буде якось ніяково?"
+  },
+  "|F3D43DE0455FB0DB0C6F7C8151400BBA": {
+    "en": "So, basically nothing?",
+    "uk": "Тобто, фактично нічого?"
+  },
+  "|DF7B760343481FE882169F8EAAE90DCC": {
+    "en": "So, by pulled strings, you mean [|2007] you gave Eddy a discount on those new waders?",
+    "uk": "Тобто, під «зв’язками» ти маєш на увазі, [|2007] що дав Едді знижку на нові заброди?"
+  },
+  "|7DE3AC674CC519CAC4C12AACF75905A7": {
+    "en": "So, cleaning products: [|1812] you think we should get the organic one? [|3616] Or the industrial strength planet killer?",
+    "uk": "Отже, засоби для чищення: [|1812] думаєш, варто взяти органічний? [|3616] Чи промисловий засіб, що знищує все живе?"
+  },
+  "|58B7CFAF4198DF5799CFA4B7A2D352E8": {
+    "en": "So, how's the day off going?",
+    "uk": "Ну як минає вихідний?"
+  },
+  "|C4CD92374BF2611CDBC2149B254FD7CE": {
+    "en": "So, it's not worth the risk to you?",
+    "uk": "Тобто, для тебе ризик того не вартий?"
+  },
+  "|40D791FD4D80D353EAE705A6ADAD5084": {
+    "en": "So, let's at least try not to. [|2653] You have the Book of Goblins?",
+    "uk": "Тож принаймні спробуймо цього не робити. [|2653] У тебе є «Книга гоблінів»?"
+  },
+  "|A2D8570E421753D8E502558A90C17A62": {
+    "en": "So, one of the animals gave her a sword…",
+    "uk": "Отже, одна з тварин подарувала їй меч…"
+  },
+  "|DF4F997145339712150D4E8B731B7921": {
+    "en": "So, say we get our answers, [|2943] and it becomes crystal clear Mary-Ann didn't attack you [|6055] because of your hair. What then?",
+    "uk": "Отже, припустімо, ми знайдемо відповіді, [|2943] і стане цілком очевидно, що Мері-Енн напала на тебе не [|6055] через твоє волосся. Що тоді?"
+  }
+}
