@@ -1,0 +1,62 @@
+{
+  "STB_GameTexts_E03_03A_Quests|Main_ObjectiveDescription_ClosedDoor_d168f91d-21e9-48d2-acff-2f0358c139e6": {
+    "en": "Drop your application off in Eddy's file holder",
+    "uk": "Залиш заявку на оренду в лотку для документів Едді."
+  },
+  "STB_GameTexts_E03_03A_Quests|Main_ObjectiveDescription_GiveDocuments_79c7b6c4-c482-4277-9622-227adc37f4cb": {
+    "en": "Give Eddy your rental application",
+    "uk": "Віддай Едді свою заявку на оренду."
+  },
+  "STB_GameTexts_E03_03A_Quests|Main_ObjectiveDescription_BreathingApp_4a68dc83-fd13-4172-8166-911f5e90d87f": {
+    "en": "Stop your panick attack",
+    "uk": "Впорайся з панічною атакою."
+  },
+  "STB_GameTexts_E03_03A_Quests|Main_ObjectiveDescription_EatAndWait_080abde3-5a90-4fad-a432-514630f73920": {
+    "en": "Wait for Dee in the break room",
+    "uk": "Зачекай на Ді в кімнаті відпочинку."
+  },
+  "STB_GameTexts_E03_05A_Quests|Main_ObjectiveDescription_TalkToBestFriend_46801331-44b5-49a6-ab26-caffab0c6e42": {
+    "en": "Talk with Michael",
+    "uk": "Поговори з Майклом."
+  },
+  "STB_GameTexts_E03_05B_Quests|Main_ObjectiveDescription_CallUpMemory_5259b6c2-e0c1-41b4-86d6-433a06d3bbac": {
+    "en": "Call up the memory of Mary-Ann's argument on the dock",
+    "uk": "Відтвори спогад про сварку Мері-Енн на причалі."
+  },
+  "STB_GameTexts_E03_05B_Quests|Main_ObjectiveDescription_UnlockChest_8e38911b-da3c-4c9a-a62c-6f674d3261bb": {
+    "en": "Discover the secrets of the chest",
+    "uk": "Розкрий таємниці скрині."
+  },
+  "STB_GameTexts_E03_05B_Quests|Main_ObjectiveDescription_ClimbUpTrapDoor_f93781cb-9816-4bfb-98b8-fc844f2069d8": {
+    "en": "Find a way to climb up the trap door",
+    "uk": "Знайди спосіб піднятися до люка."
+  },
+  "STB_GameTexts_E03_05B_Quests|Main_ObjectiveDescription_AccessBarnLoft_54dd30fb-f69e-4888-b300-12c01e7baa12": {
+    "en": "Find out how to access the barn loft",
+    "uk": "Знайди спосіб потрапити на горище сараю."
+  },
+  "STB_GameTexts_E03_05B_Quests|Main_ObjectiveDescription_LeaveLoft_1365c67f-bd0e-4713-8ac9-3ece8b6fc13c": {
+    "en": "Leave the loft",
+    "uk": "Вийди з горища."
+  },
+  "STB_GameTexts_E03_05B_Quests|Main_ObjectiveDescription_UseHandle_ae1fcac7-1358-40c1-84f3-5b9e024636ff": {
+    "en": "Use the handle to open the trap door",
+    "uk": "Скористайся ручкою, щоб відкрити люк."
+  },
+  "STB_GameTexts_E03_03A_BreathingGameplay|InputPad_Tutorial_acb4f2d5-d573-4fad-af7e-f32d4e8288b8": {
+    "en": "Hold to match the expanding circle",
+    "uk": "Утримуй кнопку, щоб відповідати колу, яке збільшується."
+  },
+  "STB_GameTexts_E03_03A_BreathingGameplay|Start_Tutorial_356139e4-fc7f-4c0d-8994-4051bb443826": {
+    "en": "Press once to start the app",
+    "uk": "Натисни один раз, щоб запустити застосунок."
+  },
+  "STB_GameTexts_E03_03A_BreathingGameplay|ReleasePad_Tutorial_f534ee80-59b9-4e6b-a057-6791f24c9df0": {
+    "en": "Release to match the shrinking circle",
+    "uk": "Відпусти кнопку, щоб відповідати колу, яке зменшується."
+  },
+  "STB_GameTexts_E03_03A_BreathingGameplay|InputKeyboard_Tutorial_6d5e61ec-c15f-4026-94ee-2beadb58fe21": {
+    "en": "Time your hold and release to help Alyson breathe",
+    "uk": "Правильно чергуй натискання й відпускання, щоб допомогти Елісон дихати."
+  }
+}
