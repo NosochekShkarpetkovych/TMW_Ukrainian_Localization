@@ -1,0 +1,122 @@
+{
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_05C_MurderNightFinal_ShedDoorCreaks_42f07fb6-50e0-426a-8df5-b1a439500e30": {
+    "en": "[shed door creaks]",
+    "uk": "[скриплять двері сараю]"
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_05C_MurderNightFinal_ShedDoorSlams_5780a1a2-8445-4bfc-946e-fea842586847": {
+    "en": "[shed door slams]",
+    "uk": "[двері сараю грюкають]"
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_03A_BreathingApp_Sigh_0887896d-ba02-4abb-92b0-30c9dfde40a9": {
+    "en": "[sigh]",
+    "uk": "[зітхання]"
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_05A_GoingToCar_Sigh_9a321ebc-c0fd-457e-af20-74b69125beec": {
+    "en": "[sigh]",
+    "uk": "[зітхання]"
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_05B_TalkFindAttic_Sigh_47c8bc5f-a400-47d8-917f-20f25beab887": {
+    "en": "[sigh]",
+    "uk": "[зітхання]"
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_05C_ConfrontFatherPart1_Sigh_2c5583ae-91bb-4efa-a372-1aed213a75fe": {
+    "en": "[sigh]",
+    "uk": "[зітхання]"
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_02A_GamePlay_Sighing_5252f2d4-2cbd-4f64-83a6-4cb33d1a1f84": {
+    "en": "[sighing]",
+    "uk": "[зітхає]"
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_06A_SisterIntro_Sighing_abe80261-4280-4866-9753-f11951bfdc4b": {
+    "en": "[sighing]",
+    "uk": "[зітхає]"
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_05C_MurderNightFinal_StabbingSound_a23a2137-3934-4512-95ab-c0367e230028": {
+    "en": "[stabbing sound]",
+    "uk": "[звук удару ножем]"
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_05C_MurderNightFinal_ThunderRoars_804580c2-b31d-4dc6-af54-606d2b5d37ec": {
+    "en": "[thunder roars]",
+    "uk": "[грім гуркоче]"
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_01A_SisterNightmare_Thunderclap_321c331d-746f-41d2-82b3-c50c2fa71a56": {
+    "en": "[thunderclap]",
+    "uk": "[удар грому]"
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_02A_Phone_VeryCloseRinging_cd8bd6be-ebe8-47f4-939f-2518daf62e88": {
+    "en": "[very close ringing]",
+    "uk": "[дуже гучний дзвін поруч]"
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_03A_PoliceStation_WomanCalling_1c07af01-b063-421b-b6d3-f97c578e677a": {
+    "en": "[woman calling out to Wilson]",
+    "uk": "[жінка гукає Вілсона]"
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_02A_GiftCrafting_WoodCarved_6f8cbf92-70a7-4abd-ace6-25ad6f24a882": {
+    "en": "[wood being carved]",
+    "uk": "[різьблення по дереву]"
+  },
+  "STB_GameTexts_E03_GEN_Consequences|E03_05C_MurderChoice_Twins_DescriptionNoStat_3cbae4db-53b2-4634-a71d-3229f110c9ee": {
+    "en": "Alyson felt that standing by the twins memory was the right thing",
+    "uk": "Елісон вважала, що правильно довіритися спогадам близнюків"
+  },
+  "STB_GameTexts_E03_GEN_Consequences|E03_05B_AtticPuzzle_Broke_DescriptionNoStat_13c2c670-e9eb-40ec-91bd-1b86cee8eb85": {
+    "en": "Alyson was disappointed Tyler forced the chest open",
+    "uk": "Елісон засмутилася, що Тайлер силоміць відчинив скриню"
+  },
+  "STB_GameTexts_E03_GEN_Consequences|E03_05B_AtticPuzzle_Solve_DescriptionNoStat_fc204b6e-9a9a-400b-9adb-3954faba49aa": {
+    "en": "Alyson was grateful they completed Mary-Ann's puzzle",
+    "uk": "Елісон була вдячна, що вони розгадали загадку Мері-Енн"
+  },
+  "STB_GameTexts_E03_GEN_Consequences|E03_05C_MurderChoice_Tom_DescriptionNoStat_ef0b6329-5596-4150-bbcf-aa2d965b6b3b": {
+    "en": "Alyson was influenced by Tom's testimony",
+    "uk": "На Елісон вплинули свідчення Тома"
+  },
+  "STB_GameTexts_E03_GEN_Consequences|E03_03A_Eddy_DidNotConfess_DescriptionNoStat_1dcf8c8b-3c3b-4c3a-a197-79305f1ad721": {
+    "en": "Eddy remained in the dark about Alyson's responsibility in the murder",
+    "uk": "Едді так і не дізнався про причетність Елісон до вбивства"
+  },
+  "STB_GameTexts_E03_GEN_Consequences|E03_03A_Eddy_Confess_DescriptionNoStat_130c3d3d-945c-4875-ba84-9f91cbf1174c": {
+    "en": "Eddy was relieved that Alyson accepted responsibility in the murder",
+    "uk": "Едді з полегшенням сприйняв те, що Елісон визнала свою відповідальність за вбивство"
+  },
+  "STB_GameTexts_E03_GEN_Consequences|E03_05A_Michael_Kiss_DescriptionNoStat_6d8c837f-7b10-4fd8-bea3-2b3c23b52f0d": {
+    "en": "Michael felt closer to Tyler",
+    "uk": "Майкл відчув, що став ближчим до Тайлера"
+  },
+  "STB_GameTexts_E03_GEN_Consequences|E03_05A_Michael_DidNotKiss_DescriptionNoStat_dd15ce55-23cf-4abd-8288-f499ca7c7e81": {
+    "en": "Michael was happy to become good friends with Tyler",
+    "uk": "Майкл був радий, що вони з Тайлером стали добрими друзями"
+  },
+  "STB_GameTexts_E03_GEN_Consequences|E03_04A_Sam_LeftToDrink_DescriptionNoStat_a2063bf5-a6dc-414e-8110-52fd646eb3dd": {
+    "en": "Sam felt understood by Alyson",
+    "uk": "Сем відчув, що Елісон його розуміє"
+  },
+  "STB_GameTexts_E03_GEN_Consequences|E03_04A_Sam_TookBottle_DescriptionNoStat_4ae738b1-d255-4d14-8189-3e2df09891ca": {
+    "en": "Sam lost his temper on Alyson",
+    "uk": "Сем зірвався на Елісон"
+  },
+  "STB_GameTexts_E03_GEN_Consequences|E03_05C_Bond_Kept_DescriptionNoStat_99f08f61-5c71-4bab-ab78-442fb5e1e4da": {
+    "en": "The twins trusted their bond and kept their voice",
+    "uk": "Близнюки поклалися на свій зв’язок і зберегли свій голос"
+  },
+  "STB_GameTexts_E03_GEN_Consequences|E03_05C_Bond_Broken_DescriptionNoStat_45ba07c0-11b2-4459-a696-71d3ab945a49": {
+    "en": "The twins' bond was broken and they discarded their voice",
+    "uk": "Зв’язок між близнюками розірвався, і вони відмовилися від свого голосу"
+  },
+  "STB_GameTexts_E03_GEN_Consequences|E03_05C_MurderChoice_Tom_Description_8a5f1a58-0499-4135-b320-05257f3caa8f": {
+    "en": "You and {Percentage} % believed in Tom's testimony",
+    "uk": "Ви та ще {Percentage} % повірили свідченням Тома"
+  },
+  "STB_GameTexts_E03_GEN_Consequences|E03_05C_MurderChoice_Twins_Description_1ace5334-314d-4233-a410-d18d7244ebaa": {
+    "en": "You and {Percentage} % believed in the twins memory",
+    "uk": "Ви та ще {Percentage} % повірили спогадам близнюків"
+  },
+  "STB_GameTexts_E03_GEN_Consequences|E03_05B_AtticPuzzle_Solve_Description_5af5a3ac-d0ca-4d6a-b0fc-2aa57e199c22": {
+    "en": "You and {Percentage} % completed the puzzle",
+    "uk": "Ви та ще {Percentage} % розгадали загадку"
+  },
+  "STB_GameTexts_E03_GEN_Consequences|E03_03A_Eddy_Confess_Description_24321955-0e96-4a66-96f3-1f307360b777": {
+    "en": "You and {Percentage} % confessed the truth",
+    "uk": "Ви та ще {Percentage} % зізналися в правді"
+  }
+}
