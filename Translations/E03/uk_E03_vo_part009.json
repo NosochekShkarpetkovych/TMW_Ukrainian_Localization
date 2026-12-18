@@ -1,0 +1,402 @@
+{
+  "|A13C5BD74C6511FF95CE5DBDAC3D31A1": {
+    "en": "I could use a good kick in the pants. [|2260] I've been trying to sit down and write a new story, but I keep putting it off.",
+    "uk": "Мені б добрячого копняка. [|2260] Я все намагаюся сісти й написати нову історію, але постійно відкладаю."
+  },
+  "|83FC89074E6AC09818E851B59DE551C4": {
+    "en": "I couldn't have… [|2262] I wasn't… [|4075] capable.",
+    "uk": "Я не міг… [|2262] Я був не… [|4075] здатен на це."
+  },
+  "|8FFBAC714C5908D4E7CDA0954C49AAB4": {
+    "en": "I didn't *decide* anything! [|2457] Everything happened so fast-- I panicked!… [|6006] And by the time I got to town, Brown was already on his way out… [|9890] There was nothing else I could do.",
+    "uk": "Я нічого не *вирішував*! [|2457] Усе сталося так швидко — я запанікував!… [|6006] А коли я дістався міста, Браун уже виїжджав… [|9890] Я більше нічого не міг зробити."
+  },
+  "|EDA6E277465B6D8929D3E1AA09FC28D6": {
+    "en": "I didn't have a choice.",
+    "uk": "У мене не було вибору."
+  },
+  "|0374743F4287B6AF183591936491E45C": {
+    "en": "I didn't know you were interested in astronomy…",
+    "uk": "Я не знав, що тебе цікавить астрономія…"
+  },
+  "|7F30E809474A9F6903905CBB56C53247": {
+    "en": "I didn't realize he was so infamous…",
+    "uk": "Я не знав, що він настільки сумнозвісний…"
+  },
+  "|F21A415A42773E7E65DD4980407319B4": {
+    "en": "I do! I talk to her! [|2598] I ask about Richie. And Dylan too.",
+    "uk": "Та розмовляю! Я з нею говорю! [|2598] Розпитую про Річі. І про Ділана теж."
+  },
+  "|2D5E6BEB4C57E641822EAAAD67228122": {
+    "en": "I do, I uh --",
+    "uk": "Так, я… е-е…"
+  },
+  "|7B4C26B8479C4C28062AE78A8FEBB937": {
+    "en": "I don't either.",
+    "uk": "Я теж ні."
+  },
+  "|14228DBF434E100F62799A86BA4B410E": {
+    "en": "I don't feel like listening to anything right now.",
+    "uk": "Зараз мені не хочеться нічого слухати."
+  },
+  "|D8B7514149FC57BF8F010AB8FE76A9A3": {
+    "en": "I don't get this one. [|1520] What's the deal with the tiara?",
+    "uk": "Не розумію цієї загадки. [|1520] До чого тут тіара?"
+  },
+  "|1A1D99884AEAF5ED10B40F8D3B7D58D7": {
+    "en": "I don't know about you, but I just really need to get out of Delos Crossing.",
+    "uk": "Не знаю, як ти, а мені дуже треба вибратися з Делос-Кроссингу."
+  },
+  "|856494244E483F451D1D3684BDAFBEC6": {
+    "en": "I don't know exactly… [|2492]  [|3084] but he cared about her a lot.",
+    "uk": "Я точно не знаю… [|2492]  [|3084] але вона була йому дуже небайдужа."
+  },
+  "|11D972144F0CAC792A8027BBDCC1A989": {
+    "en": "I don't know how much more of it I can take.",
+    "uk": "Не знаю, скільки ще зможу це витримати."
+  },
+  "|9E4F96F4490DC013E06D9BA39D19C602": {
+    "en": "I don't know what Alyson said, but… [|2392] From my side: well, I thought we were on the same page.",
+    "uk": "Не знаю, що сказала Елісон, але… [|2392] Як на мене, я думав, що ми однаково все розуміємо."
+  },
+  "|32D94D8B47A2337EFBD5AD9F4F69BC75": {
+    "en": "I don't know what I'm supposed to do with all this.",
+    "uk": "Не знаю, що мені з усім цим робити."
+  },
+  "|47A1719E477AF082E6D382B46DF7D800": {
+    "en": "I don't know what that is, but [|1852] you do look like you've been through it.",
+    "uk": "Не знаю, що це таке, але [|1852] видно, що тобі дісталося."
+  },
+  "|D558A36A43AFB0E746790891838EA25A": {
+    "en": "I don't know what these people are gonna be like…",
+    "uk": "Не знаю, якими будуть ці люди…"
+  },
+  "|24A5A218436179FBD365DEADB2111F46": {
+    "en": "I don't know what these people are gonna be like… [|3535] Or… [|4599] when I'm gonna see you again…",
+    "uk": "Не знаю, якими будуть ці люди… [|3535] І… [|4599] коли я знову тебе побачу…"
+  },
+  "|2B59720E45F067D0D8BECEBE1E583D73": {
+    "en": "I don't know, Aly. I'd rather not think about it.",
+    "uk": "Не знаю, Елі. Краще не думати про це."
+  },
+  "|5A5B7582400196DBCA9BBAACAEBC1C95": {
+    "en": "I don't know.",
+    "uk": "Не знаю."
+  },
+  "|6982E9DA4E2E18E3BA7986807C9C5390": {
+    "en": "I don't know.",
+    "uk": "Не знаю."
+  },
+  "|82AFF4D24EC255E2A6FB619937D39CDB": {
+    "en": "I don't know. But, I want to stop feeling like this, and I think we'll be better off without it.",
+    "uk": "Не знаю. Але я хочу перестати так почуватися, і, гадаю, без цього нам буде краще."
+  },
+  "|16B67B1F43ADAF7EBFA5D68C86C2F7EC": {
+    "en": "I don't know. I'm trying not to speculate. [|3931] My brain was going to some real dark places…",
+    "uk": "Не знаю. Намагаюся не будувати здогадів. [|3931] У голові крутилися справді похмурі думки…"
+  },
+  "|29535A924F52A2161E37A88B3B3AD8C9": {
+    "en": "I don't know. It just sounds like you want to break the one thing that's holding us together.",
+    "uk": "Не знаю. Просто звучить так, ніби ти хочеш зруйнувати єдине, що нас тримає разом."
+  },
+  "|C5D0C7E24DA02146201C78ACA9AF8A4F": {
+    "en": "I don't know. It just sounds like you want to break the one thing that's holding us together.",
+    "uk": "Не знаю. Просто звучить так, ніби ти хочеш зруйнувати єдине, що нас тримає разом."
+  },
+  "|1C9D5A6E44DB022BD51030B5517E1FA5": {
+    "en": "I don't know. Maybe.",
+    "uk": "Не знаю. Можливо."
+  },
+  "|ACFD3C57466FF399C63F5E891FBF0DD0": {
+    "en": "I don't know. [|1485] Maybe we need to look around some more first? [|4172] She might've left something else to find.",
+    "uk": "Не знаю. [|1485] Може, спершу ще трохи оглянемося? [|4172] Вона могла залишити щось іще."
+  },
+  "|EF11BDB1440D46B14A3C348D5B83D691": {
+    "en": "I don't know. [|2544] I know I should feel sad or something, but I'm just… [|7087] kinda stunned.",
+    "uk": "Не знаю. [|2544] Знаю, що мав би сумувати чи щось таке, але я просто… [|7087] приголомшений."
+  },
+  "|3F5B58114D19B3EC7216AA8159FB180B": {
+    "en": "I don't know. [|979] I've got a lot of free time ahead of me…",
+    "uk": "Не знаю. [|979] Попереду в мене багато вільного часу…"
+  },
+  "|D139898749FB2BF9D3AA639C591D5BD4": {
+    "en": "I don't know: you gonna catch anything?",
+    "uk": "Не знаю. То щось упіймаєш?"
+  },
+  "|9DD48CD54F10ACEE451091929274B738": {
+    "en": "I don't know…",
+    "uk": "Не знаю…"
+  },
+  "|F409FB844A55026B411F2D8B664AC018": {
+    "en": "I don't know…",
+    "uk": "Не знаю…"
+  },
+  "|6D003D4D4FE7B8814F61CC8867EA01F1": {
+    "en": "I don't know… [|1632] Maybe it's a message? [|3167] Like, the differences between the two mean something?",
+    "uk": "Не знаю… [|1632] Може, це якесь послання? [|3167] Може, відмінності між ними щось означають?"
+  },
+  "|A060F9DE4572BE3958319294FAC55646": {
+    "en": "I don't need my ears to fix an engine. What's up?",
+    "uk": "Щоб лагодити двигун, мені не потрібні вуха. Що таке?"
+  },
+  "|C218FDD5441DAE366B442AA55E21E7F8": {
+    "en": "I don't remember any of this…",
+    "uk": "Я нічого з цього не пам’ятаю…"
+  },
+  "|08CDAD33403B18ACA7EF3E8DA7E3C370": {
+    "en": "I don't think I want to.",
+    "uk": "Не думаю, що хочу цього."
+  },
+  "|8C430FD043EC8E5C033205A8927E30B7": {
+    "en": "I don't think THAT was her next stop after the commune.",
+    "uk": "Не думаю, що після комуни вона мала вирушити САМЕ ТУДИ."
+  },
+  "|492DF79B4C37166ECC57FA80CC7EFBEB": {
+    "en": "I don't think it will.",
+    "uk": "Не думаю, що вийде."
+  },
+  "|409B41F34A70AE77D736F48F7CD97E5A": {
+    "en": "I don't think she actually got it changed. [|2612] The paper's not signed, and it's all wrinkled… [|5586] like someone tried to throw it away.",
+    "uk": "Не думаю, що вона справді змінила це. [|2612] Документ не підписаний і весь зім’ятий… [|5586] ніби хтось намагався його викинути."
+  },
+  "|67572BCF4000776C87EDC7B9E46C45FF": {
+    "en": "I don't think she was having any fun.",
+    "uk": "Не думаю, що їй було весело."
+  },
+  "|5D8E033B4EFE8BBEAC291DAFF0DC6745": {
+    "en": "I don't think so. [|2292] You just need to get to know each other again.",
+    "uk": "Не думаю. [|2292] Вам просто треба знову пізнати одне одного."
+  },
+  "|9FE25EF54363E760674A11BD56C63343": {
+    "en": "I don't think there's any reason my phone would've ended up here…",
+    "uk": "Не думаю, що є якась причина, з якої мій телефон опинився б тут…"
+  },
+  "|3FC8A36C4D6090D819284BB33D31BF1E": {
+    "en": "I don't think we can just guess it. [|2278] We should go back to the board with the wood strips.",
+    "uk": "Не думаю, що ми можемо просто вгадати. [|2278] Треба повернутися до дошки з дерев’яними планками."
+  },
+  "|1267422148CA4C848DFCFBABB340AB99": {
+    "en": "I don't want to go…",
+    "uk": "Я не хочу йти…"
+  },
+  "|C4D9DC8344F432C5062D118CBE8EF3BC": {
+    "en": "I don't want to go…",
+    "uk": "Я не хочу йти…"
+  },
+  "|2CC6C5C84EA669B5792909BB56B1FC28": {
+    "en": "I don't want to use our voice again… Ever.",
+    "uk": "Я більше ніколи не хочу знову користуватися нашим голосом…"
+  },
+  "|76BEB6A444F1E802F52166AC61633768": {
+    "en": "I don't… I don't understand her. I want to hate her. So much.",
+    "uk": "Я… я не розумію її. Я хочу її ненавидіти. Дуже сильно."
+  },
+  "|4B7178894F04B044C1E70D9099A74459": {
+    "en": "I dropped my stuff off upstairs, so I'm gonna go wait in the break room.",
+    "uk": "Я залишив свої речі нагорі, тож піду почекаю в кімнаті відпочинку."
+  },
+  "|7E5576484D90474DEFEEC4BEFFAB612D": {
+    "en": "I ever tell you 'bout the time I broke my leg? [|3918] Shin bone snapped in three different places.",
+    "uk": "Я колись розповідав, як зламав ногу? [|3918] Великогомілкова кістка тріснула в трьох місцях."
+  },
+  "|D9FEB4734768742E8FF1B584D5AEA967": {
+    "en": "I feel bad about yesterday… [|2343] we were so disruptive…",
+    "uk": "Мені соромно за вчорашнє… [|2343] Ми так усім заважали…"
+  },
+  "|853F7EE04FE36BE15229939D4AF35D56": {
+    "en": "I feel like reality's just… [|2509] unraveling around me all the time.",
+    "uk": "Мені здається, реальність просто… [|2509] постійно розпадається навколо мене."
+  },
+  "|9FBDB6D64519F19682DCAB8420637171": {
+    "en": "I feel like there are these words inside of me, and if I don't write them down, [|4897] they're going to just… tear their way out.",
+    "uk": "Я відчуваю, ніби всередині мене живуть слова, і якщо я їх не запишу, [|4897] вони просто… вирвуться назовні."
+  },
+  "|53ABEE574CC90FE4A1AA8190EB5190DF": {
+    "en": "I figured out who I was in there. [|2534] But now I've gotta work out how to be that person out here.",
+    "uk": "Там я зрозумів, хто я є. [|2534] А тепер мушу з’ясувати, як бути цією людиною тут, зовні."
+  },
+  "|529DE83A41BA341CB0A92089F85A6098": {
+    "en": "I figured we were going fishing or something, [|1834] but then we ended up outside 'the Juneau Coalition for Equality.'",
+    "uk": "Я думав, ми підемо рибалити чи щось таке, [|1834] а натомість опинилися біля «Коаліції за рівність Джуно»."
+  },
+  "|035D91B94DD4DFFBF78F29905E8663C9": {
+    "en": "I get it. [|1354] You've had a lot on your plate.",
+    "uk": "Я розумію. [|1354] У тебе й так багато всього на голові."
+  },
+  "|1DDDF7B942F6DDDE1E3916A60D03AE42": {
+    "en": "I got caught up. [|2577] Love made me fool.",
+    "uk": "Я захопився. [|2577] Через кохання я став дурнем."
+  },
+  "|CC17DB9D4AE154EF39B832B4CE0EA691": {
+    "en": "I got it, I got it.",
+    "uk": "Зрозумів, зрозумів."
+  },
+  "|9A1A52ED40B382BDF2575ABE28AF590B": {
+    "en": "I got nothing but respect for the law!",
+    "uk": "Я глибоко поважаю закон!"
+  },
+  "|3DAC18464D813B58D8152E9EC18DA31B": {
+    "en": "I got nothing: that was clean.",
+    "uk": "Нічого не знайшов: усе чисто."
+  },
+  "|043FA9DD4D235AF803600285B13C9B4E": {
+    "en": "I got pretty lucky with this job. [|2557] Tessa and Tom really took a chance on me…",
+    "uk": "Мені дуже пощастило з цією роботою. [|2557] Тесса й Том неабияк ризикнули, взявши мене…"
+  },
+  "|F4E32C674567E2CBA7CE28B060C6EEAB": {
+    "en": "I got to a pretty dark place.",
+    "uk": "Я опинився в дуже похмурому стані."
+  },
+  "|0D4411EA49FD44D84653A287CF1B2A55": {
+    "en": "I gotta ask: what did you put in this hot chocolate? [|2827] It's way too good.",
+    "uk": "Мушу запитати: що ти додав у цей гарячий шоколад? [|2827] Він аж надто смачний."
+  },
+  "|9026704E470E1A32C3C90BAE6A1E7653": {
+    "en": "I gotta take care of that rental application…",
+    "uk": "Мені треба зайнятися тією заявою на оренду…"
+  },
+  "|565FE4F349147AA5897605BB9C519E54": {
+    "en": "I gotta tell you, [|1807] whatever went down between you two, [|3729] it kinda messed her up.",
+    "uk": "Мушу тобі сказати: [|1807] що б між вами не сталося, [|3729] це її добряче зламало."
+  },
+  "|1921D86D48DBB538F191B88A8841F263": {
+    "en": "I guess I was an asshole to think this would matter as much to her as it did to me…",
+    "uk": "Мабуть, я був мудаком, коли думав, що для неї це так само важливо, як і для мене…"
+  },
+  "|D8E11C334AE5A22C411E9EA703FCAA6D": {
+    "en": "I guess I'll have to start fresh with these in Juneau.",
+    "uk": "Мабуть, у Джуно доведеться починати з цим усе спочатку."
+  },
+  "|5FDA5D32470619EE686366ADD0546CE5": {
+    "en": "I guess at this point… you just… [|2168] have to decide what you believe.",
+    "uk": "Мабуть, тепер… тобі просто… [|2168] треба вирішити, у що вірити."
+  },
+  "|319E539A46562D11C235319308D4EDE6": {
+    "en": "I guess at this point… you just… [|4010] have to decide what you believe.",
+    "uk": "Мабуть, тепер… тобі просто… [|4010] треба вирішити, у що вірити."
+  },
+  "|6E2FFD714B6BE6C05D1655B4F8D441F7": {
+    "en": "I guess having us helped her move on. [|3460] But, when it looked like we were gonna be taken away, she snapped.",
+    "uk": "Мабуть, наша присутність допомогла їй жити далі. [|3460] Але коли здалося, що нас заберуть, вона зірвалася."
+  },
+  "|5AA89CBF4374316E3E7FB88323C6D85F": {
+    "en": "I guess he really doesn't have anything left to lose, does he?",
+    "uk": "Мабуть, йому справді більше нічого втрачати, так?"
+  },
+  "|99296B08426F77697F3D65880FA81387": {
+    "en": "I guess it's just us now, huh…",
+    "uk": "Мабуть, тепер залишилися тільки ми, так…"
+  },
+  "|81E8BCD84B98C96358B965BA30C97045": {
+    "en": "I guess it's possible…",
+    "uk": "Мабуть, це можливо…"
+  },
+  "|7503FDD24DE5D46F3AE2A98A4CEBCF97": {
+    "en": "I guess no one's watching then…",
+    "uk": "Тоді, мабуть, ніхто не стежить…"
+  },
+  "|2E5ABA5E467EC4BABCFA918C87615C46": {
+    "en": "I guess she wanted it to be a part of…  [|2964] whatever all this meant to her.",
+    "uk": "Мабуть, вона хотіла, щоб це стало частиною… [|2964] усього, що все це для неї означало."
+  },
+  "|2A2C7FF54177BD2AD95ED6A6D86A3987": {
+    "en": "I guess that's as close as she'll ever get to divorcing him…",
+    "uk": "Мабуть, це найближче, що вона коли-небудь підійде до розлучення з ним…"
+  },
+  "|C30604704B7E2E70D7D58C99F6D24C2B": {
+    "en": "I guess that's it, then.",
+    "uk": "Мабуть, тоді на цьому все."
+  },
+  "|1C113189482DB923063DB4B59784DD64": {
+    "en": "I guess the right person just never came along.",
+    "uk": "Мабуть, мені так і не зустрілася потрібна людина."
+  },
+  "|789E6E17431E09B87E82298008CB5992": {
+    "en": "I guess the way I see it is, it's not about being 'completed,' [|3854] but having like someone to spend the ride with, y'know?",
+    "uk": "Як на мене, річ не в тому, щоб стати «цілісним», [|3854] а в тому, щоб мати когось, із ким можна пройти цей шлях, розумієш?"
+  },
+  "|6711B79F40A4827A88B7E9B68CBBAD03": {
+    "en": "I guess we could stay a little longer if you think there's more to find.",
+    "uk": "Мабуть, можемо залишитися ще трохи, якщо думаєш, що тут є ще щось."
+  },
+  "|6B79436A4382070EB70612A517CF335D": {
+    "en": "I guess we kind of exposed some holes in their security…",
+    "uk": "Мабуть, ми виявили кілька прогалин у їхній охороні…"
+  },
+  "|9373E58B4B49428096C2C595B109567B": {
+    "en": "I guess we're in hardcore spring mode now.",
+    "uk": "Схоже, ми тепер у режимі справжньої весни."
+  },
+  "|F4BA1CDF489B8CD2CAAD6396450B7BA6": {
+    "en": "I guess you saw my sister.",
+    "uk": "Мабуть, ти бачив мою сестру."
+  },
+  "|FE5E7B4C484F1A05EF42CBBEA18D358A": {
+    "en": "I guess you're right…",
+    "uk": "Мабуть, ти маєш рацію…"
+  },
+  "|469060764C35F7AD73A12D80F032940E": {
+    "en": "I guess? [|1361] There was something about the house in the stash, I think…",
+    "uk": "Мабуть? [|1361] Здається, у схованці було щось про будинок…"
+  },
+  "|0E01EEBD4D8C7A003BDF8989125EEF93": {
+    "en": "I have no clue what's going on with this picture of the Gold Lady whispering.",
+    "uk": "Не маю жодного поняття, що означає цей малюнок, де Золота Пані шепоче."
+  },
+  "|749642EB465B871BFFD69282963F6482": {
+    "en": "I have something I need to show you. [|1827]  [|3094] Can we just sit down for a sec?",
+    "uk": "Мені треба дещо тобі показати. [|1827]  [|3094] Можемо на хвильку сісти?"
+  },
+  "|A11AC1044BF96A0B83402E99555E32E3": {
+    "en": "I have to do this. [|1839] And not just for Tyler -- for me too.",
+    "uk": "Я мушу це зробити. [|1839] І не лише заради Тайлера — заради себе теж."
+  },
+  "|68FF3223479EF17435EB51B2AF3A38B7": {
+    "en": "I haven't had any time to sketch lately…",
+    "uk": "Останнім часом у мене зовсім не було часу на замальовки…"
+  },
+  "|FA01EAD744CE6FB4650CECA091EA3FA9": {
+    "en": "I haven't seen your boat in the water for awhile.",
+    "uk": "Давно не бачив твій човен на воді."
+  },
+  "|7EADA2A2462D65F69FD110BF498EF91F": {
+    "en": "I hear you, okay? [|1917] I hear you.",
+    "uk": "Я тебе чую, гаразд? [|1917] Я тебе чую."
+  },
+  "|DFE2308A4C60BEF00F9F2CB9F52EC1E1": {
+    "en": "I heard there was some trouble on the docks…?",
+    "uk": "Чув, на причалах виникли якісь проблеми…?"
+  },
+  "|F25B92D24D2BF210D2C48783E5D8AB45": {
+    "en": "I hope Eddy's not in trouble…",
+    "uk": "Сподіваюся, Едді не потрапив у халепу…"
+  },
+  "|181739CA497BE228E0BD269D9BC70D5D": {
+    "en": "I hope Rosie's better soon… [|2325] She must have something nasty.",
+    "uk": "Сподіваюся, Розі скоро одужає… [|2325] У неї, мабуть, щось серйозне."
+  },
+  "|61B950374A1F0E059CBE6A9BAB1D5494": {
+    "en": "I hope the next goblin family bakes a lot of sand pies in this.",
+    "uk": "Сподіваюся, наступна родина гоблінів напече тут багато піщаних пирогів."
+  },
+  "|2F81572A4AAB799C464ACC9958962856": {
+    "en": "I hope they don't have to strike too long…",
+    "uk": "Сподіваюся, їм не доведеться довго страйкувати…"
+  },
+  "|257262894A01FA1E6029B48F87A15951": {
+    "en": "I just don't get why she has to always run away from everything.",
+    "uk": "Я просто не розумію, чому вона завжди мусить від усього тікати."
+  },
+  "|927DB9C94A035CC5682D6C9313897B6D": {
+    "en": "I just feel like cuddling up in front of the TV all day…",
+    "uk": "Мені просто хочеться весь день лежати, загорнувшись у ковдру, перед телевізором…"
+  },
+  "|7B49E21D453671BEEBC22496761ADFFD": {
+    "en": "I just hadn't heard he… So, uh… What kind of article?",
+    "uk": "Я просто не чув, що він… То, е-е… про що стаття?"
+  },
+  "|F7E7AB7B4F54E4C8DD7C73851AB85DCB": {
+    "en": "I just keep hearing her say she wasn't going to hurt you… [|4914] Over, and over..",
+    "uk": "Я й далі чую, як вона каже, що не збиралася завдавати тобі болю… [|4914] Знову й знову…"
+  }
+}
