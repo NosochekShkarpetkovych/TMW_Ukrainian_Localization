@@ -1,0 +1,57 @@
+name: Publish E01 test release
+
+on:
+  push:
+    paths:
+      - ".github/workflows/publish-e01-release.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: windows-latest
+    steps:
+      - name: Download and verify the locally built package
+        shell: pwsh
+        run: |
+          $url = 'https://sdmntprdenmarkeast.oaiusercontent.com/files/00000000-fb58-820a-b154-1005cc77a32e/raw?se=2026-12-18T19%3A40%3A11Z&sp=r&sv=2026-06-06&sr=b&scid=24c3dfaa-ab8d-5dca-b8af-ce150b0f2a98&skoid=b971d227-1348-4524-8797-edb0fdf15147&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2026-12-18T05%3A21%3A23Z&ske=2026-12-19T05%3A21%3A23Z&sks=b&skv=2026-06-06&sig=TKxYx101mCdZxwhXE4giTe5BvCSkIOXQXVISBahssrQ%3D'
+          $zip = Join-Path $env:RUNNER_TEMP 'TellMeWhy_Ukrainian_E01_Windows_Steam.zip'
+          Invoke-WebRequest -Uri $url -OutFile $zip
+          $actual = (Get-FileHash $zip -Algorithm SHA256).Hash.ToLowerInvariant()
+          $expected = '0274e8d98c52818c0497978a33afb4385dfcd9d9a26cf9c7facb345f2f04b216'
+          if ($actual -ne $expected) { throw "Package SHA-256 mismatch: $actual" }
+          $contents = Join-Path $env:RUNNER_TEMP 'package-check'
+          Expand-Archive -Path $zip -DestinationPath $contents -Force
+          $pakFiles = @(Get-ChildItem $contents -Filter '*.pak' -File -Recurse)
+          if ($pakFiles.Count -ne 1) { throw "Expected exactly one PAK in release ZIP; found $($pakFiles.Count)" }
+          Write-Host "Verified release ZIP: $actual"
+          Write-Host "Contained PAK: $($pakFiles[0].Name), $($pakFiles[0].Length) bytes"
+
+      - name: Create GitHub prerelease and upload ZIP
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: e01-v0.1.0
+          name: Tell Me Why — українська локалізація E01 (тестова збірка)
+          body: |
+            ## Українська локалізація — епізод 1
+
+            Тестова збірка для **Windows / Steam**.
+
+            **У пакеті:**
+            - 1 390 перекладених ігрових текстів (GT);
+            - 3 082 українські субтитрові рядки (VO);
+            - 7 шрифтів із підтримкою української кирилиці;
+            - ресурси локалізації для культур `en` та `en-US`.
+
+            **Встановлення:** розпакуйте ZIP і скопіюйте єдиний файл `TME-WindowsNoEditor-ZZZ_Ukrainian_P.pak` до папки `TME/Content/Paks` у каталозі гри.
+
+            Пакет замінює попередню тестову збірку з такою самою назвою. Перед копіюванням приберіть старий `TME-WindowsNoEditor-ZZZ_Ukrainian_P.pak`, якщо він у вас є. Щоб повернути оригінальну мову, видаліть український PAK.
+
+            **Увага:** перекладено лише перший епізод (E01). Епізоди E02 та E03 до цього пакета не входять. Структуру PAK/LOCRES і всі файли перевірено автоматично; перевірка безпосередньо в грі ще потрібна. Це тестовий реліз.
+          files: ${{ runner.temp }}/TellMeWhy_Ukrainian_E01_Windows_Steam.zip
+          prerelease: true
+          make_latest: false
+          fail_on_unmatched_files: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
