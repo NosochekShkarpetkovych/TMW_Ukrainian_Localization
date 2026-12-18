@@ -1,0 +1,1382 @@
+{
+  "STB_GameTexts_E03_02A_Quests|Main_ObjectiveDescription_EnterKitchen_7e8dc4f7-400b-441c-8dca-27a9c64cf821": {
+    "en": "Check the documents Eddy left for you in the kitchen",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_02A_Quests|Main_ObjectiveDescription_GatherDocs_54af46f3-862f-47ff-809c-45d230e7264f": {
+    "en": "Gather the ID and paystubs for your rental application",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_02A_Quests|Main_ObjectiveDescription_GetReady_fe1ed8ae-ba7d-4c1b-b468-f3b730ca202b": {
+    "en": "Put the missing documents in the folder and get ready to leave",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_02A_Quests|Main_ObjectiveDescription_RetrievePhone_a973a416-96cf-45a5-869e-38521e8b22e5": {
+    "en": "Retrieve your phone",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_02A_Quests|Main_ObjectiveDescription_SwitchLightOn_366e79d4-d513-4fea-8bf4-aa32d092b750": {
+    "en": "Switch on the light in the garage",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_02A_Reads|READ_ChiefNote_Read_57e08a7c-0c42-4f2e-9650-64bb4bb82c5c": {
+    "en": "- ID\n- Last pay stubs\n- Employment letter\n- Info sheet",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_02A_Reads|READ_SisterID_Read_cfc431b3-8f02-46a6-885a-30a32c09b206": {
+    "en": "ALASKA\nUSA\nNorth to the Future\nDRIVER LICENSE\n7158186\n\n1 Last Name\nRONAN\n\n2 First & middle name\nALYSON\n\n3. D.O.B\n03/07/1994\n\nSex F\nEyes GRN\nWgt 141lbs\nHgt 5'7''\nClass D\n\n4a Iss\n08/10/2014\n4b Exp\n08/09/2019\n\nCardholder address 36 Bells Square Delos Crossing, AK 77477 \n \n",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_02A_Reads|READ_FishingPermit_Read_d6eda4cd-b088-4a68-ae95-58cacdbf0594": {
+    "en": "Alaska Department of Fish and Game\n2015 Sparrow Bay Personal Use Salmon Fishery Permit\nALASKA RESIDENTS ONLY\n\nTIPS OF TAILS MUST BE REMOVED AND SALMON HARVEST MUST BE RECORDED PRIOR TO LEAVING FISHING SITE OR CONCEALING FISH FROM VIEW\n\nPERMIT # : 876142\n\nLAST NAME : BROWN\nFIRST NAME : EDWARD\nPermanent Mailing Address : 36 Bells Square\nCity : Delos Crossing\nState : AK\nZip Code : 77477\n\nNAMES OF OTHER HOUSEHOLD MEMBERS : Alyson Ronan\n\nOne permit per household\n\nThe head of household is allowed 25 salmon and each additional member is allowed 10 salmon. A household is allowed 10 flounders.\n\nTotal household Members : 2\n\nTotal household Salmon limit : 35\n\nThis permit is for the Sparrow Bay, Deep Salt Lake and Tenakee Rivers only. You must have this permit with you while fishing. You must remove the tips of tails and record your harvest at the place where salmon were taken from the water. Check the Southcentral Sport Fishing Regulations for legal times, gear and species restrictions.\n\nSIGNATURE OF LICENSEE\n\n\n\n\n",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_02A_Reads|READ_MagnetAnchorage_Read_685033b0-c25b-4c09-b65d-0806993ba751": {
+    "en": "Anchorage\nVancouver\nDenali",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_02A_Reads|READ_HerbalTeas_Read_69d0ab4a-97eb-4003-8ac7-553ed36cfff2": {
+    "en": "Chamomile\nPeppermint Tea\nWild Rose Tea\nGinger Tea\n",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_02A_Reads|READ_LostNote_Read_5d240465-a948-4770-a940-b820d0b419da": {
+    "en": "Claire : 555-5491",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_02A_Reads|READ_ThanksNote_Read_be13a112-9a3f-4fe4-8bee-20c56a354926": {
+    "en": "Dear Chief Brown, \n\nThank you so much for bringing our children home safe last weekend. Without you, they might have gotten behind the wheel and who knows what could have happened to them or anyone else. We'll always be grateful for your wisdom. \n\nThanks again for keeping this off the books. They are good kids who made a mistake and Lord knows how a police record can compromise a child's future. \n\nWe know they will remember your words for a long time, but please rest assured that we will do whatever we can to make sure they understand the extent of what could have occured, so they can raise awareness among their peers in the community.\n\nGod bless you,\n\nGail and Toby Locklear \nKaren and Brody Moore",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_02A_Reads|READ_Sketchbook_Read_0ee8353b-8b5a-4037-ba1b-97f8c51d52e8": {
+    "en": "Dee's birthday gift",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_02A_Reads|READ_EventFlyer_Read_16b6795b-ee58-448f-a91d-fa3a9646496c": {
+    "en": "Delos Crossing Elders Association \ncordially invites you to its\nDECEMBER Community Potluck\n\nBring joy and warmth to your elders!\n\nSat  Dec 5th, 2015\nAt the Delos Crossing Senior Center \nEvent starts at 11 am",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_02A_Reads|READ_Paystubs_Read_f6d864b6-48ae-47c1-be34-682f93cfd07d": {
+    "en": "EARNINGS STATEMENT\n\nVENI VEDI VECCHI STORE\n7717 Cullen Blvd.\nDelos Crossing, AK 77477\n\nALYSON RONAN\n36 Bells Square Delos Crossing 77477 AK\nAccounting Assistant\n\n574-13-9999\n\nPay Period\n11/01/2015 - 11/08/2015\n\nCheck Date\n11/09/2015\n\nEmployee#\n4\n\nIncome \n\nGross Earnings Rate $11.50 Hours 40\nOvertime Rate Hours\n\nCurrent Total $460.00\n\nDeductions\n\nFICA - MED $6.9\nFICA - SS $28.52\nFED TAX $69.00\n\nCURRENT TOTAL $460.00\nCURRENT DEDUCTIONS $104.42\nNET PAY $355.58",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_02A_Reads|READ_TidalSchedule_Read_8803e671-1426-41d1-bc7a-351d3c53d2df": {
+    "en": "ESTIMATED TIDAL SCHEDULE\nDELOS CROSSING\nWeek 46 2015\n\nSUN NOV 8TH\n\nSunrise :  7:31am\n\nSunset : 3:50pm\n\nLow tides :\n4:43am\n5:17pm\n\nHigh tides :\n10:55am\n11:28pm\n\nMON NOV 9TH\n\nSunrise : 7:33am\n\nSunset : 3:48pm\n\nLow tides :\n5:21am\n5:51pm\n\nHigh tides :\n11:27am\n11:14pm\n\nTUE NOV 10TH\n\nSunrise : 7:36am \n\nSunset : 3:46pm\n\nHigh tides :\n12:06am\n11:58am\n\nLow tides :\n5:56am \n6:23pm\n\n\nWED NOV 11TH\n\nSunrise : 7:38am\n\nSunset : 3:44pm\n\nHigh tides :\n12:42am\n12:29pm\n\nLow tides :\n6:29am\n6:55pm\n\n\nTHU NOV 12TH\n\nSunrise : 7:40am\n\nSunset : 3:42pm\n\nHigh tides :\n1:17am\n1:00pm\n\nLow tides :\n7:02am\n7:27pm\n\nFRI NOV 13TH\n\nSunrise : 7:42am\n\nSunset : 3:40pm\n\nHigh tides :\n1:52am\n1:32pm\n\nLow tides :\n7:35am\n8:00pm\n\nSAT NOV 14TH\n\nSunrise : 7:45am\n\nSunset : 3:38pm\n\nHigh tides :\n2:27am\n2:06pm\n\nLow tides :\n8:10am\n8:35pm\n",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_02A_Reads|READ_EmploymentLetter_Read_53b14db5-4149-4cbd-a725-078eadcb0d14": {
+    "en": "Employment verification\n\nDate : 10/01/2015\n\nTo whom it may concern.\n\nIn regard to her current rental application I can confirm Mrs. ALYSON RONAN has been employed at VENI VEDI VECCHI’S GENERAL STORE since JUNE 2013 and is still currently working as an Accounting Assistant. \n\nThis position entails data entry, processing and recording transactions, bookkeeping, preparing budgets and reports. Ms. RONAN is working full time in this role and earns a yearly salary of $24,000 plus bonuses. She has no disciplinary record. \nFor any additional information, don’t hesitate to contact me at vecchi.tessa@dmail.com\n\nSincerely, \nTessa Vecchi\nStore Owner",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_02A_Reads|READ_Fireweed_Read_492024d1-40b6-46b3-8ac6-c818ae1d3e7f": {
+    "en": "Fireweed Residential Center\n1293 Deili Road\nLóol, AK 77020\n\nFor more info on the \"Second Chance\" program please contact Aaron Cook at a.cook@fireweedcenter.com",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_02A_Reads|READ_DraftLetter_Read_8bb0a15d-209b-4b76-98d5-4beee8f0abb8": {
+    "en": "Hi Tyler, \n\nI know we haven't talked by phone in awhile, and I think that's mostly my fault so I'm sorry! I've just been so wrapped up in my own problems, sometimes I forget you aren't that far away.\n\nSenior year has been the worst ever. I dated this guy for a few months (Bobby - hopefully you don't remember him) only to realize he was a total jerk who didn't give a shit about me. I don't know why it took me so long to figure that out, or why I let it take over my entire school year... I honestly feel so stupid. But I also feel stupid for feeling stupid. Ahhhh! Anyway. I think what I'm trying to say is life sucks without you. I miss you. I miss your presence and I miss talking in our voice.\n\nDo you want to come to my graduation party next Friday? Nothing amazing, we'll just have dinner with Uncle Eddy and some neighbors. Tessa might swing by. I'd really love it if you were there.\n\nI realize now I could just call and invite you. I don't know why I'm writing a letter but maybe with all the time apart, I've forgotten how to communicate with you. I'm sorry! I hope we can get back to where we were someday soon. \n\nLove, \n\nAlyson",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_02A_Reads|READ_GuardianshipOrder_Read_7ebac547-ade6-4fe7-a1ba-4620b1a23b83": {
+    "en": "In the Superior Court for the State of Alaska\nAt Delos Crossing Family Court\n\nIn the Matter of the Protective Proceeding of\nALYSON RONAN\nMinor\nDOB: 03/07/1994\n\nCase NO. 748\n\nORDER APPOINTING GUARDIAN OF A MINOR\n\nA hearing in this matter was held on 05/10/2005 before Judge/Master J. Hernandez\nPresent were: [x] Minor [ ] Minor was not present for the reason stated on the record.\n[x] Minor's Attorney: Gail Olliver [ ] Guardian Ad Litem: /\n[x] Petitioner: Mr. Edward Anthony Brown\n\nFINDINGS\nThe court finds that:\n1. [x] Jurisdiction and Venue. The court has jurisdiction over this matter and venue is proper in this court. AS 13.26.137.\n\n2. Native Child. The minor [ ] is  [x] is not    a Native Child within the meaning of the ICWA 25 USC § 1903. The minor's tribe or native village is /\n\n3. [x] Notice of the Hearing. Notice of the Hearing was given as required by AS 13.26.147 and Probate Rule 15(b), or notice has been waived.\n\n4. [x] Parental Rights. As required by AS 13.26.132, the minor is not married and all parental rights of custody have been terminated or suspended by circumstances or prior court order as follows: \nDeceased lone parent. Father unknown. Estranged family members.\n\n5. Consideration of Minor's Preference. AS 13.26.143\n[x] a. The minor is under age 14.\n[ ] b. The minor is age 14 or over, but has nominated a guardian.\n[ ] c. The minor is age 14 or over and has nominated a guardian, and the court is\n    [ ] appointing the person nominated by the minor.\n    [ ] not appointing the person nominated by the minor because the court finds the appointment contrary to the best interests of the minor.",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_02A_Reads|READ_ConcertPoster_Read_6ae2db56-3e99-4a2f-a01d-f5d0382e0ae8": {
+    "en": "LEGENDARY TOUR",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_02A_Reads|READ_GiftNote_Read_9e84400e-a9c6-4aa2-bf31-8c56c3714f59": {
+    "en": "LUNCH WITH DEE \nWEDNESDAY\n(Don't forget her bday gift!)",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_02A_Reads|READ_TlingitRecipe_Read_1fb97c6e-eba9-47ae-90c6-f183c8457584": {
+    "en": "Michael's Special Creamy Crab Hotpot\n\nSauté grated onion and garlic in melted butter over low to medium heat. Add celery and carrot and wait until they're soft.\n\nAdd potatoes, vegetable broth and seasoning to taste (celery salt, black pepper, paprika, crushed red pepper flakes...), cover and simmer until potatoes are cooked. \n\nAdd creamy corn and crabmeat, fresh parsley, heat and simmer. \n\nServe hot in bowls with wedges of lemon on the side\nEnjoy!",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_02A_Reads|READ_BreakfastNote_Read_afbd6e44-1151-4790-a9a3-69e87eb4bbe4": {
+    "en": "Morning :)\n\nI started collecting the documents you need for your rental application. Left the file for you downstairs on the kitchen counter.\n\nIf you're still coming to meet Dee for lunch, you can drop off the documents and I'll make some copies for you.\n\nTake it easy today -\n\nUncle Eddy\n\nPS : My famous buck-up buckwheat waffles are slowly growing cold in the kitchen",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_02A_Reads|READ_MotherLetter_Read_d8a8107e-1c0f-4a7f-bb0c-190440893d31": {
+    "en": "My dearest son, \n\nI know I'm not getting better this time, so I wanted to write a few things down for you. I’m sorry to be leaving you so soon. I had you late in my life, but I still thought there would be more time. It makes me happy to know you will have the clan when I am gone, and you will have your auntie to look after you. \n\nYou have always seemed to know when it was time to leave. From the time you were a year old, you knew which shoes belonged on which feet, and you used to bring me mine whenever I was getting ready to go somewhere. I could never figure out how you knew I was ready to leave, but there you'd be, with my shoes every time. You never cried or made a fuss, just helped me on my way. I hope this leaving will be just as easy, and though I won't need you to fetch me my shoes, I know you'll help me on my way. Your strength has always been to accept what is, and to do what needs to be done. \n\nI am so proud of you for joining the police force. People are going to look to you as a leader now, and I know you won’t let them down. Please, help the young people remember our way of life. We have thrived as a people since time before memory, because of our cultural values. Don’t let them lose that. Also remember how important it is to attend to everyone, not just the ones who fit in. It is our way to lift each other up.  Everyone has something to offer to the community. They may not even see it in themselves, so you’ve got to show them. Help them along their path as you’ve always done. Remember, when you uplift others it makes you stronger too.\n\nYee gu.aa yáx x'wán. Tle tleix ixsixán.\n\nMom\n\n\n\n",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_02A_Reads|READ_Souvenir_Read_0d114f8c-c152-4c37-957e-3bdeb35aa19b": {
+    "en": "Seattle U.S.A\n",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_02A_Reads|READ_ConcertTickets_Read_06998865-05a7-495e-b57e-d3dfa4faa111": {
+    "en": "Soul Lady Soul\n\nQueen Zelda\n\nRay Franklin\n\nMotown Babes\n\nSatellite School\n\nMartha Robinson\n\nThe Maple Street Kings\n\nOtis Fever \n\nIsaac Captain\n\nLilly and the Band\n\nBlueberry Sky \n\nDoonie Hendrix\n\nMimi Nightingale\n\nJoe Leon King\n\nBaby Armstrong\n\n",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_02A_Reads|READ_InfoSheet_Read_b9032cce-0140-49ab-a248-d920a9b522d0": {
+    "en": "TENANT INFO SHEET\n\nFirst name : ALYSON\n\nMiddle name :\n\nLast name : RONAN\n\nD.O.B : 03/07/1994\n\nSS # : 574-13-9999\n\nHome address : 36 Bells Square Delos Crossing AK 77477\n\nTelephone : 373-6845\n\nEmail : ronan.alyson@dmail.com\n\nGender : F\n\nMarital Status : Single\n\nResidency : US Citizen\n\nCurrent Employer : Vecchi General Store (Delos Crossing)",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_02A_Reads|READ_LoyaltyCard_Read_c3c38cfe-407e-4910-8e2b-22a6763db788": {
+    "en": "TESSA'S COFFEE TIME!!\n10 cups = special breakfast free!\n\nThe Woodpecker  - FabLab & Woodworking Workshops\nYour loyalty makes you save money!\n",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_02A_Reads|READ_AgentCard_Read_9125d99c-c7cb-469e-8d36-c31fd899a4a3": {
+    "en": "Tina West\n\nWEST HOUSING Real Estate Group\nYour Dreams are Our Business\n\nMobile : 540-3369\n\nMail : tina@westhousinggroup.com",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_03A_BreathingGameplay|InputPad_Tutorial_acb4f2d5-d573-4fad-af7e-f32d4e8288b8": {
+    "en": "Hold to match the expanding circle",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_03A_BreathingGameplay|Start_Tutorial_356139e4-fc7f-4c0d-8994-4051bb443826": {
+    "en": "Press once to start the app",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_03A_BreathingGameplay|ReleasePad_Tutorial_f534ee80-59b9-4e6b-a057-6791f24c9df0": {
+    "en": "Release to match the shrinking circle",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_03A_BreathingGameplay|InputKeyboard_Tutorial_6d5e61ec-c15f-4026-94ee-2beadb58fe21": {
+    "en": "Time your hold and release to help Alyson breathe",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_03A_Quests|Main_ObjectiveDescription_ClosedDoor_d168f91d-21e9-48d2-acff-2f0358c139e6": {
+    "en": "Drop your application off in Eddy's file holder",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_03A_Quests|Main_ObjectiveDescription_GiveDocuments_79c7b6c4-c482-4277-9622-227adc37f4cb": {
+    "en": "Give Eddy your rental application",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_03A_Quests|Main_ObjectiveDescription_BreathingApp_4a68dc83-fd13-4172-8166-911f5e90d87f": {
+    "en": "Stop your panick attack",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_03A_Quests|Main_ObjectiveDescription_EatAndWait_080abde3-5a90-4fad-a432-514630f73920": {
+    "en": "Wait for Dee in the break room",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_03A_Reads|MissingPerson_Read_10bd6d0e-af12-4095-8b12-bd9393220152": {
+    "en": "AGE at time of disappearance: 21 Years Old\nDOB: July 25, 1994\nHEIGHT: 5 Feet 7 Inches\nWEIGHT: 176 Pounds\nHAIR: Black\nEYES: Brown\n\nWilliam Kitka was last seen on 09/11/2015 at 05:15 am heading toward the Hunter Bay woods. Possible he fell into muskeg hole. Kitka was wearing a Seahawks ball cap, black cargo pants and a large red hunting jacket. ",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_03A_Reads|CakeNote_Read_8b692152-7c27-425e-b282-42b37657a41d": {
+    "en": "COBBLER PARTY IN THE BREAK ROOM\n\nDon’t hate on me haters! Help yourselves to some cobbler!\n\nDee",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_03A_Reads|TorrezStatement_Read_de1f1aa9-0961-43a4-9209-6ad572d535f9": {
+    "en": "DELOS CROSSING POLICE DEPARTMENT \nSUMMARY INCIDENT REPORT\nReport number : 2015-201579\n\nINCIDENT INFORMATION\nIncident type : Theft & Property damage\nDate/Time started : 11/09/15\nDate/Time ended : 11/09/15\nDate/time reported : 11/10/15  \nReport filed from\nTracking number\nLocation of occurrence : 10201 Telephone Rd, Delos Crossing AK 77477\nApproved by : S251/Eddy Brown\nLocation type : Residence\nTheft type : Mail\n\nASSOCIATED PERSONS\nPerson reporting \nName : Dr. HELENA TORREZ\nDOB : 03/25/1976\nStreet Name : 10201 Telephone Rd, Delos Crossing AK 77477\n\nPerson reported\nName : N/A \nDOB : N/A\nStreet Name : N/A\n\nNARRATIVE\n\nDate of Action : 11/09/15\nDate Written : 11/10/15\nOfficer Name & Rank : Eddy Brown, Chief\n\n \nDr. HELENA TORREZ delivered this statement in person at the station concerning an incident she first reported yesterday 11/09/15.\n\nOn Monday 11/09/15 at approx. 0600 hrs., Dr. Torrez states she left her house in company of her minor daughter ISABELLA HENDERSON (6). Her daughter spotted \"someone or something\" at the edge of the yard, attempting to break into their mailbox. The child later identified the trespasser to her mother as a \"little kid wearing stripes.\" The child shouted until the trespasser ran away. When Dr. Torrez came near the mailbox she observed that her property, a non-locking mailbox, had been damaged and several pieces of mail were torn and scattered on the ground. Dr. Torrez states she did not personally witness the assailant in the act of theft.\n\nDr. Torrez states and record log confirms she called 911 at 0613 hrs. to report the incident whereby Officer Vicenzi was dispatched to her place, arriving at the premises at 0629 hrs. Dr. Torrez was unavailable to meet with Officer Vicenzi at the time due to her work schedule but indicated her intention to appear at the station in person when available.\n\nDr. Torrez would prefer not to press charges if the suspect is located. Torrez stated, \"It was probably just a prank. I don't want some kid to wind up in the system over a stupid mistake.\" \n\nMs. Torrez and her ex-husband Mr. JAMES HENDERSON (contacted via telephone) both agreed to have their daughter brought to the station to give a full statement, on a date to-be-determined.\n\nTotal value of Property Stolen/Damaged: Less than $100\n\nWitness signature: H. Torrez\n\nOfficer signature: E. Brown\n\n\n\n\n",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_03A_Reads|NewspaperPage_Read_b92bf4a2-8336-47fc-bf95-4564515dac4c": {
+    "en": "DELOS NEWS\n\nMailbox Thefts - Suspect still at-large\n\nHotel And Tourism Trade Brace for Dock Strike\n\nClassified Ads\nCharming Lake House Near Glacier \nContact : Tina at WEST HOUSING Real Estate Group",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_03A_Reads|DaysWithoutBearPoster_Read_d6126ba6-bf5b-4af5-aab2-f8e83cecd373": {
+    "en": "Days without bear sighting \n00",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_03A_Reads|ArchivesNote_Read_c54af403-629f-48db-9a1a-cfa5bb1b11e9": {
+    "en": "IMPORTANT : New process for access to archives\n\n1/ File request on Internal Network using your personal login info\n\n2/ Retrieve automatic reply containing single-use code sent to your email\n\n3/ Enter single-use door code (code is valid for 1 hour)",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_03A_Reads|BanditLocations_Read_3a26574c-f12b-4e35-956d-89e0e1e4f241": {
+    "en": "MAILBOX BANDIT INVESTIGATION\nCONFIRMED LOCATIONS\n\n3538 W Fuqua\n2141 W Governors \n7234 SW Fwy\n10201 Telephone ",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_03A_Reads|ReceptionNote_Read_c0ba795b-bf13-459a-be06-15f3992eac59": {
+    "en": "RECEPTION CLOSED\n\nPlease wait here for assistance",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_03A_Reads|CCTVHandbook_Read_6f9186be-b451-4d56-bb1f-d5ff47dac769": {
+    "en": "SECURITY SYSTEMS\n\nA USERS GUIDE TO INSTALLATION & CONFIGURATION ",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_03A_Reads|VigilancesNote_Read_6f2d200a-de13-4bc6-bd8d-db9e35e55cac": {
+    "en": "TO ALL OFFICERS\n\nPlease maintain vigilance when visitors are on the premises. \n\nWe cannot risk safety of officers or civilians, or allow confidential information to be compromised.\n\nALL CIVILIANS (visitors, detainees, witnesses) must be in the company of an officer at all times.\n\nThank you for your attention, \n\nChief Brown",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_03A_Reads|DeesLockerNote_Read_706b2f66-73b1-41eb-a419-28d822e55c06": {
+    "en": "To whoever thought it was cool to steal my key and dig through my locker: I don't know who you are yet but thank you for educating me on trust. I was brought up thinking personal space should be respected but now I get it. I appreciate you helping me grow as a person and I'd return the favor but I've got an allergy to all of you unhygienic fools, so how about next time YOU JUST KEEP YOUR HANDS OFF MY STUFF.\n\nLove,\nDee",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_04A_Quests|Main_Medkit_4b4fd4fc-a2b2-4aca-aaa3-19dd395202d5": {
+    "en": "Find bandages for Sam",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_04A_Quests|Main_PuzzleCan_2b4c7637-c8ca-4940-aa6a-209b24f50a26": {
+    "en": "Find something to help Sam",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_04A_Quests|Main_GetInside_e914db66-5cc9-4234-ad39-8671f9d9b3af": {
+    "en": "Get inside the Shipyard and talk to Sam",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_04A_Quests|Main_ExploreHouse_80e11007-4af3-465a-8ccf-30a5ea83b581": {
+    "en": "Look through Sam's souvenir box",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_04A_Quests|Main_SitWithHim_3be211a5-2c4d-4bc3-9863-73c31cd4e71c": {
+    "en": "Sit with Sam",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_04A_Quests|Main_Explore_1269f043-be74-4d68-a869-0c75da1f7bf7": {
+    "en": "Talk to Sam",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_04A_Quests|Main_Puzzle_7b27f6ad-1e76-42da-9148-09199891b882": {
+    "en": "Wait for Sam to be available",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_04A_Quests|Puzzle_FindLubricant_4bad4650-53e5-4e23-962d-dadf003aa151": {
+    "en": "or find something to help him",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_04A_Reads|OldAAChip_Read_d90bf59c-d62d-4022-a44b-439cff2f7164": {
+    "en": "3 months recovery",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_04A_Reads|LegalPaper1_Read_53820f32-ee02-4d39-beee-e1a608adf4bd": {
+    "en": "ALASKA FIRST JUDICIAL DISTRICT COURT\n\nRe: STATE OF ALASKA\nVs\nSamuel Kansky\n\nCAUSE NO.:32-H13-1116-00014\nDATE OF VIOLATION: 11/16/14\nVIOLATION:  DUI\n\nSUMMONS/NOTICE TO APPEAR\nYou are hereby summoned to appear in answer of this complaint on the following date and time.\n\nTime : 03:30PM\nDate : December 13th\nPlace : Room #6\nCourt appearance is mandatory. Failure to appear will result in the issuance of an arrest warrant.",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_04A_Reads|AssociationSign_Read_ef06855d-a016-4374-a190-7562ea685e52": {
+    "en": "ALASKAN FISHERMEN'S ASSOCIATION",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_04A_Reads|Newspaper_Read_35688449-36bd-4f3f-b5ba-f10c24f487ec": {
+    "en": "ALASKAN OCEAN INSTITUTE RAISES FLAG ON OCEAN ACIDIFICATION\n\nOysters are vanishing at unprecedented rates due to increased acidification of ocean waters. \n\nRising levels of carbon dioxide and a steep drop in pH are threatening the survival of all ocean organisms, leading some marine scientists to fear the worst. \n",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_04A_Reads|AstronomyBook_Read_06bcad3d-7e09-4459-a2a2-4daf2fb076e1": {
+    "en": "An Encyclopedia of Astronomy",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_04A_Reads|LegalPaper3_Read_65ea3f96-4bd4-42d8-a8d2-4ae1f55b0d29": {
+    "en": "BALLOT PAPERS\nAlaskan Fishermen's Association\nElection of Southeast regional representative – National Executive Member\n\nVoting instructions: Vote by marking an X in the box next to your chosen candidate. You may vote for only ONE candidate.\n\nCandidate name / Mark X\nJonathan Shelby \nMichael Wang Jr.\n",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_04A_Reads|BananaSign_Read_9a06a07a-e999-4460-bb59-32f10107454a": {
+    "en": "BANANAS ARE BAD LUCK ON BOAT! \n\nLEAVE ON SHORE OR SPLIT!",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_04A_Reads|LubeCompressedAir_Read_e8b9232f-4ff2-4a47-bf07-c96eba6b4482": {
+    "en": "Compressed Air",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_04A_Reads|LegalPaper2_Read_780d72c8-cdfd-4bb0-8739-ad81c0f321c1": {
+    "en": "Curtis Davis Bank\n80768 Almeda Park Blvd.\nDelos Crossing, AK 77477\n\nStatement Period\n09/01/2020 - 09/30/2020\n\nAccount Number: 101008-072412\n\nSamuel Kansky\n710 Luckie Lane #K \nDelos Crossing, AK 77477\n\nYour account summary\nBalance as of October 31, 2015: -446.76\nPayment Received $75.00\n\nPrevious Balance: $23.45\nDate: Description : Withdrawal: Deposit: Balance\n09/01/15:  Gaz, INC: -$7.01: $16.44\n09/04/15: Funds transferred personal check $350 : $366.44\n09/04/15: Veni Vedi Vecchi:  -$150.00 : $216.44\n09/04/15: Veni Vedi Vecchi: -$82.42 : $134.02\n09/04/15: Gaz, INC: -$52.65 : $81.37\n09/04/15: Delos Lumber and Scrap: -$68.13 : $13.24 \n09/05/15: Returned Check  -$350.00 : -$336.76\n09/05/15: Fee for returned Check $-25.00 : -$361.76\n09/05/15: Fee for overdraft: $-25.00 : -$386.76\n09/06/15: Fee for overdraft: $-25.00 : -$411.76\n09/29/15: Monthly Fee: $-35.00 : -$446.76\n\nCurrent Balance: -446.76\n",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_04A_Reads|FishermanSonLetter_Read_67ca9cba-50ed-45a9-83ec-4589abbabfa7": {
+    "en": "Dad,\nTalked to mom and she said you were having some trouble. It’s not much but hopefully it's enough to put some food in the fridge.\nCall me,\nRichard",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_04A_Reads|FishermanSonCheck_Read_d4c00139-e92e-489a-bc0f-04d03d8a3dab": {
+    "en": "Date : October 28th, 2015\nPay to the order of SAMUEL KANSKY \n$150\nOne hundred and fifty dollars\nRichard Kansky\nSignature",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_04A_Reads|MotherPostCard_Read_e7949917-c5d6-4042-9240-9c882be6738d": {
+    "en": "Dear Sam,\n\nI am writing from the little hotel you recommended in downtown Juneau and you were right, the kids love the whale mural. Our other favorite was the Raven mural at City Hall. Today we took the tramway to the top of Mount Roberts. Kids wanted to hike the trail, but we only made it to the totems. Tomorrow we're going to hike to Nuggett Falls to see if the Glacier still looks like whats on the other side. (Hope Hope) \nHope you're hauling them in by the barrel load!\n\nMary-Ann\n\n-\n\nSam Kansky\n2501 Queen's Dr\nDelos Crossing, AK 77 477\n",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_04A_Reads|BirthdayCard_Read_f9a32194-9c9d-474e-b7f7-b684ba3ca5b9": {
+    "en": "Dear Sam,\nMost bears only live to 20 or 25 so congratulations on making it to 29! I certainly wouldn't have survived long out here without you, so thanks again for everything you do. Laura is a very lucky woman. \nI know you think the best part of your past has been erased, but as long as you don't forget, the Aniakchak Rose will always be sea-worthy (it just might look a bit smaller in memory :) I hope you get some time on the water with Richie this weekend, and catch everything you deserve, including some new memories! Happy Birthday, my cherished friend! \n\nMary-Ann\n",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_04A_Reads|MovieTicket_Read_1c948773-655e-43f9-9e54-91f885916b87": {
+    "en": "Delos Crossing Cinema\n\n7/6/02\n12:40pm\nMatinee\nAdmit ONE\n“Swords and Schemes”\nSeat 25\nRow 6",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_04A_Reads|FramedPictureSons_Read_28bc2b14-1f18-41f1-980f-6adcce10845b": {
+    "en": "GLACIER BAY NATIONAL PARK \nWELCOMES YOU\n",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_04A_Reads|FramedArticle_Read_bd98bb3b-a27c-4ea7-aa23-80a94f1ae60a": {
+    "en": "HERO BOAT CAPTAIN SAVES CREW MEMBERS\n\nSamuel Kansky, the 29 year-old captain of the Aniakchak Rose, didn’t think twice before jumping into the ice cold, choppy waters of Mitchell Point to save members of his crew after their vessel capsized off the coast of Juneau, Alaska.",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_04A_Reads|BirthdayCardFront_Read_7e4dbf02-4892-4655-8079-75f996976a79": {
+    "en": "Happy Birthday",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_04A_Reads|CustomerNote_Read_60bbf6dc-5adf-40cb-986b-beb4bd342f51": {
+    "en": "Hey cuz,\n\nI left you my boat a month ago and far as I can tell the only work you done is test how much beer you can fit on it. I paid you in advance as a favor because I know you need it, but goddamnit I need my boat. Family is family but get it done by this weekend or I'm reporting it stolen and I know your tired of Brown on your ass.\n\nPS : ANSWER YOUR GODDAMN PHONE",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_04A_Reads|BoatName_Read_0e87c6df-952b-470f-a5b3-9c3c896c38fe": {
+    "en": "LAURA",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_04A_Reads|LubeLithiumGrease_Read_47ac6b93-9e57-4f4e-8340-64709f401b81": {
+    "en": "Lithium Grease\n\nCreate long lasting lubrication",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_04A_Reads|MealPlan_Read_dfa85c06-7eff-4e67-b7a6-e91ef85d58e6": {
+    "en": "MEAL PLAN\nWeek of the 07/27\n\nMonday\nBreakfast : egg and cheese w/ toast\nLunch : Tuna Sandwich\nDinner :  Spaghetti and meatball\nTuesday\nBreakfast : Oatmeal with yogurt and fruits / honey\nLunch : leftover \nDinner : catch of the day\n\nWednesday\nBreakfast : omelet \nLunch : Turkey sandwich\nDinner : Salmon casserole\n\nThursday\nBreakfast : egg and cheese w/ toast\nLunch : Tuna sandwich\nDinner : Leftovers\n\nFriday\nBreakfast : Oatmeal with yogurt and fruits / honey\nLunch : catch of the day \nDinner : Grilled cheese + tomato soup \n\nSaturday\nBreakfast : omelet\nLunch : Turkey sandwich\nDiner : catch of the day\n\nSunday\nBreakfast : leftovers\nLunch : leftovers\nDiner:  Tessa’s",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_04A_Reads|GarageDoor_Read_3ce97f0e-df9a-44f8-8efc-710ac3958107": {
+    "en": "OUT OF ORDER:\nGO AROUND",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_04A_Reads|RecipeCard_Read_07255f96-3d2d-46de-b650-f8c5316e263b": {
+    "en": "Salmon casserole\n- 8 oz small shell-shaped pasta\n- Salt\n- 1 large carrot shredded (~3/4 c)\n- 1 10.5 oz can condensed cream of celery soup undiluted\n- 1/4 cup mayonnaise\n- 1 can milk use the empty soup can to measure\n- 1/2 cup shredded sharp cheddar cheese\n- 1 cup of frozen peas\n- 8 oz fresh salmon cooked and flaked\n- 1/4 cup finely diced onion\n- 10 crackers crushed\n\nInstructions\n1. Preheat oven to 350F.\n2. Bring a pot of water to boil and cook pasta. Add carrots \n3. In a large bowl combine soup, mayonnaise, milk, cheese, peas, salmon, and onion.\n4. Drain the pasta and carrots and add soup mixture. Toss and pour in a 2-qt baking dish. Top with the crushed crackers. \n5. Bake 30-40 minutes ",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_04A_Reads|BirthdayPresent_Read_f5536abd-bbf7-4de7-bf90-25ad80ad773f": {
+    "en": "The Aniakchak Rose",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_04A_Reads|OceanTideBook_Read_c61c3c3c-b12d-4211-9097-01a646e657b3": {
+    "en": "The Moon's Engineering: Navigation and Ocean Tides by Mark Vaney",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_04A_Reads|EcologyBook_Read_56573643-49d9-44e7-82fe-6fa6e233b7a0": {
+    "en": "The Political Ecology of the Marine World By Nathaniel Wyatt",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_04A_Reads|StoreReceipt_Read_31a8dcb0-2dbc-4d8b-9d34-c521a362eb88": {
+    "en": "VENI VIDI VECCHI GENERAL STORE\n7717 Cullen Blvd., Delos Crossing\n2/23/2004\n\nALL-PURPOSE CLEANER 2.99 \nBLEACH 2.29\nBOURBON 1.5L 12.99\n\n\nSUBTOTAL    $18.27\nTAX $1,10\nTOTAL   $19.37\nThank you for shopping with us!",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_04A_Reads|RealEstateWebsite_Read_9c69f373-fea5-40b5-900d-4e41827e2af2": {
+    "en": "WEST HOUSING Real Estate Group\n\nENCHANTING HIDDEN HOME \n12 Cannery Road, Delos Crossing, AK 77477\n$199,500 / 2 Bedrooms / 1 Bathroom / 2830 Square feet\n\nHome / Photo Gallery / Map \n\nABOUT THIS PROPERTY\nThis charming, all wood, custom-built home is tucked away in the woods south of Cannery Road just outside beautiful downtown Delos Crossing. Open kitchen with a spacious living room overlooking a breathtaking lakeside view, with balcony. This idyllic 1.3 acre lot boasts lovely additions such as a barn/garage, a large dock and boathouse. Surrounding trees make for lots of privacy. Easy access to Delos Creek, enjoy walking trails and a protected wildlife habitat to explore!\n\nRequest a showing\nRequest more information\n\nListing presented by: \nTINA WEST\nMobile 540-3369",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_04A_Reads|LubeWaterDisplacer_Read_3f5a3ba3-af3e-4359-a417-815204cfcc52": {
+    "en": "Water Displacer\n\nFrees Sticky Mechanisms",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_05A_Fishing|ReelPhase_Tutorial_ed5a8b1d-356a-417a-8504-3c31c74f4201": {
+    "en": "Complete the circle to catch the fish",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_05A_Fishing|PullPhase_Tutorial_c96e4747-730c-4877-92f5-8de6aa0dac7a": {
+    "en": "Hold to keep the marker in the sweet spot ",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_05A_Fishing|PullLine_Tutorial_5b7f8e58-66f7-441c-bba4-b691534ca16d": {
+    "en": "Hold to pull on the line and tire out the fish",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_05A_Fishing|ReelIn_Tutorial_3cf06304-267b-4ad6-bd09-b26a37a7f864": {
+    "en": "Hold to reel in the fish",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_05A_Fishing|Bait_Tutorial_c380fea9-4914-413b-98b4-bb154377e9d0": {
+    "en": "Reel the line in before the fish gets away",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_05A_Fishing|ReleasePull_Tutorial_96811ff2-aa28-4c95-911d-b30a0885035d": {
+    "en": "Release",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_05A_Fishing|ReleaseReelIn_Tutorial_dc1ee3ca-eb07-4307-930e-f3d9ca9819bb": {
+    "en": "Release",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_05A_Quests|Main_ObjectiveDescription_TalkToBestFriend_46801331-44b5-49a6-ab26-caffab0c6e42": {
+    "en": "Talk with Michael",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_05B_Quests|Main_ObjectiveDescription_CallUpMemory_5259b6c2-e0c1-41b4-86d6-433a06d3bbac": {
+    "en": "Call up the memory of Mary-Ann's argument on the dock",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_05B_Quests|Main_ObjectiveDescription_UnlockChest_8e38911b-da3c-4c9a-a62c-6f674d3261bb": {
+    "en": "Discover the secrets of the chest",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_05B_Quests|Main_ObjectiveDescription_ClimbUpTrapDoor_f93781cb-9816-4bfb-98b8-fc844f2069d8": {
+    "en": "Find a way to climb up the trap door",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_05B_Quests|Main_ObjectiveDescription_AccessBarnLoft_54dd30fb-f69e-4888-b300-12c01e7baa12": {
+    "en": "Find out how to access the barn loft",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_05B_Quests|Main_ObjectiveDescription_LeaveLoft_1365c67f-bd0e-4713-8ac9-3ece8b6fc13c": {
+    "en": "Leave the loft",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_05B_Quests|Main_ObjectiveDescription_UseHandle_ae1fcac7-1358-40c1-84f3-5b9e024636ff": {
+    "en": "Use the handle to open the trap door",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_05B_Reads|FatherLetter_Read_9bd37425-2cd4-4c45-a57b-c216a96e0d70": {
+    "en": "05/17/1996\n\nMary-Ann,\n\nI hope this letter finds you, but since you didn't leave any contact information, I will have to send it to your aunt and hope for the best. \nI am writing to inform you that your mother passed away last week.\nWe just had her funeral reception. The house has been filled with people all day. Friends, family, colleagues and church members. It's now 11 PM and I’m sitting alone at the kitchen table, surrounded by dozens of trays of food, flowers and sympathy cards. Your cousin Aidy brought in a beautiful photo album full of our holiday pictures in La Conner. You're there in all of them. But you weren’t here today. We haven't heard from you in four years and can only hope you made it to Alaska or wherever you are and that you and your child are both safe.\n\nYour mother had been sick and depressed for years and you can imagine why. The pain of being shunned by her own daughter, knowing she would never get to see her grandchild grow up... It spread through her body like cancer and consumed her completely. All this suffering simply because you ran away like a temperamental little girl instead of accepting her help when you got pregnant out of wedlock, after dropping out of college and without a penny to your name. She only stepped up to help because she knew you weren't ready to raise a child properly, Mary-Ann. A mother's duty doesn't end when her children leave home.\nNow that you're a mother yourself, I hope you will begin to understand that good parenting isn't about coddling children. It's about providing for them and shaping them into the people they're supposed to become, whether they like it or not.\n\nI won't trouble you again. You've made your intentions clear. I just thought you should know.\n\n\n\nDad",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_05B_Reads|DinnerParty_Read_664d4323-497f-4b71-8e52-0d55ce4d4332": {
+    "en": "1992",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_05B_Reads|BabyBlanket_Read_38208864-762e-4591-bf65-cf366958aeb9": {
+    "en": "A light blue baby blanket.",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_05B_Reads|BurialSitePicture_Read_2dd43d32-58b8-4733-8da1-009694c3a3f8": {
+    "en": "A picture of the tree outside the Ronan House where the baby is buried.",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_05B_Reads|RonanHousePicture_Read_6fdd3565-8869-42b6-bbdd-dd12f1b13a8d": {
+    "en": "An old picture of the Ronan House taken by his previous owner.",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_05B_Reads|MotherNote_Read_eab2f6dd-20f1-49f8-9831-e4476a5ed058": {
+    "en": "Dear Alyson and Ollie. \nWe write stories to understand, and be understood. But, what good is a story without a first act? I'm sorry I kept mine from you for so long. \n\nAll my love, goblins.",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_05B_Reads|VeryOldBeaverLetter_Read_a9eb7a1c-4a02-4b71-86c0-c4215d32686a": {
+    "en": "Dear Mary-Ann,\n \nYou cover your ears every time I try to have this conversation with you, so I thought I'd have a better chance doing this in a letter. I know you don't like saying goodbye, so I'll keep my melancholic rambling short and sweet.\n \nI want to thank you with all my heart for taking care of me for these past few months. I can't even imagine how exhausting it must have been for you to look after a sick old lady when you also have two small children at home. I know you want me to keep fighting this disease and hoping for recovery but it's always been a great strength of mine to know when it's time to let go. And that time has come.\n \nI'd like to ask you for one last favor... Please take care of Eddy after I'm gone? My poor boy puts on a brave front ever since his father died, but I know he's in pain. I would be so much more at peace knowing he still has family. Maybe he could teach the kids how to fish? He loves spending time with them.\n \nThank you for the warmth and the peace you brought to my life. Give the kids a kiss for me, will you?\n \n Carol",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_05B_Reads|BoyfriendPicture_Read_477884c0-9059-487e-9943-b8cc77a62f59": {
+    "en": "ENVIRONMENT OVER ECONOMY",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_05B_Reads|CommunityClue_Read_6f1456bb-3122-48f1-a8eb-0ae80dfbb9a5": {
+    "en": "FROM THE GOOD PEOPLE OF SALMONBERRY PARK, KODIAK ISLAND\nJune 1992\n\nDon’t be a stranger! Keep on looking for those answers to the questions in your head to which your blind. (smiley face) - Shelly\n\nWe miss you already! Sol and Bronwen\n\nSorry we’re losing you to modern civilization! We’ll miss your positive attitude and your adventurous spirit (also... your wild edibles picking skills ha ha) Pretty Marcus\n\nBon voyage Mary Ann! -Rick\n\nMary-Ann, you had the warmest, most beautiful aura and I know you’ll keep on shining wherever you land. Peace and blessings! -Jarita\n\nThanks for being our little ray of sunshine\nGodspeed! Cabot and Wati\n\nI like your pictures!!!  love, Kamala",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_05B_Reads|ChildhoodSentence_Read_781412a4-8470-47d7-ac92-c4797d4e87ac": {
+    "en": "Her cruel parents kept her locked away in their musty palace…",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_05B_Reads|PostIt_Read_c6a3d957-80c9-48a5-9ae7-f9da89decca4": {
+    "en": "Here’s my Delos Crossing pal's number: 555-321-6663. \nI let him know you were interested in the house he’s selling.\n- Tammy",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_05B_Reads|DanceTrophies_Read_add559cf-35e7-457b-8347-fcb065fe46af": {
+    "en": "J.B.A.C\nJacksonville Ballet Art Competition\n1978\nFirst Prize\n\nAmala Arnette Talent Competition\nWinner 1979\n\nWest Covina Ballet Olympiad 1981\n2nd Place\n",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_05B_Reads|BabyPicture_Read_89faa399-4c89-4aa6-b18f-f6dc98c849b0": {
+    "en": "Leo Ronan\nDecember 2nd, 1992 - January 31st, 1993",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_05B_Reads|BoyfriendLetter_Read_01c43207-2361-4ec1-876c-4beb3ffac45b": {
+    "en": "Mary-Ann,\n \nI can't do this anymore. You deserve better than cliché bullshit like \"It's not you, it's me\" but the truth is, it's all just been too much to deal with and I've realized I'm just not ready.  \nMaybe if we could have dealt with all of this on our own, without your mom constantly putting pressure on us, things could have been different. But the damage is done and it's probably too late for that now. \n \nI'm so sorry. You're an amazing person, and you made me a better man. I hate myself for doing this but I feel like we'll both be better off apart. There I go with the cliches again. Please don't ever stop being who you are.\n \nHere but I'm gone,\nBrent\n",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_05B_Reads|PetDrawing_Read_6d21ae29-8245-4bfd-8ef4-070691d5e9aa": {
+    "en": "My birdie Polly\nI'll miss you forever",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_05B_Reads|MadSentence_Read_3020604f-5dec-4e64-b365-9f72fd254b90": {
+    "en": "Once upon a time, there was a young Princess who felt hopeless…",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_05B_Reads|TripSentence_Read_84470b8a-fa7f-4985-ad15-202a8f0aec00": {
+    "en": "One day, she took her tiara and ran away to the forest…",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_05B_Reads|TiaraTale2_Read_fc9f5f12-ace4-4ce4-acf5-de9ff1ebdbf1": {
+    "en": "One night, the Princess woke to a raging storm. The wind howled against the walls, rattling the windows in their panes. Fearing a gust might burst open a window and blow the tiara to the ground, she plucked it from its pillow and brought it to bed with her. All through the night, she held the tiara close, and in the morning, she woke to find herself still cradling it. The storm had passed, and the Princess relaxed.\nThat day was the same as any other, though she perhaps gave the tiara an even more thorough cleaning, grateful as she was that nothing had gone wrong. That night, she placed the tiara upon its pillow, gave it a quick kiss, and went to bed, pausing on her way to be sure it was still there.\nIn the morning, she woke and sensed, immediately, that something was wrong. In the living room, the tiara lay upon the ground—broken, dull and faded. Nothing else in the room had changed. The pillow was exactly where she had left it. The window was closed. There had been no storm, no wind, no sign that anything at all could have gone amiss. Only the broken tiara, mute upon the ground. She picked it up and held it in her arms with a guttural cry, but though she tried to fix and to polish it, it was gone—beyond repair and with no shine left.\nThe Princess held the tiara through the day and through the next night, sitting in the same spot at the window where she used to polish it. When the sun rose, she looked outside, and her gaze fixed on a sapling. She remembered how this sapling had survived the winter, clinging to life despite the frozen, unforgiving earth. Without a word, she went out and buried the tiara in the ground beneath the sapling, and as the final scoop of dirt fell, the tiara felt truly gone, and with it, the final link to her old self. She could only go forward and find a new place for herself in this world, where she was no longer truly a princess in a tiara and a beautiful gown, but a wan woman, alone in a deep and ancient wood.\nAnd that was how the Princess lost her most precious treasure… And her title.",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_05B_Reads|CommunityClueFront_Read_4dcaaa2f-bf5a-4f1d-9824-05885187247d": {
+    "en": "SALMONBERRY PARK\nKODIAK ISLAND\nEcovillage – Arts – Workshops\n",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_05B_Reads|OldBearNote_Read_7c235b05-9242-4fd1-ab31-23b5d4c4440e": {
+    "en": "Sorry for the note under the door like a prison inmate.\nYou ok? I stopped by and rang a couple times this week but you didn't answer. I could see the light in the hayloft so I figured you were in but didn't want to talk.\n\nI hope I didn't ruin everything. I know I probably came on kind of strong but the thing is I don't know how to talk to a woman like you. You are strong and kind and you know so much its hard for me to know how to keep up. I guess all that went to my head. But I want you to know I got the message and I'm gonna get out of your hair now and there doesn't need to be any bad feelings. We can pass in the street and say hello or not. Its ok.\n\nPS: I noticed your car was leaking so I put some sealant in there. You might need to take it to the shop though. Let me know if you want me to come with you because sometimes these guys try to rip you off. If not, no big deal. \n\nSam",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_05B_Reads|WatchmakingClue_Read_81713e94-6b12-496d-bb5a-fbb4b3f7eacb": {
+    "en": "T STANDS FOR TIME CLOCK REPAIR\n633 G. Benson Drive\nJuneau, AK 99852\n\nMary-Ann RONAN\n4460  Vandross Road\nJuneau, AK 99852\n\nPay Period Begin Date: 7/6/1992\nPay Period End Date: 8/10/1992\n\nEARNING\nGROSS EARNINGS: 2,500.00\n\nDEDUCTIONS\nFEDERAL TAX: 36.25\nSTATE TAX: 155.00\nFICA MED TAX: 559.19\nFICA SS TAX: 183.76\n\nNet Pay: $1,565.80\n ",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_05B_Reads|PelicanPanelTitle_Read_851e2090-9601-4691-b11c-d0c0c16c5efc": {
+    "en": "The Crafty Goblins' Good Deeds",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_05B_Reads|GoblinPanelTitle_Read_65eafc7a-35e5-41c0-9675-7e84a245548a": {
+    "en": "The Crafty Goblins' Loot",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_05B_Reads|BearPanelTitle_Read_a3821469-8f30-4acd-bd94-3e8728e264da": {
+    "en": "The Old Bear's Gifts for the Princess",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_05B_Reads|PelicanNote_Read_b2156b24-8acb-4457-9e7d-f766e8cc539d": {
+    "en": "The Pelican Crossing is a specialty gift boutique located near the O'Shea glacier catering to Gastineau channel tourists as well as Delos Crossing locals. We specialize in an assortment of high-quality products from home accessories, handmade souvenirs to personalized apparel and locally made art.\nThe Pelican Crossing will be the first store to act as a relay between the buzzing arts and craft scene and customers. In addition to a wide array of novelty handcrafted products, the consumer will enjoy friendly and knowledgeable customer service from Vecchi Store co-owner Tessa Vecchi and up-and-coming artist Mary-Ann Ronan.\nThis business plan is prepared to obtain financing in the amount of $20,000 to purchase inventory and to help cover expenses in the first year of operations. In year one, The Pelican Crossing plans to break-even and in year two, we plan to generate a moderate profit.\n\nWorking on the ‘executive summary’ part of our business plan. What do you think? \nTessa",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_05B_Reads|TiaraTale_Read_ad5b7ac7-53d6-4191-886f-f10b2d7e1ba5": {
+    "en": "The Princess’s Loss\n\nOnce upon a time, in an ancient and deep forest, there lived a wise Princess in a big wooden house. She had made it through the woods and to that house with nothing left but the clothes on her back and a single item from her old life: a splendid tiara. She lost almost everything in her desperate flight from the Mad Hunter. The trees tore the rucksack from her back and shredded her dress and left a pattern of red welts on her skin, but through it all, she clutched the tiara close to her chest, fearing any misstep could cause it to fall from her arms and break.\n\nThe tiara had its own spot in the big wooden house: a pillow near the window, where sun would catch on its surface to shine and wink. The Princess could stare for hours at the tiara, marveling in its beauty and running her thumb down its curves. Every morning, she would wake, and she would tend to it, polishing its every surface to be sure it shone as brightly as it possibly could. Then she would pluck it up, place it upon her head, and walk the woods, feeling somehow more complete.\n\nBecause what, after all, was a Princess without a crown? Every night, she would place it upon its pillow, give it a quick kiss, and go to bed. On her way, she would pause and glance back to be sure it was still there. She hated to be separated from it, but she knew it was safest on the pillow while she slept.",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_05B_Reads|BeaverPanelTitle_Read_5be845ad-8724-48c4-9cbe-be2a3412acad": {
+    "en": "The Very Old Beaver's Repair List",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_05B_Reads|ChestSentence_Read_38a54917-bfc7-4cb8-adf8-9b84756e7b4a": {
+    "en": "There, she finally found happiness.",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_05B_Reads|ApplicationForm_Read_fe4e0fd0-3a09-4a2b-9421-2bef420270bf": {
+    "en": "University of California Berkeley\n\nMAJOR DECLARATION\nTERM: Fall \nYear: 1984\n\nStudent name: Mary-Ann Ronan\nStudent ID: 7122818\nPhone number: 204-0371\nAddress: 710 Luckie Lane, apt 3C\nKensington, CA 94707\n\n\nORIGINAL MAJOR \nEngineering\n\nNEW MAJOR  \nVisual Art\n\nStudent's signature:\nNew major adviser's signature:",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_05B_Reads|GoblinsDrawing_Read_ea46b7c3-328a-424f-b3d4-758be09cd34c": {
+    "en": "you are the best mom in the world\nthe pretiest princess",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_05C_BondChoice|Father_FatherVersion_41c070e1-bb10-435e-a691-c0f3fea23d20": {
+    "en": "Mary-Ann did not threaten Tyler",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_05C_BondChoice|Twins_TwinsVersion_f2d1ca7e-967f-4068-9485-c89d9a83924d": {
+    "en": "Mary-Ann threatened Tyler",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_06A_Quests|Main_EndLevel_541c3bc8-6be8-4515-ad30-3eca7ae776dd": {
+    "en": "Sit at your desk and write the final chapter",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_06A_Reads|OldJobTextAnswer_Read_5c2821b7-c5bf-486c-95b4-80840fa5b487": {
+    "en": "BYE-EEEEE underpaid labor!",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_06A_Reads|SisterBadge_Read_efc64fd3-7724-4ac6-a9e4-703dba019b5d": {
+    "en": "COFFEE\n\nAlyson",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_06A_Reads|NewspaperCut_Read_8561503b-cf2c-45ed-b498-adefbc107015": {
+    "en": "DELOS CROSSING MOST WANTED ESCAPES\nFuzzy Bandit puts mail at peril once again! \n",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_06A_Reads|ChiefArticlePraised_Read_ef1ebc32-fc4f-478e-ada7-9b4486ba5df1": {
+    "en": "DELOS CROSSING POLICE CHIEF TAKES ON ALASKA CRIME COMMISSION\nBy Amy Chung\n \n \nDELOS CROSSING (AK) – Police Chief Edward Brown calls for legislative task force to examine Law Enforcement Crisis.\n\nThe public safety crisis is no secret among the people of Alaska, especially those living in far and remote communities. Delos Crossing Police Chief Edward Brown has tasked himself with making a difference, and has been working for years with legislators to draw attention to what he views as the failures of Alaskan law enforcement. Today Brown visited the Criminal Justice Commission in Anchorage to present the case for new measures to fight this crisis, pointing the finger at over-burdened state courts that fail to recognize tribal sovereignty.\n \nBrown proposed a shared supervision of publicly funded law enforcement in villages and native communities. This agreement would follow the same model as the Alaska Tribal Health Compact, whereby native organizations have jurisdiction over native cases in partnership with the United States government. Under Brown’s proposal, tribal courts and native organizations would be authorized to handle some cases. This realignment of jurisdiction would benefit the state and federal governments, Brown said, by freeing space in the clogged state and federal criminal courts, as well as significantly reducing the native incarcerated population and clearing criminal records.\nBrown believes this “compact” would enhance relations and allow impacted communities to better serve and help themselves. \n“This is the first step - of many more to come – towards much needed systemic changes,” Brown said. \"We need each other to heal.\"\n",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_06A_Reads|FishermanRecoveringHouseSold_Read_4b86599d-fc3b-4cb6-9bbc-24c61ab69228": {
+    "en": "Dear Alyson and Tyler,\n\nI am not sure where I’m supposed to send this so I hope it will reach you. Heard from Laura that you finally sold the house. I’m guessing you’ll both be on your way out soon.\nI'm staying in a little cabin on the Tenaki River that the owners letting me stay in if I help fix his boat. Its been nice to start over but my sponsor at AA says it's important I don’t completely erase the past. Something about being a part of my history. \nYou two have been an important part of everything and so I hope you won't mind me writing this letter even though words and me sometimes get twisted up. You both have your busy lives but it’d be really great if we could meet sometimes. Step 9 of recovery is about making amends so I hope that with everything that happened you guys might let Old Sam apologize for all the hurt I did.\nI could drive to Juneau or you could even come visit Tenaki. Got a nice pullout but you'll have to fight for the blanket -- haha just kidding. There's two. One of thems kind of smelly though. Haha got you again.\nPlease take care of yourselves,\n\nSam\n\nPS : Got adopted by a stray mutt that hung around the docks. I named her Skipper!",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_06A_Reads|FishermanRecoveringHouseStayed_Read_a63302d2-1ed2-4a42-ada2-9407d4348d2c": {
+    "en": "Dear Alyson, \n\nNot sure where I was supposed to send this but I heard from Laura you were still in the old house. Hope your taking good care of the old place and yourself too.\nI have settled in a little cabin near Tenaki Rivers and started doing some maintenance work on a fishing boat. Its been nice to start over but my sponsor at AA said it was important I don’t completely erase the past. Something about being a part of my history. \nYou and your brother have been an important part of everything and so I hope you won't mind me writing this letter even though words and me sometimes get twisted up. You both have your busy lives but it’d be really great if we could meet sometimes. Maybe the two of you could come down to Tenaki or I could drive us to Juneau. Step 9 of recovery is about making amends so I’d like to think that with everything that happened you might let Old Sam apologize for all the hurt I did.\n\nPlease take care of yourself,\n\nSam\n\nPS : Got adopted by a stray mutt that hung around the docks. I named her Skipper!\n",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_06A_Reads|ShopwifeConfessionLetter_Read_c196595b-3a71-42a3-bad2-afa109c1d6ee": {
+    "en": "Dearest Tyler and Alyson,\n\nI am writing this letter from Juneau International Airport, where I will soon board a plane to Manilla on a missionary assignment. I apologize for not coming in person to say goodbye, but I was called to make this decision alone, and to carry it out on my own as well. I am sure you understand that sometimes, we must follow without question the prompting of the spirit. I will not be coming back to Delos Crossing for some time.\nBefore I go, there is still something I feel I must confess to you both. \n\nPerhaps because I have never found the strength to confront my husband, I have never been able to forgive Mary-Ann for her betrayal. I truly did love you both like my own children, and I always tried to forgive your mother for her unapologetic lifestyle. But when I discovered that you were the fruit of her affair with my Thomas… I wanted her to suffer like I was suffering, and I brought down on your house the wrath I never dared allow to unfold in mine.\n\nI've been deeply ashamed all these years, and I'm surprised how much better I feel with it out in the open. The greatest thing about truth is the peace it brings to your life. \n\nI hope you can find it in your hearts to forgive me. You have taught me once again how love will bring you further in life – something that Mary-Ann had been trying to show me all along. Take care of each other, always.\n\nIn His Steps,\n\nTessa\n",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_06A_Reads|ToDoList_Read_83416719-49d5-415b-900f-ab51c534401e": {
+    "en": "Fix the sink\nCall Tyler\nBuy flour, milk, fruit + bandages\nSTART WRITING A NEW CHAPTER",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_06A_Reads|FishermanDrunkHouseStayed_Read_660b99a6-074e-4aa7-b300-d067d3104a60": {
+    "en": "Hey Aly,\nKnocked a few times but you weren’t home. Took a look at the deck and it won’t need much work. Just a good scrub and oiling. I know you told me you wanted to take care of it – All the stuff you need should be in the barn.\nYou know where to find me if you do want me to fix anything up for you. I’m still pretty good at fixing things. They only blow up some of the time -- haha that was a joke. Except that one time. \nSam\n\nPS: Say hello to your brother.\nPS Again: I think I hit your mailbox with my truck. I’m an ass. Call me to fix that too.\n",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_06A_Reads|HoonahPostcard_Read_5cb2364e-a2a1-4b50-8578-6bc4344cda10": {
+    "en": "Hey Alyson!\nI am sitting on my porch facing Chichagof Island, where I decided to lay my hat down. Not much to do aside from fishing, and that’s exactly what I need.\nYour confession's still ringing so loudly in my ears that I need silence to clear my head and think about all the mistakes I've made. Soon enough, I’ll be back to DC.\nLove you Little Moose,\nxo\nUncle Eddy\n\n-\n\nAlyson Ronan\n12 Cannery Road\nDelos Crossing, AK 77477\n\n\n",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_06A_Reads|FishermanDrunkHouseSold_Read_ae25a688-9471-470d-9c49-b366e4e8fa86": {
+    "en": "Hey Goblins,\nWord in town is you guys finally sold the house? I came by tonight to help you fix what needs to be fixed but there was nobody home. Are you gone already? Things change so fast these days. Anyway you know where to find me if you want me to fix things. If you’re still in town I mean. It’s getting late and I’m pretty tired.  \nOh and I am sorry for acting like the stupid ass I am. Every where I look, I think about what used to be. I been trying to do better but I think it might be too late for an old bear like me.\nNot sure if this will reach you. It’s getting late. Call me if you’re still around.\nBe safe,\nSam\nP.S. I wish it was as easy to fix everything as a boat.\n",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_06A_Reads|ChiefSleepingPic_Read_668102ea-d9ec-4a37-afbc-ad609ac156e0": {
+    "en": "I fall asleep after 20 minutes of vacuuming",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_06A_Reads|ShopmanArticleStay_Read_fef13ebd-9f55-4c12-9e4d-f960bf3d2e55": {
+    "en": "MAYOR SCOW SAILS TO VICTORY\nBy Amy Chung\n\n\nDelos Crossing (AK) – Mayor Leslie Scow wins mayoral election.\n\nMayor Leslie Scow declared victory in her bid for re-election over controversial challenger Thomas Vecchi. With almost 68% of the vote, Scow's triumph was the widest margin of victory in Delos Crossing history. Her rival Vecchi sparked much debate in the community over his gun control policies, but Scow’s success has been mainly attributed to her willingness to reach across party lines. Many in the community say her re-election came as no surprise.\n\nVecchi had become a steady voice for change, but since his concession on Friday, the local business-owner has retreated from the spotlight preferring to focus on his general store and the restaurant he operates with his wife Tessa Vecchi. When asked about the results, Vecchi simply expressed disappointment but offered no official statement. \n",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_06A_Reads|BestFriendPolaroidSisNoCouple_Read_7e27738b-a6bd-4f0e-875a-a3376311291c": {
+    "en": "Merry Christmas loser! Meet our newest family member. We named her Alyson.",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_06A_Reads|DogPicture_Read_61a9db63-58e0-4890-8786-ed4c5b63c57f": {
+    "en": "PH",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_06A_Reads|TwinsRoomTextAnswerBR_Read_0df06ff2-344e-479a-9df1-fc709c3fe745": {
+    "en": "PH text",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_06A_Reads|TwinsRoomTextAnswerGR_Read_227c702e-3315-4979-98c8-64808c9fb95e": {
+    "en": "PH text",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_06A_Reads|StopSmokingFlyer_Read_3b4d48a6-6e4c-4d8a-ba2c-39df20927e1d": {
+    "en": "QUIT SMOKING TODAY\nSt-Meadow Health System\n\nA smoke-free lifestyle is awaiting you!\n638 West Third Street\nJuneau AK\nphone : (555) 635-7878 / fax : (555) 635-7881\n",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_06A_Reads|JobOffers_Read_8e554903-3019-440b-b15b-984134a76b72": {
+    "en": "Staff Accountant\nChristensen Cannery, AK 77477\n\nAccounting Teacher\nGastineau High School, AK 77477\n",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_06A_Reads|ShopwifeInformalLetter_Read_d1d2d06f-af5d-4c49-9a0c-81ee6063be4e": {
+    "en": "Tessa Vecchi\nVeni, Vidi, Vecchi\n7717 Cullen Blvd. \nDelos Crossing AK 77477\n\nNovember 11th, 2015\n\nAlyson,\n\nYou’ll find enclosed in this letter your severance check. I have also packed up the last of the personal items you left for you to pick up at the store. Please coordinate with Michael to see when is the best time for you to come by the store.\n\nI wish you the best of luck with your future endeavors.\n\nRegards,\n\nTessa Vecchi\n",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_06A_Reads|AstronomyBook_Read_8cc53d33-3553-40ac-97dd-66cd0db50368": {
+    "en": "The Moon's Engineering: Navigation and Ocean Tides by Mark Vaney",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_06A_Reads|ShopmanArticleLeft_Read_04aaeafd-bde3-4935-afd4-2a6da4c1fc8b": {
+    "en": "VENI VEDI LOSTI\nBy Amy Chung\n\nDelos Crossing (AK) – Thomas Vecchi loses mayoral election against current Mayor Leslie Scow.\n\nMayor Leslie Scow declared victory in her bid for re-election over controversial challenger Thomas Vecchi. With almost 68% of the vote, Scow's triumph was the widest margin of victory in Delos Crossing history. Her rival, local business-owner Vecchi, sparked much debate in the community over his gun control policies, but Scow’s success has been mainly attributed to her willingness to reach across party lines. Many in the community say her re-election came as no surprise.\n\nAccording to sources close to the City Council, Scow invited Vecchi to join her mayoral cabinet, but Vecchi refused. Vecchi declined to comment on the election results, except to say that he plans to focus on his family, and \"other business pursuits.\" Some in the community were baffled by his comments, given the recent shuttering of Vecchi’s business, the highly popular “Tessa’s café,” managed by his wife Tessa Vecchi. In a separate statement, Mrs. Vecchi announced she was ending her thriving business to focus on \"personal and spiritual matters.\"",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_06A_Reads|SisterChatRoomies_Read_66bebf0f-1d5a-4184-85e0-2c0e1e79302b": {
+    "en": "Yesterday - @6:31pm\n\nMichael: [Article with headline “Study finds messiness and disorganization signs of high intelligence] \nAlyson: [laughing emoji]\nAlyson: According to science living in a 400 sqft apartment is no excuse for leaving a pile of fish heads on your counter for a week\nMichael: Says the woman with two porches and a yard \nMichael: Whatever – you're just jelly of my genius\nAlyson: Clean your room. Unless you wanna be roomies with the roaches?\nMichael: [screaming emoji] \nMichael: Actually according to that article these filthy things must be geniuses",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_06A_Reads|DogPicture_Read_1ed492cf-88fd-4fa7-a0da-0920ddd07584": {
+    "en": "Your future little nugget",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_06A_Reads|PoemNotebook_Read_acec1c0d-fe70-4b1e-9003-aadbccaa8dc8": {
+    "en": "[crossed out] You sleep on your side of the bed.\nThis is the only way you have found to fill the empty spaces\nWhere waves of hunger roar [crossed out]\n\nSome days are better than others\nSome days, you do not feel like\nripping your heart out of\nYour chest to feed on it just so you can pretend to feel something other than this inexplicable [crossed out]\nBut it’s 2:30am and the sound of the rain is drilling against the echo of [crossed out]\n\nTonight again you do not know what to do with your hands, what to do with your lungs\n[crossed out]\n(This one is still a mystery to me)\nYou look at the time and count back the hours to where you used to be.\n[crossed out] and then\nYou turn back the time on every clock.\n\n[crossed out]\n\nForgive me – Sometimes I’m afraid [unreadable words] will become another book collecting dust in the corner of a shelf I cannot reach.\n\n[unreadable sentence]\n\nYou are standing a little too close to the edge of a railroad – Here you are, here you are\nIt’s not that you want to jump. You’re just thinking about it.\n\n\n",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_06B_Quests|Main_EndLevel_59e5258d-7f91-49f0-8e36-97da5eae1493": {
+    "en": "Gather your stuff and lock the house",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_06B_Reads|MotherRoomTextAnswer_Read_103f654c-d9e2-4f1b-9dd4-cc6a3ddb15e5": {
+    "en": "???",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_06B_Reads|NewspaperCut_Read_d83e24b3-527e-4456-b4a4-dc81c91315d1": {
+    "en": "DELOS CROSSING MOST WANTED ESCAPES\nFuzzy Bandit puts mail at peril once again! ",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_06B_Reads|ChiefArticlePraised_Read_98802c50-0078-4ae4-a3f7-518bdf59c2bd": {
+    "en": "DELOS CROSSING POLICE CHIEF TAKES ON ALASKA CRIME COMMISSION\nBy Amy Chung\n \n \nDELOS CROSSING (AK) – Police Chief Edward Brown calls for legislative task force to examine Law Enforcement Crisis.\n\nThe public safety crisis is no secret among the people of Alaska, especially those living in far and remote communities. Delos Crossing Police Chief Edward Brown has tasked himself with making a difference, and has been working for years with legislators to draw attention to what he views as the failures of Alaskan law enforcement. Today Brown visited the Criminal Justice Commission in Anchorage to present the case for new measures to fight this crisis, pointing the finger at over-burdened state courts that fail to recognize tribal sovereignty.\n \nBrown proposed a shared supervision of publicly funded law enforcement in villages and native communities. This agreement would follow the same model as the Alaska Tribal Health Compact, whereby native organizations have jurisdiction over native cases in partnership with the United States government. Under Brown’s proposal, tribal courts and native organizations would be authorized to handle some cases. This realignment of jurisdiction would benefit the state and federal governments, Brown said, by freeing space in the clogged state and federal criminal courts, as well as significantly reducing the native incarcerated population and clearing criminal records.\nBrown believes this “compact” would enhance relations and allow impacted communities to better serve and help themselves. \n“This is the first step - of many more to come – towards much needed systemic changes,” Brown said. \"We need each other to heal.\"\n\n",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_06B_Reads|FishermanRecoveringHouseSold_Read_f23b6381-799b-48d0-844c-103f4c9c102a": {
+    "en": "Dear Alyson and Tyler,\n\nI am not sure where I’m supposed to send this so I hope it will reach you. Heard from Laura that you finally sold the house. I’m guessing you’ll both be on your way out soon.\nI'm staying in a little cabin on the Tenaki River that the owners letting me stay in if I help fix his boat. Its been nice to start over but my sponsor at AA says it's important I don’t completely erase the past. Something about being a part of my history. \nYou two have been an important part of everything and so I hope you won't mind me writing this letter even though words and me sometimes get twisted up. You both have your busy lives but it’d be really great if we could meet sometimes. Step 9 of recovery is about making amends so I hope that with everything that happened you guys might let Old Sam apologize for all the hurt I did.\nI could drive to Juneau or you could even come visit Tenaki. Got a nice pullout but you'll have to fight for the blanket -- haha just kidding. There's two. One of thems kind of smelly though. Haha got you again.\nPlease take care of yourselves,\n\nSam\n\nPS : Got adopted by a stray mutt that hung around the docks. I named her Skipper!",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_06B_Reads|FishermanRecoveringHouseStayed_Read_b054f542-5929-40c9-85d9-5a47b3f98613": {
+    "en": "Dear Alyson, \n\nNot sure where I was supposed to send this but I heard from Laura you were still in the old house. Hope your taking good care of the old place and yourself too.\nI have settled in a little cabin near Tenaki Rivers and started doing some maintenance work on a fishing boat. Its been nice to start over but my sponsor at AA said it was important I don’t completely erase the past. Something about being a part of my history. \nYou and your brother have been an important part of everything and so I hope you won't mind me writing this letter even though words and me sometimes get twisted up. You both have your busy lives but it’d be really great if we could meet sometimes. Maybe the two of you could come down to Tenaki or I could drive us to Juneau. Step 9 of recovery is about making amends so I’d like to think that with everything that happened you might let Old Sam apologize for all the hurt I did.\n\nPlease take care of yourself,\n\nSam\n\nPS : Got adopted by a stray mutt that hung around the docks. I named her Skipper!\n",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_06B_Reads|ShopwifeConfessionLetter_Read_4abcaf4f-38b0-48fb-adac-9cf722fecfa5": {
+    "en": "Dearest Tyler and Alyson,\n\nI am writing this letter from Juneau International Airport, where I will soon board a plane to Manilla on a missionary assignment. I apologize for not coming in person to say goodbye, but I was called to make this decision alone, and to carry it out on my own as well. I am sure you understand that sometimes, we must follow without question the prompting of the spirit. I will not be coming back to Delos Crossing for some time.\nBefore I go, there is still something I feel I must confess to you both. \n\nPerhaps because I have never found the strength to confront my husband, I have never been able to forgive Mary-Ann for her betrayal. I truly did love you both like my own children, and I always tried to forgive your mother for her unapologetic lifestyle. But when I discovered that you were the fruit of her affair with my Thomas… I wanted her to suffer like I was suffering, and I brought down on your house the wrath I never dared allow to unfold in mine.\n\nI've been deeply ashamed all these years, and I'm surprised how much better I feel with it out in the open. The greatest thing about truth is the peace it brings to your life. \n\nI hope you can find it in your hearts to forgive me. You have taught me once again how love will bring you further in life – something that Mary-Ann had been trying to show me all along. Take care of each other, always.\n\nIn His Steps,\n\nTessa\n",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_06B_Reads|MementoBox_Read_9d4b1470-c773-42e1-8845-257af99a0c07": {
+    "en": "For Sam",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_06B_Reads|BrotherJCEBadge_Read_e2f54c80-57b5-4c53-81ef-2b4c7089cd50": {
+    "en": "Hello \nMy name is\n[ Tyler ]\nJCE",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_06B_Reads|NameTag_Read_00effd96-7aea-476f-8b31-c06de4f42c29": {
+    "en": "Hello \nMy name is\n[ Tyler ] he/him\nJCE",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_06B_Reads|FishermanDrunkHouseStayed_Read_81ca3211-d2f7-4e5f-825e-b694300e15a3": {
+    "en": "Hey Aly,\nKnocked a few times but you weren’t home. Took a look at the deck and it won’t need much work. Just a good scrub and oiling. I know you told me you wanted to take care of it – All the stuff you need should be in the barn.\nYou know where to find me if you do want me to fix anything up for you. I’m still pretty good at fixing things. They only blow up some of the time -- haha that was a joke. Except that one time. \nSam\n\nPS: Say hello to your brother.\nPS Again: I think I hit your mailbox with my truck. I’m an ass. Call me to fix that too.\n",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_06B_Reads|FishermanDrunkHouseSold_Read_4b4e1180-8bcf-4cac-b091-b869c88854f3": {
+    "en": "Hey Goblins,\nWord in town is you guys finally sold the house? I came by tonight to help you fix what needs to be fixed but there was nobody home. Are you gone already? Things change so fast these days. Anyway you know where to find me if you want me to fix things. If you’re still in town I mean. It’s getting late and I’m pretty tired.  \nOh and I am sorry for acting like the stupid ass I am. Every where I look, I think about what used to be. I been trying to do better but I think it might be too late for an old bear like me.\nNot sure if this will reach you. It’s getting late. Call me if you’re still around.\nBe safe,\nSam\nP.S. I wish it was as easy to fix everything as a boat.",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_06B_Reads|SisterSchoolFlyers_Read_68430c43-a885-4c9a-b28b-67985216a483": {
+    "en": "JUNEAU UNIVERSITY\n\nJOIN US\n\nApply now!",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_06B_Reads|BrotherRangerBadge_Read_69e1e811-ea21-4989-871d-6b306126669f": {
+    "en": "JUNIOR PARK RANGER\nKodiak National Wildlife",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_06B_Reads|ShopmanArticleStay_Read_0ef8aa01-98ea-4fcd-a1e0-4177e10f4d01": {
+    "en": "MAYOR SCOW SAILS TO VICTORY\nBy Amy Chung\n\n\nDelos Crossing (AK) – Mayor Leslie Scow wins mayoral election.\n\nMayor Leslie Scow declared victory in her bid for re-election over controversial challenger Thomas Vecchi. With almost 68% of the vote, Scow's triumph was the widest margin of victory in Delos Crossing history. Her rival Vecchi sparked much debate in the community over his gun control policies, but Scow’s success has been mainly attributed to her willingness to reach across party lines. Many in the community say her re-election came as no surprise.\n\nVecchi had become a steady voice for change, but since his concession on Friday, the local business-owner has retreated from the spotlight preferring to focus on his general store and the restaurant he operates with his wife Tessa Vecchi. When asked about the results, Vecchi simply expressed disappointment but offered no official statement. \n",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_06B_Reads|TwinsRoomTextAnswerGR_Read_5dd82f95-d018-4c43-84c7-1fcf231b2655": {
+    "en": "Moving House? ALPACA MY BAGS",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_06B_Reads|RangerBadge_Read_5cb13ad7-4bc1-44d1-8d38-042199e7d43a": {
+    "en": "PARK RANGER\nWildlife Refuge",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_06B_Reads|TwinsRoomTextAnswerBR_Read_12861d5d-d26e-43f3-9f20-7d37b7a9785b": {
+    "en": "So long childhood ",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_06B_Reads|JCEBrochure_Read_ad87c4c5-696f-4670-aac5-c5cda635897a": {
+    "en": "THE JCE 5TH ANNUAL QUEER PROM\n\nThis is that thing I was telling you about. See you there! - Dee",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_06B_Reads|ChiefArticleLeave_Read_f8a4c038-7888-45c2-8ce3-c76ff2abdbca": {
+    "en": "TOP COP LEAVES POST, MAYOR CONFIRMS\nBy Amy Chung\n\nDELOS CROSSING (AK) – Delos Crossing Police Chief is taking a leave of absence after eight years on the job.\n\nPolice Chief Edward Brown gave notice that he will be taking a six month leave of absence, according to Delos Crossing Mayor Leslie Scow. In a statement delivered to the Mayor's Office, Brown said it has “been my highest honor to proudly serve Delos Crossing for more than seventeen years. This isn’t a goodbye, that I can promise you.\" Brown did not cite a definitive reason for his leave, only asserting that he would be taking time for \"personal reflection.\"\n\nBeginning his career at the age of 19, Brown was the youngest officer ever to join the DCPD, and was appointed Chief back in 2007, following in the footsteps of his mentor: retired Police Chief Leopold Burke.\n\nSergeant Denise Wilson will serve as interim chief, Scow stated. ",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_06B_Reads|ShopwifeInformalLetter_Read_0dc10eca-f502-4d72-b818-d0f6ed5cb6c0": {
+    "en": "Tessa Vecchi\nVeni, Vidi, Vecchi\n7717 Cullen Blvd. \nDelos Crossing AK 77477\n\nNovember 11th, 2015\n\nAlyson,\n\nYou’ll find enclosed in this letter your severance check. I have also packed up the last of the personal items you left for you to pick up at the store. Please coordinate with Michael to see when is the best time for you to come by the store.\n\nI wish you the best of luck with your future endeavors.\n\nTessa Vecchi\n",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_06B_Reads|ShopmanArticleLeft_Read_fada0330-b95e-4fea-b873-9a40e04a9bcc": {
+    "en": "VENI VEDI LOSTI\nBy Amy Chung\n\nDelos Crossing (AK) – Thomas Vecchi loses mayoral election against current Mayor Leslie Scow.\n\nMayor Leslie Scow declared victory in her bid for re-election over controversial challenger Thomas Vecchi. With almost 68% of the vote, Scow's triumph was the widest margin of victory in Delos Crossing history. Her rival, local business-owner Vecchi, sparked much debate in the community over his gun control policies, but Scow’s success has been mainly attributed to her willingness to reach across party lines. Many in the community say her re-election came as no surprise.\n\nAccording to sources close to the City Council, Scow invited Vecchi to join her mayoral cabinet, but Vecchi refused. Vecchi declined to comment on the election results, except to say that he plans to focus on his family, and \"other business pursuits.\" Some in the community were baffled by his comments, given the recent shuttering of Vecchi’s business, the highly popular “Tessa’s café,” managed by his wife Tessa Vecchi. In a separate statement, Mrs. Vecchi announced she was ending her thriving business to focus on \"personal and spiritual matters.\"",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_06B_Reads|BrotherChatKodiak_Read_3a6886ea-0cbc-4c15-ab3b-983eaecbfa30": {
+    "en": "Yesterday – 11.46pm\n\nMichael: Must be a relief to finally be done with that place\nTyler: The house is so empty it’s really weird…\nTyler: Blarh I’m sooooo pooped. :sleepyemoji:\nMichael: I hear that\nMichael: And you’re gonna have another long drive to Kodiak tomorrow too!!\nMichael: …Tyler?\nMichael: hellooooooooo\nMichael: Nighty night :)  :zzzemoji:",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_06B_Reads|BrotherChatRoomies_Read_12e72525-191a-432a-a9c9-92f4800fe0b0": {
+    "en": "Yesterday – 11.46pm\n\nMichael: Must be a relief to finally be done with that place.\nTyler: No doubt\nTyler: If traffics not too bad I should be back at our place around 4pm\nMichael: Ha ha traffic in delos. Only if the mailbox bandit escaped. \nMichael: Hey I'm making that biscuit thing you like...\nTyler: Damn on my way! I'll probalby take out some fire hydrants and stop signs!\nMichael: Don't die. I'll keep it warm. See you in a few!\nTyler: :Grinningemoji:",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_CharacterNames|Policewoman_Shortname_b3456ec9-f077-4c04-9acf-ce66d9ecc243": {
+    "en": "Denise Wilson",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_05C_TalkBondChoiceTwins_MaryAnnGrunting_fe134f4e-1f2e-49f9-bab3-59da2fbaded2": {
+    "en": "[Mary-Ann grunting in pain]",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_02A_Visitors_AwkwardCough_569f4c76-aae2-4883-b533-48d1db371722": {
+    "en": "[awkward coughs]",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_05A_IntroDock_BreathingHeavily_0aee545c-c1d4-4257-8e6f-697819c71a33": {
+    "en": "[breathing heavily]",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_05C_ConfrontFatherPart1_CarDoorClosing_e2c7cd8c-0486-4a58-bd75-9cfda277ab06": {
+    "en": "[car door closing]",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_05C_ConfrontFatherPart1_CarDoorOpening_ea4c6ab1-4203-43b4-a55d-3bc3a8b7d98b": {
+    "en": "[car door opening]",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_05C_ConfrontFatherPart2_CarDrivingAway_b342554c-4f7e-4f5d-b6b6-cd56a92177a5": {
+    "en": "[car driving away]",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_05C_ConfrontFatherPart1_CarPullingUp_4f9c1876-7806-4faf-8ab1-5bf46677ea18": {
+    "en": "[car pulling up]",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_05A_Transition_Chuckle_2dc02544-eb30-4848-892d-dbf7f07de50e": {
+    "en": "[chuckle]",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_05B_Intro_Chuckle_c532bba1-1bb8-405d-a47c-37e443200212": {
+    "en": "[chuckle]",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_03A_Breakdown_ClockTicking_93f7730a-31dc-43b6-bd90-e55fb2c7a72e": {
+    "en": "[clock ticking]",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_02A_Phone_DistantRinging_54a90d2d-a00c-4f97-b24d-025b3ae0c574": {
+    "en": "[distant ringing]",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_01A_SisterNightmare_DistortedHeartbeat_2d883c1e-574a-48ee-8f42-62e6433ce2f1": {
+    "en": "[distorted heartbeat]",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_02A_Visitors_DoorbellRinging_7ff64ebd-00e1-478e-b3cb-abba8efed074": {
+    "en": "[doorbell ringing]",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_01A_SisterNightmare_EerieMusic_fe225c4a-46ae-4fea-a497-61456c114fff": {
+    "en": "[eerie music playing]",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_05A_FishingGameplay_FishPulling_d89369bf-e261-4310-8443-07a3f162ec07": {
+    "en": "[fish pulling on the line]",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_05B_EnteringTheAttic_Gasp_462282d1-1f0d-4768-bc1b-bf6f3fc23b49": {
+    "en": "[gasp]",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_05C_MurderNightFinal_Gasp_23ec36b5-1c3b-4cc7-a7f2-7297626935bc": {
+    "en": "[gasp]",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_04A_Gameplay_Grunting_1ef18229-da0a-4e12-8e53-956fb92d080b": {
+    "en": "[grunting]",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_05C_ConfrontFatherPart2_Grunting_46a6ecdd-e40b-4199-8dca-00b9ff8bbb4d": {
+    "en": "[grunting]",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_06B_BrotherIntro_Grunting_a0f7bbfe-2644-4262-9082-84e295112fce": {
+    "en": "[grunting]",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_01A_SisterNightmare_HarrowingMusic_492c5d86-c221-4485-8715-f4757e728275": {
+    "en": "[harrowing music]",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_01A_SisterNightmare_IceBreaking_899a608e-d5a1-4337-97c5-e71174eefac5": {
+    "en": "[ice breaking]",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_02A_WakingUp_MelancholicMusic_3229a92e-3c73-44e6-9b16-b449b1928642": {
+    "en": "[melancholic music playing]",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_02A_Phone_NearbyRinging_93c7e57d-1b03-4ab1-a27f-4450ad236cd0": {
+    "en": "[nearby ringing]",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_02A_CoffeeEnd_OminousMusic_b3620d86-8930-4021-a77a-2e3848436aa4": {
+    "en": "[ominous music playing]",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_03A_Breakdown_OminousMusic_48a670a7-504e-42c8-aa4f-54685e8f9539": {
+    "en": "[ominous music playing]",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_05C_MurderNightFinal_OminousMusicPlays_d8115780-2ff6-4a4e-bc8b-ed9ad700598a": {
+    "en": "[ominous music plays]",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_05C_ConfrontFatherPart2_OminousSoundPlays_7da132df-d775-4b06-a95f-7aee09cf548c": {
+    "en": "[ominous sound plays]",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_05A_IntroDock_PantingConcentrating_6acbb1e0-1ba0-4523-abe4-9d79c409573f": {
+    "en": "[panting, concentrating]",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_05C_MurderNightFinal_Panting_754e441b-e466-4425-ab05-2a40706827f7": {
+    "en": "[panting]",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_06A_PhoneRinging_b5c86798-633d-4ce5-8b96-3c90b579fd10": {
+    "en": "[phone buzzing]",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_05A_FishingGameplay_ReelingLine_ea60b52c-32d3-4a0f-8eb0-222d1dd99ec1": {
+    "en": "[reeling the line]",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_04A_GP_RadioMusic_89e1564a-095c-438c-b93c-dbafa71ccd2a": {
+    "en": "[rock music playing on radio]",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_06A_SisterPhoneCallBad_Scoffing_8940daa2-e1b2-4128-8896-02724f3edce6": {
+    "en": "[scoffing]",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_05C_MurderNightFinal_ShedDoorCreaks_42f07fb6-50e0-426a-8df5-b1a439500e30": {
+    "en": "[shed door creaks]",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_05C_MurderNightFinal_ShedDoorSlams_5780a1a2-8445-4bfc-946e-fea842586847": {
+    "en": "[shed door slams]",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_03A_BreathingApp_Sigh_0887896d-ba02-4abb-92b0-30c9dfde40a9": {
+    "en": "[sigh]",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_05A_GoingToCar_Sigh_9a321ebc-c0fd-457e-af20-74b69125beec": {
+    "en": "[sigh]",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_05B_TalkFindAttic_Sigh_47c8bc5f-a400-47d8-917f-20f25beab887": {
+    "en": "[sigh]",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_05C_ConfrontFatherPart1_Sigh_2c5583ae-91bb-4efa-a372-1aed213a75fe": {
+    "en": "[sigh]",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_02A_GamePlay_Sighing_5252f2d4-2cbd-4f64-83a6-4cb33d1a1f84": {
+    "en": "[sighing]",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_06A_SisterIntro_Sighing_abe80261-4280-4866-9753-f11951bfdc4b": {
+    "en": "[sighing]",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_05C_MurderNightFinal_StabbingSound_a23a2137-3934-4512-95ab-c0367e230028": {
+    "en": "[stabbing sound]",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_05C_MurderNightFinal_ThunderRoars_804580c2-b31d-4dc6-af54-606d2b5d37ec": {
+    "en": "[thunder roars]",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_01A_SisterNightmare_Thunderclap_321c331d-746f-41d2-82b3-c50c2fa71a56": {
+    "en": "[thunderclap]",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_02A_Phone_VeryCloseRinging_cd8bd6be-ebe8-47f4-939f-2518daf62e88": {
+    "en": "[very close ringing]",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_03A_PoliceStation_WomanCalling_1c07af01-b063-421b-b6d3-f97c578e677a": {
+    "en": "[woman calling out to Wilson]",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_02A_GiftCrafting_WoodCarved_6f8cbf92-70a7-4abd-ace6-25ad6f24a882": {
+    "en": "[wood being carved]",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Consequences|E03_05C_MurderChoice_Twins_DescriptionNoStat_3cbae4db-53b2-4634-a71d-3229f110c9ee": {
+    "en": "Alyson felt that standing by the twins memory was the right thing",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Consequences|E03_05B_AtticPuzzle_Broke_DescriptionNoStat_13c2c670-e9eb-40ec-91bd-1b86cee8eb85": {
+    "en": "Alyson was disappointed Tyler forced the chest open",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Consequences|E03_05B_AtticPuzzle_Solve_DescriptionNoStat_fc204b6e-9a9a-400b-9adb-3954faba49aa": {
+    "en": "Alyson was grateful they completed Mary-Ann's puzzle",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Consequences|E03_05C_MurderChoice_Tom_DescriptionNoStat_ef0b6329-5596-4150-bbcf-aa2d965b6b3b": {
+    "en": "Alyson was influenced by Tom's testimony",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Consequences|E03_03A_Eddy_DidNotConfess_DescriptionNoStat_1dcf8c8b-3c3b-4c3a-a197-79305f1ad721": {
+    "en": "Eddy remained in the dark about Alyson's responsibility in the murder",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Consequences|E03_03A_Eddy_Confess_DescriptionNoStat_130c3d3d-945c-4875-ba84-9f91cbf1174c": {
+    "en": "Eddy was relieved that Alyson accepted responsibility in the murder",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Consequences|E03_05A_Michael_Kiss_DescriptionNoStat_6d8c837f-7b10-4fd8-bea3-2b3c23b52f0d": {
+    "en": "Michael felt closer to Tyler",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Consequences|E03_05A_Michael_DidNotKiss_DescriptionNoStat_dd15ce55-23cf-4abd-8288-f499ca7c7e81": {
+    "en": "Michael was happy to become good friends with Tyler",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Consequences|E03_04A_Sam_LeftToDrink_DescriptionNoStat_a2063bf5-a6dc-414e-8110-52fd646eb3dd": {
+    "en": "Sam felt understood by Alyson",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Consequences|E03_04A_Sam_TookBottle_DescriptionNoStat_4ae738b1-d255-4d14-8189-3e2df09891ca": {
+    "en": "Sam lost his temper on Alyson",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Consequences|E03_05C_Bond_Kept_DescriptionNoStat_99f08f61-5c71-4bab-ab78-442fb5e1e4da": {
+    "en": "The twins trusted their bond and kept their voice",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Consequences|E03_05C_Bond_Broken_DescriptionNoStat_45ba07c0-11b2-4459-a696-71d3ab945a49": {
+    "en": "The twins' bond was broken and they discarded their voice",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Consequences|E03_05C_MurderChoice_Tom_Description_8a5f1a58-0499-4135-b320-05257f3caa8f": {
+    "en": "You and {Percentage} % believed in Tom's testimony",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Consequences|E03_05C_MurderChoice_Twins_Description_1ace5334-314d-4233-a410-d18d7244ebaa": {
+    "en": "You and {Percentage} % believed in the twins memory",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Consequences|E03_05B_AtticPuzzle_Solve_Description_5af5a3ac-d0ca-4d6a-b0fc-2aa57e199c22": {
+    "en": "You and {Percentage} % completed the puzzle",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Consequences|E03_03A_Eddy_Confess_Description_24321955-0e96-4a66-96f3-1f307360b777": {
+    "en": "You and {Percentage} % confessed the truth",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Consequences|E03_04A_Sam_TookBottle_Description_6cc98db7-f81a-4612-aa95-b9f455d0665c": {
+    "en": "You and {Percentage} % confronted Sam with his addiction",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Consequences|E03_03A_Eddy_DidNotConfess_Description_8b1e9366-9236-45cc-a886-5defd23119da": {
+    "en": "You and {Percentage} % did not confess the truth",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Consequences|E03_05A_Michael_DidNotKiss_Description_94cfe2b7-8ce4-4e3f-9505-f76a884e7d54": {
+    "en": "You and {Percentage} % did not kiss Michael",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Consequences|E03_05B_AtticPuzzle_Broke_Description_c408a80c-c448-4677-a742-c83dd9d5833e": {
+    "en": "You and {Percentage} % forced the chest open",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Consequences|E03_05C_Bond_Kept_Description_3a4335cc-8f23-46c3-97f5-e1bfe9a382b2": {
+    "en": "You and {Percentage} % held on to the voice",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Consequences|E03_05A_Michael_Kiss_Description_e7b01149-f89b-455b-bfce-e44eb11ea6eb": {
+    "en": "You and {Percentage} % kissed Michael",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Consequences|E03_05C_Bond_Broken_Description_b28cc230-c5a7-4216-9f49-425986e92a08": {
+    "en": "You and {Percentage} % let go of the voice",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Consequences|E03_04A_Sam_LeftToDrink_Description_0acc9cbb-51d6-4b36-91e4-7497c146cd08": {
+    "en": "You and {Percentage} % listened to Sam's story",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Consequences|E03_05C_MurderChoice_Tom_DescriptionOther_5328f1d0-76fd-4606-83ad-08f391dbdc7a": {
+    "en": "{Percentage} % believed in Tom's testimony",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Consequences|E03_05C_MurderChoice_Twins_DescriptionOther_33aa68aa-9a9b-46e9-b306-ff5a194f7d01": {
+    "en": "{Percentage} % believed in the twins memory",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Consequences|E03_05B_AtticPuzzle_Solve_DescriptionOther_5cc679ea-05a5-4d52-afb3-ced0dd9bed04": {
+    "en": "{Percentage} % completed the puzzle",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Consequences|E03_03A_Eddy_Confess_DescriptionOther_f85290a5-1431-4440-a99c-3cefed6e39ad": {
+    "en": "{Percentage} % confessed the truth",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Consequences|E03_04A_Sam_TookBottle_DescriptionOther_8f9566f2-4b16-45bb-a1cf-bcb5715570c1": {
+    "en": "{Percentage} % confronted Sam with his addiction",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Consequences|E03_03A_Eddy_DidNotConfess_DescriptionOther_ebf5eec3-3719-491e-969c-1ed9c8ce76dc": {
+    "en": "{Percentage} % did not confess the truth",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Consequences|E03_05A_Michael_DidNotKiss_DescriptionOther_ff0afeac-7812-47ea-b6d5-8603c827fa19": {
+    "en": "{Percentage} % did not kiss Michael",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Consequences|E03_05B_AtticPuzzle_Broke_DescriptionOther_f7071e53-b7da-45f8-a81a-4e12a9951086": {
+    "en": "{Percentage} % forced the chest open",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Consequences|E03_05C_Bond_Kept_DescriptionOther_d4c09ef2-8773-45e3-bd74-46283b8e5df3": {
+    "en": "{Percentage} % held on to their voice",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Consequences|E03_05A_Michael_Kiss_DescriptionOther_51b6898f-3b9f-4648-b16e-a6f5b7bd2908": {
+    "en": "{Percentage} % kissed Michael",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Consequences|E03_05C_Bond_Broken_DescriptionOther_69b7f905-c321-4f28-8cb1-365ca785d389": {
+    "en": "{Percentage} % let go of their voice",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Consequences|E03_04A_Sam_LeftToDrink_DescriptionOther_3ce2c456-0ef5-48e7-9784-ac575bc9f69d": {
+    "en": "{Percentage} % listened to Sam's story",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_AskToSee_9784a8a4-79b6-4691-81bd-b1becacad421": {
+    "en": "Ask to see",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_FatherChoice_db97aa35-220b-48f3-b2ee-d81c2610954d": {
+    "en": "Believe Tom's version",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_Break_8402f234-fb87-4e5d-a60e-44b05cd7b36f": {
+    "en": "Break open",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_Choose_826032c8-3344-4e12-a00d-ad4655346a1b": {
+    "en": "Choose",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_ClimbUp_b2b91c12-de66-4bdb-b190-ea9cbf45fa13": {
+    "en": "Climb up",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_Collect_711f90f9-5b9a-474b-a6d7-37b52fd77ead": {
+    "en": "Collect",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_Complete_11640b4d-d002-4870-961b-ab9a5e60abc3": {
+    "en": "Complete",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_Unselect_1e186710-43d6-405a-99df-43a2f8210fdd": {
+    "en": "Deselect",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_DontFeed_b94a3d83-5da2-4ce6-9951-bcdd2084bba4": {
+    "en": "Don't feed",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_Don'tfix_064bb491-c12f-4386-99e6-607f313067b3": {
+    "en": "Don't fix",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_Leavedirty_15c15091-7744-4847-98f8-c20df1bdfd69": {
+    "en": "Don't help",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_Leavesad_75f906c7-c4fd-4691-8034-78813c39fc40": {
+    "en": "Don't hug",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_Leavebothered_6b9c0d18-676e-4165-83ac-2b50fd540948": {
+    "en": "Don't scratch",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_Drop_e99f255e-058f-46d3-a271-390fe7b51891": {
+    "en": "Drop",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_GiveHoney_51b16878-09e4-404d-97e7-cdae983db9da": {
+    "en": "Drop the beehive",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_Eat_b0449d73-978b-485d-a796-ae015b052998": {
+    "en": "Eat",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_Spy_c6867375-596e-40d9-835c-636d5f527ab0": {
+    "en": "Eavesdrop",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_Givenuts_13bec387-4c38-45e1-a52c-d84740ca984d": {
+    "en": "Feed",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_Fish_6946365f-ed25-4f3b-9136-2c7ba38edf9e": {
+    "en": "Fish",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_Fix_19165700-68e1-493a-8f48-151e224fa7a5": {
+    "en": "Fix",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_Give_93d20532-079d-45c3-9366-4827e2a35bda": {
+    "en": "Give",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_GetIn_b9ea80c5-94ad-4ca8-b4c4-e3531317b4c7": {
+    "en": "Go inside",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_GetOut_95c71314-ec2b-4146-9d10-d8f7bdd1df00": {
+    "en": "Go outside",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_Wash_d16b8086-dc9f-4cda-9e88-4f3bcd7d26c6": {
+    "en": "Help",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_Hug_8e29a4f0-68b7-4569-af8b-5cacc918f1c4": {
+    "en": "Hug",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_InsertCoin_bd5857e0-848b-47b8-9537-eecf84c225d1": {
+    "en": "Insert Coin",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_LaunchEnd06B_46fd4dfd-ea32-4f89-880e-70280a71bd64": {
+    "en": "LEAVE THE HOUSE FOR GOOD",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_Lean_703c99c3-4587-413c-a268-5582527c82aa": {
+    "en": "Lean",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_Leavehungry_55c11624-d371-42bf-979a-5a10ea77fe17": {
+    "en": "Leave the beehive",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_Leavehurt_1fcc9e5b-3d61-4b97-93a5-fb6066ba7fea": {
+    "en": "Leave the thorn",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_Lit_c87163f2-e307-43a5-b04b-6dc4f49a8f90": {
+    "en": "Light",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_Unlight_b3c642e4-f657-4771-9eb7-51bd64eb9221": {
+    "en": "Light off",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_Light_d95344ac-3bf3-4450-96fc-c2369920ce2e": {
+    "en": "Light on",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_CraftGift_8fc60dc6-1021-408f-a522-67d46495d84f": {
+    "en": "Make a gift",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_Next_cf1ac963-d52c-43af-be31-c17da736de84": {
+    "en": "Next",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_NextMessage_bfe8e962-5a85-43a3-bf29-1a12e91f18fe": {
+    "en": "Next message",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_PullRod_c5ad1782-1fc9-49ab-b3ea-b95bd1e342a6": {
+    "en": "Pull on the rod",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_PutBack_27041f25-e99c-4b1d-8645-f4899a1eaafb": {
+    "en": "Put back",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_ReelIn_9d4573be-5eac-49bd-83b6-3a564f611a94": {
+    "en": "Reel in",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_PayRespect_98e9f57b-ad56-467e-80b3-dc5308aa6d95": {
+    "en": "Reflect",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_Heal_c5d26fe2-577e-4799-b48c-b45d12959832": {
+    "en": "Remove the thorn",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_Scratch_2fb4dc9f-082a-4a4e-be4b-b71d46754b86": {
+    "en": "Scratch",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_Search_1d3fbad2-8a98-46ad-af33-93332c86c123": {
+    "en": "Search",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_Select_2ccf6e94-6644-47dc-afe9-366b76450c32": {
+    "en": "Select",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_SendPicSister_c4fb5c4f-0cf8-47e1-becb-da20f69ecd97": {
+    "en": "Send picture to Alyson",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_SendPicToBestFriend_3e12ce34-6098-4a53-8d98-54db3158c837": {
+    "en": "Send picture to Michael",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_SendPicBro_bd3ea843-6fdf-4fd2-958b-c23562950e3d": {
+    "en": "Send picture to Tyler",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_Place_6ae992cb-999a-431f-ab45-2693b56ede44": {
+    "en": "Set down",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_SkipStone_361b70c8-fe06-4fe5-acad-e4a15ff4d31c": {
+    "en": "Skip stone",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_Steal_147be1ed-da77-486b-80f0-01344483f97d": {
+    "en": "Steal",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_TwinsChoice_59f52376-cd56-4adc-884e-4437f6063957": {
+    "en": "Stick to your own memory",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_Take_f493d9eb-a04e-4f3a-8ddf-9a7ddbc96ca0": {
+    "en": "Take",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_Touch_5449ae2e-6a72-4d91-9cf4-7f0cded0b89c": {
+    "en": "Touch",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_TurnOff_171e8fff-450a-4cec-966e-b710431093a2": {
+    "en": "Turn off",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_Refresh_bb7018ec-c1aa-42c1-a4a1-1ec7d0338693": {
+    "en": "Use",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_LaunchEnd06A_d3b43007-5674-4fd0-9af0-eb27de112471": {
+    "en": "WRITE THE FINAL CHAPTER",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_NarrativeTextures|E03_06A_FridgeNotes_c976ddb8-49d3-47ef-80bc-d46a66fc953e": {
+    "en": "Call Tyler",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_NarrativeTextures|E03_05B_BabyDates_4f0deb8a-9d2c-4531-bf09-234ef4c7689c": {
+    "en": "December 2nd, 1992 - January 31st, 1993",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_NarrativeTextures|E03_05B_Baby_59164f73-7225-4d13-aca8-de9a610d4b29": {
+    "en": "Leo Ronan",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_NarrativeTextures|E03_05B_OnceUponATime_9a9aa6a7-5a2b-4222-b026-d37549318f57": {
+    "en": "Once upon a time, there was a young Princess who felt hopeless...",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_NarrativeTextures|E03_05B_Happiness_2e7abc7d-bdd0-435c-9729-040abde67cae": {
+    "en": "There, she finally found happiness.",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_NarrativeTextures|E03_01A_YouKilledMe_15ed1716-2cb8-4541-84a9-5796477c9b71": {
+    "en": "YOU KILLED ME",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_NarrativeTextures|E03_01A_YouKilledYourMother_962f7fbe-a2e2-4487-b9d0-c0bc06b8f210": {
+    "en": "YOU KILLED YOUR MOTHER",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_NarrativeTextures|E03_01A_LikeHer_0e32f893-88fd-479e-93fe-5fae76d1c1c9": {
+    "en": "YOU WILL END UP LIKE ME",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_SceneNames|E03_04A_Name_fc7ababd-b25c-4503-ba5d-d7c4d6fbd7fe": {
+    "en": "Adrift",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_SceneNames|E03_ShortName_83080d12-e99e-481f-93c9-5c1ea12bec29": {
+    "en": "Chapter 3",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_SceneNames|E03_05A_Name_1112bbef-39e4-4c69-b793-b80f43fc75af": {
+    "en": "Chosen Family",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_SceneNames|E03_06A_Name_d788aec8-5700-4743-b3e9-2094a11bdf51": {
+    "en": "Epilogue: A New Chapter",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_SceneNames|E03_06B_Name_eee6f5c0-9f95-465f-bf49-c47bee981f91": {
+    "en": "Epilogue: Lock-Up And Go",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_SceneNames|E03_LongName_222550c8-be5a-434d-81e8-67a276b03c0b": {
+    "en": "Inheritance",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_SceneNames|E03_02A_Name_155b7c34-bd33-4e06-a8af-e210f740ef35": {
+    "en": "Like Mother, Like Daughter",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_SceneNames|E03_01A_Name_76ffb70a-a7d8-40a9-8a0a-6d0f7e404902": {
+    "en": "Mad Hunter",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_SceneNames|E03_03A_Name_c73a1212-468c-4707-89fe-cba583c28bc6": {
+    "en": "Paternity Test",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_SceneNames|E03_05B_Name_b4717b11-25b7-47aa-a1f0-d0741f1108b5": {
+    "en": "Princess And Tiara",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_SceneNames|E03_05C_Name_188c290a-bfc8-4c93-b47d-6d22a1ae8047": {
+    "en": "Veni, Vidi, Vecchi",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_TitleScreen|Chapter_Name_86f38e2f-13c3-4956-8ba9-decb63b3e4fb": {
+    "en": "CHAPTER THREE - Inheritance",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_TitleScreen|Chapter_Title1_658fc2a0-3319-49dd-9e28-9ae9018e6564": {
+    "en": "CHAPTER THREE:",
+    "uk": ""
+  },
+  "STB_GameTexts_E03_GEN_TitleScreen|Chapter_Title2_c3645f28-20e7-429a-90ce-a84414336822": {
+    "en": "Inheritance",
+    "uk": ""
+  }
+}

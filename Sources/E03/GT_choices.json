@@ -1,0 +1,1742 @@
+{
+  "STB_Choices_E03_02A|E03_02A_GiftCrafting_ColorChoice_Blue_28FEA2F9F4DA4A1DB1D4FAD1B07EF4EB": {
+    "en": "Blue",
+    "uk": ""
+  },
+  "STB_Choices_E03_02A|E03_02A_CoffeeInspector__INeedToGetAway_E321B1674E214D1CA4477AD2C78F81E3": {
+    "en": "Can't wait to leave",
+    "uk": ""
+  },
+  "STB_Choices_E03_02A|E03_02A_GiftCrafting_ColorChoice_Color1_A8A45279270F458EB780EBC44D9FBEEC": {
+    "en": "Color1",
+    "uk": ""
+  },
+  "STB_Choices_E03_02A|E03_02A_GiftCrafting_RibbonChoice_Color1_E99105E4DD534D479FA1515D6EE3E5E3": {
+    "en": "Color1",
+    "uk": ""
+  },
+  "STB_Choices_E03_02A|E03_02A_GiftCrafting_ColorChoice_Color2_C78E89857C81455CBD9B5F4909EB795A": {
+    "en": "Color2",
+    "uk": ""
+  },
+  "STB_Choices_E03_02A|E03_02A_GiftCrafting_RibbonChoice_Color2_F470255CA3E941738214908F2E346858": {
+    "en": "Color2",
+    "uk": ""
+  },
+  "STB_Choices_E03_02A|E03_02A_WakingUp__CraftBracelet_8D09510442A7453B9B184504C6C13355": {
+    "en": "Craft bracelet",
+    "uk": ""
+  },
+  "STB_Choices_E03_02A|E03_02A_WakingUp__CraftFrame_20C09EF351874A669A6F31EA858D8DC8": {
+    "en": "Craft frame",
+    "uk": ""
+  },
+  "STB_Choices_E03_02A|E03_02A_GiftCrafting_DesignChoice_Design1_0C2E219E006844FF81A0FA237D108E60": {
+    "en": "Design1",
+    "uk": ""
+  },
+  "STB_Choices_E03_02A|E03_02A_GiftCrafting_DesignChoice_Design2_91D87B58826E4FC4A6166BEA7F2F39CB": {
+    "en": "Design2",
+    "uk": ""
+  },
+  "STB_Choices_E03_02A|E03_02A_CoffeeEnd__DontTellMichaelAboutTheBond_E5E7D7B428E541B198DF9C03E91F4F2A": {
+    "en": "Don't tell Michael about the Bond",
+    "uk": ""
+  },
+  "STB_Choices_E03_02A|E03_02A_CoffeeEnd__DontTellMichaelAboutTheMemories_0AF20452F00E4A83855301D976E98B95": {
+    "en": "Don't tell Michael about the Memories",
+    "uk": ""
+  },
+  "STB_Choices_E03_02A|E03_02A_CoffeeEnd__DontTellMichaelAboutTheMemories_E54CDDE23A0E4135B9695948D4999D84": {
+    "en": "Don't tell Michael about the Memories",
+    "uk": ""
+  },
+  "STB_Choices_E03_02A|E03_02A_CoffeeTalk__EverythingsGoingToShit_541F2578B9D44A9C91E0B4947F6EEE81": {
+    "en": "Everything's going to shit",
+    "uk": ""
+  },
+  "STB_Choices_E03_02A|E03_02A_TalkingWithCoffee__EverythingsGoingToShit_41A5592EE93E4F44B36173884D9D1E3F": {
+    "en": "Everything's going to shit",
+    "uk": ""
+  },
+  "STB_Choices_E03_02A|E03_02A_GiftCrafting_DesignChoice_Fierce_046AF24103974194AEFC11060323514A": {
+    "en": "Fierce",
+    "uk": ""
+  },
+  "STB_Choices_E03_02A|E03_02A_GiftCrafting_DesignChoice_MoonMoon_DF323B0C8ADE4492B6B442F724D7429E": {
+    "en": "Funny",
+    "uk": ""
+  },
+  "STB_Choices_E03_02A|E03_02A_Visitors__HeWantsTheTruth_06C707A595F7472FBC9790D35216F850": {
+    "en": "He wants the truth",
+    "uk": ""
+  },
+  "STB_Choices_E03_02A|E03_02A_CoffeeEnd__Whatever_672A0E9CFCE44BC684825516A92CBE2C": {
+    "en": "He's a loner",
+    "uk": ""
+  },
+  "STB_Choices_E03_02A|E03_02A_Visitors__HesBusy_6630F5EBFB2F4C21A9C651632BECAD68": {
+    "en": "He's busy",
+    "uk": ""
+  },
+  "STB_Choices_E03_02A|E03_02A_Visitors__HesBusy_F457AEAD6AE74FE199B66119B525084E": {
+    "en": "He's busy",
+    "uk": ""
+  },
+  "STB_Choices_E03_02A|E03_02A_CoffeeEnd__HesGotHisOwnPlans_19DC8EEA85EA4F59B8B21D80AF2D8C00": {
+    "en": "He's got his own plans",
+    "uk": ""
+  },
+  "STB_Choices_E03_02A|E03_02A_CoffeeEnd__HesGotHisOwnPlans_735D33BC5DA6451F9D147DC6930B5DF3": {
+    "en": "He's got his own plans",
+    "uk": ""
+  },
+  "STB_Choices_E03_02A|E03_02A_Visitors__HesPushingIt_B5895FE59DE34CD298A75CED3B90EC9C": {
+    "en": "He's pushing it",
+    "uk": ""
+  },
+  "STB_Choices_E03_02A|E03_02A_CoffeeEnd__WhatDoYouThinkOfHim_63199287DEF64E6FA33E1EB5389969B6": {
+    "en": "Him and I are so different",
+    "uk": ""
+  },
+  "STB_Choices_E03_02A|E03_02A_CoffeeInspector__HowAreYou_1F49601FFC4742D5AA39D4CBA770B1CE": {
+    "en": "How are you?",
+    "uk": ""
+  },
+  "STB_Choices_E03_02A|E03_02A_CoffeeEnd__ICantLetHimDown_44A0053B7D0742E2A407CB6E03882B2D": {
+    "en": "I can't let him down",
+    "uk": ""
+  },
+  "STB_Choices_E03_02A|E03_02A_CoffeeEnd__ICantLetHimDown_EE775225014A48D68CD6A6CA08F5CBD6": {
+    "en": "I can't let him down",
+    "uk": ""
+  },
+  "STB_Choices_E03_02A|E03_02A_Visitors__IHopeShesOkay_F4D605B83F9B47EFBDFA08AFE546BC48": {
+    "en": "I hope she's okay",
+    "uk": ""
+  },
+  "STB_Choices_E03_02A|E03_02A_CoffeeInspector__ImFreakedOutAboutMyself_5EBF519ECAAC42A98D98F0EF1202205B": {
+    "en": "I'm freaked out today",
+    "uk": ""
+  },
+  "STB_Choices_E03_02A|E03_02A_CoffeeTalk__ImLosingMyMind_DAC0B1CAFFD4429FAB13FB2FC02F1543": {
+    "en": "I'm losing my mind",
+    "uk": ""
+  },
+  "STB_Choices_E03_02A|E03_02A_Visitors__ImSorryItWentThatWay_8A89716AE6324D4586C7AC4DAEB8E17C": {
+    "en": "I'm sorry it went that way…",
+    "uk": ""
+  },
+  "STB_Choices_E03_02A|E03_02A_CoffeeEnd__IntenseFlashbacks_6C31035A1AED41009C8DE277800A25CA": {
+    "en": "Intense flashbacks",
+    "uk": ""
+  },
+  "STB_Choices_E03_02A|E03_02A_CoffeeEnd__ItDoesntChangeAnything_A714EE47A74D4878920397DBB0AF088B": {
+    "en": "It doesn't change anything",
+    "uk": ""
+  },
+  "STB_Choices_E03_02A|E03_02A_CoffeeEnd__ItDoesntChangeAnything_E97E70D1D7674A0F8F1FB02A0EF63394": {
+    "en": "It doesn't change anything",
+    "uk": ""
+  },
+  "STB_Choices_E03_02A|E03_02A_CoffeeEnd__Sometimes_29C87606AD4248DDB367D80389955162": {
+    "en": "It was too expensive…",
+    "uk": ""
+  },
+  "STB_Choices_E03_02A|E03_02A_CoffeeEnd__ManyMissingPieces_CEE9D2BF40AA47BB8801CE5E416697BD": {
+    "en": "Many missing pieces",
+    "uk": ""
+  },
+  "STB_Choices_E03_02A|E03_02A_GiftCrafting_DesignChoice_Minimalist_21F865397BC04D8893BAA22AE4E39F52": {
+    "en": "Minimalist",
+    "uk": ""
+  },
+  "STB_Choices_E03_02A|E03_02A_GiftCrafting_ColorChoice_Natural_7835DEB49C3C4DDB8546FF661F41AA92": {
+    "en": "Natural",
+    "uk": ""
+  },
+  "STB_Choices_E03_02A|E03_02A_CoffeeEnd__NoOneKnows_C6791ADCECD84B6A870BD39DF263D579": {
+    "en": "No one knows",
+    "uk": ""
+  },
+  "STB_Choices_E03_02A|E03_02A_CoffeeEnd__No_11E18939C5CC4CB586BFE2287AA33B9E": {
+    "en": "Not my thing.",
+    "uk": ""
+  },
+  "STB_Choices_E03_02A|E03_02A_CoffeSmallTalk__NotReally_8019966D95FD49A3A5B870DDB7BB7AE5": {
+    "en": "Not really…",
+    "uk": ""
+  },
+  "STB_Choices_E03_02A|E03_02A_CoffeeInspector__NotReally_684ECE643265481482F1D863932D7415": {
+    "en": "Not really…",
+    "uk": ""
+  },
+  "STB_Choices_E03_02A|E03_02A_TalkingWithCoffee__NotReally_22962060940F443CB91DFE6D45E02672": {
+    "en": "Not really…",
+    "uk": ""
+  },
+  "STB_Choices_E03_02A|E03_02A_CoffeeEnd__NoNothing_F9B7C5C7645C44F09D3D2976F95AA1B7": {
+    "en": "No…",
+    "uk": ""
+  },
+  "STB_Choices_E03_02A|E03_02A_Explore__PICKUP_D55C82D0DFE549908728B674ED393BF6": {
+    "en": "PICK UP",
+    "uk": ""
+  },
+  "STB_Choices_E03_02A|E03_02A_GiftCrafting_PhotoChoice_Photo1_DE03E74789484FE0843C1006D0B2E749": {
+    "en": "Photo1",
+    "uk": ""
+  },
+  "STB_Choices_E03_02A|E03_02A_GiftCrafting_PhotoChoice_Photo2_9DFC984F74A7449C9DC88F98A3CC649E": {
+    "en": "Photo2",
+    "uk": ""
+  },
+  "STB_Choices_E03_02A|E03_02A_GiftCrafting_ColorChoice_Purple_419E9DE2A90F415C94049C1E059D2649": {
+    "en": "Purple",
+    "uk": ""
+  },
+  "STB_Choices_E03_02A|E03_02A_TalkingWithCoffee__SheDeservedIt_7B25E58D8DB9471C9421886B85A595B0": {
+    "en": "She deserved it.",
+    "uk": ""
+  },
+  "STB_Choices_E03_02A|E03_02A_Visitors__SheHadItComing_43C5A927C3A741B09D77D8A3A89865C1": {
+    "en": "She had it coming",
+    "uk": ""
+  },
+  "STB_Choices_E03_02A|E03_02A_TalkingWithCoffee__SheReportedMaryAnn_495854B5DAF74D579CC263446659EFA5": {
+    "en": "She reported Mary-Ann",
+    "uk": ""
+  },
+  "STB_Choices_E03_02A|E03_02A_CoffeeEnd__HearThoughts_954F394271354E5C8E3D7A7831094B6C": {
+    "en": "She's there for real",
+    "uk": ""
+  },
+  "STB_Choices_E03_02A|E03_02A_CoffeeEnd__TellMichaelAboutTheBond_865365D1B24348DFBAE949433662812F": {
+    "en": "Tell Michael about the Bond",
+    "uk": ""
+  },
+  "STB_Choices_E03_02A|E03_02A_CoffeeEnd__TellMichaelAboutTheMemories_8A99FA446D824E178F1051BC4907DA5B": {
+    "en": "Tell Michael about the Memories",
+    "uk": ""
+  },
+  "STB_Choices_E03_02A|E03_02A_CoffeeTalk__ThankYou_7C8E171F66DC43938E355358DFAFC0E4": {
+    "en": "Thank you",
+    "uk": ""
+  },
+  "STB_Choices_E03_02A|E03_02A_CoffeeEnd__ThatCouldWork_35E98A56694A4D8E8C1F13A04CE02BC5": {
+    "en": "That could work",
+    "uk": ""
+  },
+  "STB_Choices_E03_02A|E03_02A_CoffeeEnd__ThatdBeCool_22569152CCEA4DE29CA6EB18F2E746AE": {
+    "en": "That could work",
+    "uk": ""
+  },
+  "STB_Choices_E03_02A|E03_02A_CoffeeEnd__ThinkImBeingAnAsshole_BF4806DB12AD479182B76259F572D478": {
+    "en": "Think I'm being an asshole?",
+    "uk": ""
+  },
+  "STB_Choices_E03_02A|E03_02A_CoffeeTalk__TylerAndIFought_F1E07799A1F545EC9ADE11B0A717F6CE": {
+    "en": "Tyler and I fought",
+    "uk": ""
+  },
+  "STB_Choices_E03_02A|E03_02A_TalkingWithCoffee__TylerAndIFought_C4D2DC1945914DE986C7EB71FFE7B205": {
+    "en": "Tyler and I fought",
+    "uk": ""
+  },
+  "STB_Choices_E03_02A|E03_02A_CoffeSmallTalk__WeCorneredTessa_2A6385D0F302479FB1CC58D77341D37D": {
+    "en": "We cornered Tessa",
+    "uk": ""
+  },
+  "STB_Choices_E03_02A|E03_02A_CoffeeInspector__WeCorneredTessa_FCCAABA4081B4B2ABE113900E63EA02D": {
+    "en": "We cornered Tessa",
+    "uk": ""
+  },
+  "STB_Choices_E03_02A|E03_02A_Visitors__WeHadAFight_192F5AFF49FA43EF9A8188E51C023C45": {
+    "en": "We had a fight",
+    "uk": ""
+  },
+  "STB_Choices_E03_02A|E03_02A_Visitors__WeHadAFight_9C917775D6D443B0AF17E09A0227F446": {
+    "en": "We had a fight",
+    "uk": ""
+  },
+  "STB_Choices_E03_02A|E03_02A_CoffeSmallTalk__WeJustHadQuestions_4EF36E955CB44A2E97DBF1F26D1740DA": {
+    "en": "We just asked questions",
+    "uk": ""
+  },
+  "STB_Choices_E03_02A|E03_02A_CoffeeInspector__WeJustHadQuestions_E59F03569DFF4CCCBCAA0B2F0FE8233F": {
+    "en": "We just asked questions",
+    "uk": ""
+  },
+  "STB_Choices_E03_02A|E03_02A_TalkingWithCoffee__WeJustAskedQuestions_B518C8287ED4487F952513BA8B6C900A": {
+    "en": "We just asked questions",
+    "uk": ""
+  },
+  "STB_Choices_E03_02A|E03_02A_TalkingWithCoffee__WeJustAskedQuestions_EB0650BF34204B058121083541E6B079": {
+    "en": "We just asked questions",
+    "uk": ""
+  },
+  "STB_Choices_E03_02A|E03_02A_Visitors__WeNeededToUnderstand_F9D216A5110D404B98B3F132DFB39EDE": {
+    "en": "We needed to understand",
+    "uk": ""
+  },
+  "STB_Choices_E03_02A|E03_02A_CoffeeEnd__TylerAndIShareThoughts_B039171497084482B9A4850B558E10F0": {
+    "en": "We'd share thoughts",
+    "uk": ""
+  },
+  "STB_Choices_E03_02A|E03_02A_CoffeeTalk__WhatsUpWithTom_7ED14488B19F47BAB6338F680075B553": {
+    "en": "What's up with Tom?",
+    "uk": ""
+  },
+  "STB_Choices_E03_02A|E03_02A_TalkingWithCoffee__WhatsUpWithHim_D9D5D16A8D7344D4BBDEF7C24600C939": {
+    "en": "What's up with him?",
+    "uk": ""
+  },
+  "STB_Choices_E03_02A|E03_02A_CoffeeEnd__HesALoner_C9443E7FE42644DDB91BE6B67690F719": {
+    "en": "Won't do any good",
+    "uk": ""
+  },
+  "STB_Choices_E03_02A|E03_02A_CoffeeEnd__WontDoAnyGood_5967206BF8AF4502A94ED57CDE146794": {
+    "en": "Won't do any good",
+    "uk": ""
+  },
+  "STB_Choices_E03_02A|E03_02A_TalkingWithCoffee__WhatAreYouDoingHere_FCE118A0F41348528C65CD837BB2BBB7": {
+    "en": "You're free now",
+    "uk": ""
+  },
+  "STB_Choices_E03_03A|E03_03A_BailingOut__AKid_EEB1610C3B1541B0B4DEF1BB43AE1B92": {
+    "en": "A kid?",
+    "uk": ""
+  },
+  "STB_Choices_E03_03A|E03_03A_SiblingTalk__AKid_5A52EF843EF34F5CBC44D392DE1335C9": {
+    "en": "A kid?",
+    "uk": ""
+  },
+  "STB_Choices_E03_03A|E03_03A_Confession__ALotGoingOn_7F8D3B2BE0F342C69C60087463A26397": {
+    "en": "A lot going on",
+    "uk": ""
+  },
+  "STB_Choices_E03_03A|E03_03A_Confession__ThinkImCrazy_5934BA9D426442D193C09FF8DA5D6236": {
+    "en": "Am I'm crazy?",
+    "uk": ""
+  },
+  "STB_Choices_E03_03A|E03_03A_BailingOut__AnAnimal_DAC0C7D50CB0447B9597828907F1301C": {
+    "en": "An animal?",
+    "uk": ""
+  },
+  "STB_Choices_E03_03A|E03_03A_SiblingTalk__ARaccoon_7EE8EA3626FC4610954EC84AF7509BDF": {
+    "en": "An animal?",
+    "uk": ""
+  },
+  "STB_Choices_E03_03A|E03_03A_WaitForFriend__HowIsCrimeDoing_17BAE93691104D45A038817390ABE382": {
+    "en": "Crime in Delos Crossing?",
+    "uk": ""
+  },
+  "STB_Choices_E03_03A|E03_03A_SiblingTalk__DontWannaTalkAboutThat_24A563ADEA9944548E185228B1A54B8B": {
+    "en": "Don't wanna talk about that.",
+    "uk": ""
+  },
+  "STB_Choices_E03_03A|E03_03A_SiblingTalk__DontWannaTalkAboutThat_CDBC4C1D923A4FED9630F7C720885D50": {
+    "en": "Don't want to talk about it",
+    "uk": ""
+  },
+  "STB_Choices_E03_03A|E03_03A_Confession__HeCaredAboutUs_93E19B4B067F4D8B8C87862388F7155C": {
+    "en": "He brought our Goblins?",
+    "uk": ""
+  },
+  "STB_Choices_E03_03A|E03_03A_Confession__HeTaughtItWasHisFault_30906D7454FC4243955B112AE52BC30F": {
+    "en": "He thought it was his fault",
+    "uk": ""
+  },
+  "STB_Choices_E03_03A|E03_03A_Confession__WasHeCloseWithOurMom_9DAA85E1566D490280011C8BD9D0F83B": {
+    "en": "How close was he to Mary-Ann?",
+    "uk": ""
+  },
+  "STB_Choices_E03_03A|E03_03A_Confession__DONTCONFESSTOEDDY_093DCA6EE1FE4943A13B25EE7313E29A": {
+    "en": "I can't move on",
+    "uk": ""
+  },
+  "STB_Choices_E03_03A|E03_03A_Confession__IFailedHim_E4FF99662B3E4102902C5FCB1DB21473": {
+    "en": "I failed him",
+    "uk": ""
+  },
+  "STB_Choices_E03_03A|E03_03A_Confession__IFeelWrong_BE575EA32A5A4123A7E6F88DE2946766": {
+    "en": "I feel wrong",
+    "uk": ""
+  },
+  "STB_Choices_E03_03A|E03_03A_Confession__CONFESSTOEDDY_A23FB2DDD1A24C998FEBE0DEE45A838A": {
+    "en": "I killed Mary-Ann",
+    "uk": ""
+  },
+  "STB_Choices_E03_03A|E03_03A_Confession__IWannaForget_DB5A9942D72841F1B0F092FEC24D39D8": {
+    "en": "I wanna forget",
+    "uk": ""
+  },
+  "STB_Choices_E03_03A|E03_03A_Confession__ItWasAMistake_617B973ED93445CB817B334DA1D6E814": {
+    "en": "It was a mistake",
+    "uk": ""
+  },
+  "STB_Choices_E03_03A|E03_03A_WaitForFriend__Nevermind_322911B9308142C88C456FCB207CF167": {
+    "en": "Never mind",
+    "uk": ""
+  },
+  "STB_Choices_E03_03A|E03_03A_SiblingTalk__NoneOfYourBusiness_2EDCDADE37764325AC79D287008E2A99": {
+    "en": "None of your business",
+    "uk": ""
+  },
+  "STB_Choices_E03_03A|E03_03A_SiblingTalk__NoneOfYourBusiness_1222C2FAD82F4823ADBF2DEC9B5D3433": {
+    "en": "None of your business.",
+    "uk": ""
+  },
+  "STB_Choices_E03_03A|E03_03A_WaitForFriend__SheHasSecrets_93F8E164CB4E40B0A457C8A696D02CD2": {
+    "en": "She has secrets.",
+    "uk": ""
+  },
+  "STB_Choices_E03_03A|E03_03A_WaitForFriend__SheJustFiredMe_98D4FB14A3CD49CEAC3915848CDD49AD": {
+    "en": "She just fired me.",
+    "uk": ""
+  },
+  "STB_Choices_E03_03A|E03_03A_WaitForFriend__ShesHardworking_392F3A9EFC804995A1008F7768EF9E19": {
+    "en": "She's hard-working.",
+    "uk": ""
+  },
+  "STB_Choices_E03_03A|E03_03A_SiblingTalk__SorryAboutThat_DCE09DF332824D96AC58A99FB02121EB": {
+    "en": "Sorry about that…",
+    "uk": ""
+  },
+  "STB_Choices_E03_03A|E03_03A_SiblingTalk__SorryAboutThat_DE74078E59F748ECBD57E3C8E256AFDB": {
+    "en": "Sorry about that…",
+    "uk": ""
+  },
+  "STB_Choices_E03_03A|E03_03A_Confession__ItsNotTrue_AA4C09D677E7483AB5D929F5A1B0F386": {
+    "en": "That's not true",
+    "uk": ""
+  },
+  "STB_Choices_E03_03A|E03_03A_WaitForFriend__TheBestLiesToo_39CF38257C084466A009AB7E62A18F2A": {
+    "en": "The best lies too.",
+    "uk": ""
+  },
+  "STB_Choices_E03_03A|E03_03A_SiblingTalk__TheWhat_7F9A7FE748014CF898CB7E4D9BD619B7": {
+    "en": "The what?",
+    "uk": ""
+  },
+  "STB_Choices_E03_03A|E03_03A_WaitForFriend__VacationSoon_A611A78BED6440F0B41DB7679C181D0E": {
+    "en": "Vacation plans?",
+    "uk": ""
+  },
+  "STB_Choices_E03_03A|E03_03A_BailingOut__TheWhat_A310583EF78D44EF9D41AF87441B1AD9": {
+    "en": "Wait, what?",
+    "uk": ""
+  },
+  "STB_Choices_E03_03A|E03_03A_SiblingTalk__WeDidWhatWeHadTo_28B34928FB3146A09D7641205DD9AD26": {
+    "en": "We did what we had to",
+    "uk": ""
+  },
+  "STB_Choices_E03_03A|E03_03A_SiblingTalk__WeDidWhatWeHadTo_656D8280EE4949E4905892A6791C9D3D": {
+    "en": "We did what we had to.",
+    "uk": ""
+  },
+  "STB_Choices_E03_03A|E03_03A_SiblingTalk__WhatDoYouMean_84F686D8CF1140BF8A8E26A2513101BA": {
+    "en": "What do you mean?",
+    "uk": ""
+  },
+  "STB_Choices_E03_03A|E03_03A_SiblingTalk__WhatDoYouMean_D2FE34AB6C3E40169F201CFF1BB7398F": {
+    "en": "What do you mean?",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_EngineManual_Question_A_66169ADDB5AD4850B7C509AE66024599": {
+    "en": "A",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_EngineManual_Question_A_B7E7E21FC9974C41AF1AEB97DDD3865C": {
+    "en": "A",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_PuzzleQuestion_Question_A_92A0E588A5344D3D98F319E577C4261D": {
+    "en": "A",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_BananaSign_BoatStoryOne_AnotherTimeThen_FD764DD360DC4F9B98B794011599E829": {
+    "en": "And this was the banana's fault?",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_BananaSign_BoatStoryTwo_AndYouBlameTheBanana_6CB2D4F0935348B3AF22707211B804CF": {
+    "en": "And you blamed the banana?",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_AfterArrival_ToneAboutFight_AreYouOkay_AF3AE200C6C04DA2B4D2B73312E0BCB4": {
+    "en": "Are you okay?",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_ArrivingBoathouse_DockFightReaction_AreYouOkay_2B66FE1F00C0441E82A4128299F3FE26": {
+    "en": "Are you okay?",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_FishermanSmallTalk_FishermanQuestionOne_AreYouOkay_1CCBD6D8C35C4E79AF424A785D184B95": {
+    "en": "Are you okay?",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_EngineManual_Question_B_957F8F8319134EB8863A38886F5440B5": {
+    "en": "B",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_EngineManual_Question_B_ADF39BED353E46449DD9025272DA3584": {
+    "en": "B",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_PuzzleQuestion_Question_B_EF63687B30974F71B27D4C12DA88AD78": {
+    "en": "B",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_FishermanSmallTalk_FishermanQuestionBrother_BackAtTheHouse_1CCABAC222C2494BBD82632AFC0781C1": {
+    "en": "Back at the house",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_EngineFixed_BelievingFisherman_ThenTellMeSomething_82FCF77E3E3940DEB6586D2424233090": {
+    "en": "But you were so close",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_EngineManual_Question_C_42C631CFDACE4822BFAF225C0DA5FEF3": {
+    "en": "C",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_EngineManual_Question_C_E5DC4361150D4D30B2295A1E96B2162F": {
+    "en": "C",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_PuzzleQuestion_Question_C_7C699D94723F4EA6BCA4D08FE904BFFF": {
+    "en": "C",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_Boat_BoatReactTwo_ChangeTheBoatsName_2697317060C94291B612D9B9A7F19FF0": {
+    "en": "Change the boat's name",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_FishermanSmallTalk_BoatReactTwo_ChangeTheBoatsName_9794D4B11EC546108F5E697E26F3B652": {
+    "en": "Change the boat's name",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_FishermanSmallTalk_BoatReactTwo_ChangeTheBoatsName_9ECE987FED1E407684DC48ABF631CA6D": {
+    "en": "Change the boat's name",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_FishermanSmallTalk_BoatReactTwo_ChangeTheBoatsName_C767CB4EDB2B4DD8BD6AC4FF4960B639": {
+    "en": "Change the boat's name",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_SouvenirBox_MovieOpinion_DidYouLikeIt_12C10546D8314F6E9B1E0860FA1FA904": {
+    "en": "Did you like it?",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_FishermanSmallTalk_FishermanQuestionTwo_DrivingBy_4CB2DEB0AFB74C289C023A58D91E3514": {
+    "en": "Driving by",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_FishermanSmallTalk_FishermanQuestionTwo_DrivingBy_76E1945349C4401ABE70FAE03E4A199E": {
+    "en": "Driving by",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_PregnantMotherPicture_MajorChoiceSix_Enough_D78FE39F15EB4FABB59D10E0FC0B346B": {
+    "en": "Enough!",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_AfterArrival_BrotherTruth_FiguredWrong_DD9700C5D151443A8A7162C3C2EAE412": {
+    "en": "Figured wrong.",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_FishermanSmallTalk_FishermanQuestionThree_FiguredWrong_B45478816C3D4D05B898BA96CA535B1A": {
+    "en": "Figured wrong.",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_FishermanSmallTalk_FishermanQuestionThree_FiguredWrong_DC007B7B917542D3A0B55C2D6AAE84B4": {
+    "en": "Figured wrong.",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_SearchTool__FiguredWrong_5D028A004E694B13BD4D25F6D5042810": {
+    "en": "Figured wrong.",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_Boat_BoatReactOne_HeavingDown_18A68B97CC224E9C9F23E56008AC0A50": {
+    "en": "Haul out?",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_BookShelves__IDidntKnowYouLikedStars_5581E7242B0A46C18A20127B390E1AC1": {
+    "en": "I didn't know you like astronomy",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_AfterArrival_BrotherReply_IDontKnow_9C2472F5A3064A7EA745B9D9E090B7B5": {
+    "en": "I don't know.",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_FishermanSmallTalk_FishermanQuestionTwo_IWantedToTalk_D315AA6EAA8B4E7B985789CEE579E605": {
+    "en": "I wanted to talk",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_FishermanSmallTalk_FishermanQuestionTwo_IWantedToTalk_3374D3A175FE45A195F2C58F257DB3CB": {
+    "en": "I wanted to talk.",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_FishermanSmallTalk_FishermanQuestionTwo_IWantedToTalk_8DCC52384E4947868DAB97711F1DCE4D": {
+    "en": "I wanted to talk.",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_BananaSign_BoatStoryOne_ImListening_0B2DCC3F7613454D9FDD3586746B5E95": {
+    "en": "I'm listening…",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_EngineFixed_BelievingFishermanTwo_IDontUnderstandHer_A0195F6F77C543F785B4C3A13FDCC78C": {
+    "en": "I'm sick of her secrets.",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_HouseArgument_MajorChoice16_ImSorry_609CC079F24B474991733C58DBD1E2C6": {
+    "en": "I'm sorry.",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_HouseArgument__ImSorry_4E4DE1E02AC846ABB8F128789773F785": {
+    "en": "I'm sorry.",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_ArrivingBoathouse_DockFightReaction_ItLooksPainful_9C093A6F24C94FB7864E2C76EA422A6E": {
+    "en": "It looks painful…",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_PregnantMotherPicture_MajorChoiceSix_ItMightHelpToTalk_956D891D43A04F11A8BCEFE959CFD491": {
+    "en": "It might help to talk.",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_SouvenirBox_MovieOpinion_ShedReadUsExcerpts_A90395601DED474FB98678336E230BAA": {
+    "en": "It was a book?",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_Sextant_SisterReaction_Beautiful_4AF328644760442685F10E2D6F76B332": {
+    "en": "It's beautiful",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_FishermanSmallTalk_FishermanQuestionTwo_DrivingBy_BE87998188B14D3E94C13B5EA352F2B5": {
+    "en": "Just checking on you",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_Sextant_SisterReaction_Outdated_9863A7A93EF9473DBD4D4780F35256D1": {
+    "en": "Kind of outdated…",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_Boat_BoatReactThree_LauraIsDoingFine_3C721DCAC45F41268737069E642F2B54": {
+    "en": "Laura is doing fine.",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_FishermanSmallTalk_BoatReactThree_LauraIsDoingFine_C1ADD63D42F64E45AB337E15416BC1F7": {
+    "en": "Laura is doing fine.",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_FishermanSmallTalk_BoatReactThree_LauraIsDoingFine_EB97D30FEF034C2D9D2F7BF1DAB5B02B": {
+    "en": "Laura is doing fine.",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_FishermanSmallTalk_BoatReactThree_LauraIsDoingFine_C363A616B7CB461CA840EA66FFC0DEBB": {
+    "en": "Laura's fine.",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_HouseArgument_MajorChoice16_LookAtYourself_A04A696DCDE64EF9B1D49E18BBA087E2": {
+    "en": "Let Mary-Ann go!",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_HouseArgument__LookAtYourself_E58C7384FB354AB186A96BE532B7F609": {
+    "en": "Look at yourself.",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_EngineFixed_BelievingFishermanTwo_ThatDoesntProveAThing_8A9E44602F7E40069B6D516905DF009C": {
+    "en": "None of this proves anything.",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_EngineManual_Question_No_4273F71E32124D57BA3D28536E184270": {
+    "en": "No…",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_EngineManual_Question_No_8F1BD23F8CD5426ABB5022DCCEE4655E": {
+    "en": "No…",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_PuzzleQuestion_Question_No_60F126B4E6124084BE0DABF621C93833": {
+    "en": "No…",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_AfterArrival_ToneAboutFight_OnAnotherPersonsFace_6C2733BC76C24DAEB7973CB1B7EB1C3D": {
+    "en": "On another person's face?",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_ArrivingBoathouse_DockFightReaction_OnAnotherPersonsFist_3134555BA131461E8E233881D9CC42D6": {
+    "en": "On another person's fist?",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_ArrivingBoathouse_DockFightReaction_OnAnotherPersonsFist_C46F2448648F42B79E8EA52098781F36": {
+    "en": "On another person's fist?",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_FishermanSmallTalk_HouseChoice_PhysicallyPainful_80720DA22A044B87A771297E24F1B1CC": {
+    "en": "Physically painful.",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_FishermanSmallTalk_HouseChoice_PhysicallyPainful_F795E8AC88F94700B2EB31DF8844FAFA": {
+    "en": "Physically painful.",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_FishermanSmallTalk__PhysicallyPainful_1DF77076CF034DB4835FB5AA81D239C1": {
+    "en": "Physically painful.",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_Boat_BoatReactTwo_SawHerTheOtherNight_37061C42BC9A4D2BAF1B65E463A97B58": {
+    "en": "Saw her the other night",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_FishermanSmallTalk_BoatReactTwo_SawHerTheOtherNight_707EFC608D5146AA9652477485EC0BFD": {
+    "en": "Saw her the other night",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_FishermanSmallTalk_BoatReactTwo_SawHerTheOtherNight_88CD05F73D4C4E94960A4336D9BD4F55": {
+    "en": "Saw her the other night",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_FishermanSmallTalk_BoatReactTwo_SawHerTheOtherNight_A6F90F4FC4F6475481BA7C6656D3D495": {
+    "en": "Saw her the other night",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_FishermanSmallTalk_HouseChoice_Slow_5F8C87A2D44F41EDB7DCE1E70622E491": {
+    "en": "Slow.",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_FishermanSmallTalk_HouseChoice_Slow_68A56A6450184C23A94658454E6CF687": {
+    "en": "Slow.",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_FishermanSmallTalk__Slow_B3D5AA786D1C47498E944BF35E66FFCE": {
+    "en": "Slow.",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_BananaSign_BoatStoryTwo_SoWhatHappenedNext_3C6B0AE30F254352ACB08216CA05B371": {
+    "en": "So what happened next?",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_EngineFixed_BelievingFisherman_IDontBelieveYou_1EBC92674D8647EDA8B14C933729095B": {
+    "en": "Stop lying!",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_SearchTool_ManualAsk_Sure_B21C1F787A254B7F86625083135404B2": {
+    "en": "Sure",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_AfterArrival_FishermanState_SureYoureOkay_67C999E073E946E69AAF95658998A382": {
+    "en": "Sure you're okay?",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_Boat_BoatReactOne_NoFishingTrips_29832BCBDA594FBFA70E2B127BEC21A7": {
+    "en": "That's a long time",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_SearchTool_ManualAsk_ThatsNotWhyImHere_9AB7677A1C264A45AEF1C1F9A676AE2E": {
+    "en": "That's not why I'm here",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_FishermanSmallTalk_FishermanQuestionOne_TroubleOnTheDocks_477E086BFFBD42B7A13F13AEEED81AC3": {
+    "en": "Trouble on the docks?",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_FishermanSmallTalk_FishermanQuestionBrother_WeHadAFight_546CE78DAC3C4F89A7E875450E153F75": {
+    "en": "We had a fight",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_AfterArrival_BrotherTruth_WeHadAFight_48C4D76635814B048AB9A675A21AEB7B": {
+    "en": "We had a fight.",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_FishermanSmallTalk_FishermanQuestionThree_WeHadAFight_2949753208DC404B9EEA6C168DE220C5": {
+    "en": "We had a fight.",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_FishermanSmallTalk_FishermanQuestionThree_WeHadAFight_392C95D565E341DB9E479D0B7526EEF3": {
+    "en": "We had a fight.",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_SearchTool__WeHadAFight_225C8F27BB1D49059ED6EAB5BFCCA9D9": {
+    "en": "We had a fight.",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_BookShelves__IThoughtItLackedDebt_594D815F700247C38BE3751A69F01C7A": {
+    "en": "We have something in common",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_AfterArrival_FishermanState_WhatAreYouDoing_2ADA871C11EA4D6A8FDA958686B1701E": {
+    "en": "What are you doing?",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_TravellingPictures_TravellingPicturesOne_WhatDidYouDo_FFF1389697C5445092EC1F1BB78C76D4": {
+    "en": "What did you do?",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_AfterArrival_BrotherReply_WhatHappenedToYourFace_219D1C1DDBD24DD1AD300983785B08EA": {
+    "en": "What happened to your face?",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_TravellingPictures_TravellingPicturesOne_WhereDidYouTravel_95547AD28FEE42AEA9D47B6B0E99EF34": {
+    "en": "Where did you travel?",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_Boat_BoatReactThree_WhyDontYouTalkToHer_AAFCA213E3784479AA832CFE5C159BF4": {
+    "en": "Why don't you talk to her?",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_FishermanSmallTalk_BoatReactThree_WhyDontYouTalkToHer_09105E17259F4A57A34CB25162F3B50B": {
+    "en": "Why don't you talk to her?",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_FishermanSmallTalk_BoatReactThree_WhyDontYouTalkToHer_AA3F4FBE10B44743A8878710BB2E8F2F": {
+    "en": "Why don't you talk to her?",
+    "uk": ""
+  },
+  "STB_Choices_E03_04A|E03_04A_FishermanSmallTalk_BoatReactThree_WhyDontYouTalkToHer_C5B3B15AB9E845E580AFEF6072A1FB16": {
+    "en": "Why don't you talk to her?",
+    "uk": ""
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__Platonic_7A019BCAAA7B4751897F8F714EE171BA": {
+    "en": "*Platonic*",
+    "uk": ""
+  },
+  "STB_Choices_E03_05A|E03_05A_GoingToFish__AlrightButNotForLong_2D286C20E9804529AD940459E880E3DD": {
+    "en": "Alright",
+    "uk": ""
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLakeOptionals__TryingToImpressMe_0FCDDA6983D241EFBA2EF947F85CD41C": {
+    "en": "Did you make that up to impress me?",
+    "uk": ""
+  },
+  "STB_Choices_E03_05A|E03_05A_GoingToFish__ThatSoundsMadeUp_A1C0EE63276046BC88DFBC64160ED089": {
+    "en": "Did you make that up?",
+    "uk": ""
+  },
+  "STB_Choices_E03_05A|E03_05A_OutroDock__StayBack_5FD8B4B65965495FB08150D814067CAC": {
+    "en": "Do nothing",
+    "uk": ""
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake___5CC0B1B5F3824934A84432E5D6740511": {
+    "en": "Everyone moves on…",
+    "uk": ""
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__Flirt_1C3B7F7693A54E53A3996D97D55626E2": {
+    "en": "Flirt",
+    "uk": ""
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__GoAhead_886B1384543F47C0B15A35EC33D98BEB": {
+    "en": "Go ahead",
+    "uk": ""
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__Sure_1958DAC7467B496BB1438E124BD749F1": {
+    "en": "Go ahead",
+    "uk": ""
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__ItDoesSoundNice_E032612870B24FF584CC62985BC7E24D": {
+    "en": "Hard to argue with that",
+    "uk": ""
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake___9D7E030241EA4B2EA755DF70C774E710": {
+    "en": "How big is your family?",
+    "uk": ""
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__IAlreadyMadeUpMyMind_0386B61112264C0481BBB837A440FFB0": {
+    "en": "I already made up my mind",
+    "uk": ""
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__IDidntReallyThinkAboutThat_20F27C419AC7462CA755B60DAFB784FD": {
+    "en": "I didn’t really think about that",
+    "uk": ""
+  },
+  "STB_Choices_E03_05A|E03_05A_TalkOnDock__Alright_D00597C556424BF5A163F3A9033B0D44": {
+    "en": "I don't know",
+    "uk": ""
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__IDontNeedAnyoneElse_E66CCE5B643249EDB9664350C1C8B1BF": {
+    "en": "I don't need anyone else",
+    "uk": ""
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__DidntFindTheRightPersonYet_BA67D9801D4844958CB2A28563045374": {
+    "en": "I never met the right person",
+    "uk": ""
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__IdRatherNotTalkAboutIt_B354BD573A5A4A37BE1922AC0D9648A3": {
+    "en": "I never really thought about it",
+    "uk": ""
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__IPushedHerTooHard_91CB7910292645BF9EF4FB9407AEDBE9": {
+    "en": "I pushed her too hard",
+    "uk": ""
+  },
+  "STB_Choices_E03_05A|E03_05A_TalkOnDock__IPushedHerTooHard_47DB0522A5614D0CB7E4E9888A81DAC9": {
+    "en": "I pushed her too hard",
+    "uk": ""
+  },
+  "STB_Choices_E03_05A|E03_05A_TalkOnDock__IPushedHerTooHard_7B9FA8E88AA8414DA315B845171AAA1B": {
+    "en": "I pushed her too hard",
+    "uk": ""
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__IllThinkAboutIt_69CA523DCADD4693BC78BDC7B7FDBA11": {
+    "en": "I think I'd like that",
+    "uk": ""
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__IThinkItMightJustNotBeForMe_6DC2A444A6CE43908B6644E8EF014F1E": {
+    "en": "I think it might just not be for me",
+    "uk": ""
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__IWasTheKidWhoKilledHisMom_7B348D04DEF245E2B229ED84A221CF3B": {
+    "en": "I was the kid who killed his mom",
+    "uk": ""
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLakeOptionals__IllPass_2A3C4F707C924CE1BDADED6481840D1B": {
+    "en": "I'll pass",
+    "uk": ""
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__IllPass_E60D6DC1371140408AB359EEEE44C732": {
+    "en": "I'll pass",
+    "uk": ""
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__NeverHadAnyone_89DEE7EDF8894E7A9FA9DD7A0C1F71BB": {
+    "en": "I'm good on my own",
+    "uk": ""
+  },
+  "STB_Choices_E03_05A|E03_05A_TalkOnDock__NotInTheMood_93586150A761472F85625DF40C4076F1": {
+    "en": "I'm not in the mood",
+    "uk": ""
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__No_26DF967C480A403BB4BB71883BE73DA1": {
+    "en": "I'm sorry, but…",
+    "uk": ""
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__IveGotYou_FE71C1A0C0954BB1B62B8866068E7E2D": {
+    "en": "I've got you",
+    "uk": ""
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__ItMightBeTooLate_A772FAC1D6DA486D8CE04E91E5998CD6": {
+    "en": "It might be too late",
+    "uk": ""
+  },
+  "STB_Choices_E03_05A|E03_05A_TalkOnDock__ItMightBeTooLate_4BE688D8A01F49898F6F15F2F58F7031": {
+    "en": "It might be too late",
+    "uk": ""
+  },
+  "STB_Choices_E03_05A|E03_05A_TalkOnDock__ItMightBeTooLate_A2C0D89E2C6546D9923BA61E6C1B2B72": {
+    "en": "It might be too late",
+    "uk": ""
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__CouldItBeYou_F82F917C886041C2B1CD57CE744B5A69": {
+    "en": "It would be dumb to shoot you down",
+    "uk": ""
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__IllBeAlrightOnMyOwn_D65E544ED631478589D206BADA4BCC65": {
+    "en": "It's just not for me",
+    "uk": ""
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__SomeoneLikeYou_231355C264664AE5B81BB21D265DEEA2": {
+    "en": "It's just not for me",
+    "uk": ""
+  },
+  "STB_Choices_E03_05A|E03_05A_OutroDock__MakeAMove_98BE5F1E254C4BA08E76C7816F3A0000": {
+    "en": "Make a move",
+    "uk": ""
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__Romantic_DA1ECD2C5EAA4D3E95BEDED0C632E5E4": {
+    "en": "Maybe you could be it",
+    "uk": ""
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__NoSmoochies_4ED78B6E2F2F478783871FAB6F1DDA33": {
+    "en": "NoSmoochies",
+    "uk": ""
+  },
+  "STB_Choices_E03_05A|E03_05A_GoingToFish__NotInTheMood_14C3D54C09A74EE0AA0780528CB2FC90": {
+    "en": "Not in the mood",
+    "uk": ""
+  },
+  "STB_Choices_E03_05A|E03_05A_GoingToFish__NotInTheMood_5D1648EB326E4A3995E9EDEAF97F73AB": {
+    "en": "Not in the mood",
+    "uk": ""
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__NotMyThing_E4D3ACB07B72464E8F92778D085F13B3": {
+    "en": "Not my thing",
+    "uk": ""
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake___C81E94C451C046C3B3462957F41380F8": {
+    "en": "Not my thing",
+    "uk": ""
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__TooEarlyToMakePlans_3D1542A477654A4A939246FDAC48B187": {
+    "en": "Not now…",
+    "uk": ""
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__NotSureIdFitIn_3D6E6D3CF81345D2B28DB4B3086D5950": {
+    "en": "Not sure I'd fit in",
+    "uk": ""
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__NotFlirt_8C18510A5C464FCD8C55A1CA34ED15C2": {
+    "en": "NotFlirt",
+    "uk": ""
+  },
+  "STB_Choices_E03_05A|E03_05A_TalkOnDock__SheCantRunAwayForever_32ACD6BE7A1F42E2BEF24244F57C93A4": {
+    "en": "She can't run away forever",
+    "uk": ""
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__ShesNotTheSame_D358070F140F4F82AFD16613D85FAEA2": {
+    "en": "She's not the same",
+    "uk": ""
+  },
+  "STB_Choices_E03_05A|E03_05A_TalkOnDock__ShesNotTheSame_34DABA4D95CE4040B7D3F5E5C3889D80": {
+    "en": "She's not the same",
+    "uk": ""
+  },
+  "STB_Choices_E03_05A|E03_05A_TalkOnDock__ShesNotTheSame_ADC3EFC6FE144EFDBFD2AEB1881FE423": {
+    "en": "She's not the same",
+    "uk": ""
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__Smoochies_272B0393EF8949DD9C2C459783B948B0": {
+    "en": "Smoochies",
+    "uk": ""
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__SomeoneLikeYou_3E008496794E4977AE47EE968DDE311B": {
+    "en": "Someone like you?",
+    "uk": ""
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__SomeoneLikeYou_4655733F70654E04B1F85A0C6FEB96D2": {
+    "en": "Someone like you?",
+    "uk": ""
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__SoundsLikeADeal_8CB8020B7478480ABFCA1067A0C9DF81": {
+    "en": "Sounds like a deal",
+    "uk": ""
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__Thanks_B877F68BF62B4596B5BFB5C00A8577D4": {
+    "en": "Thanks",
+    "uk": ""
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake___36AFF55173D0485996AA9A3753B99E01": {
+    "en": "They sound like it",
+    "uk": ""
+  },
+  "STB_Choices_E03_05A|E03_05A_TalkOnDock__DidYouMakeThatUp_3D44C542EBAF4495B61E072EFBEF0635": {
+    "en": "Uh, was that you?",
+    "uk": ""
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLakeOptionals__VecchisSellsThat_B62BCE7ED9F349F7B466F5CDAE9E9D11": {
+    "en": "Vecchis sells cardamom?",
+    "uk": ""
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__NoPointLookingBack_FA6642FF7E6849E6834678DD0A137758": {
+    "en": "We weren't that close",
+    "uk": ""
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__Yes_0A5F8F3C7A074836BE292A413AB720D2": {
+    "en": "We're in total agreement",
+    "uk": ""
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__ShesNotTheSame_A244BBA76E8A40D388D33EB678A81422": {
+    "en": "We're too different",
+    "uk": ""
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLakeOptionals__SoundsLikeADeal_1CF6A0F10EBB445BB56A59DAF2E1755E": {
+    "en": "Works for me",
+    "uk": ""
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__WhyNot_8F314169974D450DAE7195669E03F4E1": {
+    "en": "Yeah, sure…",
+    "uk": ""
+  },
+  "STB_Choices_E03_05A|E03_05A_GoingToFish__YouCallThatAFishingRod_B5D763403DD94C529FE7FED2396A5B12": {
+    "en": "You call that a fishing rod?",
+    "uk": ""
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__YouGotMeThere_8D25E1E84ECB49C387A0CA5F13794CDC": {
+    "en": "You got me there",
+    "uk": ""
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__YouGotMeThere_ABC7EC7F2DFA4857BCC07A5827DC1123": {
+    "en": "You got me there",
+    "uk": ""
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__NotMyThing_2291119E444840C18A623F9A6DA37E0D": {
+    "en": "You still want to risk it with me?",
+    "uk": ""
+  },
+  "STB_Choices_E03_05A|E03_05A_TalkOnDock__YoureRight_68F92CD59B994EE29354BAB90091268F": {
+    "en": "You're right",
+    "uk": ""
+  },
+  "STB_Choices_E03_05B|E03_05B_TalkFindAttic__CanWeTrustHim_E39E82EE81F34956BEB739951765DD72": {
+    "en": "And you believe him?",
+    "uk": ""
+  },
+  "STB_Choices_E03_05B|E03_05B_TalkFindAttic__IDidntThinkHeWasTheOne_84B664986C634910AC7B4A200A5BFFC6": {
+    "en": "Arson's not his style",
+    "uk": ""
+  },
+  "STB_Choices_E03_05B|E03_05B_BreakChest__BreakOpen_05577A542C154A8789595FB2F25FD25E": {
+    "en": "Break open",
+    "uk": ""
+  },
+  "STB_Choices_E03_05B|E03_05B_BreakChest__BreakOpen_A5B48405B16649D79C1678063F073F7B": {
+    "en": "Break open",
+    "uk": ""
+  },
+  "STB_Choices_E03_05B|E03_05B_Chest__BreakOpen_83CEB4031B814236B37E19AD789BF4CB": {
+    "en": "Break open",
+    "uk": ""
+  },
+  "STB_Choices_E03_05B|E03_05B_Chest__BreakOpen_BFEA97D59E0B49ABB183D05E5D1C1AE4": {
+    "en": "Break open",
+    "uk": ""
+  },
+  "STB_Choices_E03_05B|E03_05B_Intro__DontBeLikeThat_DC786E8EB0EF410DAA041A36622A9771": {
+    "en": "Don't be like that",
+    "uk": ""
+  },
+  "STB_Choices_E03_05B|E03_05B_Intro__DontBeLikeThat_F3F676FDD89547448E2522EA141B16AA": {
+    "en": "Don't be like that",
+    "uk": ""
+  },
+  "STB_Choices_E03_05B|E03_05B_Chest__EnterCode_40A844BE1FC8498AB2DE81421975C609": {
+    "en": "Enter code",
+    "uk": ""
+  },
+  "STB_Choices_E03_05B|E03_05B_Chest__EnterCode_B0D6531E65BE4EF99B71160C6998D92F": {
+    "en": "Enter code",
+    "uk": ""
+  },
+  "STB_Choices_E03_05B|E03_05B_BreakChest__EnterCode_92A365F66CEC44208A3785F5E2FEAE83": {
+    "en": "Enter the code",
+    "uk": ""
+  },
+  "STB_Choices_E03_05B|E03_05B_ChildhoodPanel__HintAboutThePrincessHouse_109B5871BD694F2FAAAC67AE378E5173": {
+    "en": "Her activities…?",
+    "uk": ""
+  },
+  "STB_Choices_E03_05B|E03_05B_TalkFindAttic__WhyWouldYouTrustHim_4EA02D6203724CA9B0C9F1AA592ABB3D": {
+    "en": "How can you trust him?",
+    "uk": ""
+  },
+  "STB_Choices_E03_05B|E03_05B_EscapePanel__NoThanks_5FADBD45F96643A991B36A7EE1AA37A2": {
+    "en": "I can do it",
+    "uk": ""
+  },
+  "STB_Choices_E03_05B|E03_05B_MournBrother__IShouldFeelMoreSad_C4DD186D1F7A44BC91BDE451997F7382": {
+    "en": "I feel numb",
+    "uk": ""
+  },
+  "STB_Choices_E03_05B|E03_05B_Intro__IGetIt_13E9F2DCAE4E4BD29F5C96F57DDE1255": {
+    "en": "I get it",
+    "uk": ""
+  },
+  "STB_Choices_E03_05B|E03_05B_TalkFindAttic__IShouldveBeenThere_04075960F5114DBF9FF057B1B0846224": {
+    "en": "I should have been there",
+    "uk": ""
+  },
+  "STB_Choices_E03_05B|E03_05B_Intro__IWasBeingPolite_7B7B352C8F21443E85E3A5E771F96D96": {
+    "en": "I was being polite",
+    "uk": ""
+  },
+  "STB_Choices_E03_05B|E03_05B_Intro__IWasBeingPolite_EBDF748CBE38486BBF56811FCE9867DB": {
+    "en": "I was being polite",
+    "uk": ""
+  },
+  "STB_Choices_E03_05B|E03_05B_BarnChitChat__IllProtectYou_A052AA1550A84689B9B1B0670661670E": {
+    "en": "I'll protect you",
+    "uk": ""
+  },
+  "STB_Choices_E03_05B|E03_05B_BreakChest__WeAlreadyLooseToomMuchTime_F807639BD5164E52800D803120ABDA1A": {
+    "en": "I'm done with games",
+    "uk": ""
+  },
+  "STB_Choices_E03_05B|E03_05B_Intro__ImFine_78B58DF1EB8F41169F62B6138432D38E": {
+    "en": "I'm fine",
+    "uk": ""
+  },
+  "STB_Choices_E03_05B|E03_05B_MournBrother__IWishWedHeardAboutHimSooner_A876F58A8D7A4CE9AEF9F3AD4FA28DE6": {
+    "en": "I'm overwhelmed",
+    "uk": ""
+  },
+  "STB_Choices_E03_05B|E03_05B_Intro__ImSorry_F2621A4C40DF4CD7A1655B950AA19B90": {
+    "en": "I'm sorry",
+    "uk": ""
+  },
+  "STB_Choices_E03_05B|E03_05B_MournBrother__ImSorryItHadToGoThisWay_7EE630E5DF0547679751FD8E4398AA6D": {
+    "en": "I'm sorry",
+    "uk": ""
+  },
+  "STB_Choices_E03_05B|E03_05B_ChildhoodPanel__ImStillFiguringItOut_4CF87CA313E8472380D30EBC442C8336": {
+    "en": "I'm still figuring it out",
+    "uk": ""
+  },
+  "STB_Choices_E03_05B|E03_05B_MadHunterPanel__ImStillFiguringItOut_66A2F5F981B5466D927C40021D1D2D0A": {
+    "en": "I'm still figuring it out",
+    "uk": ""
+  },
+  "STB_Choices_E03_05B|E03_05B_ChildhoodPanel__ImStumped_BDF26CDA579B4D6F80B604CCF8C57CAF": {
+    "en": "I'm stumped",
+    "uk": ""
+  },
+  "STB_Choices_E03_05B|E03_05B_MadHunterPanel__ImStumped_D2E6FDF1C57045CA9976B634F379A7A0": {
+    "en": "I'm stumped",
+    "uk": ""
+  },
+  "STB_Choices_E03_05B|E03_05B_BarnChitChat__ImSureItsFine_C66031D7025C4A3C8BC5BBB4297791AF": {
+    "en": "It's probably just storage",
+    "uk": ""
+  },
+  "STB_Choices_E03_05B|E03_05B_BreakChest__Leave_423C1384FAFF4519AF3D7646800B04CA": {
+    "en": "Leave",
+    "uk": ""
+  },
+  "STB_Choices_E03_05B|E03_05B_FindGMotherLetter__LetsNotGetAheadOfOurselves_0B6792FADBD94B71A5C1D14C49DD260F": {
+    "en": "Let's not get ahead of ourselves",
+    "uk": ""
+  },
+  "STB_Choices_E03_05B|E03_05B_GoToBarn__MaryAnnBeingMaryAnn_A800BF8E58DA4D059757AAFA0B4B23CF": {
+    "en": "Mary-Ann being Mary-Ann",
+    "uk": ""
+  },
+  "STB_Choices_E03_05B|E03_05B_GoToBarn__SheProbablyDid_FE52FD893BB94EA6A8D6EC6A462B4AD7": {
+    "en": "Maybe she did",
+    "uk": ""
+  },
+  "STB_Choices_E03_05B|E03_05B_GoToBarn__MaybeTheresNoAttic_B0C53135389B4A579D399421086319C9": {
+    "en": "Maybe there's no loft",
+    "uk": ""
+  },
+  "STB_Choices_E03_05B|E03_05B_ChildhoodPanel__NeverMind_E973A50F57E14B22A0B60587378C74CD": {
+    "en": "Never mind",
+    "uk": ""
+  },
+  "STB_Choices_E03_05B|E03_05B_EscapePanel__Nevermind_48E15CF88D924C41A69BE789D9410AC4": {
+    "en": "Nevermind",
+    "uk": ""
+  },
+  "STB_Choices_E03_05B|E03_05B_EscapePanel__Nevermind_798B1A4A90B74467AB52D03AC4998B9D": {
+    "en": "Nevermind",
+    "uk": ""
+  },
+  "STB_Choices_E03_05B|E03_05B_EscapePanel__NoThanks_4086611604B14A3FA2B7AAB06F32FEC5": {
+    "en": "No thanks",
+    "uk": ""
+  },
+  "STB_Choices_E03_05B|E03_05B_MournBrother__ItWasWorthIt_204BC2BDD3FC416BB3D91867C31F7068": {
+    "en": "Now we can move on",
+    "uk": ""
+  },
+  "STB_Choices_E03_05B|E03_05B_PlaceCollectible__OneCraftyGoblin_CE919947B46246429CB1AEAF02E19E61": {
+    "en": "One Crafty goblin",
+    "uk": ""
+  },
+  "STB_Choices_E03_05B|E03_05B_EscapePanel__Please_9F74D2EEA221410789D49E2C8636E32B": {
+    "en": "Please",
+    "uk": ""
+  },
+  "STB_Choices_E03_05B|E03_05B_FIndBabyPictureCrowbar__SheHidSoManyThingsFromUs_7BEC9E135F204BD6A7491BE3B748C89F": {
+    "en": "She hid so many things from us",
+    "uk": ""
+  },
+  "STB_Choices_E03_05B|E03_05B_FindBabyPicture__SheHidSoManyThingsFromUs_D25CC4889A8D4FB0B2F0D1A3F17E3DD2": {
+    "en": "She hid so many things from us",
+    "uk": ""
+  },
+  "STB_Choices_E03_05B|E03_05B_MournBrother__SheLiedToUs_1AA9712ADEBD4E11A7820DEE47B6E6FE": {
+    "en": "She lied to us",
+    "uk": ""
+  },
+  "STB_Choices_E03_05B|E03_05B_FIndBabyPictureCrowbar__SheTriedToTellUs_86B55B02690945859371ABDA0DE78F02": {
+    "en": "She tried to tell us",
+    "uk": ""
+  },
+  "STB_Choices_E03_05B|E03_05B_FindBabyPicture__SheTriedToTellUs_76352065C2604518BAEE962C2C3C574E": {
+    "en": "She tried to tell us",
+    "uk": ""
+  },
+  "STB_Choices_E03_05B|E03_05B_MournBrother__SheTriedToTellUs_3011EB1552394AB6972572443431BB19": {
+    "en": "She tried to tell us",
+    "uk": ""
+  },
+  "STB_Choices_E03_05B|E03_05B_PlaceCollectible__TheBigFrog_232401EA31834F06A36BEDAF834E0FF6": {
+    "en": "The Big Frog",
+    "uk": ""
+  },
+  "STB_Choices_E03_05B|E03_05B_PlaceCollectible__TheGoldLady_DD730405F11B410CB1824C6F4E02AA99": {
+    "en": "The Gold Lady",
+    "uk": ""
+  },
+  "STB_Choices_E03_05B|E03_05B_ChildhoodPanel__Nevermind_8AD72C9056774ECAA7E6855118271AC2": {
+    "en": "The Gold Lady whispering…?",
+    "uk": ""
+  },
+  "STB_Choices_E03_05B|E03_05B_PlaceCollectible__TheIceKing_60A939624462419AA4FB8740EDB3D678": {
+    "en": "The Ice king",
+    "uk": ""
+  },
+  "STB_Choices_E03_05B|E03_05B_PlaceCollectible__TheMadHunter_1C87BA3277A2437C8B097B52A5254000": {
+    "en": "The Mad Hunter",
+    "uk": ""
+  },
+  "STB_Choices_E03_05B|E03_05B_PlaceCollectible__TheMangryMuskrat_D3BA6095CABB4642BD393BDA01CE582E": {
+    "en": "The Mangry Muskrat",
+    "uk": ""
+  },
+  "STB_Choices_E03_05B|E03_05B_PlaceCollectible__TheMoonHag_933B719542DA4CD08E647980E942D32E": {
+    "en": "The Moon Hag",
+    "uk": ""
+  },
+  "STB_Choices_E03_05B|E03_05B_PlaceCollectible__TheOldBear_A128A9CA2A944D7BBE5762409DA82153": {
+    "en": "The Old Bear",
+    "uk": ""
+  },
+  "STB_Choices_E03_05B|E03_05B_PlaceCollectible__ThePiousPelican_0FED925C5DA0447897F49F972E7F8D72": {
+    "en": "The Pious Pelican",
+    "uk": ""
+  },
+  "STB_Choices_E03_05B|E03_05B_PlaceCollectible__TheSecretKeeper_4CAD2755FC6B483B93939EB9DA466DB8": {
+    "en": "The Secret Keeper",
+    "uk": ""
+  },
+  "STB_Choices_E03_05B|E03_05B_PlaceCollectible__TheStalwartMoose_64B666443B7B441F9D476A958061191D": {
+    "en": "The Stalwart Moose",
+    "uk": ""
+  },
+  "STB_Choices_E03_05B|E03_05B_PlaceCollectible__TheVeryOldBeaver_C3C412112AB64932B6504786434BF696": {
+    "en": "The Very Old Beaver",
+    "uk": ""
+  },
+  "STB_Choices_E03_05B|E03_05B_PlaceCollectible__TheWisePrincess_D73641094EE24F11B8A78D8A8B741CF6": {
+    "en": "The Wise Princess",
+    "uk": ""
+  },
+  "STB_Choices_E03_05B|E03_05B_ChildhoodPanel__HintAboutTheWeather_1BB3B8A9E4EA413B94251F2799843664": {
+    "en": "The animals…?",
+    "uk": ""
+  },
+  "STB_Choices_E03_05B|E03_05B_ChildhoodPanel__HintAboutThePrincessPet_B64019EA890948E9A5D079CADFEE0EAD": {
+    "en": "The buildings…?",
+    "uk": ""
+  },
+  "STB_Choices_E03_05B|E03_05B_EscapePanel__TheCastle_0F7218FECC664C548E0AC2CDFE921407": {
+    "en": "The castle",
+    "uk": ""
+  },
+  "STB_Choices_E03_05B|E03_05B_EscapePanel__TheClock_8D8D3A21357C4C13AF8FAD6A48CAD9AE": {
+    "en": "The clock",
+    "uk": ""
+  },
+  "STB_Choices_E03_05B|E03_05B_EscapePanel__TheDinnerParty_5D389046D76F404ABA1D28CB0EDD6E81": {
+    "en": "The dinner party",
+    "uk": ""
+  },
+  "STB_Choices_E03_05B|E03_05B_EscapePanel__TheFlowers_0B271089F7354BEC9201D706AABDA913": {
+    "en": "The flowers",
+    "uk": ""
+  },
+  "STB_Choices_E03_05B|E03_05B_EscapePanel__TheFlowers_5ED5FCABA7704A4ABBE54B4E48754265": {
+    "en": "The flowers",
+    "uk": ""
+  },
+  "STB_Choices_E03_05B|E03_05B_PlaceCollectible__TheOtherCraftyGoblin_E84A1F09AA6846089A381D8A8FF68589": {
+    "en": "The other Crafty Goblin",
+    "uk": ""
+  },
+  "STB_Choices_E03_05B|E03_05B_EscapePanel__TheWoodenHouse_35596B55AD564F98BDF20480E99B0913": {
+    "en": "The wooden house",
+    "uk": ""
+  },
+  "STB_Choices_E03_05B|E03_05B_EscapePanel__TheWoodenHouse_B8F7D2ECD12B418D8DF277E194225E9C": {
+    "en": "The wooden house",
+    "uk": ""
+  },
+  "STB_Choices_E03_05B|E03_05B_LeaveAttic__MaybeNot_5064561A771E4EAF8CF03E7383331DB7": {
+    "en": "We can keep looking",
+    "uk": ""
+  },
+  "STB_Choices_E03_05B|E03_05B_BarnChitChat__WeMightNotLikeWhatWellFind_508B11DED3B0498382712E8CDCF4D782": {
+    "en": "We don't have to do this",
+    "uk": ""
+  },
+  "STB_Choices_E03_05B|E03_05B_FindGMotherLetter__WhyWouldSheHideThis_D9636A4408C44918B529519A5E8C1983": {
+    "en": "Why would she hide this?",
+    "uk": ""
+  },
+  "STB_Choices_E03_05B|E03_05B_EscapePanel__Please_66EFFA8BF10A4938AA3C922E6ACEB6A1": {
+    "en": "Yeah, I'm stuck…",
+    "uk": ""
+  },
+  "STB_Choices_E03_05B|E03_05B_LeaveAttic__YesLetsGo_993BDDC9514E48739989D462B5E72F1D": {
+    "en": "Yeah, let's go",
+    "uk": ""
+  },
+  "STB_Choices_E03_05B|E03_05B_Intro__YoureBeingDramatic_92B49D300013490B8CC381A6B895F081": {
+    "en": "You're being dramatic",
+    "uk": ""
+  },
+  "STB_Choices_E03_05B|E03_05B_BreakChest__YoureRight_EB9626E94A364F969ED5D697DBB4255D": {
+    "en": "You're right",
+    "uk": ""
+  },
+  "STB_Choices_E03_05C|E03_05C_ConfrontFatherPart1_Choice01_AboutMaryAnn_B5DEE28F40DE4B349811E34535051E13": {
+    "en": "About Mary-Ann…",
+    "uk": ""
+  },
+  "STB_Choices_E03_05C|E03_05C_ConfrontFatherPart1_Choice01_AboutTheBarn_A6A169C81CD646D7B17B0A6474315453": {
+    "en": "About the barn…",
+    "uk": ""
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__Angry_4318AE2F99FD437F8898C5940BD2758A": {
+    "en": "Angry",
+    "uk": ""
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__Angry_61A9677CEA614E8C8A1E840336435A98": {
+    "en": "Angry",
+    "uk": ""
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__SevereTheBond_AB8AA56327ED4A8C91F233D67513A572": {
+    "en": "Break the Bond",
+    "uk": ""
+  },
+  "STB_Choices_E03_05C|E03_05C_ConfrontFatherPart1__YouHaveToMakeThisRight_F4D46A20C50347689E4CC2B54AEC4219": {
+    "en": "DONOTDELETE",
+    "uk": ""
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__Empty_60B95F3ED0754F368A3B77FA1094CD63": {
+    "en": "Empty",
+    "uk": ""
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__Empty_F62578AF93BD44C99AE9312802ED8A59": {
+    "en": "Empty",
+    "uk": ""
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__IDontFeelLikeJokingAround_6466C937090B49659DDC78C471C6713D": {
+    "en": "I don't feel like joking around",
+    "uk": ""
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__IDontKnow_21AD107ECC0E4706A26C3EB15A3843BA": {
+    "en": "I don't know",
+    "uk": ""
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__IDontKnow_258B2DDE02CF4A36B3D2695123B2E396": {
+    "en": "I don't know",
+    "uk": ""
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__IDontWannaLoseWhatMakesUsSpecial_5970C4C59DDA413FA602A5C0294ACDF3": {
+    "en": "I don't wanna lose what makes us special",
+    "uk": ""
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__IDontWantItToHappenAgain_AE0B5BAEDB924DA7B54FCBA3789D1367": {
+    "en": "I don't want it to happen again",
+    "uk": ""
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__IFeelLikeShit_A7D72B0393774357BC5BF6A08360A077": {
+    "en": "I feel like shit",
+    "uk": ""
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__IHopeNot_B0D9107056964D9C89CC38D789281EAD": {
+    "en": "I hope not",
+    "uk": ""
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__IShouldveBeenThereToday_DA7C46CEFA0F40E292D46F9841222F7A": {
+    "en": "I should've been there today",
+    "uk": ""
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__ImNotInTheMoodToDrink_D7839899CB1E444A9C0B0E39E2B84EC1": {
+    "en": "I'm not in the mood to drink",
+    "uk": ""
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__ImShaken_D79D47DA58CD42F2B043B1EE5B6177D8": {
+    "en": "I'm shaken",
+    "uk": ""
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__NeitherDoI_5C8D0745D706473BB3F1276769FC5A54": {
+    "en": "If major choice x = false",
+    "uk": ""
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__TenYearsApartWillDoThat_2252ABB1FBD340D0881AD2BD42964546": {
+    "en": "If major choice x = true",
+    "uk": ""
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__ItKeepsUsFromHavingAHealthyRelationship_50DC730D4711416DA6F616276CFDCEB0": {
+    "en": "It keeps us from having a healthy relationship",
+    "uk": ""
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__ItMessesWithMyBrain_89DAE95C61B64F1892CE7DB1EAADF277": {
+    "en": "It messes with my brain",
+    "uk": ""
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__ItMessesWithMyBrain_FB0BC4EE669F41B1BB0822A0362B969D": {
+    "en": "It messes with my brain",
+    "uk": ""
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__KeepTheBond_60F45558D1784943A8E911775C121F5B": {
+    "en": "Keep the Bond",
+    "uk": ""
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__KeepTheBond_6E70756DA1B34157B9F977058F68BD88": {
+    "en": "Keep the Bond",
+    "uk": ""
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__KeepTheBond_79144D8DB71F47D2AC5876181217325B": {
+    "en": "Keep the Bond",
+    "uk": ""
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__KeepTheBond_7C9294F0C370475A945FAD5803FAD65C": {
+    "en": "Keep the Bond",
+    "uk": ""
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__KeepTheBond_F2EBE6497BE54737A171430BB8A5169A": {
+    "en": "Keep the Bond",
+    "uk": ""
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__Maybe_4A4742CBF5DC4AC19C47E31A151B6F98": {
+    "en": "Maybe",
+    "uk": ""
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__Maybe_A9CB7997D7A943868B035102D4C3106B": {
+    "en": "Maybe",
+    "uk": ""
+  },
+  "STB_Choices_E03_05C|E03_05C_ConfrontFatherPart1__MaybeYouDid_47E19AE788434FAF854025F3C4516EB7": {
+    "en": "Maybe you did",
+    "uk": ""
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__NotOurVoicesFault_E66CFEE3025941BC905C0A22B4055092": {
+    "en": "Not our voice's fault",
+    "uk": ""
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__NothingMoreIWannaFindOut_1EAD7FB4E63E4695B75AD2A174452068": {
+    "en": "Nothing more I wanna find out",
+    "uk": ""
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__OurBondIsResponsibleForWhatHappened_5A5A04210EED4A5FAB3596EF66484657": {
+    "en": "Our Bond is responsible for what happened",
+    "uk": ""
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__OurVoiceIsGettingTooDangerous_5CE0BBE7E33C4A35890DF07C7B3D089B": {
+    "en": "Our voice is getting too dangerous",
+    "uk": ""
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__Relieved_1D00C0424DA4474196C62B472111A5DC": {
+    "en": "Relieved",
+    "uk": ""
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__Relieved_3E21AE5881F840B38B8037CF4ABE2C7D": {
+    "en": "Relieved",
+    "uk": ""
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__SevereTheBond_4E1CCB318F3040E0B0B1EC0D568106F8": {
+    "en": "Severe the Bond",
+    "uk": ""
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__SevereTheBond_954DDC4AFE78484DAFCC3653A2521729": {
+    "en": "Severe the Bond",
+    "uk": ""
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__SevereTheBond_D788D773CA974A6AA21170CC5F1C859D": {
+    "en": "Severe the Bond",
+    "uk": ""
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__SevereTheBond_F045EAE3D0104CD3B41719EA1201E488": {
+    "en": "Severe the Bond",
+    "uk": ""
+  },
+  "STB_Choices_E03_05C|E03_05C_ConfrontFatherPart1__SheAlreadyKnows_02A9E31D6B3B4DAABE331525F0512792": {
+    "en": "She already knows",
+    "uk": ""
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__Sorry_0A877352BE9640B29A2872E5EFCC6213": {
+    "en": "Sorry",
+    "uk": ""
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__TBD_69A983FA488B403E9E2F317F6380A8EC": {
+    "en": "TBD",
+    "uk": ""
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__ThatWontHappenAgain_00C0B6CD5076471CA0965A700D616243": {
+    "en": "That won't happen again",
+    "uk": ""
+  },
+  "STB_Choices_E03_05C|E03_05C_ConfrontFatherPart1__ThatsBullshit_04CC3DE0D569406F8FF9ACEEF7AB711A": {
+    "en": "That's bullshit",
+    "uk": ""
+  },
+  "STB_Choices_E03_05C|E03_05C_ConfrontFatherPart1__ThisIsGonnaTankYourCampaign_DFC3D35698334A9EBB8E7E892D50BC42": {
+    "en": "This is gonna tank your campaign",
+    "uk": ""
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__ThisWasImportantToMe_DBB64F934BB144C79E2F250CAD7649EF": {
+    "en": "This was important to me",
+    "uk": ""
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__HeWasManipulatingUs_B76A782B025E41639C8FA6F274C42629": {
+    "en": "Tom was manipulating us",
+    "uk": ""
+  },
+  "STB_Choices_E03_05C|E03_05C_ConfrontFatherPart1__WannaAskHimSomethingElse_31585B98AC644B788131E38B753643BF": {
+    "en": "Wanna ask him something else?",
+    "uk": ""
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__WeCanDoWithoutIt_5A15BB3E747540AABF3D60C71E6619D0": {
+    "en": "We can do without it",
+    "uk": ""
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__WeCanFindAnswersWithoutIt_BBA1766EE4A24648B6F7AE4C889BAB6D": {
+    "en": "We can find answers without it",
+    "uk": ""
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__DoesntMeanWeHaveToStopUsingOurVoice_EA5B03878A304A53B906D62DDEF5E2E4": {
+    "en": "We don't have to give up our voice",
+    "uk": ""
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__WeNeedToBeOurOwnPerson_AE2B857E95BE466490CE52D9E945BACC": {
+    "en": "We need to be our own person",
+    "uk": ""
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__WeNeedToBeOurOwnPersons_3C48AE127C004D03811B54100ED90555": {
+    "en": "We need to be our own persons",
+    "uk": ""
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__WeNeedToBeOurOwnPersons_BB0401BB0EF74D18A252E90ED99D7E81": {
+    "en": "We need to be our own persons",
+    "uk": ""
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__WeWereApartBecauseOfIt_7B026BDDF39D4E108B66A7CBFBE2A85D": {
+    "en": "We were apart because of it",
+    "uk": ""
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__WereNotChildrenAnymore_1E6EF224B463455485E3E39DA8E9E70E": {
+    "en": "We're not children anymore",
+    "uk": ""
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__WereNotChildrenAnymore_EF0D0BD98DC841748882B24D8164D736": {
+    "en": "We're not children anymore",
+    "uk": ""
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__WhatIfIHurtYou_8C270A780DD24B5083F42DB3EFFA5230": {
+    "en": "What if I hurt you?",
+    "uk": ""
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__WhatIfNeedOurBondAgain_C4ADDF491157467780CD08D546E98ECE": {
+    "en": "What if need our Bond again?",
+    "uk": ""
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__WhatMoreIsThereToFindOut_0D45B3FA2EED451691B472A83B8F60AD": {
+    "en": "What more is there to find out?",
+    "uk": ""
+  },
+  "STB_Choices_E03_05C|E03_05C_ConfrontFatherPart1__BONDWhatShouldWeDoNow_EB2C11C8BD984F91B134EC3B597C39D0": {
+    "en": "What should we do now?",
+    "uk": ""
+  },
+  "STB_Choices_E03_05C|E03_05C_ConfrontFatherPart1__WhyDidYouLetMaryAnnDown_C9617317E499463F9D45BED292E1D113": {
+    "en": "Why didn't you help Mary-Ann?",
+    "uk": ""
+  },
+  "STB_Choices_E03_05C|E03_05C_ConfrontFatherPart1__WhyDidntYouTryToRescueUsThatNight_913BFE6F436946B49A65E54506FCAB27": {
+    "en": "Why didn't you try to rescue us that night?",
+    "uk": ""
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__IdHateToBeABurden_29DBB7676817465AA89F8A82E18D9712": {
+    "en": "Wouldn't want to complicate your new life",
+    "uk": ""
+  },
+  "STB_Choices_E03_05C|E03_05C_ConfrontFatherPart1__YoureACoward_8C2274EDF62E432EB8E4EEA8F17BB12A": {
+    "en": "You abandoned her",
+    "uk": ""
+  },
+  "STB_Choices_E03_05C|E03_05C_ConfrontFatherPart1_Choice01_YouHaveToMakeThisRight_58C4D75B819A4BF9AA5CAD3CFAC42342": {
+    "en": "You have to make this right",
+    "uk": ""
+  },
+  "STB_Choices_E03_05C|E03_05C_ConfrontFatherPart1_Choice01_YouLetMaryAnnDrown_BFED10A8346F4DE3ADABCB27FD62972E": {
+    "en": "You let Mary-Ann drown",
+    "uk": ""
+  },
+  "STB_Choices_E03_05C|E03_05C_ConfrontFatherPart1__YouLiedToMeForYears_A4D6AFE7361D461D93087E8B88B809BB": {
+    "en": "You lied to me for years",
+    "uk": ""
+  },
+  "STB_Choices_E03_05C|E03_05C_ConfrontFatherPart1__YoureAPredator_6BC6C9A3215E4DC990A5701831E4D464": {
+    "en": "You preyed on her",
+    "uk": ""
+  },
+  "STB_Choices_E03_05C|E03_05C_ConfrontFatherPart1__YouTriedToBurnDownOurShed_A0422A17BB3746ACB05E360D250D7FCE": {
+    "en": "You tried to burn down our barn!",
+    "uk": ""
+  },
+  "STB_Choices_E03_05C|E03_05C_ConfrontFatherPart1__YoureACoward_0B1BA7FAFFF64F078867A7DE54FD59F4": {
+    "en": "You're a coward",
+    "uk": ""
+  },
+  "STB_Choices_E03_05C|E03_05C_ConfrontFatherPart1__YouveGotSomeNerves_48CC1C3AC16A42E48F3218B2839B6ED4": {
+    "en": "You've got some nerves",
+    "uk": ""
+  },
+  "STB_Choices_E03_05C|E03_05C_BondMemoryFades__ezegzezgegzegrgtgrrgrgegrg_2A56BD6AEE7E4C5BB78AB18DF08B3F1C": {
+    "en": "ezegzezgegzegrgtgrrgrgegrg",
+    "uk": ""
+  },
+  "STB_Choices_E03_06A|E03_06A_SisterPhoneCallBad__TalkToYouLaterThen_8CEB4D3CC7D5497EA1A43409D7EE1539": {
+    "en": "Heard about Tom?",
+    "uk": ""
+  },
+  "STB_Choices_E03_06A|E03_06A_SisterPhoneCallGood_ConvoHub_GoingToHangUpNow_1FABF9F1A9D84A44932F10E9DB3A8565": {
+    "en": "Heard about Tom?",
+    "uk": ""
+  },
+  "STB_Choices_E03_06A|E03_06A_SisterPhoneCallBad__IdLikeSomeNews_BFA97DD2A47843F3BCAF645EE06F07EE": {
+    "en": "How's your life?",
+    "uk": ""
+  },
+  "STB_Choices_E03_06A|E03_06A_SisterPhoneCallGood_ConvoHub_AnyNews_1D466AA1873B448888E857EB931CE939": {
+    "en": "How's your life?",
+    "uk": ""
+  },
+  "STB_Choices_E03_06A|E03_06A_SisterPhoneCallBad__IGottaGo_58F983E9997646C3BA02892BE0BC9139": {
+    "en": "I gotta go",
+    "uk": ""
+  },
+  "STB_Choices_E03_06A|E03_06A_SisterPhoneCallGood_ConvoHub_IGottaGo_57906C9832F14B35A8195C251BFF2758": {
+    "en": "I gotta go",
+    "uk": ""
+  },
+  "STB_Choices_E03_06A|E03_06A_SisterPhoneCallBad__INeedSomePepTalk_E57EAD88013947D38FB57C8E12EF4CC3": {
+    "en": "I need some inspiration",
+    "uk": ""
+  },
+  "STB_Choices_E03_06A|E03_06A_SisterPhoneCallGood_ConvoHub_INeedSomePepTalk_1F4F9B6095BB478080DCC4053000FA4D": {
+    "en": "I need some inspiration",
+    "uk": ""
+  },
+  "STB_Choices_E03_06B|E03_06B_BrotherPhoneCallBad__GoodbyeForNow_B2DDC2E3361D4B889595A3206C4138D9": {
+    "en": "Heard about Tom?",
+    "uk": ""
+  },
+  "STB_Choices_E03_06B|E03_06B_BrotherPhoneCallGood__GoodbyeForNow_C4C12CC78C4F4569833611A1A8D4E492": {
+    "en": "Heard about Tom?",
+    "uk": ""
+  },
+  "STB_Choices_E03_06B|E03_06B_BrotherPhoneCallBad__HowAreYou_092CA641C2F24171AF9B0B6559E280EA": {
+    "en": "How are you?",
+    "uk": ""
+  },
+  "STB_Choices_E03_06B|E03_06B_BrotherPhoneCallGood__HowAreYou_4F40DB9085504F51B1A51D7B53C39254": {
+    "en": "How are you?",
+    "uk": ""
+  },
+  "STB_Choices_E03_06B|E03_06B_BrotherPhoneCallBad__HowIsJuneau_5DDCCDD7E5154DEA8A4EB30C4AED4F4F": {
+    "en": "How is Juneau?",
+    "uk": ""
+  },
+  "STB_Choices_E03_06B|E03_06B_BrotherPhoneCallGood__HowIsJuneau_77C15BB5C1EF4F2782008319FC2175D3": {
+    "en": "How is Juneau?",
+    "uk": ""
+  },
+  "STB_Choices_E03_06B|E03_06B_BrotherPhoneCallBad_ConvoHub_IGottaGo_2793D7B725054772AE34A9692CEE52EA": {
+    "en": "I gotta go",
+    "uk": ""
+  },
+  "STB_Choices_E03_06B|E03_06B_BrotherPhoneCallGood_ConvoHub_IGottaGo_A9AC6B57C6C24C9FAED72620D0EECA4F": {
+    "en": "I gotta go",
+    "uk": ""
+  }
+}
