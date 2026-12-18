@@ -1,0 +1,402 @@
+{
+  "|0F5F80B143A36E86671B1B974547C512": {
+    "en": "That's not true.",
+    "uk": "Це неправда."
+  },
+  "|794F19AD41D257B27E69D18B2013275B": {
+    "en": "That's probably for the best.",
+    "uk": "Мабуть, так буде краще."
+  },
+  "|6309F0C842AB7C07545AD0920F234D64": {
+    "en": "That's probably what was jamming it in the first place.",
+    "uk": "Мабуть, саме це й заважало йому рухатися."
+  },
+  "|C55E10C44B5D735C0003C5826ACD51F5": {
+    "en": "That's right, sweetie.",
+    "uk": "Саме так, люба."
+  },
+  "|7179E173484DF7C0E1CAD98312E24B58": {
+    "en": "That's right.",
+    "uk": "Саме так."
+  },
+  "|707343A74FEF6C3A8975DAA0EF443803": {
+    "en": "That's the one!",
+    "uk": "Ось він!"
+  },
+  "|DCDFFED04D552171125D92A5EBCF86BF": {
+    "en": "That's the thing: I'm not sure I do…",
+    "uk": "Ось у чому річ: я не певен, що це так…"
+  },
+  "|7565F77844634A91BE383F910BFE97D6": {
+    "en": "That's what I thought.",
+    "uk": "Я так і думав."
+  },
+  "|28446C334AF5C427A5D5B2BA74BEED04": {
+    "en": "That's where you should be looking.",
+    "uk": "Ось де тобі слід шукати."
+  },
+  "|F4F535794A6A0DCFC850ADB3CBBE0A55": {
+    "en": "That's… Thank you. [|2454] That was very thoughtful.",
+    "uk": "Це… Дякую. [|2454] Дуже уважно з твого боку."
+  },
+  "|4497998C44D62576BD30C8ABE277BDC9": {
+    "en": "That's… [|2767] That's gotta be hard.",
+    "uk": "Це… [|2767] Мабуть, тобі нелегко."
+  },
+  "|BB55BAFA4A0FE58096F465B96F872051": {
+    "en": "That's… actually super thoughtful. Thank you.",
+    "uk": "Це… насправді дуже мило з твого боку. Дякую."
+  },
+  "|836E3E1E4AD13EFBB53963AF0DEB365A": {
+    "en": "The Fireweed administration would like to thank you for all the support you've given us over the years.\"?",
+    "uk": "Адміністрація «Фаєрвід» хотіла б подякувати вам за всю підтримку, яку ви надавали нам протягом цих років»?"
+  },
+  "|D68BD61A4BBFDBB9EEA35085D9C6A8F8": {
+    "en": "The Mad Hunter!",
+    "uk": "Божевільний Мисливець!"
+  },
+  "|EAB41B854E35020D4BD6D4B7852F4194": {
+    "en": "The Police Chief of Delos Crossing hosts charity events?",
+    "uk": "Шеф поліції Делос-Кроссінга влаштовує благодійні заходи?"
+  },
+  "|BB2D26B947986D5CF8384AB61F3D056C": {
+    "en": "The Secret Keeper…",
+    "uk": "Хранитель таємниць…"
+  },
+  "|D3B5E87F47978E14214A3C942DA85A9A": {
+    "en": "The archive's this way.",
+    "uk": "Архів он там."
+  },
+  "|CF4C2165452C3C41B69660B8BCEC70CC": {
+    "en": "The artist really nailed this one…",
+    "uk": "Митець чудово впорався з цією роботою…"
+  },
+  "|ECCC3A0145EDC9FF078A76B6333F0F66": {
+    "en": "The bear was the most helpful one. [|2134] He was always around.",
+    "uk": "Ведмідь був найкориснішим. [|2134] Він завжди був поруч."
+  },
+  "|B3F6E32347223E1F0E8A9784C718376D": {
+    "en": "The crafty goblins did everything together, until one day, [|3958] when darkness overwhelmed the big wooden house in which they lived.",
+    "uk": "Хитрі гобліни все робили разом, аж поки одного дня [|3958] темрява не поглинула великий дерев'яний будинок, у якому вони жили."
+  },
+  "|69A320DD4642ECA9D8240B9A1E08FFBD": {
+    "en": "The day of the funeral… [|1848] I barely remember it.",
+    "uk": "День похорону… [|1848] Я майже нічого не пам'ятаю."
+  },
+  "|27928307489B37C5BFB8B2AB52290939": {
+    "en": "The door handle broke.",
+    "uk": "Дверна ручка зламалася."
+  },
+  "|C62A31CC4CC7E8511159CF9CBAFE0E86": {
+    "en": "The exact one.",
+    "uk": "Саме той."
+  },
+  "|F784805941A9EA52A7A5988685FBB0AA": {
+    "en": "The exact same day she attacked you.",
+    "uk": "Того самого дня, коли вона на тебе напала."
+  },
+  "|7B7981A24457AFB5F40C479E16D4E904": {
+    "en": "The first two seem to be right.",
+    "uk": "Перші два, здається, правильні."
+  },
+  "|E42B4C324CEFA7232807A2AE2BA65BE4": {
+    "en": "The front door's still locked, right?",
+    "uk": "Вхідні двері досі замкнені, так?"
+  },
+  "|5627CC5344B32861B6863DAD69F58EA0": {
+    "en": "The liquor store closed down months ago.",
+    "uk": "Алкогольний магазин закрився кілька місяців тому."
+  },
+  "|9E3B208246C4005B3B995C9465F87A04": {
+    "en": "The liquor store closed down months ago.",
+    "uk": "Алкогольний магазин закрився кілька місяців тому."
+  },
+  "|9FD0F84A41A719999029F28059930B78": {
+    "en": "The mailbox, for starters. [|2561] The lock's been smashed open.",
+    "uk": "Почнімо з поштової скриньки. [|2561] Замок зламано."
+  },
+  "|A34BE9D54860D6A959C5978964ED25C7": {
+    "en": "The one that types like a T.rex and never leaves his recliner?",
+    "uk": "Той, хто друкує, наче тиранозавр, і ніколи не встає зі свого крісла?"
+  },
+  "|9C2EEAAF44A2207BC51AD3B50220F67A": {
+    "en": "The same place we've been filing them for the last 20 years?",
+    "uk": "У тому самому місці, де ми підшиваємо їх уже 20 років?"
+  },
+  "|C94699B542ED86C2CBB81191834A386C": {
+    "en": "The shopkeeper's wife? [|2403] Can't say I've seen her around.",
+    "uk": "Дружина крамаря? [|2403] Не можу сказати, що бачив її тут."
+  },
+  "|EDF039594B94F87198036AB6609F6D65": {
+    "en": "The sooner this is all over the better.",
+    "uk": "Що швидше це все закінчиться, то краще."
+  },
+  "|5F4FB6904A8A0ED8C12A8BA82030F350": {
+    "en": "The stab wound was non-fatal.",
+    "uk": "Ножове поранення було несмертельним."
+  },
+  "|9D4077564BB7823798871CA2D38FF68B": {
+    "en": "The staircase will be right there.",
+    "uk": "Сходи будуть просто он там."
+  },
+  "|5D03BE0C4C9C97E4F07BEC887D408B31": {
+    "en": "The state needs to be giving way more money to youth centers.",
+    "uk": "Штат має виділяти набагато більше грошей на молодіжні центри."
+  },
+  "|81DD2C9B4B2AB7EE4404F99CD58F298E": {
+    "en": "The storage room's at the back of the store. [|2109] Michael's waiting for you.",
+    "uk": "Комора в задній частині магазину. [|2109] Майкл чекає на тебе."
+  },
+  "|E9F7E31A477693C1A60FBBA26E31352F": {
+    "en": "The water almost makes this place feel… peaceful…",
+    "uk": "Вода майже змушує це місце здаватися… спокійним…"
+  },
+  "|E43324374EEC8E9ADFFFC180D496CC0B": {
+    "en": "The wife packed my lunch today, so don't fret, I'll be around.",
+    "uk": "Сьогодні дружина зібрала мені обід, тож не хвилюйся, я буду поруч."
+  },
+  "|E75C90BA40362FE6EE1250B12807D6C5": {
+    "en": "The winter before your mother's death was… [|4273] hard.",
+    "uk": "Зима перед смертю твоєї матері була… [|4273] важкою."
+  },
+  "|39ACD9CD444DDFB6B18D1497D399946B": {
+    "en": "Then I guess we just grow old and lose our minds in that fucking house.",
+    "uk": "Тоді, мабуть, ми просто постаріємо й збожеволіємо в тому клятому будинку."
+  },
+  "|5BD8D65B4E056914E7BB1880BC82E42A": {
+    "en": "Then how am I supposed to open the door?!",
+    "uk": "То як мені тоді відчинити двері?!"
+  },
+  "|5764D1CD446138C661EEBAADA5B8D11F": {
+    "en": "Then it's time for a wake-up call…",
+    "uk": "Тоді час добряче протверезіти…"
+  },
+  "|CF133D1542B01A6C847DC0969B1E0682": {
+    "en": "Then we go on living our lives without him, just like we always have.",
+    "uk": "Тоді житимемо далі без нього, як і завжди жили."
+  },
+  "|9D9E21034BFC7EFA4BDCF2B83F157978": {
+    "en": "Then when I tried to get it back, [|1489] you said there was a snake inside too.",
+    "uk": "Коли я спробував повернути його, [|1489] ти сказав, що всередині ще й змія."
+  },
+  "|FBB9066E42F965E4C174E6855FEB3D27": {
+    "en": "Then why are you here? [|2254] Pretty sure this isn't 'procedure.'",
+    "uk": "То чого ти тоді тут? [|2254] Не думаю, що це входить у «процедуру»."
+  },
+  "|E1631BF64E0F64B87A3937A35B24397E": {
+    "en": "Then why do you keep doing it?",
+    "uk": "То чому ти продовжуєш це робити?"
+  },
+  "|C81621D84331881B6CEE6D85740900B3": {
+    "en": "There are only so many times you can show up high to a generous offer of employment…",
+    "uk": "Не можна ж безкінечно з'являтися на роботі під кайфом, коли тобі пропонують роботу…"
+  },
+  "|F5A10888483C2E2DD27B9D8B0E40A212": {
+    "en": "There gonna be coconut cake on the menu?",
+    "uk": "А в меню буде кокосовий торт?"
+  },
+  "|4E5E0AAA48C5453B8CC02B9ED2AFA34D": {
+    "en": "There might be other references on the computer.",
+    "uk": "На комп'ютері можуть бути й інші згадки."
+  },
+  "|CC28FB9E40D3F73A55E2C3BB133454B5": {
+    "en": "There must be another way up.",
+    "uk": "Має бути інший шлях нагору."
+  },
+  "|D775686D44D9D9003E1AA3A7F4B117A8": {
+    "en": "There must be something in here we can use to get it open. [|3108] Preferably without destroying the box.",
+    "uk": "Тут має бути щось, чим можна це відчинити. [|3108] Бажано не знищивши коробку."
+  },
+  "|B7FF6A864B416BB801F099858DE2C06D": {
+    "en": "There was a big old stump behind the headstone…",
+    "uk": "За надгробком був великий старий пень…"
+  },
+  "|26E94B604145C8A0A7A99B826EF7DE57": {
+    "en": "There was a fire drill notice on Vincenzi's desk.  [|2676] Are there any kind of fire exits?",
+    "uk": "На столі Вінченці лежало оголошення про пожежне тренування.  [|2676] Тут є якісь пожежні виходи?"
+  },
+  "|F8EE4485476F911FFBF092AB2E67A8B6": {
+    "en": "There was something about Complaints, right?  [|2766] Look for that.",
+    "uk": "Там щось було про скарги, так?  [|2766] Пошукай це."
+  },
+  "|EF343C5C45B56DCA3C474886164DC822": {
+    "en": "There's 14 cans of Molto Bene tomato sauce.",
+    "uk": "Тут 14 бляшанок томатного соусу «Мольто Бене»."
+  },
+  "|47EDC3BB444DC92253AF1D8A0224BD1F": {
+    "en": "There's a DUI too.",
+    "uk": "І ще водіння напідпитку."
+  },
+  "|15180694487A5826B6AAFF93D6630971": {
+    "en": "There's a bathroom just past the breakroom.  [|2252] Behind you. First door on your right.",
+    "uk": "Одразу за кімнатою відпочинку є туалет.  [|2252] Позаду тебе. Перші двері праворуч."
+  },
+  "|B5041E3541797AD4A8D1E0AFDF44E0D7": {
+    "en": "There's a huge stain here.",
+    "uk": "Тут величезна пляма."
+  },
+  "|95E5010C458CB0E3D3A4DA8950E5C3B8": {
+    "en": "There's a paper plane stuck in the ceiling light.",
+    "uk": "До стельового світильника прилип паперовий літачок."
+  },
+  "|A14A0E944CB081FD3266F58D0C02A633": {
+    "en": "There's a pretty long list of degrees these days.",
+    "uk": "Сьогодні є чимало різних дипломів."
+  },
+  "|215BB1A74ABB5BD6DA0566B33EE0418E": {
+    "en": "There's always 'just one more.' Every time it seems like we're done with this, something new pops up.",
+    "uk": "Завжди знаходиться ще щось одне. Щоразу, коли здається, що ми вже з усім розібралися, виринає щось нове."
+  },
+  "|C3DBD8BF45A14A14C13F5DAF2A4CDDD0": {
+    "en": "There's always a choice.",
+    "uk": "Завжди є вибір."
+  },
+  "|9D6AFD364CD43CB02EC6CC97D47930FE": {
+    "en": "There's help available out there, if you'll take it.",
+    "uk": "Допомога є, треба лише погодитися її прийняти."
+  },
+  "|308BDF5E49BCFCF7A8B51D825B5146D5": {
+    "en": "There's more. I can feel it.",
+    "uk": "Є ще дещо. Я це відчуваю."
+  },
+  "|7C8C3D644E35E708DF2BE4AFC4FF63C7": {
+    "en": "There's no access to the first floor this way. [|2450] We need to find another way up.",
+    "uk": "Цим шляхом на перший поверх не потрапити. [|2450] Треба знайти інший шлях нагору."
+  },
+  "|079427164E1A79FAE593F9B174000681": {
+    "en": "There's no turning back now.",
+    "uk": "Тепер вороття немає."
+  },
+  "|4F55F8EB4D5384C8B102B1BA0E01E832": {
+    "en": "There's no way we're getting upstairs out in the open like this. [|2831] It's too suspicious.",
+    "uk": "Так ми не зможемо непомітно потрапити нагору. [|2831] Це надто підозріло."
+  },
+  "|D67FD3E740C873DF25A10BA4D3AD80F4": {
+    "en": "There's nothing there.",
+    "uk": "Там нічого немає."
+  },
+  "|86359D0D469155170E653BA385E59A48": {
+    "en": "There's plenty of time to figure out all this Mary-Ann stuff.",
+    "uk": "У нас ще повно часу, щоб розібратися з усією цією історією Мері-Енн."
+  },
+  "|67E05CB442982FDD70F515942B81F079": {
+    "en": "There's something else… Look at this.",
+    "uk": "Тут є ще дещо… Поглянь."
+  },
+  "|79A6366C4A57B9FCCE3BDEB554770579": {
+    "en": "There, by the house.",
+    "uk": "Он там, біля будинку."
+  },
+  "|2C80906F463D9695BA22D19E3A29A1CB": {
+    "en": "There.",
+    "uk": "Ось."
+  },
+  "|31A1149A4D75FD02DA4DE4BA16DDD775": {
+    "en": "There. Looking better already.",
+    "uk": "Ось. Уже значно краще."
+  },
+  "|896737904B3FE62CAA755F90408E49D3": {
+    "en": "There. [|970] Fire exit.",
+    "uk": "Ось. [|970] Аварійний вихід."
+  },
+  "|69F6EFD24173DCE5B96911B18426A905": {
+    "en": "These are mostly complaints. [|2116] Maybe I can dig them up and see what they were about.",
+    "uk": "Це переважно скарги. [|2116] Може, я знайду їх і з'ясую, про що йшлося."
+  },
+  "|69D3586C41449A99D7D2B8BDB6F4AB52": {
+    "en": "These specific human attributes you have assigned to these forest animals [|3606] are truly thought-provoking.",
+    "uk": "Ці людські риси, які ти приписав цим лісовим тваринам, [|3606] справді змушують замислитися."
+  },
+  "|4B2153AE4B72DEB5FBA70C82706F9A6A": {
+    "en": "These things are really built to last.",
+    "uk": "Ці речі справді зроблені на совість."
+  },
+  "|091CC28542B7E7D0F34534917ACA1F11": {
+    "en": "They all think you killed her… [|2036] It's not fair.",
+    "uk": "Усі думають, що ти її вбив… [|2036] Це несправедливо."
+  },
+  "|AF6A725641DEFDDAB6FB809CF1461DEC": {
+    "en": "They just wanna forget.",
+    "uk": "Вони просто хочуть забути."
+  },
+  "|0DF986C04C1B0B505DDB0EBC257C2124": {
+    "en": "They need people who really understand them.",
+    "uk": "Їм потрібні люди, які справді їх розуміють."
+  },
+  "|71695DA44BF3856230260794BF02D26E": {
+    "en": "They're just in the area for a couple of days,  [|2148] so they'd like to come by day after tomorrow.",
+    "uk": "Вони тут лише на кілька днів,  [|2148] тож хотіли б заїхати післязавтра."
+  },
+  "|553F80E84DFA35F1F4652FAEBFB73737": {
+    "en": "They're public record.  [|1025] People need to be able to look at them online.",
+    "uk": "Це публічні записи.  [|1025] Люди мають мати змогу переглядати їх онлайн."
+  },
+  "|79298CB54623475AF9A3438730F09703": {
+    "en": "They're still family.",
+    "uk": "Вони все одно родина."
+  },
+  "|B3A1BDC14B8053F96728679910386C80": {
+    "en": "They're still family.",
+    "uk": "Вони все одно родина."
+  },
+  "|E8C9696C42AF99C8344559B0ABF87E69": {
+    "en": "They've digitized their closed files but… [|2855] Only the ones before 1990.",
+    "uk": "Вони оцифрували закриті справи, але… [|2855] лише ті, що датуються часом до 1990 року."
+  },
+  "|8945C7D148234FD0F018BEB0C18A3EE4": {
+    "en": "They've pulled me out of the dark more times that I can count.",
+    "uk": "Вони не раз витягали мене з темряви — годі й порахувати."
+  },
+  "|18DEAF5440EC9977AF6734BFDCDBEBD0": {
+    "en": "The… what?",
+    "uk": "Що… що?"
+  },
+  "|1190C7F24217CC2C7593969205132FA8": {
+    "en": "Things were different when she was around.",
+    "uk": "Коли вона була поруч, усе було інакше."
+  },
+  "|EDCED0B44264FA8316B2B58D655C7E94": {
+    "en": "Think they're all still in the kitchen drawer?",
+    "uk": "Як думаєш, вони досі в кухонній шухляді?"
+  },
+  "|00D26B3445910919463DF6BF276C21F6": {
+    "en": "This entire room is full of boxes. [|2101] It's gonna take me a while.",
+    "uk": "Уся ця кімната заставлена коробками. [|2101] Це надовго."
+  },
+  "|AE23FDD44DB2F8C25A70DE9EB5F81F89": {
+    "en": "This gas can was already here this morning… [|2596] He didn't bring it with him.",
+    "uk": "Ця каністра з бензином уже була тут сьогодні вранці… [|2596] Він не приніс її із собою."
+  },
+  "|21E8A6904778E882C848E3B5F369E880": {
+    "en": "This guy has a record! [|1506] And not a short one.",
+    "uk": "Цей чоловік має судимість! [|1506] І чималу."
+  },
+  "|BF2613544D5487DB46FE52802AD2F69D": {
+    "en": "This guy went on a tear.",
+    "uk": "Цей чоловік добряче розійшовся."
+  },
+  "|DAAF6C5F46C3064C0E2BA8909A452657": {
+    "en": "This is Officer Eddy Brown?",
+    "uk": "Це офіцер Едді Браун?"
+  },
+  "|FD2DB58C45341D2EF37EFABD7843DF2D": {
+    "en": "This is getting udderly ridiculous!",
+    "uk": "Це вже доїдило до абсурду!"
+  },
+  "|D4701A57444E726B125C3A8C28803664": {
+    "en": "This is how the goblins found themselves alone in the woods, [|3349] trying to discover why darkness had submerged the big wooden house.",
+    "uk": "Так гобліни й опинилися самі в лісі, [|3349] намагаючись з'ясувати, чому темрява поглинула великий дерев'яний будинок."
+  },
+  "|E7983330431D7E12607DD3AC8D99B92A": {
+    "en": "This is where I tripped…",
+    "uk": "Ось тут я й перечепився…"
+  },
+  "|BA7AD9CF411FC66EB328E18D8D72621B": {
+    "en": "This might be our only shot to figure out who our father is!",
+    "uk": "Можливо, це наш єдиний шанс з'ясувати, хто наш батько!"
+  },
+  "|0E5AB85642625675DCC4669073C81871": {
+    "en": "This might take a while.",
+    "uk": "Це може забрати трохи часу."
+  }
+}
