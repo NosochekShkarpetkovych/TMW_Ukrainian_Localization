@@ -1,0 +1,14 @@
+# Game archives and extracted Unreal assets
+*.pak
+*.locres
+*.uasset
+*.uexp
+*.ufont
+*.zip
+
+# Local Python artifacts and working outputs
+__pycache__/
+*.pyc
+*_extract/
+*_index.txt
+mock_test_P.pak
