@@ -31,10 +31,6 @@
     "en": "A few days? [|1240] That's optimistic.",
     "uk": "Кілька днів? [|1240] Оптимістично."
   },
-  "|D2A1693C49DD5531526A0C8287E9B811": {
-    "en": "A friendly neighborhood noise complaint against Sam Kansky..",
-    "uk": "Чергова сусідська скарга на шум від Сема Кански.."
-  },
   "|5F0C035346BB55F4ACE9FCA6147E554A": {
     "en": "A little jerk… [|1593] Yep, exactly like that, and then, [|3914] if it still won't budge just give it a bit of a kick--",
     "uk": "Трохи смикни… [|1593] Так, саме так, а потім, [|3914] якщо все ще не піддаватиметься, легенько копни його—"
@@ -398,5 +394,9 @@
   "|D2BC64A54CB94F2356DBBAB72DBF51CA": {
     "en": "Although… [|1211] that oven looks in okay-enough shape.",
     "uk": "Хоча… [|1211] духовка виглядає цілком пристойно."
+  },
+  "|D2A1693C49DD5531526A0C8287B9E811": {
+    "en": "A friendly neighborhood noise complaint against Sam Kansky..",
+    "uk": "Чергова сусідська скарга на шум від Сема Кански.."
   }
 }
