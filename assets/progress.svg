@@ -20,15 +20,15 @@
 <text x="96" y="272" fill="#c5e8ed" font-family="Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="2">ЗАГАЛЬНИЙ ПРОГРЕС</text>
 <text x="96" y="322" fill="#ffffff" font-family="Arial,sans-serif" font-size="48" font-weight="700">30,5%</text>
 <text x="300" y="314" fill="#d2e0e5" font-family="Arial,sans-serif" font-size="21">3 707 із 12 156 рядків</text>
-<rect x="650" y="286" width="93.2" height="16" rx="8" fill="#52616c"/>
-<rect x="650" y="286" width="327.0" height="16" rx="8" fill="url(#bar)"/>
+<rect x="650" y="286" width="420" height="16" rx="8" fill="#52616c"/>
+<rect x="650" y="286" width="128.1" height="16" rx="8" fill="url(#bar)"/>
 <g font-family="Arial,sans-serif">
   <g transform="translate(64 378)">
     <rect width="336" height="132" rx="16" fill="#f4f8f9" opacity=".08" stroke="#d7eef2" stroke-opacity=".14"/>
     <text x="24" y="38" fill="#e9f1f3" font-size="18" font-weight="700">ЕПІЗОД 1</text>
     <text x="24" y="82" fill="#ffffff" font-size="34" font-weight="700">62,4%</text>
     <text x="138" y="80" fill="#b9cbd3" font-size="15">2 790 / 4 472</text>
-    <rect x="24" y="103" width="120.4" height="9" rx="5" fill="#4d5c66"/>
+    <rect x="24" y="103" width="288" height="9" rx="5" fill="#4d5c66"/>
     <rect x="24" y="103" width="179.7" height="9" rx="5" fill="#8fcbd7"/>
   </g>
   <g transform="translate(432 378)">
@@ -37,7 +37,7 @@
     <text x="24" y="82" fill="#ffffff" font-size="34" font-weight="700">21,2%</text>
     <text x="154" y="80" fill="#b9cbd3" font-size="15">917 / 4 333</text>
     <rect x="24" y="103" width="288" height="9" rx="5" fill="#4d5c66"/>
-    <rect x="24" y="103" width="97.2" height="9" rx="5" fill="#8fcbd7"/>
+    <rect x="24" y="103" width="61.1" height="9" rx="5" fill="#8fcbd7"/>
   </g>
   <g transform="translate(800 378)">
     <rect width="336" height="132" rx="16" fill="#f4f8f9" opacity=".08" stroke="#d7eef2" stroke-opacity=".14"/>
