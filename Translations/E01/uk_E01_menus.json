@@ -1,0 +1,1230 @@
+{
+"Disclaimer_Suicide2_d29438f8-f30e-4886-8f45-5aee7b4648c1": {
+"en": "(US)\nNational Suicide Prevention Lifeline\n1-800-273-TALK (8255)\n \n(International)\nInternational Association for Suicide Prevention\nResources: Crisis Centers\niasp.info/resources/Crisis_Centres/",
+"uk": "(США)\nНаціональна лінія запобігання самогубствам\n1-800-273-TALK (8255)\n \n(Інші країни)\nМіжнародна асоціація запобігання самогубствам\nРесурси: кризові центри\niasp.info/resources/Crisis_Centres/"
+},
+"SettingValue_FPS30_bdd37ed2-ba6b-4aea-966e-7e8f6c913b36": {
+"en": "30 FPS",
+"uk": "30 кадрів/с"
+},
+"SettingName_Video3DQuality_20f98615-37e0-4e69-b6a7-420f183f391b": {
+"en": "3D Rendering Quality",
+"uk": "Якість 3D-рендерингу"
+},
+"SettingValue_FPS60_b3ba9a50-50c7-4117-a4dd-d331294579aa": {
+"en": "60 FPS",
+"uk": "60 кадрів/с"
+},
+"KeyBinding_UnboundKey_b3636aaa-d724-48fd-bd4c-72dbc994a881": {
+"en": "<Undefined>",
+"uk": "<Не визначено>"
+},
+"KeyBinding_EditingKey_cbf982ed-2ce3-41d8-9747-5fe4214e88ec": {
+"en": "???",
+"uk": "???"
+},
+"PopupMessage_GotoStore_925c512f-adf7-4554-b182-84ac658e2a9c": {
+"en": "A new chapter can be downloaded on Microsoft Store.",
+"uk": "Новий розділ можна завантажити в Microsoft Store."
+},
+"PopupMessage_ComingSoon_74ef9531-d7df-4c94-8fea-0118b6541a78": {
+"en": "A new chapter will be available on {Date}.",
+"uk": "Новий розділ буде доступний {Date}."
+},
+"PopupMessage_NewVersionAvailalble_fbdff7d3-9cbf-42a7-b8a2-b86346118239": {
+"en": "A new version can be downloaded on Microsoft Store.",
+"uk": "Нову версію можна завантажити в Microsoft Store."
+},
+"ButtonName_Accessibility_92c29fca-c3fc-4c93-be25-839f1e6f5e81": {
+"en": "Accessibility",
+"uk": "Доступність"
+},
+"ButtonName_LinkToXboxLive_e0472724-6afd-4c3f-af60-c14e226be5fb": {
+"en": "Add Steam Friends",
+"uk": "Додати друзів Steam"
+},
+"PopupTitle_LinkWithSteamWarning_33aa3b3b-9d36-4dbc-b638-15d0a992ee40": {
+"en": "Add Steam Friends",
+"uk": "Додати друзів Steam"
+},
+"PopupMessage_LinkWithSteamWarning_8c4341e2-b531-463e-abe2-d16f10662441": {
+"en": "Add Steam friends to your Xbox Live account at any time.",
+"uk": "Додавайте друзів Steam до свого облікового запису Xbox Live будь-коли."
+},
+"ButtonName_AddXboxLiveFriends_49f2bec4-22e9-4711-8f81-3525a4987d38": {
+"en": "Add Xbox Live Friends",
+"uk": "Додати друзів Xbox Live"
+},
+"Misc_GammaCalibrationHint_145fa17a-f632-4ff1-83fb-73977df3a313": {
+"en": "Adjust the brightness until the middle logo is barely visible and the left one is not visible",
+"uk": "Налаштуйте яскравість так, щоб середній логотип було ледь видно, а лівий — ні"
+},
+"ButtonName_AdvancedVideoSettings_806d1178-fea1-40d7-99a1-735bc9ffdf9f": {
+"en": "Advanced Settings",
+"uk": "Додаткові налаштування"
+},
+"Hud_BondAimMemory_f9ea6f90-38af-446c-8bdd-e5bcc0089e8d": {
+"en": "Aim for the Memory",
+"uk": "Цільтеся в спогад"
+},
+"SettingName_AllowDataTracking_f84d3698-e1db-4981-94a3-9de881b7b2a0": {
+"en": "Allow Data Tracking",
+"uk": "Дозволити відстеження даних"
+},
+"SettingName_VideoAntiAliasing_58fdb9ac-0d8e-4b42-8aad-a90263205d95": {
+"en": "Anti-Aliasing",
+"uk": "Згладжування"
+},
+"ButtonName_Apply_6d15bce5-0886-4839-8300-f6a760909f4b": {
+"en": "Apply",
+"uk": "Застосувати"
+},
+"PopupMessage_Survey_e9db895d-2737-43ef-aad0-01f24f225e6e": {
+"en": "Are you enjoying Tell Me Why so far ?",
+"uk": "Вам поки що подобається Tell Me Why?"
+},
+"PopupMessage_QuitGame_d7a567d4-294d-44e7-89b5-8f80e694bb40": {
+"en": "Are you sure you want to exit the game?",
+"uk": "Справді вийти з гри?"
+},
+"PopupMessage_ReturnMainMenu_d02a116a-7448-48ec-b9b8-46a0103764a9": {
+"en": "Are you sure you want to go back to the main menu and lose unsaved progression?",
+"uk": "Повернутися до головного меню й втратити незбережений прогрес?"
+},
+"PopupMessage_ReturnMainMenuIsolation_5f593506-a14b-4bba-bfaf-d6e8da7798f3": {
+"en": "Are you sure you want to go back to the main menu?",
+"uk": "Справді повернутися до головного меню?"
+},
+"PopupMessage_KeepVideoSettings_93baa96b-bc92-4542-83d5-f76f95465ed9": {
+"en": "Are you sure you want to keep these settings ? Previous settings will be restored in {TimeValue} seconds.",
+"uk": "Зберегти ці налаштування? Попередні буде відновлено за {TimeValue} с."
+},
+"PopupMessage_ResetSettings_943e2101-84ae-44c0-80bc-af3716a35b96": {
+"en": "Are you sure you want to reset the settings?",
+"uk": "Справді скинути налаштування?"
+},
+"ButtonName_Audio_f414d5bd-88fc-409c-a663-2dfbba9eff5d": {
+"en": "Audio",
+"uk": "Звук"
+},
+"SettingName_AudioLanguage_82583aed-6232-417d-90e4-24a7c4fa7631": {
+"en": "Audio Language",
+"uk": "Мова озвучення"
+},
+"ButtonName_Back_cd9ffd2f-1546-418f-ac15-5ede2a4014f1": {
+"en": "Back",
+"uk": "Назад"
+},
+"Hud_BondFatherChoice_adf43f04-3dbb-4176-a5b3-09f7e42d0281": {
+"en": "Believe Tom's version",
+"uk": "Повірити версії Тома"
+},
+"KeyBinding_BondFocus_b7d08e2e-0998-447c-961d-fb2ca63e6801": {
+"en": "Bond",
+"uk": "Зв’язок"
+},
+"HowToPlay_BondFocus_887cdf87-c60a-4644-8e8a-d5cf0af0d227": {
+"en": "Bond Focus",
+"uk": "Фокус зв’язку"
+},
+"KeyBinding_OpenBookOfGoblins_575f79f5-0de7-4576-931f-5837282eaca6": {
+"en": "Book Of Goblins",
+"uk": "Книга гоблінів"
+},
+"HowToPlay_BookOfGoblins_8a10bc8b-e8d6-4ecc-9a0b-ab0f627d37a2": {
+"en": "Book of Goblins",
+"uk": "Книга гоблінів"
+},
+"SettingValue_VideoModeBorderless_e539db61-851f-4345-b23d-fbaf4530bd7d": {
+"en": "Borderless",
+"uk": "Без рамки"
+},
+"SettingName_CameraAutoFollow_81668043-9b51-4470-ab5f-468dbebcade4": {
+"en": "Camera Auto Follow",
+"uk": "Автостеження камери"
+},
+"SettingName_SensitivityCameraGamepad_e1b9bd49-eb16-4123-81ca-cb0659e15f16": {
+"en": "Camera Gamepad Sensitivity",
+"uk": "Чутливість камери (геймпад)"
+},
+"SettingName_SensitivityCameraMouse_f0f45e67-e5f4-4899-b310-5059fe3e61d0": {
+"en": "Camera Mouse Sensitivity",
+"uk": "Чутливість камери (миша)"
+},
+"SettingName_CameraMouseSmoothing_e06b743e-15d9-4117-95eb-a28662865624": {
+"en": "Camera Mouse Smoothing",
+"uk": "Згладжування руху миші"
+},
+"ButtonName_DiaryNavigate_38bd6cca-c104-4e08-888d-4ef6944b6585": {
+"en": "Change Page",
+"uk": "Змінити сторінку"
+},
+"PasswordPuzzle_ChangeUser_5174af92-1e89-4d95-8b0d-a63b726b8d78": {
+"en": "Change User",
+"uk": "Змінити користувача"
+},
+"PopupTitle_DLCMissing_e48b0fe4-e418-4f27-b4d7-fff98c779997": {
+"en": "Chapter Information",
+"uk": "Про розділ"
+},
+"PopupTitle_GotoStore_be890bf9-b7df-46b2-b89f-703646dd0954": {
+"en": "Chapter available",
+"uk": "Розділ доступний"
+},
+"PopupMessage_GotoSteamStore_92d41923-1996-4227-8f00-11c934fcd57b": {
+"en": "Chapter is available to download.",
+"uk": "Розділ можна завантажити."
+},
+"ButtonName_EpisodeFormat_58e46698-898f-4590-ab8c-ce7f27aaef38": {
+"en": "Chapter {0}",
+"uk": "Розділ {0}"
+},
+"ButtonName_EpisodeIndex_38b89f3d-5380-435c-bce8-0d10737c8cd5": {
+"en": "Chapter {0}",
+"uk": "Розділ {0}"
+},
+"Misc_BogIndexFormat_b6a2fe89-cf5c-4a1d-a7d0-a2916ea61710": {
+"en": "Chapter {0} : {1}",
+"uk": "Розділ {0}: {1}"
+},
+"ButtonName_Episodes_f4c59564-5151-4fab-8931-95c1e52a9584": {
+"en": "Chapters",
+"uk": "Розділи"
+},
+"MenuTitle_Episodes_4e92a0a1-1267-4503-9ebc-e1a5f4c30e14": {
+"en": "Chapters",
+"uk": "Розділи"
+},
+"Hud_BondSisterChoice_ac2e766c-0d2d-474e-96ca-55ed7234b92c": {
+"en": "Choose Alyson's memory",
+"uk": "Обрати спогад Елісон"
+},
+"Hud_BondBrotherChoice_c1656a51-cdf3-4bf0-9bf9-caff43692521": {
+"en": "Choose Tyler's memory",
+"uk": "Обрати спогад Тайлера"
+},
+"SettingTooltip_HoldInput_b4767b08-beb7-4721-b625-7c1271e409e1": {
+"en": "Choosing \"No,\" replaces long button holds with a simple press.",
+"uk": "Якщо вибрати «Ні», довге утримання кнопки заміниться простим натисканням."
+},
+"SettingName_CloseCaptioning_1a54eb1a-de0d-4a36-97f0-28111be9d376": {
+"en": "Closed Captioning",
+"uk": "Приховані субтитри"
+},
+"ButtonName_CollectibleNotFound_189d01be-9cb4-43bf-b1ca-c3899a455f0d": {
+"en": "Collectible not found",
+"uk": "Предмет не знайдено"
+},
+"ButtonName_Collectibles_216eab51-9986-4ae3-b620-6e2def1a0445": {
+"en": "Collectibles",
+"uk": "Колекційні предмети"
+},
+"MenuTitle_Collectibles_01b3a3d6-6028-4d99-add4-b4927ddbe74b": {
+"en": "Collectibles",
+"uk": "Колекційні предмети"
+},
+"PopupTitle_ComingSoon_a89ce775-d5aa-4b52-b0c8-5227e30d694e": {
+"en": "Coming soon",
+"uk": "Незабаром"
+},
+"PopupMessage_Connection_534a8659-9832-4759-a591-368502aaa742": {
+"en": "Connecting to Xbox Live...",
+"uk": "Підключення до Xbox Live..."
+},
+"PopuTitle_SteamConnectionError_05431e29-9dc9-42e2-8fac-acf05890a387": {
+"en": "Connection",
+"uk": "З’єднання"
+},
+"PopupTitle_Connection_240a04c7-6ddf-4b7d-8327-3ee7ef1bed60": {
+"en": "Connection",
+"uk": "З’єднання"
+},
+"PopupMessage_SteamConnection_a71d109b-a84f-4af7-ae0b-16799ded5102": {
+"en": "Connection in progress...",
+"uk": "Триває з’єднання..."
+},
+"ButtonName_Consequences_e0dc8ac0-648f-48b1-97c9-1eb8825ff439": {
+"en": "Consequences",
+"uk": "Наслідки"
+},
+"ButtonName_Consequences_ef7ee765-cc28-453d-b234-1e99bf796e74": {
+"en": "Consequences",
+"uk": "Наслідки"
+},
+"MenuTitle_Consequences_99353e71-496b-470d-9906-61cc39979d32": {
+"en": "Consequences",
+"uk": "Наслідки"
+},
+"ButtonName_Continue_7c19c361-8de0-4a21-9a32-8964d340a66c": {
+"en": "Continue",
+"uk": "Продовжити"
+},
+"ButtonName_Continue_e87072ec-7952-45d6-a6cf-a55e22d05e8f": {
+"en": "Continue",
+"uk": "Продовжити"
+},
+"ButtonName_Controls_1a096d5a-80cc-45e2-9b54-525100c88ce1": {
+"en": "Controls",
+"uk": "Керування"
+},
+"MenuTitle_KeyBindings_0621d5ac-2ac4-4d40-a497-f8b37289f20e": {
+"en": "Controls: Key Bindings",
+"uk": "Керування: призначення клавіш"
+},
+"Disclaimer_Copyright_ae4410b8-6053-43d5-96d8-bc84a2368167": {
+"en": "Copyright Microsoft",
+"uk": "Авторські права Microsoft"
+},
+"PasswordPuzzle_CorrectPassword_cf469f0e-72d3-4a15-ade4-b3cb49433647": {
+"en": "Correct Password",
+"uk": "Правильний пароль"
+},
+"PopupMessage_SteamConnectionError_2153a295-2fbf-455b-a5b7-ddf64fa50fd2": {
+"en": "Could not connect to server",
+"uk": "Не вдалося з’єднатися із сервером"
+},
+"ButtonName_Credits_0e6d95d4-66c4-4443-aeb6-bc5d6e0d46f7": {
+"en": "Credits",
+"uk": "Титри"
+},
+"MenuTitle_Credits_1d6f5549-1f3f-4b80-a3df-10ec913fa5d1": {
+"en": "Credits",
+"uk": "Титри"
+},
+"SettingValue_Custom_07804258-7e3e-432e-9ac7-b0e6bb9dcfdb": {
+"en": "Custom",
+"uk": "Власні"
+},
+"PopupTitle_DLCChanged_8d2c9f1f-72dd-4ecf-880d-72c9857c6fc3": {
+"en": "DLC detected",
+"uk": "Виявлено DLC"
+},
+"PopupTitle_GDPR_10194869-e14f-4f63-ab72-2a9042a65b69": {
+"en": "Data Protection",
+"uk": "Захист даних"
+},
+"MailPuzzle_Date_19d67827-0bb7-41c2-878f-601200f7947c": {
+"en": "Date:",
+"uk": "Дата:"
+},
+"PasswordPuzzle_DeleteLastKey_a35dac90-7ced-4be4-b222-c5839e90dfb0": {
+"en": "Delete",
+"uk": "Видалити"
+},
+"KeyBinding_AnswerDown_c08f34e9-4ce9-48d5-8a65-b1e1cb74bd5c": {
+"en": "Dialogue Answer Down",
+"uk": "Репліка нижче"
+},
+"KeyBinding_AnswerUp_a7f62bec-b067-4ef1-a00e-0275257abfc2": {
+"en": "Dialogue Answer Up",
+"uk": "Репліка вище"
+},
+"KeyBinding_DialogueAnswerInteract_e81bccca-2553-46b7-974c-044c397b2ad6": {
+"en": "Dialogue Answer/Interact",
+"uk": "Відповісти / Взаємодіяти"
+},
+"KeyBinding_DialogueReply1_3856fa2e-3f24-4e21-bcbf-13794f172966": {
+"en": "Dialogue Reply 1",
+"uk": "Репліка 1"
+},
+"KeyBinding_DialogueReply2_2d7830be-ac44-4548-b203-41556c1f9bec": {
+"en": "Dialogue Reply 2",
+"uk": "Репліка 2"
+},
+"KeyBinding_DialogueReply3_27dded11-b989-4712-a2af-8e686c69f0c6": {
+"en": "Dialogue Reply 3",
+"uk": "Репліка 3"
+},
+"KeyBinding_DialogueReply4_21d0b15d-fa85-4040-b542-86d3c4d6ce72": {
+"en": "Dialogue Reply 4",
+"uk": "Репліка 4"
+},
+"SettingName_DialogueReplyDown_1c67d321-ffc2-4a81-a55f-dd4c9e52a633": {
+"en": "Dialogue reply down",
+"uk": "Репліка нижче"
+},
+"SettingName_DialogueReplyUp_de0ff093-ff42-4135-b87b-3fbc925d17c6": {
+"en": "Dialogue reply up",
+"uk": "Репліка вище"
+},
+"PopupTitle_UnsavedSettings_fbb4de7c-d71c-4282-8f52-cc874ca5fb4c": {
+"en": "Discard Settings",
+"uk": "Відхилити зміни"
+},
+"SettingName_VideoDisplayMode_5c021ac1-c3f0-4340-9a41-4fbf79990bcb": {
+"en": "Display Mode",
+"uk": "Режим екрана"
+},
+"SettingName_SubtitleShowSpeakerName_8f9ab41f-6281-40c5-a1b2-99824a741e21": {
+"en": "Display Speaker Name",
+"uk": "Показувати ім’я мовця"
+},
+"ButtonName_Done_9c492682-f1cb-45e8-8a2c-6f677e8e2328": {
+"en": "Done",
+"uk": "Готово"
+},
+"PopupTitle_Downloading_ed8364b8-5498-457e-90e6-dcc35170c00e": {
+"en": "Downloading",
+"uk": "Завантаження"
+},
+"SettingName_DynamicRange_289df9bf-ca2a-4f5a-8f1b-d222d82c7176": {
+"en": "Dynamic Range",
+"uk": "Динамічний діапазон"
+},
+"SettingName_VideoEffectQuality_31998a7c-9ca9-411d-8117-fced2544ec01": {
+"en": "Effect Quality",
+"uk": "Якість ефектів"
+},
+"ComputerMenu_ApplicationButton_bc4c96c8-5b83-4af5-a58d-1814eece07fa": {
+"en": "Email-Inbox",
+"uk": "Вхідні"
+},
+"Language_English_bd61d242-c8c8-40ff-8f85-eacddb03ad24": {
+"en": "English",
+"uk": "Англійська"
+},
+"Misc_HeadphoneDescription_accc31d9-d4f8-478a-8fea-212e27dc39b0": {
+"en": "Enhance sounds spatialization while using headphones.",
+"uk": "Покращує просторове звучання в навушниках."
+},
+"Disclaimer_Epilepsy_91aa7a1f-0017-4f69-bc68-cb7d4ad2cdd3": {
+"en": "Epilepsy Disclaimer",
+"uk": "Попередження щодо епілепсії"
+},
+"MenuTitle_ReplayMode_82c324e9-2212-4412-95b7-276ebdc8c70e": {
+"en": "Episode Replay: Replay Mode",
+"uk": "Повтор епізоду: режим повтору"
+},
+"PopupTitle_RestartEpisode_ff458686-3dce-48a5-8d31-7d1a6ff3533c": {
+"en": "Erase Progress",
+"uk": "Стерти прогрес"
+},
+"ButtonName_ExitToMainMenu_ac96451c-2b11-4b42-9186-2e2bfa6d2e6d": {
+"en": "Exit",
+"uk": "Вихід"
+},
+"ButtonName_QuitGame_64306baa-b17f-4dbe-bffb-c30d2ba43604": {
+"en": "Exit Game",
+"uk": "Вийти з гри"
+},
+"ButtonName_QuitGame_ee9a6c57-0abc-4675-9717-fac12360f10c": {
+"en": "Exit Game",
+"uk": "Вийти з гри"
+},
+"PopupTitle_QuitGame_877c815d-4294-41eb-9054-cc1129227e0c": {
+"en": "Exit Game",
+"uk": "Вийти з гри"
+},
+"Hud_BondFindDistanceAim_ea3a101c-1b1f-405c-abc9-3fb8eccd3717": {
+"en": "Find the right distance and aim for the Memory",
+"uk": "Знайдіть потрібну відстань і наведіться на спогад"
+},
+"Hud_BondFollowMemory_54911431-2b6c-4c7f-926f-73db056d0821": {
+"en": "Follow the Memory",
+"uk": "Слідуйте за спогадом"
+},
+"Language_French_0ed95278-a614-4e42-a48b-5e0e192bc5b1": {
+"en": "French",
+"uk": "Французька"
+},
+"MailPuzzle_ColumnFrom_6803b4de-e01c-45b6-b588-1e476c5b2829": {
+"en": "From",
+"uk": "Від"
+},
+"MailPuzzle_From_f4ee875a-9f12-48f2-aadf-0d3f282d7b0d": {
+"en": "From:",
+"uk": "Від:"
+},
+"SettingValue_VideoModeFullscreen_c400ff3d-6c46-45a8-8f58-20b94968e079": {
+"en": "Fullscreen",
+"uk": "Повний екран"
+},
+"SettingName_FontSizeGame_8077a0ea-1b15-429f-acef-cdcb3caddd4f": {
+"en": "Game Font Size",
+"uk": "Розмір шрифту"
+},
+"ButtonName_HowToPlay_81742cdb-20ed-464e-a97c-9c4f88928ad9": {
+"en": "Gamepad Controls",
+"uk": "Керування геймпадом"
+},
+"MenuTitle_HowToPlay_242b6db6-4f5d-4a24-bab2-a8801bfd2547": {
+"en": "Gamepad Controls",
+"uk": "Керування геймпадом"
+},
+"SettingName_GamepadVibration_97c56e69-6625-463e-8792-4fa729f3fd22": {
+"en": "Gamepad Vibration",
+"uk": "Вібрація геймпада"
+},
+"ButtonName_Gamma_231ca529-44fa-462d-b5a9-3b885567b541": {
+"en": "Gamma",
+"uk": "Гама"
+},
+"PopupMessage_GDPR_2ae6bba5-7606-4854-bb51-9bc4ad111eab": {
+"en": "General Data Protection Regulation",
+"uk": "Загальний регламент захисту даних"
+},
+"Language_German_2622fd82-5523-4dda-9a33-6495e489520f": {
+"en": "German",
+"uk": "Німецька"
+},
+"SettingName_GraphicQuality_4fd13f36-5ad6-461d-a420-65b13f591f7a": {
+"en": "Graphics Quality",
+"uk": "Якість графіки"
+},
+"SettingName_HeadphoneMode_0bb81767-52d3-4ff9-b253-07ce3984eb7f": {
+"en": "Headphone Mode",
+"uk": "Режим навушників"
+},
+"SettingValue_High_6ae44bcc-48f2-4ed5-a846-393538b8a8b5": {
+"en": "High",
+"uk": "Висока"
+},
+"ButtonName_HighContrastBackgroundHUD_449fd4cb-56f2-4078-b2f4-dc1e2deb255f": {
+"en": "High Contrast Background (HUD)",
+"uk": "Контрастне тло (інтерфейс)"
+},
+"ButtonName_HighContrastBackgroundSubtitles_40ad8313-80eb-4859-a90d-77c35eed0f77": {
+"en": "High contrast background (Subtitles texts)",
+"uk": "Контрастне тло (субтитри)"
+},
+"SettingName_HoldInput_6c8f57ff-b828-468b-bd00-de44d07a390a": {
+"en": "Hold Input",
+"uk": "Утримання кнопок"
+},
+"Hud_BondHoldValid_9058d45a-5442-42c4-b087-e39c1f7b5bd6": {
+"en": "Hold to accept the Memory",
+"uk": "Утримуйте, щоб прийняти спогад"
+},
+"Hud_BondHoldActivate_ce15d9d2-1114-4c0e-87d8-11ea4787b200": {
+"en": "Hold to activate your Memory",
+"uk": "Утримуйте, щоб активувати спогад"
+},
+"Hud_HoldToAnswer_74049946-6290-4f8e-8839-95012d808f59": {
+"en": "Hold to answer",
+"uk": "Утримуйте, щоб відповісти"
+},
+"Hud_BondHoldVisualize_a1c4959f-fbd9-4e64-a2d6-fce8fe447214": {
+"en": "Hold to visualize the Memory",
+"uk": "Утримуйте, щоб побачити спогад"
+},
+"Misc_CameraAutoFollowDescription_c60e08c5-e39c-4823-a42a-7b90c49029e2": {
+"en": "If the player is sensitive to camera movement when not in their control, it will avoid motion sickness",
+"uk": "Допомагає уникнути заколисування, якщо вам неприємні рухи камери, якими ви не керуєте"
+},
+"Disclaimer_Suicide1_b8b8b0b9-41ee-480b-bd95-c70e30e62bb4": {
+"en": "If you or anyone you know are struggling with suicidal thoughts or experiencing emotional crisis, you can find help using these resources. You matter, and we need you in the world.",
+"uk": "Якщо ви або хтось із ваших знайомих бореться з думками про самогубство чи переживає емоційну кризу, за цими контактами можна отримати допомогу. Ви важливі, і ви потрібні цьому світу."
+},
+"PasswordPuzzle_IncorrectPassword_19e6ff51-c405-4da1-ad04-99b81b36b1cd": {
+"en": "Incorrect Password",
+"uk": "Неправильний пароль"
+},
+"ButtonName_DiaryGotoToc_773254a9-3334-4057-bcdf-b548477bba2f": {
+"en": "Index",
+"uk": "Зміст"
+},
+"HowToPlay_Interact_6602b6ae-3fc6-4499-841c-456807435f97": {
+"en": "Interact",
+"uk": "Взаємодіяти"
+},
+"KeyBinding_ActionButtonBottom_e7fa53e5-0d4b-4aa0-ba20-623a78600653": {
+"en": "Interact",
+"uk": "Взаємодіяти"
+},
+"SettingName_AxisInvertX_d553d5d7-dfcd-4ce0-a43b-39520bde6c85": {
+"en": "Invert X Axis",
+"uk": "Інвертувати вісь X"
+},
+"SettingName_AxisInvertY_a9e59e63-02e3-4831-a238-8e41986a1df2": {
+"en": "Invert Y Axis",
+"uk": "Інвертувати вісь Y"
+},
+"Language_Italian_b368386b-89b7-49b8-8c97-5b3335e91bd9": {
+"en": "Italian",
+"uk": "Італійська"
+},
+"Language_Japanese_97ead35c-f1b8-4488-826f-a31044120ef4": {
+"en": "Japanese",
+"uk": "Японська"
+},
+"PopupTitle_KeepVideoSettings_9ae4ae3f-da8f-4d60-8727-67d32e329d54": {
+"en": "Keep Settings",
+"uk": "Зберегти налаштування"
+},
+"ButtonName_KeyBindings_af937390-06ee-44a6-86f8-c1528aa9f4a9": {
+"en": "Key Bindings",
+"uk": "Призначення клавіш"
+},
+"PopupTitle_KeyBindingAlreadyUsed_c3bdd0e1-c2dc-4cf4-9012-06e7caf31e1a": {
+"en": "Keybindings",
+"uk": "Клавіші"
+},
+"PopupTitle_KeyBindingKeyLocked_81066717-2104-4ef9-bbe2-0f8c20138b2b": {
+"en": "Keybindings",
+"uk": "Клавіші"
+},
+"Language_Korean_23d8d770-54f5-474e-a47f-3b1a7093ddce": {
+"en": "Korean",
+"uk": "Корейська"
+},
+"ButtonName_LanguageAndSubtitles_acde8105-adb4-4c2f-a2f6-f3a0016eb748": {
+"en": "Language and Subtitles",
+"uk": "Мова та субтитри"
+},
+"SettingValue_TextLarge_f4cf579b-5e7e-4786-8a44-e278de1d53b7": {
+"en": "Large",
+"uk": "Великий"
+},
+"Hud_InpectorLeave_98583069-15f8-477f-a4cd-384ccbb2ae61": {
+"en": "Leave",
+"uk": "Вийти"
+},
+"KeyBinding_ActionButtonRight_ca373073-fa43-4ee8-b550-b58d372f304d": {
+"en": "Leave",
+"uk": "Вийти"
+},
+"ButtonName_NoticeAndLegal_97d91a8f-09d5-4b01-a310-ff49b8feb00b": {
+"en": "Legal",
+"uk": "Правова інформація"
+},
+"ButtonName_LinkToSteam_b8518837-3c2e-4dd4-a3a1-5e79ec7e355c": {
+"en": "Link to Steam",
+"uk": "Прив’язати Steam"
+},
+"ButtonName_Listen_0d1cb8a0-6e52-4a4e-a843-6f2c575f782f": {
+"en": "Listen",
+"uk": "Слухати"
+},
+"ButtonName_LogIntoXboxLive_a9acda14-e980-4005-ab07-582eea473f8b": {
+"en": "Log into Xbox Live",
+"uk": "Увійти в Xbox Live"
+},
+"PopupTitle_LogToXBoxLiveWarning_877a1a74-0d24-4dfe-8ae9-fdedad8851f5": {
+"en": "Log into Xbox Live",
+"uk": "Увійти в Xbox Live"
+},
+"PopupTitle_LogoutFromXBoxLiveWarning_9c2854b2-5721-4ed4-b990-f38890d1acee": {
+"en": "Log out from Xbox Live",
+"uk": "Вийти з Xbox Live"
+},
+"PopupMessage_LogToXBoxLiveWarning_37f3c09c-2e7e-45f8-8931-a80103c91570": {
+"en": "Logging in to Xbox Live will also unlock achievements on your Xbox Live account. You will be able to share friends with “Add Steam Friends” button, or log out any time you want to. You will return to the title screen.",
+"uk": "Вхід у Xbox Live також відкриє досягнення у вашому обліковому записі Xbox Live. Ви зможете ділитися друзями кнопкою «Додати друзів Steam» або вийти будь-коли. Ви повернетеся на титульний екран."
+},
+"ButtonName_Logout_f1977e4f-5ac1-4022-926d-ad78114433f2": {
+"en": "Logout",
+"uk": "Вийти"
+},
+"ButtonName_LogoutFromXboxLive_69c966a8-f423-4616-a216-fe5733918afa": {
+"en": "Logout from Xbox Live",
+"uk": "Вийти з Xbox Live"
+},
+"HowToPlay_LookAround_9b1bf0ae-29e1-4d76-b98c-ade795015692": {
+"en": "Look Around",
+"uk": "Роздивитися"
+},
+"SettingValue_Low_8cd649a3-2b36-447c-a1b9-e078d36774cd": {
+"en": "Low",
+"uk": "Низька"
+},
+"SettingName_VolumeMaster_fc20d7ff-1649-480f-aae6-004c049ddc33": {
+"en": "Master Volume",
+"uk": "Загальна гучність"
+},
+"SettingName_VideoMaximumFramerate_5bf55446-4ff3-4348-8b04-a52b79f615c7": {
+"en": "Maximum Frame Rate",
+"uk": "Обмеження частоти кадрів"
+},
+"SettingValue_Medium_7513cf01-0f1c-4083-9082-9531c6646348": {
+"en": "Medium",
+"uk": "Середній"
+},
+"SettingValue_TextMedium_fbcef2b4-f9e3-4115-80f4-6a1892353c3d": {
+"en": "Medium",
+"uk": "Середній"
+},
+"ButtonName_GotoStore_156195b6-dffe-48a7-b130-a8d85bbc2b64": {
+"en": "Microsoft Store",
+"uk": "Microsoft Store"
+},
+"KeyBinding_MoveBackward_0ac74cf9-cf4e-4484-a127-a3180bb57304": {
+"en": "Move Backward",
+"uk": "Рух назад"
+},
+"KeyBinding_MoveForward_9682fa6f-6bd7-4801-b0e2-6c5b7aeae155": {
+"en": "Move Forward",
+"uk": "Рух уперед"
+},
+"KeyBinding_MoveLeft_708cbbae-25e5-4948-8f89-ab17fb22e89c": {
+"en": "Move Left",
+"uk": "Рух ліворуч"
+},
+"KeyBinding_MoveRight_3b2e1586-df43-47e7-9e46-cdb67f1dfc55": {
+"en": "Move Right",
+"uk": "Рух праворуч"
+},
+"SettingName_VolumeMusic_ef5f2042-c081-4ac4-819e-1f2294a9e909": {
+"en": "Music Volume",
+"uk": "Гучність музики"
+},
+"SettingName_MuteLicencedMusic_6b3f1309-28ae-4524-ac8f-89fb6fb0ef7e": {
+"en": "Mute Licenced Music",
+"uk": "Вимкнути ліцензовану музику"
+},
+"ButtonName_NewGame_75a4dc77-7853-4ba0-a473-52a172633022": {
+"en": "New Game",
+"uk": "Нова гра"
+},
+"PopupMessage_DLCChanged_e5e2e2c5-0b58-46a8-9094-3298afb6b4b0": {
+"en": "New downloadable content has been detected. We will redirect you to the press start screen.",
+"uk": "Виявлено новий додатковий вміст. Вас буде повернуто на стартовий екран."
+},
+"PopupTitle_NewVersionAvailalble_1018d579-3af5-49f9-8a0f-e5837c586446": {
+"en": "New version available",
+"uk": "Доступна нова версія"
+},
+"Hud_ReadPageNext_8516c338-eb8c-4a27-89bc-b6236a1b5a3f": {
+"en": "Next",
+"uk": "Далі"
+},
+"ButtonName_EpisodeNext_a4c992c0-ae2d-47fe-b766-5b1334fca90a": {
+"en": "Next Chapter",
+"uk": "Наступний розділ"
+},
+"ButtonName_ConsequenceNext_ca36efde-8102-4965-93a1-f1207c721dc9": {
+"en": "Next Consequence",
+"uk": "Наступний наслідок"
+},
+"ButtonName_DiaryPageNext_eac62033-94b5-4bce-b857-e9a19a812d1c": {
+"en": "Next Page",
+"uk": "Наступна сторінка"
+},
+"KeyBinding_PageNext_8a573ed7-637b-4d09-b829-2db0683e78f3": {
+"en": "Next Page",
+"uk": "Наступна сторінка"
+},
+"ButtonName_DiaryStoryNext_90818cc1-3deb-4019-aaa9-8f666f36314c": {
+"en": "Next Story",
+"uk": "Наступна історія"
+},
+"MailPuzzle_UserNext_e169fe7c-0fc4-44b3-ba40-ea8e433c2728": {
+"en": "Next User",
+"uk": "Наступний користувач"
+},
+"PasswordPuzzle_NextUser_1f45e191-c790-4e69-b19f-78774b99a321": {
+"en": "Next User",
+"uk": "Наступний користувач"
+},
+"ButtonName_No_d8ca4ca4-fd2c-4b79-9f57-cdffc4f0f1ac": {
+"en": "No",
+"uk": "Ні"
+},
+"SettingValue_No_d09a48b3-8d96-4ffb-a464-750817f38440": {
+"en": "No",
+"uk": "Ні"
+},
+"ButtonName_Objective_0f9076e4-be8c-427c-8f94-f0245e7c1131": {
+"en": "Objective",
+"uk": "Мета"
+},
+"SettingValue_Off_9420bde9-cb91-43eb-8cbd-509eeb819d6a": {
+"en": "Off",
+"uk": "Вимк."
+},
+"SettingValue_On_13092714-b890-4548-9405-180a5f00f6a4": {
+"en": "On",
+"uk": "Увімк."
+},
+"KeyBinding_DialogueToggleOptions_a9c357fc-c6a3-4ee9-9df3-8fbc560295a7": {
+"en": "Open Dialogue Replies",
+"uk": "Відкрити репліки"
+},
+"PasswordPuzzle_Password_97a9eee8-8af4-4410-af65-23524eeac4ac": {
+"en": "Password:",
+"uk": "Пароль:"
+},
+"MenuTitle_Pause_825f25b3-7dd6-4683-b4ce-2f8836f2e245": {
+"en": "Pause",
+"uk": "Пауза"
+},
+"HowToPlay_PauseGame_5e53a20c-74e5-4a04-a5ca-945e17019724": {
+"en": "Pause Game",
+"uk": "Пауза"
+},
+"KeyBinding_OpenPauseMenu_76bb286e-e5e1-4201-8de0-34c86e1f9417": {
+"en": "Pause Menu",
+"uk": "Меню паузи"
+},
+"ButtonName_PlayEpisode_f85d602d-013d-4f36-92a1-34c6ec9eb0f7": {
+"en": "Play Chapter",
+"uk": "Грати розділ"
+},
+"Misc_GammaCalibrationIndication_2ff9b4aa-4dbd-44a3-9b03-7b576c5244c7": {
+"en": "Please calibrate your display",
+"uk": "Відкалібруйте екран"
+},
+"Language_Portuguese_f69b0773-bcb4-413a-abf9-c31c7bf9d9c7": {
+"en": "Portuguese",
+"uk": "Португальська"
+},
+"SettingName_VideoPostQuality_390a57b5-fa32-43a9-9dae-9e8ccf247663": {
+"en": "Post Process Quality",
+"uk": "Якість постобробки"
+},
+"ButtonName_PressAnyButton_dfcf3083-06a8-457d-b2a0-7e1871b11c4d": {
+"en": "Press Any Button",
+"uk": "Натисніть будь-яку кнопку"
+},
+"Hud_ReadPanelUnfold_a30d71b2-f5eb-4d85-b792-d1882028eb04": {
+"en": "Press D-Pad down",
+"uk": "Натисніть хрестовину вниз"
+},
+"Hud_ReadPanelFold_4aa02077-0fb1-47b4-b644-6baba133ddaf": {
+"en": "Press D-Pad up",
+"uk": "Натисніть хрестовину вгору"
+},
+"Hud_ReadPagePrevious_509f48cf-7a0c-4901-b65b-4c4cd6a435d2": {
+"en": "Previous",
+"uk": "Назад"
+},
+"ButtonName_EpisodePrevious_b9d0c7e2-041a-46b7-ad47-c4ab52f1e22d": {
+"en": "Previous Chapter",
+"uk": "Попередній розділ"
+},
+"ButtonName_ConsequencePrevious_e209cdab-4f95-42c5-b451-6ebd00218bba": {
+"en": "Previous Consequence",
+"uk": "Попередній наслідок"
+},
+"ButtonName_DiaryPagePrevious_0a02caff-b2ae-4e26-8d37-55f6dad4db87": {
+"en": "Previous Page",
+"uk": "Попередня сторінка"
+},
+"KeyBinding_PagePrevious_7d1e4bf1-afa3-42ab-8b96-8909807c36cf": {
+"en": "Previous Page",
+"uk": "Попередня сторінка"
+},
+"ButtonName_DiaryStoryPrevious_a7ddb3d2-14ca-46e7-b27b-b823fd23fef1": {
+"en": "Previous Story",
+"uk": "Попередня історія"
+},
+"MailPuzzle_UserPrevious_f5432031-81e4-431c-85eb-dccf6be42085": {
+"en": "Previous User",
+"uk": "Попередній користувач"
+},
+"PasswordPuzzle_PreviousUser_2610e66c-7625-4447-bdca-6907808fae49": {
+"en": "Previous User",
+"uk": "Попередній користувач"
+},
+"HowToPlay_PreviousNextText_6f3435bf-1e7a-4bd2-8edc-1dce5f955a8a": {
+"en": "Previous/Next Read",
+"uk": "Попередній/наступний запис"
+},
+"ButtonName_PrivacyandDataTracking_f1369e0c-e08d-4e3e-9f46-520bc2eef5ed": {
+"en": "Privacy and Data Tracking",
+"uk": "Конфіденційність і відстеження даних"
+},
+"ButtonName_DiaryRead_0ebf7543-512d-4871-8cd9-2f6eeb023df5": {
+"en": "Read",
+"uk": "Читати"
+},
+"Hud_Read_a07f9f3c-5a26-4d3c-9716-1f2346182513": {
+"en": "Read",
+"uk": "Читати"
+},
+"HowToPlay_RecenterCamera_76c19f7d-dd98-48a7-9c06-ed575da142d6": {
+"en": "Recenter Camera",
+"uk": "Центрувати камеру"
+},
+"SettingTooltip_DynamicRange_098dc3e5-6f23-467a-b04d-31d7d965e2b2": {
+"en": "Reduces the gap between the loudest and quietest volumes. \"High\" is the default setting.",
+"uk": "Зменшує різницю між найгучнішими й найтихішими звуками. Типове значення — «Високий»."
+},
+"ButtonName_ReloadLastCheckpoint_1e5f680b-2110-4881-a02d-ebf567de8c91": {
+"en": "Reload Last Checkpoint",
+"uk": "Завантажити контрольну точку"
+},
+"Hud_BondPromptDefault_add8b417-c10e-4010-88dd-0278520866dc": {
+"en": "Remember",
+"uk": "Пригадати"
+},
+"ButtonName_Replay_e88e893e-73f2-4fdf-9c73-ffc70e77cfff": {
+"en": "Replay",
+"uk": "Переграти"
+},
+"MenuTitle_Replay_531d8e82-ec44-4149-9bc0-5f9a09cdfd56": {
+"en": "Replay",
+"uk": "Переграти"
+},
+"ButtonName_ReplayDebug_4ae659ae-889d-4e24-8d0a-3507b85dfb1b": {
+"en": "Replay DEBUG",
+"uk": "Повтор (DEBUG)"
+},
+"ButtonName_Replayinisolationmode_910d5100-2f16-400f-93f2-a3f1aa249388": {
+"en": "Replay in isolation mode",
+"uk": "Переграти в ізольованому режимі"
+},
+"HowToPlay_Answer_0552d6be-4ed4-49c5-8040-4e13badc0d93": {
+"en": "Reply",
+"uk": "Відповісти"
+},
+"ButtonName_Reset_786ec5b7-d428-4c89-a1d1-6154e10aa9a3": {
+"en": "Reset",
+"uk": "Скинути"
+},
+"ButtonName_ResetProgression_9fd2c2c7-5b10-46d5-943d-ec9781509751": {
+"en": "Reset Progress",
+"uk": "Скинути прогрес"
+},
+"PopupTitle_ResetProgression_863f6833-9fab-45c1-b541-703967f26332": {
+"en": "Reset Progress",
+"uk": "Скинути прогрес"
+},
+"PopupTitle_ResetSettings_696fae47-5b1a-4014-a535-c975415d4f37": {
+"en": "Reset Settings",
+"uk": "Скинути налаштування"
+},
+"ButtonName_Restartprogressionfromthisscene_934a65a9-ba92-4001-9585-827bc9f013c5": {
+"en": "Restart progress from this scene",
+"uk": "Почати заново з цієї сцени"
+},
+"ButtonName_Resume_046b5360-2811-4dd7-ab69-1bc3c6b6da69": {
+"en": "Resume",
+"uk": "Продовжити"
+},
+"ButtonName_ReturntoMainMenu_ee6abb56-52d5-4cb5-8fef-d772cab2c9c2": {
+"en": "Return to Main Menu",
+"uk": "До головного меню"
+},
+"PopupTitle_ReturnMainMenu_5ee85141-89ef-46a4-b7f5-979131cd7632": {
+"en": "Return to the Main Menu",
+"uk": "До головного меню"
+},
+"ButtonName_RevealOtherConsequences_1382ea05-1338-4344-8e6c-bbc044c4c9ce": {
+"en": "Reveal other Consequences",
+"uk": "Показати інші наслідки"
+},
+"SettingName_VideoScreenResolution_5dff490b-f3dc-4bad-882d-34c6b7646543": {
+"en": "Screen Resolution",
+"uk": "Роздільна здатність"
+},
+"ButtonName_ScreenSize_362efbbc-f817-4853-bc16-88345f242181": {
+"en": "Screen Size",
+"uk": "Розмір зображення"
+},
+"MailPuzzle_Scroll_d1fa779a-02c5-40cb-b91e-841c091c39ca": {
+"en": "Scroll",
+"uk": "Гортати"
+},
+"ButtonName_ChangeUser_05220da0-a978-4906-978a-6bf97f2e553d": {
+"en": "Select User",
+"uk": "Обрати користувача"
+},
+"ButtonName_Options_2354ad6f-1706-44c2-a354-258f63b36b59": {
+"en": "Settings",
+"uk": "Налаштування"
+},
+"ButtonName_Settings_72f297aa-3574-4365-b873-5429d3921425": {
+"en": "Settings",
+"uk": "Налаштування"
+},
+"MenuTitle_Options_8553e65e-68a0-4f6c-8fd6-8cbb72d73fe4": {
+"en": "Settings",
+"uk": "Налаштування"
+},
+"MenuTitle_Settings_74fb0ef4-e0fc-417c-b3d2-7cf8633ffc0d": {
+"en": "Settings",
+"uk": "Налаштування"
+},
+"MenuTitle_Accessibility_378861e2-b967-45f9-8864-a5b5496641b4": {
+"en": "Settings: Accessibility",
+"uk": "Налаштування: доступність"
+},
+"MenuTitle_Audio_e7c3a0a3-da87-468b-8b73-c1bf5a54e97b": {
+"en": "Settings: Audio",
+"uk": "Налаштування: звук"
+},
+"MenuTitle_Controls_b87561b4-d652-4550-b0fe-9371d1e69b0c": {
+"en": "Settings: Controls",
+"uk": "Налаштування: керування"
+},
+"MenuTitle_LanguageAndSubtitles_92b022d7-c517-4db6-ba3c-eb159ff279e0": {
+"en": "Settings: Languages and Subtitles",
+"uk": "Налаштування: мова та субтитри"
+},
+"MenuTitle_PrivacyandDataTracking_783436f0-05c6-4e69-84fc-6eae8a55b04b": {
+"en": "Settings: Privacy and Data Tracking",
+"uk": "Налаштування: конфіденційність"
+},
+"MenuTitle_Video_44dac02e-4f8c-4412-b807-de55d360ac8c": {
+"en": "Settings: Video",
+"uk": "Налаштування: відео"
+},
+"SettingName_VideoShadowQuality_25161bd4-2fd1-412d-8a07-580aef2d5b70": {
+"en": "Shadow Quality",
+"uk": "Якість тіней"
+},
+"HowToPlay_ShowHideText_020eddfb-6662-4a86-8f3c-09e891bd3f64": {
+"en": "Show/Hide Read",
+"uk": "Показати/сховати текст"
+},
+"Hud_DialogueSkip_5365a882-16de-48d7-b92d-b64613d7292d": {
+"en": "Skip",
+"uk": "Пропустити"
+},
+"KeyBinding_DialogueSkip_a37e14c4-9e75-475e-b627-d37d82c54176": {
+"en": "Skip",
+"uk": "Пропустити"
+},
+"KeyBinding_SlowWalk_28769b6a-810e-489a-a06d-ed8f8f5254b5": {
+"en": "Slow Walk",
+"uk": "Повільна хода"
+},
+"SettingValue_TextSmall_096a9557-4c49-4a19-9f6c-c640a4f86c3c": {
+"en": "Small",
+"uk": "Малий"
+},
+"PopupMessage_UnsavedSettings_bf108a77-3851-46fb-a420-81b1d644d7b3": {
+"en": "Some settings have been changed. Are you sure you want to leave the page without applying them?",
+"uk": "Деякі налаштування змінено. Справді залишити сторінку, не застосувавши їх?"
+},
+"SettingName_VolumeSFX_df621228-2181-4e84-ae34-1992e7481e35": {
+"en": "Sound Effects Volume",
+"uk": "Гучність ефектів"
+},
+"Language_Spanish_e145a431-3fd4-4cf0-b2ec-9466ecebd69f": {
+"en": "Spanish",
+"uk": "Іспанська"
+},
+"Misc_SubtitleSpeakerExample_58be908a-9f5b-4950-a5a6-b8106f330094": {
+"en": "Speaker:",
+"uk": "Мовець:"
+},
+"ButtonName_StartEpisode_4f2c0647-8481-4936-9996-fb65eea4ba2c": {
+"en": "Start",
+"uk": "Почати"
+},
+"ButtonName_StartEpisode_2ca9facd-079f-4908-8a08-afc1b3caa922": {
+"en": "Start Chapter",
+"uk": "Почати розділ"
+},
+"ButtonName_StartDemo_73989f64-ad7a-46ae-a1b3-92bae029c0ae": {
+"en": "Start Demo",
+"uk": "Почати демо"
+},
+"Hud_BondTwinChoice_ac961314-e44b-41b6-8857-8e0f1996629b": {
+"en": "Stick to your memory",
+"uk": "Тримайтеся свого спогаду"
+},
+"StorageFormat_ArchivePuzzle_50e2cdfe-b8b3-472a-9dac-181ec292297e": {
+"en": "Storage: {0}",
+"uk": "Сховище: {0}"
+},
+"MailPuzzle_ColumnSubject_3c5587ee-c096-4fdd-a3fc-421d5b5ad313": {
+"en": "Subject",
+"uk": "Тема"
+},
+"MailPuzzle_Subject_7878c333-6404-4caf-a549-4caa1e5ef407": {
+"en": "Subject:",
+"uk": "Тема:"
+},
+"SettingName_SubtitleShow_92bb2930-c99f-40e9-af25-99af736bb485": {
+"en": "Subtitles",
+"uk": "Субтитри"
+},
+"SettingName_SubtitleShowBackground_7796ff60-dbd3-46c5-a57c-b08f1fd8012f": {
+"en": "Subtitles Background",
+"uk": "Тло субтитрів"
+},
+"SettingName_FontSizeSubtitle_85a4d804-b0aa-4df4-be0c-57d9a588428a": {
+"en": "Subtitles Size",
+"uk": "Розмір субтитрів"
+},
+"SettingName_SubtitlesCharacterColor_b66f3143-fa9a-4734-b9d1-805cf1f33ba3": {
+"en": "Subtitles color depending on character",
+"uk": "Колір субтитрів залежно від персонажа"
+},
+"ButtonName_SwitchToCommunity_341c43ac-d4de-492e-9dd8-62a7073b4dd7": {
+"en": "Switch to Community",
+"uk": "До спільноти"
+},
+"ButtonName_SwitchToFriends_2485a9c5-4caa-4b56-bf70-eaee122b76ad": {
+"en": "Switch to Friends",
+"uk": "До друзів"
+},
+"Misc_GameTitle_24b98452-8de9-48af-880e-1c8022fb71fb": {
+"en": "Tell Me Why",
+"uk": "Tell Me Why"
+},
+"Disclaimer_Consequences_cd51a396-dc35-47c4-abab-9d3879197538": {
+"en": "Tell Me Why is a story-based game that takes your choices into account to shape your relationships with other characters. Choose wisely.",
+"uk": "Tell Me Why — це сюжетна гра, де ваші вибори впливають на стосунки з іншими персонажами. Обирайте мудро."
+},
+"Disclaimer_Content_8b5e1866-22c2-427f-af96-233dbeb835c3": {
+"en": "Tell Me Why was developed with guidance from cultural, mental health and transgender advocates. The game portrays intense situations related to family violence and emotional trauma. To learn more about these issues and to find a list of resources, please visit: \n\nwww.tellmewhygame.com/resources",
+"uk": "Гру Tell Me Why створено за консультацій фахівців із питань культури, психічного здоров’я та захисту прав трансгендерних людей. У грі є напружені сцени, пов’язані з насильством у сім’ї та емоційною травмою. Щоб дізнатися більше про ці проблеми та знайти перелік ресурсів, відвідайте:\n\nwww.tellmewhygame.com/resources"
+},
+"SettingName_SubtitleLanguage_9740030d-59f6-44c2-b9ce-f96af3a67d32": {
+"en": "Text Language",
+"uk": "Мова тексту"
+},
+"SettingName_VideoTextureQuality_2e90478f-0ab4-4114-ae11-9f77887268a3": {
+"en": "Texture Quality",
+"uk": "Якість текстур"
+},
+"Misc_AudioLanguageDescription_8ad64edd-1c65-4fc4-b1ab-dad740c04dcb": {
+"en": "The audio language cannot be changed during the game.",
+"uk": "Мову озвучення не можна змінити під час гри."
+},
+"PopupMessage_Downloading_51f1fdee-61ee-49b8-81a6-13cb407fb225": {
+"en": "The chapter is currently downloading. \nPlease Wait.",
+"uk": "Розділ завантажується.\nЗачекайте."
+},
+"PopupMessage_KeyBindingAlreadyUsed_c31f1cfc-40fd-43f9-b89e-93a95d5b37a1": {
+"en": "The key is already in use. Proceed anyway?",
+"uk": "Ця клавіша вже зайнята. Усе одно продовжити?"
+},
+"PopupMessage_DLCMissing_b37043a4-75d2-4900-8527-92b92e934116": {
+"en": "The next chapter is not available yet.",
+"uk": "Наступний розділ ще недоступний."
+},
+"Disclaimer_Saving_14fb71bd-2f88-4f34-aa78-330be21d6bdc": {
+"en": "This game saves automatically when you see this icon. Please do not turn off the game while this icon is displayed.",
+"uk": "Коли видно цей значок, гра автоматично зберігається. Не вимикайте її, доки значок на екрані."
+},
+"PopupMessage_KeyBindingKeyLocked_e13ce102-db60-4863-aab7-5c07649a05db": {
+"en": "This key is locked and cannot be binded.",
+"uk": "Цю клавішу заблоковано, її не можна призначити."
+},
+"Misc_SubtitleExample_a8f5fa4a-7a50-4282-a9ed-6b6643c767bc": {
+"en": "This text is a subtitle example.",
+"uk": "Це приклад субтитрів."
+},
+"PopupMessage_RestartEpisode_8f9503a2-0b67-4b44-873c-f9f91d2d5840": {
+"en": "This will erase your current progress. Proceed anyway?",
+"uk": "Поточний прогрес буде стерто. Усе одно продовжити?"
+},
+"MailPuzzle_To_e86b9c9a-7893-4df2-8660-15d0e0de1a60": {
+"en": "To:",
+"uk": "Кому:"
+},
+"KeyBinding_ToggleReadPanel_e8ea4594-1c2c-4af6-867b-a93746daccb6": {
+"en": "Toggle Read Panel",
+"uk": "Відкрити/закрити панель тексту"
+},
+"Hud_UndefinedKey_63af523f-82dd-4a00-93dc-b5e0dacdf2de": {
+"en": "Undefined",
+"uk": "Не визначено"
+},
+"SettingValue_FPSUnlimited_a54512ab-16b6-4a8b-bebb-1628c435ac75": {
+"en": "Unlimited",
+"uk": "Без обмежень"
+},
+"ButtonName_DyslexiaFont_d3caff12-8004-4f42-9e1b-bdf2dfc77411": {
+"en": "Use Dyslexia-Friendly Font",
+"uk": "Шрифт для людей із дислексією"
+},
+"PasswordPuzzle_User_685b8e99-46da-46d6-9392-6711d22ac634": {
+"en": "User:",
+"uk": "Користувач:"
+},
+"PasswordPuzzle_Validate_57d38cb7-f283-4634-8fc8-2c8fa7f37e07": {
+"en": "Validate Password",
+"uk": "Підтвердити пароль"
+},
+"SettingName_VideoVerticalSynchronization_5ab324d6-d389-4051-ba9f-f6f758c8716d": {
+"en": "Vertical Synchronization",
+"uk": "Вертикальна синхронізація"
+},
+"SettingValue_VeryHigh_60e9b9a9-8e21-4e26-ad7a-7803885443da": {
+"en": "Very High",
+"uk": "Дуже висока"
+},
+"ButtonName_Video_63eb6ef4-5d0e-4cf9-afec-dac00dc0d72e": {
+"en": "Video",
+"uk": "Відео"
+},
+"MenuTitle_AdvancedVideo_b4461b7e-d146-495a-87ad-fb38eab2778d": {
+"en": "Video: Advanced Video",
+"uk": "Відео: додаткові параметри"
+},
+"MenuTitle_Gamma_3a662393-f3aa-4f3d-b807-b7f59b2f58b2": {
+"en": "Video: Gamma",
+"uk": "Відео: гама"
+},
+"MenuTitle_ScreenSize_41eec2d5-2720-4d4c-9041-5f750dfd908b": {
+"en": "Video: Screen Size",
+"uk": "Відео: розмір зображення"
+},
+"SettingName_VideoViewDistance_46f98765-40e3-4a19-b5e5-1178baa6d2fb": {
+"en": "View Distance",
+"uk": "Дальність промальовування"
+},
+"SettingName_VolumeVoices_eae42ebf-9081-4a9a-8e35-3bd9b2b8c55a": {
+"en": "Voices Volume",
+"uk": "Гучність голосів"
+},
+"HowToPlay_Walk_df78d6cb-bb49-48db-bbe5-026552152b36": {
+"en": "Walk",
+"uk": "Ходьба"
+},
+"PopupTitle_Survey_d816d3d6-5e59-4291-885a-c3c622b3eed1": {
+"en": "We value your opinion",
+"uk": "Нам важлива ваша думка"
+},
+"Misc_CameraMouseSmoothingDescription_637716aa-0eed-4e43-893c-52aa10f03c39": {
+"en": "When using the mouse, in order to avoid motion sickness, the camera movements are smoothed.",
+"uk": "Щоб уникнути заколисування, рухи камери під час керування мишею згладжуються."
+},
+"SettingValue_VideoModeWindowed_d119dbb3-ccc6-4e33-840a-17ff724a7489": {
+"en": "Windowed",
+"uk": "У вікні"
+},
+"ButtonName_Yes_23d03f53-cef9-4161-bd2f-76339d29f0b3": {
+"en": "Yes",
+"uk": "Так"
+},
+"SettingValue_Yes_775c423e-d5b1-41db-a86b-9d11dffa7e9b": {
+"en": "Yes",
+"uk": "Так"
+},
+"PopupMessage_LogoutFromXBoxLiveWarning_55f71dc7-8d36-4b95-8ec7-58953e71e259": {
+"en": "You are about to log out from Xbox Live. You will return to the title screen.",
+"uk": "Ви виходите з Xbox Live. Вас буде повернуто на титульний екран."
+},
+"PopupMessage_ResetProgression_31af7d3a-ad2c-4e7a-a67a-6b6ac68a6151": {
+"en": "Your current game progress will be lost and impossible to recover, including your collectibles.",
+"uk": "Поточний прогрес, зокрема колекційні предмети, буде втрачено без можливості відновлення."
+},
+"PopupMessage_ResetProgression_1dcb014a-0ed2-4146-99a5-08764b056a30": {
+"en": "Your current progress will be lost forever. Proceed anyway?",
+"uk": "Поточний прогрес буде втрачено назавжди. Усе одно продовжити?"
+},
+"Misc_ReplayEpisodeModeDescription_85c37929-c071-4281-bf2f-b4ed9c6ff149": {
+"en": "Your current save will be reset to the selected scene. Any unsaved progress will be lost, except for your collectibles.",
+"uk": "Збереження буде скинуто до вибраної сцени. Незбережений прогрес буде втрачено, крім колекційних предметів."
+},
+"Misc_IsolationModeDescription_9f46d40c-95f5-40d9-b179-9dabf5deb4e9": {
+"en": "Your progress in isolation mode will not be saved and won't override your saved game. You may use this mode if you want to replay a scene without altering your save, or search for missing collectibles.",
+"uk": "Прогрес в ізольованому режимі не зберігається й не змінює вашу збережену гру. Скористайтеся ним, щоб переграти сцену, не змінюючи збереження, або знайти пропущені колекційні предмети."
+},
+"Misc_PrivacyDescription_99042399-6ccd-4734-b297-57bae488d5c5": {
+"en": "[PH] Privacy notification [PH]",
+"uk": "[PH] Повідомлення про конфіденційність [PH]"
+},
+"Subtitle_CharacterCCFormat_357bd9be-7846-4877-8198-6d70515ff59b": {
+"en": "[{0}]",
+"uk": "[{0}]"
+},
+"MailPuzzle_TextCutFormat_2649818b-fa83-42a4-8029-b700fbc8bac0": {
+"en": "{0} ...",
+"uk": "{0} ..."
+},
+"Misc_PageSelectorFormat_f1fba749-64a9-4f91-9d64-48d4235d3e85": {
+"en": "{0} / {1}",
+"uk": "{0} / {1}"
+},
+"Subtitle_SpeakerNameFormat_d2187bd3-d5c2-48f9-9fb1-9adf5340639a": {
+"en": "{0}{1}:",
+"uk": "{0}{1}:"
+}
+}
