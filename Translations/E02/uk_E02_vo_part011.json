@@ -1,0 +1,402 @@
+{
+  "|35CE240D48FB7C0B087DFD8F17ADB262": {
+    "en": "Hey, if you're not comfortable talking about this, it's totally cool.",
+    "uk": "Слухай, якщо тобі незручно про це говорити, нічого страшного."
+  },
+  "|E7A56B4A44C04195EA7927B13BEA2514": {
+    "en": "Hey, if you're not comfortable talking about this, it's totally cool.",
+    "uk": "Слухай, якщо тобі незручно про це говорити, нічого страшного."
+  },
+  "|48E7300344E9A911A82143948043AC29": {
+    "en": "Hey, is it cool that we're throwing these toys around?",
+    "uk": "Слухай, нічого, що ми тут розкидаємося цими іграшками?"
+  },
+  "|4816B2224670915564988BB69AEB5CE4": {
+    "en": "Hey, is that your desk? [|2743] I didn't think so. Move on.",
+    "uk": "Гей, це твій стіл? [|2743] Не думаю. Іди далі."
+  },
+  "|2614B6594EBEA789F5FA09AABE69B603": {
+    "en": "Hey, it was NOT funny.",
+    "uk": "Гей, це було НЕ смішно."
+  },
+  "|A657FB684672C4485328EC99578D1678": {
+    "en": "Hey, it's cool if I sample some of these chips, right? I'm starved.",
+    "uk": "Слухай, нічого, якщо я скуштую трохи цих чипсів? Я страшенно зголоднів."
+  },
+  "|8BB57C4848CD958C9F168F9537060439": {
+    "en": "Hey, look what I found!",
+    "uk": "Гей, поглянь, що я знайшов!"
+  },
+  "|0046A2E24CBE837C3AFB469F5A53DD88": {
+    "en": "Hey, multitasker. [|1446] I think you made a mistake, here. [|3466] Total amount should be 36.",
+    "uk": "Гей, майстре на всі руки. [|1446] Здається, ти тут припустився помилки. [|3466] Загальна сума має бути 36."
+  },
+  "|C7BD04264906D26EC21E689C6853F0DF": {
+    "en": "Hey, sometimes old Sam likes to feel fancy.",
+    "uk": "Гей, старий Сем іноді теж любить трохи шику."
+  },
+  "|5F13F33A4670C5FAD55964961070819D": {
+    "en": "Hey, tell you what.",
+    "uk": "Слухай, а знаєш що?"
+  },
+  "|D8BE465E4C87A908E8B4E597FE889C57": {
+    "en": "Hey, that's not cool. [|1556] Sam has a serious problem.",
+    "uk": "Гей, це вже не смішно. [|1556] У Сема серйозна проблема."
+  },
+  "|29F5CD6043EE3775B72478BF12C5C807": {
+    "en": "Hey, the birds ate all the seed already!",
+    "uk": "Гей, птахи вже склювали все насіння!"
+  },
+  "|FBC75C144D55E31F4B48069C1EA1CBE7": {
+    "en": "Hey, they're in here!",
+    "uk": "Гей, вони тут!"
+  },
+  "|60667ED4491B06BC674E41BB3505A7F2": {
+    "en": "Hey, uh… You two got any, uh… 'bear insurance'?",
+    "uk": "Слухайте, е-е… У вас двох є, е-е… «страховка від ведмедів»?"
+  },
+  "|3E18ADD9404CFEBECA1ED7914AEE86D8": {
+    "en": "Hey, we don't have anywhere to be, so, let's just sit awhile.",
+    "uk": "Слухай, нам нікуди поспішати, тож посидьмо ще трохи."
+  },
+  "|2BDE85524E68955162AA8E93327CD0BB": {
+    "en": "Hey, we don't need anything up there. Come on…",
+    "uk": "Гей, нам там нагорі нічого не треба. Ходімо…"
+  },
+  "|DE22BBFC45A9094C480309AD3C43AF6D": {
+    "en": "Hey, what are you doing?",
+    "uk": "Гей, що ти робиш?"
+  },
+  "|63DBFF1C4305F51D83A7D48FBAAE5077": {
+    "en": "Hey, what are you two up to over there?",
+    "uk": "Гей, що ви там удвох замислили?"
+  },
+  "|68C25E7A40A00867FA9E01B639BBA270": {
+    "en": "Hey, what did I say?",
+    "uk": "Гей, що я казав?"
+  },
+  "|7DAF363048BD5E34023A94B7122685C3": {
+    "en": "Hey, which one's Brown's car?",
+    "uk": "Гей, котра з них машина Брауна?"
+  },
+  "|5535A1E4466C4C3B6F7699A8A7201D7C": {
+    "en": "Hey, whoever packs the most gets the big couch tonight!",
+    "uk": "Гей, хто запакує найбільше речей, тому сьогодні дістанеться великий диван!"
+  },
+  "|94F625BA42519C0B0891DD9F1EAFCB4F": {
+    "en": "Hey, you do realize I can hear you right?",
+    "uk": "Гей, ти ж розумієш, що я тебе чую?"
+  },
+  "|C56AD4BE4E411E2E98594AACB139DB0F": {
+    "en": "Hey, you feeling this?",
+    "uk": "Гей, тобі це подобається?"
+  },
+  "|855E63904C502D892B2CEBA2CFE60182": {
+    "en": "Hey, you know I have a cousin who works in Yosemite!",
+    "uk": "Гей, знаєш, у мене є кузен, який працює в Йосеміті!"
+  },
+  "|2C21ACC4464F866A006F1EA55E4A7E19": {
+    "en": "Hey, you know I only need one more hit to win, right?",
+    "uk": "Гей, знаєш, мені залишилося лише одне влучання до перемоги, так?"
+  },
+  "|3A92E8364B5EC4E316DC70B6D04541D6": {
+    "en": "Hey, you know the drill.  [|2310] Chin up.",
+    "uk": "Гей, сам знаєш, що робити.  [|2310] Не падай духом."
+  },
+  "|C4675745443D894F2F9B4DBDFEB67896": {
+    "en": "Hey, you remember the ad for this? [|2490] What was their slogan again?",
+    "uk": "Гей, пам’ятаєш рекламу цього? [|2490] Який у них там був слоган?"
+  },
+  "|23E74F87449395EC5341538F08C24096": {
+    "en": "Hey, you should remember that sales pitch for when we have another buyer.",
+    "uk": "Гей, запам’ятай цю промову — стане в пригоді, коли знайдеться інший покупець."
+  },
+  "|1BDD21344E4546741DD61C90B5DFE81D": {
+    "en": "Hey, you're that nice gal from the Vecchi store-- [|2679] Alyson, right?",
+    "uk": "Гей, ти ж та мила дівчина з крамниці Веккі— [|2679] Елісон, так?"
+  },
+  "|1AF54A9A4A43F1D063B644ACD3B47D85": {
+    "en": "Hey.",
+    "uk": "Гей."
+  },
+  "|2CEEA6574578A21FCC00E49135208379": {
+    "en": "Hey.",
+    "uk": "Привіт."
+  },
+  "|50B2F218428FDB41B56F7C82CF847A96": {
+    "en": "Hey.",
+    "uk": "Агов."
+  },
+  "|8354BDB5433EC4972987BD8FA1177156": {
+    "en": "Hey.",
+    "uk": "Гей."
+  },
+  "|FAF88A2743348AA4B2EF5CBD1DA8A887": {
+    "en": "Hey.",
+    "uk": "Привіт."
+  },
+  "|748690464372D0EC4FD9EEAF234C347E": {
+    "en": "Hey. I know that was hard, but… you did the right thing.",
+    "uk": "Слухай. Я знаю, що це було важко, але… ти вчинив правильно."
+  },
+  "|DA5EE1E242DB9A81293F079DEAEC6AD3": {
+    "en": "Hey. [|842] Water under the bridge.",
+    "uk": "Гей. [|842] Що було, те загуло."
+  },
+  "|BD187886497806A887A986B35F8E3F67": {
+    "en": "Hey... [|1571] Doesn't that carving look like the Secret Keeper from the Book of Goblins?",
+    "uk": "Слухай… [|1571] Тобі не здається, що це різьблення схоже на Хранительку Таємниць із «Книги гоблінів»?"
+  },
+  "|2C632A2845C0F017D949B6A59443A82C": {
+    "en": "Hey… Can I ask you a question?",
+    "uk": "Слухай… Можна тебе дещо запитати?"
+  },
+  "|B475D32B47627FF9AE54F8BD79AA3633": {
+    "en": "Hey… [|1307] I really am sorry I gave Tina an answer without talking to you first.",
+    "uk": "Слухай… [|1307] Мені справді шкода, що я відповів Тіні, не поговоривши спершу з тобою."
+  },
+  "|8903342F406B6F2EF890238264B29B4D": {
+    "en": "Hey… [|1916] Where ever 'Ranger Tyler' ends up next…",
+    "uk": "Слухай… [|1916] Куди б не подався далі «рейнджер Тайлер»…"
+  },
+  "|21D25BE445C3250BB0854D938AA26DCC": {
+    "en": "He… Hello? [|3009] Hello?",
+    "uk": "Ге… Агов? [|3009] Агов?"
+  },
+  "|9CED59594AB3DF5098139EAAC0694146": {
+    "en": "He… Prefered staying neutral.",
+    "uk": "Він… Волів зберігати нейтралітет."
+  },
+  "|9E8E5B8545039F537F8642AABA74E0B8": {
+    "en": "Hi Uncle!",
+    "uk": "Привіт, дядьку!"
+  },
+  "|B80921704E0739F8FB6FD7A81A090137": {
+    "en": "Hi hun. [|1070] I've got someone who is super interested in seeing the house!",
+    "uk": "Привіт, люба. [|1070] Тут є людина, яка страшенно хоче оглянути будинок!"
+  },
+  "|884782C948F81198CA070E9C7DA48031": {
+    "en": "Hi. [|1008] I hope we're not intruding.",
+    "uk": "Вітаю. [|1008] Сподіваюся, ми не заважаємо."
+  },
+  "|627D387A429BC3764ED85885F268707F": {
+    "en": "High school. Best damn fullback around. Well, 'til… 'Til I got hurt.",
+    "uk": "У старшій школі. Найкращий фулбек у окрузі. Ну, аж поки… поки не травмувався."
+  },
+  "|6BC9C8FF40BDE1478F179DAF6D572B67": {
+    "en": "His folks were dead on the money with that one.",
+    "uk": "Його батьки мали цілковиту рацію щодо цього."
+  },
+  "|691A78B74CCFC9571025FBB72848BC77": {
+    "en": "Historically speaking, the government taking weapons away from my people [|3450] has not gone well for us.",
+    "uk": "Історично склалося так, що вилучення зброї урядом у мого народу [|3450] ніколи не закінчувалося для нас добром."
+  },
+  "|33CFB13F46C3603CE6400DA071A10242": {
+    "en": "Historically speaking, the government taking weapons away from my people [|3600]  has not gone well for us.",
+    "uk": "Історично склалося так, що вилучення зброї урядом у мого народу [|3600]  ніколи не закінчувалося для нас добром."
+  },
+  "|F4F3F1E1468A71E19CB4E6B9A4B510B3": {
+    "en": "Hit it.",
+    "uk": "Давай!"
+  },
+  "|DEF1C9A44F462F960EDAB8BA5D116920": {
+    "en": "Hit me.",
+    "uk": "Бий мене."
+  },
+  "|B73B50CC4B36D0DF0B974EABA04671A9": {
+    "en": "Hmm, 'fitting in'… [|2089] there's a concept.",
+    "uk": "Хм, «бути своїм»… [|2089] Цікава думка."
+  },
+  "|E8504DC04A5AE4674DEDD1A7185BC209": {
+    "en": "Hmm, I could use that ball…",
+    "uk": "Хм, мені знадобиться той м’яч…"
+  },
+  "|7A7D6CF64F0BE1B66952C3A15DD5D077": {
+    "en": "Hmm, [|1411] none of the valuable stuff's missing.",
+    "uk": "Хм, [|1411] нічого цінного не зникло."
+  },
+  "|8610BF4B4DD11B55E2EAE5A839F7C666": {
+    "en": "Hmm, justice, [|2277] kind of ironic, huh?",
+    "uk": "Хм, справедливість, [|2277] іронічно, правда?"
+  },
+  "|A4FF347F41A1749A619669BE39429CB5": {
+    "en": "Hmm, now that we have electricity, [|2232] maybe I should grab some microwave dinners.",
+    "uk": "Хм, тепер, коли в нас є електрика, [|2232] може, прихопити готової їжі для мікрохвильовки."
+  },
+  "|DC0CC20C459DE0B471B09B8EB5AAABD4": {
+    "en": "Hmm. It's a perfect day for a spooky hike in the woods.",
+    "uk": "Хм. Саме такий день ідеально пасує для моторошної прогулянки лісом."
+  },
+  "|8FE2437644ED73758B04A3A10ACB155A": {
+    "en": "Hmm. [|1757]  [|1764] Alright… [|3026] I'll let that one pass, Missy.",
+    "uk": "Хм. [|1757]  [|1764] Гаразд… [|3026] Цього разу тобі це зійде з рук, панночко."
+  },
+  "|1736DD494DF41903C34D7AB87AB5663C": {
+    "en": "Hmm. [|879] Where could we possibly find a tool to do that?",
+    "uk": "Хм. [|879] Де ж нам знайти інструмент для такого?"
+  },
+  "|278149FF40563A28EC6DFD938ADBB053": {
+    "en": "Hmm… pretty big guy...",
+    "uk": "Хм… здоровенний тип…"
+  },
+  "|1B9405044B704A04B3D367B0ADF9F5AD": {
+    "en": "Hmm… what do you know: not it.",
+    "uk": "Хм… хто б міг подумати: не я."
+  },
+  "|267D6A1A4C810F7C5762F2BC7D99E3F7": {
+    "en": "Hoho, not always! [|1713] And you can't fend off a bear with smartass remarks, y'know?",
+    "uk": "Ого, не завжди! [|1713] І від ведмедя самими дотепними відповідями не відженешся, знаєш?"
+  },
+  "|D80205F4409F3430276C129FC3E705D8": {
+    "en": "Hold on! [|1002] Do you feel that?!",
+    "uk": "Стривай! [|1002] Ти це відчуваєш?!"
+  },
+  "|073995EE42ADA0E08ED1A2898EA99D8B": {
+    "en": "Hold on, let me count this.",
+    "uk": "Зачекай, дай порахую."
+  },
+  "|59BAE31142489315095F67B76B4671F0": {
+    "en": "Hold up your fish!",
+    "uk": "Підніми свою рибину!"
+  },
+  "|E9505C3D48B4A248C19542B139841F55": {
+    "en": "Holy shit! [|1499] That's what I like to hear!",
+    "uk": "Ого, чорт забирай! [|1499] Оце мені подобається!"
+  },
+  "|D46AAE894145075B663D8986BF7EBD50": {
+    "en": "Holy shit… [|2227] Do you remember what Tessa said [|3648] about Mary-Ann 'running around with married men'?",
+    "uk": "Чорт забирай… [|2227] Пам’ятаєш, що Тесса казала [|3648] про те, що Мері-Енн «крутила романи з одруженими чоловіками»?"
+  },
+  "|5C83587A49F242F3DA266A9535E76004": {
+    "en": "Home… We're home.",
+    "uk": "Дім… Ми вдома."
+  },
+  "|5CE72A9E434C3F0729C92FB9CD093416": {
+    "en": "Honestly, [|1294] it's beautiful.",
+    "uk": "Чесно кажучи, [|1294] це прекрасно."
+  },
+  "|679B26024BB6935ED402B7BCACA20AE1": {
+    "en": "Honestly: yeah. [|3005] You might be one of a kind, Tyler Ronan.",
+    "uk": "Чесно? Так. [|3005] Ти, мабуть, єдиний у своєму роді, Тайлере Ронане."
+  },
+  "|820EE08F4D57D4701B30F9A45702509D": {
+    "en": "Hope you guys are planning to burn some sage in that new apartment.",
+    "uk": "Сподіваюся, ви плануєте обкурити шавлією нову квартиру."
+  },
+  "|D6614C2249A02076C2A315903B60DC39": {
+    "en": "How about Tom? He busy?",
+    "uk": "А як щодо Тома? Він зайнятий?"
+  },
+  "|E990A3FE40EABBD823B65CA0356C6C55": {
+    "en": "How about saying someone's climbing the fence!",
+    "uk": "Як щодо того, щоб сказати, що хтось перелазить через паркан!"
+  },
+  "|5645B44540B8D37F7786E886B8638F96": {
+    "en": "How are we doing?",
+    "uk": "Як справи?"
+  },
+  "|BF631B6A42D6CC4FA30668AB7549998E": {
+    "en": "How are you, old girl? [|1852] Long time no see.",
+    "uk": "Ну як ти, стара? [|1852] Скільки літ, скільки зим."
+  },
+  "|CE61F7CD42526839F2BFEAB28C1D9907": {
+    "en": "How can you be sure? We were eavesdropping!",
+    "uk": "Звідки тобі знати? Ми ж підслуховували!"
+  },
+  "|CB03C1F14B48FA2D4C9527B9F30DBE7D": {
+    "en": "How can you tell?",
+    "uk": "Як ти це визначаєш?"
+  },
+  "|916FDF1D4EF0643D969DCEA01EA9C602": {
+    "en": "How did that tune go again?",
+    "uk": "Як там ішла та мелодія?"
+  },
+  "|C372441D4F5AD5072E27B894AD71449B": {
+    "en": "How did that tune go again?",
+    "uk": "Як там ішла та мелодія?"
+  },
+  "|6453114548274A16486808AF269985BF": {
+    "en": "How did you find out about the JCE?",
+    "uk": "Як ти дізнався про JCE?"
+  },
+  "|7EE5B5AD421F5A74A94C92AE91FCAF44": {
+    "en": "How do we keep remembering the same things so differently?",
+    "uk": "Як так виходить, що ми пам’ятаємо ті самі події настільки по-різному?"
+  },
+  "|C2E36840430EF71AC42DC7A0A4220469": {
+    "en": "How do you know I'm wrong? [|1144] There's no way you can see them from over there.",
+    "uk": "Звідки ти знаєш, що я помиляюся? [|1144] Звідти їх ніяк не розгледіти."
+  },
+  "|7BDE449D42AA6789B89EC490DFC03250": {
+    "en": "How do you like them apples?",
+    "uk": "Ну як тобі таке?"
+  },
+  "|83AE38DF43FFE492B12E689D9C5B3E38": {
+    "en": "How exactly did she hear about it so fast?",
+    "uk": "Як саме вона так швидко про це дізналася?"
+  },
+  "|215978234714CC14DE9AA1A0F3C95C91": {
+    "en": "How is Linda? [|1537] I feel like I haven't seen her in months…",
+    "uk": "Як там Лінда? [|1537] Мені здається, я не бачив її вже кілька місяців…"
+  },
+  "|FD93734A40CE59E3207C218C47482B1C": {
+    "en": "How long is it gonna take exactly?",
+    "uk": "Скільки саме це займе часу?"
+  },
+  "|04C6353B4B321C02D331B6BC7F0C02A3": {
+    "en": "How old is Brown?",
+    "uk": "Скільки років Брауну?"
+  },
+  "|76EB276849A900F17E084C84F4AAFF72": {
+    "en": "How the hell did he know the box was in the barn? [|3359] You didn't know it was there, right?",
+    "uk": "Як, у біса, він дізнався, що скринька була в сараї? [|3359] Ти ж не знав, що вона там, правда?"
+  },
+  "|9A5E933947252089EE59E4B36CA65075": {
+    "en": "How very generous of you.",
+    "uk": "Ну який ти щедрий."
+  },
+  "|718941D2463D8A72B9E118A99031E869": {
+    "en": "How very noncommittal of you.",
+    "uk": "Ну й ухильно ти відповів."
+  },
+  "|1D3295774BE7398C7972869955DA4E1C": {
+    "en": "How'd you get stuck working reception?",
+    "uk": "Як тебе занесло працювати на рецепції?"
+  },
+  "|DCF35FF9434773179687CBA20F4AC0A4": {
+    "en": "How's Delos treating you so far?",
+    "uk": "Як тобі поки що в Делос-Кросингу?"
+  },
+  "|F92B5D60473E20705C16A4B008318859": {
+    "en": "How's it going?",
+    "uk": "Як справи?"
+  },
+  "|8B2BA02D4E752E1C6DE970A42C17143A": {
+    "en": "How's… [|1494] school?",
+    "uk": "Як там… [|1494] школа?"
+  },
+  "|A79BF1CF4DC57D00DF754D8CB15EABA8": {
+    "en": "Huh, I wasn't really expecting that. [|2992] But, cool. [|3982] I guess I own a knife now?",
+    "uk": "Хм, я не зовсім цього очікував. [|2992] Але гаразд. [|3982] Виходить, тепер у мене є ніж?"
+  },
+  "|5486D1B24A3731817D6ACC8DEAA1D05E": {
+    "en": "Huh, Tom invited Eddy over for dinner?",
+    "uk": "О, Том запросив Едді на вечерю?"
+  },
+  "|D423F85645B43B1B438B2382725B13D9": {
+    "en": "Huh, [|1027] we keep bumping into each other, don't we?",
+    "uk": "О, [|1027] ми постійно натикаємося одне на одного, правда?"
+  },
+  "|795DDB744F0227917FB2B2BCF15399BC": {
+    "en": "Huh, [|1132] birch and fireweed?!",
+    "uk": "О, [|1132] береза й іван-чай?!"
+  },
+  "|4393B7B24AD52AEBC1ED50A96B76CD92": {
+    "en": "Huh, badass.",
+    "uk": "Ого, крутяк."
+  },
+  "|49F6E1DF49D13D6AB852309F2FD60845": {
+    "en": "Huh, building a house right next to a cemetery… [|3565] Hard to think of a worse idea than that.",
+    "uk": "Хм, будувати будинок просто біля цвинтаря… [|3565] Важко придумати гіршу ідею."
+  }
+}
