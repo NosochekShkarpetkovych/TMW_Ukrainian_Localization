@@ -4,12 +4,15 @@
 
 | Оригінал | Українською | Примітка |
 |---|---|---|
+| Alexander | Олександр | Перевізник |
 | Alyson Ronan | Елісон Ронан | |
 | Tyler Ronan | Тайлер Ронан | Чоловічий рід |
 | Tom | Том | |
 | Eddie Brown | Едді Браун | |
 | Tessa Vecchi | Тесса Веккі | |
 | Mary-Ann Ronan | Мері-Енн Ронан | |
+| Michael Abila | Майкл Абіла | |
+| Sam Kansky | Сем Кански | |
 | Kanski | Кански | Звіряти написання з контекстом |
 | Greggs | Ґреггс | |
 | Holt | Холт | |
@@ -23,6 +26,11 @@
 | Book of Goblins | Книга гоблінів |
 | Bond | Зв’язок |
 | Delos Crossing | Делос-Кросинг |
+| Voice (ability) | Голос | Надприродна здатність персонажів |
+| Rashomon | Расьомон |
+| Camp of the Graced Waters | Табір Благодатних Вод |
+| Camp of the Transitional Spirit | Табір Перехідного Духу |
+| Virtue Seekers Youth Camp | Молодіжний табір «Шукачі чеснот» |
 
 ## Стиль
 
