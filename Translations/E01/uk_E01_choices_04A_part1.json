@@ -1,0 +1,126 @@
+{
+  "STB_Choices_E01_04A|E01_04A_BeaverLodge_SellingCommentaryChoice_FullOfPsychoticMemories_307A0922FB2A458B8454501DCA259095": {
+    "en": "\"Full of psychotic memories!\"",
+    "uk": "«Повно психотичних спогадів!»"
+  },
+  "STB_Choices_E01_04A|E01_04A_BeaverLodge_SellingCommentaryChoice_InTheAssOfTheWorld_10B8046B122E47AF8948C6E4F8F42309": {
+    "en": "\"In the ass of the world!\"",
+    "uk": "«У дупі світу!»"
+  },
+  "STB_Choices_E01_04A|E01_04A_MaskOnWall_MaskChoice_AreTheyAuthentic_DB4A396FD0A048748BD91A00AB9D3E16": {
+    "en": "Are these authentic?",
+    "uk": "Вони справжні?"
+  },
+  "STB_Choices_E01_04A|E01_04A_TryToOpenMotherDoor_ForceTheDoorChoice_BreakDownTheDoor_468F4915842E4FEB83F4A62FD49074C6": {
+    "en": "Break down the door",
+    "uk": "Виламати двері"
+  },
+  "STB_Choices_E01_04A|E01_04A_TryToOpenMotherDoor_ForceTheDoorGenericChoice_BreakDownTheDoor_8AC355BA30B44447BF90C3EF14475F02": {
+    "en": "Break down the door",
+    "uk": "Виламати двері"
+  },
+  "STB_Choices_E01_04A|E01_04A_FreshMemoriesTessa_GiftedChoice_TessaWasCool_561C1399FCC04100BA5CD9800D714ACB": {
+    "en": "Cool when she came over",
+    "uk": "З нею було весело, коли вона приходила"
+  },
+  "STB_Choices_E01_04A|E01_04A_TalkyWalky_WalkieTalkiesGameChoice_Copy_4622450756B747EFA254A4F264E73598": {
+    "en": "Copy that",
+    "uk": "Прийнято"
+  },
+  "STB_Choices_E01_04A|E01_04A_Fishing_FishingMemoriesChoice_DoYouStillFish_89F87CFDB9CD428184337F27CEC71DBE": {
+    "en": "Do you still fish?",
+    "uk": "Ти ще рибалиш?"
+  },
+  "STB_Choices_E01_04A|E01_04A_FreshMemoriesTessa_GiftedChoice_YouThinkYoureGifted_F2D06F82EFE347D9BA618E4A5F467866": {
+    "en": "Do you think so?",
+    "uk": "Гадаєш?"
+  },
+  "STB_Choices_E01_04A|E01_04A_BackToLifeSecluded_ThingsWereSimpleChoice_INeverHadToGrowUp_ECB0562249164DEF8F8C5C8D1BE964B7": {
+    "en": "Don't know much of adult stuff",
+    "uk": "Я не дуже розуміюся на дорослих справах"
+  },
+  "STB_Choices_E01_04A|E01_04A_SisterDialKitchen_FeelingsAboutReturnChoice_BetterThanIThought_29CCDA40573248708A55DCC776101E7C": {
+    "en": "Easier than I thought",
+    "uk": "Легше, ніж я думав"
+  },
+  "STB_Choices_E01_04A|E01_04A_RemindSouvenir__CheckingOutOurRoom_4173FE0CF4BB431682B43FDD1C5E34B5": {
+    "en": "Gonna check out our room",
+    "uk": "Піду огляну нашу кімнату"
+  },
+  "STB_Choices_E01_04A|E01_04A_BacktoLifeMountains_FreedomChoice_INeverAppreciatedIt_5E6214A6A9C347FF8A802A33F9149CA2": {
+    "en": "I appreciate it way more",
+    "uk": "Тепер я ціную це значно більше"
+  },
+  "STB_Choices_E01_04A|E01_04A_GlueInDrawer_FixingThingsChoice_ILoveFixingThings_0D39952EF45840E29B0C20D64A0CEE2C": {
+    "en": "I love fixing things",
+    "uk": "Мені подобається все лагодити"
+  },
+  "STB_Choices_E01_04A|E01_04A_MotherCalendarCrossDate_BirthdayGiftsChoice_IMeanIt_8D5B1311AD634CCCBFC73C5CE644AD07": {
+    "en": "I mean it",
+    "uk": "Я серйозно"
+  },
+  "STB_Choices_E01_04A|E01_04A_SisterOffersHelp_TylerReactionAlysonHelpFirstTimeChoice_INeedMoreTime_E9F389947B3D43CDADCE526C76A69A06": {
+    "en": "I need more time",
+    "uk": "Мені потрібно більше часу"
+  },
+  "STB_Choices_E01_04A|E01_04A_SisterOffersHelp_TylerReactionAlysonHelpGenericChoice_INeedMoreTime_ECB2E5FB38A24FCDA0BCE89F27BA2C8D": {
+    "en": "I need more time",
+    "uk": "Мені потрібно більше часу"
+  },
+  "STB_Choices_E01_04A|E01_04A_SisterOffersHelp_TylerReactionAlysonHelpFirstTimeChoice_INeedSomeHelp_EF81DE6378FA4600955F168291CE8FAB": {
+    "en": "I need some help",
+    "uk": "Мені потрібна допомога"
+  },
+  "STB_Choices_E01_04A|E01_04A_SisterOffersHelp_TylerReactionAlysonHelpGenericChoice_INeedSomeHelp_C330C9244165448D9A39DF02397F8601": {
+    "en": "I need some help",
+    "uk": "Мені потрібна допомога"
+  },
+  "STB_Choices_E01_04A|E01_04A_MotherCalendarCrossDate_CalendarReactionChoice_IOweYouForTenBirthdays_B2E58E46AEB446499A90D1309D85EAE3": {
+    "en": "I owe you for ten birthdays",
+    "uk": "Я тобі винен за всі десять днів народження"
+  },
+  "STB_Choices_E01_04A|E01_04A_SisterAAdvices_SisterCluesChoice_IThinkIGotIt_C22CEC04D54C4B7AB83BCABBEC3B94AF": {
+    "en": "I think I got it",
+    "uk": "Здається, я зрозумів"
+  },
+  "STB_Choices_E01_04A|E01_04A_GlueInDrawer_FixingThingsChoice_IWishSheFixedHerself_73ECF52B93C642A88171548B5AA10217": {
+    "en": "I wish she fixed herself",
+    "uk": "От би вона сама себе полагодила"
+  },
+  "STB_Choices_E01_04A|E01_04A_SisterOffersHelp_TylerReactionAlysonHelpFirstTimeChoice_ImNotStupid_3F00986D043F49A99FAF2B37700899F0": {
+    "en": "I'm not stupid",
+    "uk": "Я не дурний"
+  },
+  "STB_Choices_E01_04A|E01_04A_TwinsPictureOnWall_MaryAnnPicturesChoice_TakingThemMadeHerHappy_6B0EF2B4A05D4473A8C319C11CA1F512": {
+    "en": "It made her smile",
+    "uk": "Це змушувало її усміхатися"
+  },
+  "STB_Choices_E01_04A|E01_04A_TwinsPictureOnWall_MaryAnnPicturesChoice_ItWasAnnoying_5B8CDC81677A4F949474903C9B71C8F8": {
+    "en": "Kinda annoying",
+    "uk": "Трохи дратувало"
+  },
+  "STB_Choices_E01_04A|E01_04A_BenchConversation_BenchMemoriesChoice_LeaveBench_F0C0A3D4C1BA4C4184AADE1D909F3266": {
+    "en": "Let's get inside",
+    "uk": "Заходьмо всередину"
+  },
+  "STB_Choices_E01_04A|E01_04A_ClimbTrees_ClimbingTreesMemoriesChoice_WhoHasnt_EA2EE31CC4304D03AC404715E609286C": {
+    "en": "Living life to the fullest",
+    "uk": "Жити на повну"
+  },
+  "STB_Choices_E01_04A|E01_04A_ClimbTrees_ClimbingTreesMemoriesChoice_MaryAnnFlipped_E583F06C1EAE4B32A2F4424370C6D534": {
+    "en": "Mary-Ann flipped out",
+    "uk": "Мері-Енн розлютилася"
+  },
+  "STB_Choices_E01_04A|E01_04A_Fishing_FishingMemoriesChoice_SheWatchedUsClose_D9414096D50D426995F31B5B663DC290": {
+    "en": "Mary-Ann watched us close",
+    "uk": "Мері-Енн пильно за нами стежила"
+  },
+  "STB_Choices_E01_04A|E01_04A_SisterAAdvices_GiftsCluesChoice_Nevermind_71C7CE93989347E8A1D01C4864127DB1": {
+    "en": "Nevermind",
+    "uk": "Неважливо"
+  },
+  "STB_Choices_E01_04A|E01_04A_TalkyWalky_WalkieTalkiesGameChoice_NoNeedOfWalkiesTalkies_533DAE97F4954E64BC2796FA9417B07B": {
+    "en": "No need for walkie-talkies",
+    "uk": "Рації нам ні до чого"
+  }
+}
