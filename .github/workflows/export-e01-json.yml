@@ -1,0 +1,36 @@
+name: Export E01 translation sources
+
+on:
+  push:
+    paths:
+      - ".github/workflows/export-e01-json.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  export:
+    runs-on: windows-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Package E01 JSON sources
+        shell: pwsh
+        run: |
+          $files = Get-ChildItem -Path "Translations/E01" -Filter "*.json" -File
+          if ($files.Count -lt 80) {
+            throw "Expected the complete E01 translation set; found only $($files.Count) JSON files."
+          }
+          New-Item -ItemType Directory -Force -Path "$env:RUNNER_TEMP/e01-source" | Out-Null
+          Copy-Item -Path $files.FullName -Destination "$env:RUNNER_TEMP/e01-source"
+          Compress-Archive -Path "$env:RUNNER_TEMP/e01-source/*" -DestinationPath "$env:RUNNER_TEMP/E01-translation-sources.zip" -CompressionLevel Optimal
+          Get-FileHash "$env:RUNNER_TEMP/E01-translation-sources.zip" -Algorithm SHA256 | Format-List
+
+      - name: Upload source archive
+        uses: actions/upload-artifact@v4
+        with:
+          name: E01-translation-sources
+          path: ${{ runner.temp }}/E01-translation-sources.zip
+          if-no-files-found: error
+          retention-days: 3
