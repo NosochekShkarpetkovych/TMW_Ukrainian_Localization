@@ -1,0 +1,62 @@
+{
+  "STB_GameTexts_E03_04A_Quests|Main_PuzzleCan_2b4c7637-c8ca-4940-aa6a-209b24f50a26": {
+    "en": "Find something to help Sam",
+    "uk": "Знайди щось, що допоможе Сему."
+  },
+  "STB_GameTexts_E03_04A_Quests|Main_GetInside_e914db66-5cc9-4234-ad39-8671f9d9b3af": {
+    "en": "Get inside the Shipyard and talk to Sam",
+    "uk": "Потрап до судноверфі та поговори із Семом."
+  },
+  "STB_GameTexts_E03_04A_Quests|Main_ExploreHouse_80e11007-4af3-465a-8ccf-30a5ea83b581": {
+    "en": "Look through Sam's souvenir box",
+    "uk": "Переглянь коробку із сувенірами Сема."
+  },
+  "STB_GameTexts_E03_04A_Quests|Main_SitWithHim_3be211a5-2c4d-4bc3-9863-73c31cd4e71c": {
+    "en": "Sit with Sam",
+    "uk": "Посиди з Семом."
+  },
+  "STB_GameTexts_E03_04A_Quests|Main_Explore_1269f043-be74-4d68-a869-0c75da1f7bf7": {
+    "en": "Talk to Sam",
+    "uk": "Поговори із Семом."
+  },
+  "STB_GameTexts_E03_04A_Quests|Main_Puzzle_7b27f6ad-1e76-42da-9148-09199891b882": {
+    "en": "Wait for Sam to be available",
+    "uk": "Зачекай, доки Сем звільниться."
+  },
+  "STB_GameTexts_E03_04A_Quests|Puzzle_FindLubricant_4bad4650-53e5-4e23-962d-dadf003aa151": {
+    "en": "or find something to help him",
+    "uk": "або знайди щось, що йому допоможе"
+  },
+  "STB_GameTexts_E03_04A_Reads|OldAAChip_Read_d90bf59c-d62d-4022-a44b-439cff2f7164": {
+    "en": "3 months recovery",
+    "uk": "3 місяці одужання"
+  },
+  "STB_GameTexts_E03_04A_Reads|LegalPaper1_Read_53820f32-ee02-4d39-beee-e1a608adf4bd": {
+    "en": "ALASKA FIRST JUDICIAL DISTRICT COURT\n\nRe: STATE OF ALASKA\nVs\nSamuel Kansky\n\nCAUSE NO.:32-H13-1116-00014\nDATE OF VIOLATION: 11/16/14\nVIOLATION:  DUI\n\nSUMMONS/NOTICE TO APPEAR\nYou are hereby summoned to appear in answer of this complaint on the following date and time.\n\nTime : 03:30PM\nDate : December 13th\nPlace : Room #6\nCourt appearance is mandatory. Failure to appear will result in the issuance of an arrest warrant.",
+    "uk": "СУД ПЕРШОГО СУДОВОГО ОКРУГУ АЛЯСКИ\n\nУ справі: ШТАТ АЛЯСКА\nпроти\nSamuel Kansky\n\nНОМЕР СПРАВИ: 32-H13-1116-00014\nДАТА ПОРУШЕННЯ: 11/16/14\nПОРУШЕННЯ: керування транспортом у стані сп’яніння (DUI)\n\nПОВІСТКА / ПОВІДОМЛЕННЯ ПРО ЯВКУ ДО СУДУ\nЦим вас зобов’язують з’явитися у відповідь на цю скаргу в зазначені нижче дату й час.\n\nЧас: 15:30\nДата: 13 грудня\nМісце: кімната № 6\nЯвка до суду обов’язкова. У разі неявки буде видано ордер на арешт."
+  },
+  "STB_GameTexts_E03_04A_Reads|AssociationSign_Read_ef06855d-a016-4374-a190-7562ea685e52": {
+    "en": "ALASKAN FISHERMEN'S ASSOCIATION",
+    "uk": "АСОЦІАЦІЯ РИБАЛОК АЛЯСКИ"
+  },
+  "STB_GameTexts_E03_04A_Reads|Newspaper_Read_35688449-36bd-4f3f-b5ba-f10c24f487ec": {
+    "en": "ALASKAN OCEAN INSTITUTE RAISES FLAG ON OCEAN ACIDIFICATION\n\nOysters are vanishing at unprecedented rates due to increased acidification of ocean waters. \n\nRising levels of carbon dioxide and a steep drop in pH are threatening the survival of all ocean organisms, leading some marine scientists to fear the worst. \n",
+    "uk": "ІНСТИТУТ ОКЕАНУ АЛЯСКИ Б’Є НА СПОЛОХ ЧЕРЕЗ ЗАКИСЛЕННЯ ОКЕАНУ\n\nЧерез зростання кислотності океанічних вод устриці зникають безпрецедентно швидкими темпами. \n\nЗростання рівня вуглекислого газу та різке падіння pH загрожують виживанню всіх океанічних організмів, і деякі морські науковці побоюються найгіршого."
+  },
+  "STB_GameTexts_E03_04A_Reads|AstronomyBook_Read_06bcad3d-7e09-4459-a2a2-4daf2fb076e1": {
+    "en": "An Encyclopedia of Astronomy",
+    "uk": "Енциклопедія астрономії"
+  },
+  "STB_GameTexts_E03_04A_Reads|LegalPaper3_Read_65ea3f96-4bd4-42d8-a8d2-4ae1f55b0d29": {
+    "en": "BALLOT PAPERS\nAlaskan Fishermen's Association\nElection of Southeast regional representative – National Executive Member\n\nVoting instructions: Vote by marking an X in the box next to your chosen candidate. You may vote for only ONE candidate.\n\nCandidate name / Mark X\nJonathan Shelby \nMichael Wang Jr.",
+    "uk": "ВИБОРЧИЙ БЮЛЕТЕНЬ\nАсоціація рибалок Аляски\nВибори регіонального представника південно-східного регіону — члена національного виконавчого комітету\n\nІнструкція для голосування: позначте X у клітинці біля обраного кандидата. Можна проголосувати лише за ОДНОГО кандидата.\n\nІм’я кандидата / Позначка X\nJonathan Shelby \nMichael Wang Jr."
+  },
+  "STB_GameTexts_E03_04A_Reads|BananaSign_Read_9a06a07a-e999-4460-bb59-32f10107454a": {
+    "en": "BANANAS ARE BAD LUCK ON BOAT! \n\nLEAVE ON SHORE OR SPLIT!",
+    "uk": "БАНАНИ НА ЧОВНІ ПРИНОСЯТЬ НЕВДАЧУ! \n\nЗАЛИШТЕ НА БЕРЕЗІ АБО РОЗРІЖТЕ НАВПІЛ!"
+  },
+  "STB_GameTexts_E03_04A_Reads|LubeCompressedAir_Read_e8b9232f-4ff2-4a47-bf07-c96eba6b4482": {
+    "en": "Compressed Air",
+    "uk": "Стиснене повітря"
+  }
+}
