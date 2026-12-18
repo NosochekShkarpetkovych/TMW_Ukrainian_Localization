@@ -1,0 +1,442 @@
+{
+  "STB_CustomAttribute_ClosedCaptioningEnum|ClosedCaptioningEnum_Amused": {
+    "en": "Amused",
+    "uk": "Весело"
+  },
+  "STB_CustomAttribute_ClosedCaptioningEnum|ClosedCaptioningEnum_Angry": {
+    "en": "Angry",
+    "uk": "Сердито"
+  },
+  "STB_CustomAttribute_ClosedCaptioningEnum|ClosedCaptioningEnum_Annoyed": {
+    "en": "Annoyed",
+    "uk": "Роздратовано"
+  },
+  "STB_CustomAttribute_ClosedCaptioningEnum|ClosedCaptioningEnum_Awkward": {
+    "en": "Awkward",
+    "uk": "Ніяково"
+  },
+  "STB_CustomAttribute_ClosedCaptioningEnum|ClosedCaptioningEnum_Beat Boxing": {
+    "en": "Beat Boxing",
+    "uk": "Бітбокс"
+  },
+  "STB_CustomAttribute_ClosedCaptioningEnum|ClosedCaptioningEnum_Boasting": {
+    "en": "Boasting",
+    "uk": "Хизування"
+  },
+  "STB_CustomAttribute_ClosedCaptioningEnum|ClosedCaptioningEnum_Choking up": {
+    "en": "Choking up",
+    "uk": "Голос зривається"
+  },
+  "STB_CustomAttribute_ClosedCaptioningEnum|ClosedCaptioningEnum_Chuckling": {
+    "en": "Chuckling",
+    "uk": "Підсміюється"
+  },
+  "STB_CustomAttribute_ClosedCaptioningEnum|ClosedCaptioningEnum_Coughing": {
+    "en": "Coughing",
+    "uk": "Кашляє"
+  },
+  "STB_CustomAttribute_ClosedCaptioningEnum|ClosedCaptioningEnum_Crying": {
+    "en": "Crying",
+    "uk": "Плаче"
+  },
+  "STB_CustomAttribute_ClosedCaptioningEnum|ClosedCaptioningEnum_Cynical": {
+    "en": "Cynical",
+    "uk": "Цинічно"
+  },
+  "STB_CustomAttribute_ClosedCaptioningEnum|ClosedCaptioningEnum_Deep Breath": {
+    "en": "Deep Breath",
+    "uk": "Глибокий вдих"
+  },
+  "STB_CustomAttribute_ClosedCaptioningEnum|ClosedCaptioningEnum_Deep breath": {
+    "en": "Deep breath",
+    "uk": "Глибокий вдих"
+  },
+  "STB_CustomAttribute_ClosedCaptioningEnum|ClosedCaptioningEnum_Disoriented": {
+    "en": "Disoriented",
+    "uk": "Дезорієнтовано"
+  },
+  "STB_CustomAttribute_ClosedCaptioningEnum|ClosedCaptioningEnum_Embarrassed": {
+    "en": "Embarrassed",
+    "uk": "Зніяковіло"
+  },
+  "STB_CustomAttribute_ClosedCaptioningEnum|ClosedCaptioningEnum_From downstairs": {
+    "en": "From downstairs",
+    "uk": "З нижнього поверху"
+  },
+  "STB_CustomAttribute_ClosedCaptioningEnum|ClosedCaptioningEnum_Goblin Voice": {
+    "en": "Goblin Voice",
+    "uk": "Голосом гобліна"
+  },
+  "STB_CustomAttribute_ClosedCaptioningEnum|ClosedCaptioningEnum_Grossed out": {
+    "en": "Grossed out",
+    "uk": "З огидою"
+  },
+  "STB_CustomAttribute_ClosedCaptioningEnum|ClosedCaptioningEnum_Grunting": {
+    "en": "Grunting",
+    "uk": "Кректання"
+  },
+  "STB_CustomAttribute_ClosedCaptioningEnum|ClosedCaptioningEnum_Happy": {
+    "en": "Happy",
+    "uk": "Щасливо"
+  },
+  "STB_CustomAttribute_ClosedCaptioningEnum|ClosedCaptioningEnum_Hesitant": {
+    "en": "Hesitant",
+    "uk": "Невпевнено"
+  },
+  "STB_CustomAttribute_ClosedCaptioningEnum|ClosedCaptioningEnum_Imitating": {
+    "en": "Imitating",
+    "uk": "Передражнює"
+  },
+  "STB_CustomAttribute_ClosedCaptioningEnum|ClosedCaptioningEnum_Imitating Uncle Williams' voice": {
+    "en": "Imitating Uncle Williams' voice",
+    "uk": "Передражнює голос дядька Вільямса"
+  },
+  "STB_CustomAttribute_ClosedCaptioningEnum|ClosedCaptioningEnum_Imitating buzzer noise": {
+    "en": "Imitating buzzer noise",
+    "uk": "Імітує звук зумера"
+  },
+  "STB_CustomAttribute_ClosedCaptioningEnum|ClosedCaptioningEnum_Inaudible": {
+    "en": "Inaudible",
+    "uk": "Нерозбірливо"
+  },
+  "STB_CustomAttribute_ClosedCaptioningEnum|ClosedCaptioningEnum_Ironic": {
+    "en": "Ironic",
+    "uk": "Іронічно"
+  },
+  "STB_CustomAttribute_ClosedCaptioningEnum|ClosedCaptioningEnum_Italian accent": {
+    "en": "Italian accent",
+    "uk": "З італійським акцентом"
+  },
+  "STB_CustomAttribute_ClosedCaptioningEnum|ClosedCaptioningEnum_Jokingly": {
+    "en": "Jokingly",
+    "uk": "Жартома"
+  },
+  "STB_CustomAttribute_ClosedCaptioningEnum|ClosedCaptioningEnum_Laughing": {
+    "en": "Laughing",
+    "uk": "Сміється"
+  },
+  "STB_CustomAttribute_ClosedCaptioningEnum|ClosedCaptioningEnum_Muffled": {
+    "en": "Muffled",
+    "uk": "Приглушено"
+  },
+  "STB_CustomAttribute_ClosedCaptioningEnum|ClosedCaptioningEnum_Mumbling": {
+    "en": "Mumbling",
+    "uk": "Бурмоче"
+  },
+  "STB_CustomAttribute_ClosedCaptioningEnum|ClosedCaptioningEnum_Muttering": {
+    "en": "Muttering",
+    "uk": "Бубонить собі під ніс"
+  },
+  "STB_CustomAttribute_ClosedCaptioningEnum|ClosedCaptioningEnum_Nervous": {
+    "en": "Nervous",
+    "uk": "Нервово"
+  },
+  "STB_CustomAttribute_ClosedCaptioningEnum|ClosedCaptioningEnum_Nostalgic": {
+    "en": "Nostalgic",
+    "uk": "Ностальгійно"
+  },
+  "STB_CustomAttribute_ClosedCaptioningEnum|ClosedCaptioningEnum_Numb": {
+    "en": "Numb",
+    "uk": "Заціпеніло"
+  },
+  "STB_CustomAttribute_ClosedCaptioningEnum|ClosedCaptioningEnum_Panicked": {
+    "en": "Panicked",
+    "uk": "У паніці"
+  },
+  "STB_CustomAttribute_ClosedCaptioningEnum|ClosedCaptioningEnum_Panting": {
+    "en": "Panting",
+    "uk": "Важко дихає"
+  },
+  "STB_CustomAttribute_ClosedCaptioningEnum|ClosedCaptioningEnum_Panting heavily": {
+    "en": "Panting heavily",
+    "uk": "Важко й часто дихає"
+  },
+  "STB_CustomAttribute_ClosedCaptioningEnum|ClosedCaptioningEnum_Panting lightly": {
+    "en": "Panting lightly",
+    "uk": "Легко дихає"
+  },
+  "STB_CustomAttribute_ClosedCaptioningEnum|ClosedCaptioningEnum_Peeved": {
+    "en": "Peeved",
+    "uk": "Роздратовано"
+  },
+  "STB_CustomAttribute_ClosedCaptioningEnum|ClosedCaptioningEnum_Pensive": {
+    "en": "Pensive",
+    "uk": "Замислено"
+  },
+  "STB_CustomAttribute_ClosedCaptioningEnum|ClosedCaptioningEnum_Playful": {
+    "en": "Playful",
+    "uk": "Грайливо"
+  },
+  "STB_CustomAttribute_ClosedCaptioningEnum|ClosedCaptioningEnum_Radio noise": {
+    "en": "Radio noise",
+    "uk": "Радіоперешкоди"
+  },
+  "STB_CustomAttribute_ClosedCaptioningEnum|ClosedCaptioningEnum_Reading": {
+    "en": "Reading",
+    "uk": "Читає"
+  },
+  "STB_CustomAttribute_ClosedCaptioningEnum|ClosedCaptioningEnum_Sad": {
+    "en": "Sad",
+    "uk": "Сумно"
+  },
+  "STB_CustomAttribute_ClosedCaptioningEnum|ClosedCaptioningEnum_Sarcastic": {
+    "en": "Sarcastic",
+    "uk": "Саркастично"
+  },
+  "STB_CustomAttribute_ClosedCaptioningEnum|ClosedCaptioningEnum_Scared": {
+    "en": "Scared",
+    "uk": "Налякано"
+  },
+  "STB_CustomAttribute_ClosedCaptioningEnum|ClosedCaptioningEnum_Scoffing": {
+    "en": "Scoffing",
+    "uk": "Глузливо"
+  },
+  "STB_CustomAttribute_ClosedCaptioningEnum|ClosedCaptioningEnum_Screaming": {
+    "en": "Screaming",
+    "uk": "Волання"
+  },
+  "STB_CustomAttribute_ClosedCaptioningEnum|ClosedCaptioningEnum_Shaken": {
+    "en": "Shaken",
+    "uk": "Приголомшено"
+  },
+  "STB_CustomAttribute_ClosedCaptioningEnum|ClosedCaptioningEnum_Sighing": {
+    "en": "Sighing",
+    "uk": "Зітхає"
+  },
+  "STB_CustomAttribute_ClosedCaptioningEnum|ClosedCaptioningEnum_Singing": {
+    "en": "Singing",
+    "uk": "Співає"
+  },
+  "STB_CustomAttribute_ClosedCaptioningEnum|ClosedCaptioningEnum_Slurring": {
+    "en": "Slurring",
+    "uk": "Нечітко вимовляє слова"
+  },
+  "STB_CustomAttribute_ClosedCaptioningEnum|ClosedCaptioningEnum_Sniffing": {
+    "en": "Sniffing",
+    "uk": "Шморгає носом"
+  },
+  "STB_CustomAttribute_ClosedCaptioningEnum|ClosedCaptioningEnum_Stuttering": {
+    "en": "Stuttering",
+    "uk": "Затинається"
+  },
+  "STB_CustomAttribute_ClosedCaptioningEnum|ClosedCaptioningEnum_Surprised breath": {
+    "en": "Surprised breath",
+    "uk": "Здивований вдих"
+  },
+  "STB_CustomAttribute_ClosedCaptioningEnum|ClosedCaptioningEnum_Taunting": {
+    "en": "Taunting",
+    "uk": "Дражнить"
+  },
+  "STB_CustomAttribute_ClosedCaptioningEnum|ClosedCaptioningEnum_Uneasy": {
+    "en": "Uneasy",
+    "uk": "Стривожено"
+  },
+  "STB_CustomAttribute_ClosedCaptioningEnum|ClosedCaptioningEnum_Voice breaking": {
+    "en": "Voice breaking",
+    "uk": "Голос зривається"
+  },
+  "STB_CustomAttribute_ClosedCaptioningEnum|ClosedCaptioningEnum_Voice breaking up": {
+    "en": "Voice breaking up",
+    "uk": "Голос тремтить"
+  },
+  "STB_CustomAttribute_ClosedCaptioningEnum|ClosedCaptioningEnum_Whispering": {
+    "en": "Whispering",
+    "uk": "Шепоче"
+  },
+  "STB_CustomAttribute_ClosedCaptioningEnum|ClosedCaptioningEnum_Yelling": {
+    "en": "Yelling",
+    "uk": "Кричить"
+  },
+  "STB_GameTexts_E01_GEN_ClosedCaptioning|E01_04A_BrotherAEntersByHatch_SisterAKnocks_635c0158-943b-4b6a-ab8d-c9e0e808a32a": {
+    "en": "[Alyson knocks at the door]",
+    "uk": "[Елісон стукає у двері]"
+  },
+  "STB_GameTexts_E01_GEN_ClosedCaptioning|E01_04C_HairCut_SisterCLaughsNervously_13d8fd38-7dad-4f46-afce-2b632463d6d7": {
+    "en": "[Alyson laughs nervously]",
+    "uk": "[Елісон нервово сміється]"
+  },
+  "STB_GameTexts_E01_GEN_ClosedCaptioning|E01_04C_HairCut_SisterCDeepBreath_6f9cd69d-7fcf-436d-8b7f-35bafb29d35b": {
+    "en": "[Alyson takes a deep breath]",
+    "uk": "[Елісон глибоко вдихає]"
+  },
+  "STB_GameTexts_E01_GEN_ClosedCaptioning|E01_07A_MurderNight_MotherCriesOut_24c6250f-f428-411a-abfa-c6610b1fe692": {
+    "en": "[Mary-Ann cries out in pain]",
+    "uk": "[Мері-Енн кричить від болю]"
+  },
+  "STB_GameTexts_E01_GEN_ClosedCaptioning|E01_04C_HairCut_MotherRummaging_4814cc9e-b733-4b40-92fc-ea0bbd35fe7c": {
+    "en": "[Mary-Ann rummaging through things]",
+    "uk": "[Мері-Енн риється серед речей]"
+  },
+  "STB_GameTexts_E01_GEN_ClosedCaptioning|E01_05A_ShoppingCheckoutMeetShopWife_DoorOpening_d0f99ac9-a91e-48b8-9c2c-970d8041a632": {
+    "en": "[automatic door opening]",
+    "uk": "[автоматичні двері відчиняються]"
+  },
+  "STB_GameTexts_E01_GEN_ClosedCaptioning|E01_04A_FirstArrivalRonanHouse_BirdsChirping_beb34678-4f62-4a7f-806b-e1cc850cadc2": {
+    "en": "[birds chirping]",
+    "uk": "[щебет птахів]"
+  },
+  "STB_GameTexts_E01_GEN_ClosedCaptioning|E01_03A_CarDialogue_BoatHonks_68eddda4-ac07-4a9d-a1ff-1e23154c14da": {
+    "en": "[boat honks]",
+    "uk": "[гуде човен]"
+  },
+  "STB_GameTexts_E01_GEN_ClosedCaptioning|E01_04C_HairCut_CalmMusic_009529af-55fe-4f18-9470-ee5b06797b72": {
+    "en": "[calm music playing]",
+    "uk": "[грає спокійна музика]"
+  },
+  "STB_GameTexts_E01_GEN_ClosedCaptioning|E01_05A_PlaySongReaction_TwinsCLaugh_d6e5e652-7bfa-48bb-8951-92f4e2c7fa8b": {
+    "en": "[childish laughs]",
+    "uk": "[дитячий сміх]"
+  },
+  "STB_GameTexts_E01_GEN_ClosedCaptioning|E01_04A_FirstArrivalRonanHouse_DoorLockNotTurning_cf30308b-578c-4653-8bea-1922a4a16238": {
+    "en": "[door lock not turning]",
+    "uk": "[замок не повертається]"
+  },
+  "STB_GameTexts_E01_GEN_ClosedCaptioning|E01_04A_FirstArrivalRonanHouse_DoorLockTurning_f651e9c7-e868-4d42-b5bb-747288f58a38": {
+    "en": "[door lock turning]",
+    "uk": "[повертається замок]"
+  },
+  "STB_GameTexts_E01_GEN_ClosedCaptioning|E01_04A_TwinsEnterBedroomPuzzleSolved_DoorUnlocks_981ed923-115d-49b2-9bdc-9aea922558d8": {
+    "en": "[door unlocks]",
+    "uk": "[двері відмикаються]"
+  },
+  "STB_GameTexts_E01_GEN_ClosedCaptioning|E01_04A_BrotherAFindsPrivateDiary_DramaticMusic_05fa55de-7e9f-4c99-bf63-f83f101c159a": {
+    "en": "[dramatic music playing]",
+    "uk": "[грає драматична музика]"
+  },
+  "STB_GameTexts_E01_GEN_ClosedCaptioning|E01_04C_HairCut_DramaticMusic_fcbba42a-3efe-49b9-9260-4001972d8243": {
+    "en": "[dramatic music playing]",
+    "uk": "[грає драматична музика]"
+  },
+  "STB_GameTexts_E01_GEN_ClosedCaptioning|E01_05A_GEN_EvidenceFound_77103627-8fe0-4183-a94e-8189f9e91a63": {
+    "en": "[evidence found]",
+    "uk": "[знайдено доказ]"
+  },
+  "STB_GameTexts_E01_GEN_ClosedCaptioning|E01_04A_FirstArrivalRonanHouse_GateClosing_ace14a33-7ede-40ff-a462-9db7de28c9bd": {
+    "en": "[gate closing]",
+    "uk": "[зачиняється хвіртка]"
+  },
+  "STB_GameTexts_E01_GEN_ClosedCaptioning|E01_02A_Reunion_HopefulMusic_8daacab2-25ba-4267-8268-ae2c5e0d88f3": {
+    "en": "[hopeful music playing]",
+    "uk": "[грає сповнена надії музика]"
+  },
+  "STB_GameTexts_E01_GEN_ClosedCaptioning|E01_01A_BrotherCInterrogation_KeyTwisting_1b1c6aca-920b-4599-8643-2683740a8010": {
+    "en": "[key twisting in door]",
+    "uk": "[ключ повертається в замку]"
+  },
+  "STB_GameTexts_E01_GEN_ClosedCaptioning|E01_04B_FishermanGivingHouseKeys_KeysJingling_1f1efb2a-2825-4857-8519-072d47a10bbe": {
+    "en": "[keys jingling]",
+    "uk": "[брязкіт ключів]"
+  },
+  "STB_GameTexts_E01_GEN_ClosedCaptioning|E01_04A_GEN_MemoryNearby_a3123b27-bcf8-4098-bdff-f82baed33dd5": {
+    "en": "[memory nearby]",
+    "uk": "[поруч спогад]"
+  },
+  "STB_GameTexts_E01_GEN_ClosedCaptioning|E01_04C_HairCut_MotherMumbling_a879a402-d86a-426b-9ef2-f81edb6b5b6f": {
+    "en": "[mumbling nervously]",
+    "uk": "[нервове бурмотіння]"
+  },
+  "STB_GameTexts_E01_GEN_ClosedCaptioning|E01_05A_GEN_BondMusicClearer_ba8b778b-ac3e-4c10-bd25-151f5043f295": {
+    "en": "[music becomes clearer]",
+    "uk": "[музика стає виразнішою]"
+  },
+  "STB_GameTexts_E01_GEN_ClosedCaptioning|E01_03A_FirstInspector_NostalgicMusic_36e85c17-ffde-4286-bf05-26600fbe7b83": {
+    "en": "[nostalgic music playing]",
+    "uk": "[грає ностальгійна музика]"
+  },
+  "STB_GameTexts_E01_GEN_ClosedCaptioning|E01_04A_BenchConversation_NostalgicMusic_0d2f31c6-b92b-4ade-8263-eb36f2afe38b": {
+    "en": "[nostalgic music playing]",
+    "uk": "[грає ностальгійна музика]"
+  },
+  "STB_GameTexts_E01_GEN_ClosedCaptioning|E01_04A_BrotherAEntersByHatch_NostalgicMusic_c04e31fa-a663-43ca-ba2b-cb3b3353f1e7": {
+    "en": "[nostalgic music playing]",
+    "uk": "[грає ностальгійна музика]"
+  },
+  "STB_GameTexts_E01_GEN_ClosedCaptioning|E01_04A_FirstArrivalRonanHouse_NostalgicMusic_3bcc3dcd-3cd8-4a71-ae6d-87898cad9119": {
+    "en": "[nostalgic music playing]",
+    "uk": "[грає ностальгійна музика]"
+  },
+  "STB_GameTexts_E01_GEN_ClosedCaptioning|E01_04B_DebriefDiaryFound_NostalgicMusic_23d1cd71-3c53-4188-b1fe-a8dc4edcb140": {
+    "en": "[nostalgic music playing]",
+    "uk": "[грає ностальгійна музика]"
+  },
+  "STB_GameTexts_E01_GEN_ClosedCaptioning|E01_05A_GEN_PuzzleSolved_25de172d-59cc-4afc-8833-036ca3be2e7b": {
+    "en": "[puzzle solved]",
+    "uk": "[загадку розв’язано]"
+  },
+  "STB_GameTexts_E01_GEN_ClosedCaptioning|E01_01A_BrotherCInterrogation_RainFalling_df64536b-00e4-4716-a558-876facbc2503": {
+    "en": "[rain falling]",
+    "uk": "[шумить дощ]"
+  },
+  "STB_GameTexts_E01_GEN_ClosedCaptioning|E01_05A_GEN_RightAnswerSelected_b0900cd3-0678-473b-a602-12681d51c385": {
+    "en": "[right answer selected]",
+    "uk": "[вибрано правильну відповідь]"
+  },
+  "STB_GameTexts_E01_GEN_ClosedCaptioning|E01_03A_GiftGiving_RingSplash_05cf54cf-caf9-4fc3-a025-3467ae230b07": {
+    "en": "[ring splashes]",
+    "uk": "[перстень падає у воду]"
+  },
+  "STB_GameTexts_E01_GEN_ClosedCaptioning|E0_04A_MotherArguePrivateDiary_SadMusic_c2087078-0e68-4b03-bb0d-ef1d7cd0c43f": {
+    "en": "[sad music playing]",
+    "uk": "[грає сумна музика]"
+  },
+  "STB_GameTexts_E01_GEN_ClosedCaptioning|E01_04C_HairCut_ScissorsClipping_ae15db3b-db81-4a0e-8ccf-a7c9597148ec": {
+    "en": "[scissors clipping]",
+    "uk": "[клацають ножиці]"
+  },
+  "STB_GameTexts_E01_GEN_ClosedCaptioning|E01_04A_BrotherAFindsPrivateDiary_BrotherCSobbing_14b53c76-bc9c-498f-bcd6-f1421ebd3cf9": {
+    "en": "[sobbing]",
+    "uk": "[ридання]"
+  },
+  "STB_GameTexts_E01_GEN_ClosedCaptioning|E01_05A_GEN_SongPlaying_51dd49c4-753b-4b13-86ed-b5d20d6d5316": {
+    "en": "[song playing]",
+    "uk": "[грає пісня]"
+  },
+  "STB_GameTexts_E01_GEN_ClosedCaptioning|E01_05A_PlaySongReaction_SongStarts_2e86dfdf-c955-4824-b8e1-a483ce37f2f1": {
+    "en": "[song starts playing]",
+    "uk": "[починає грати пісня]"
+  },
+  "STB_GameTexts_E01_GEN_ClosedCaptioning|E01_05A_GEN_SongStopping_346898e0-0b61-46cb-a3b3-48491e57318c": {
+    "en": "[song stops playing]",
+    "uk": "[пісня стихає]"
+  },
+  "STB_GameTexts_E01_GEN_ClosedCaptioning|E01_06A_ChildrenPlanMemoryReaction_MusicPlaying_e892c85e-e28c-4341-bd52-13e7b8e64ee9": {
+    "en": "[suspenseful music playing]",
+    "uk": "[грає напружена музика]"
+  },
+  "STB_GameTexts_E01_GEN_ClosedCaptioning|E01_07A_MurderNight_SuspensfulMusic_1b930b51-1379-4dd7-8ed7-6a061ff149ee": {
+    "en": "[suspenseful music playing]",
+    "uk": "[грає напружена музика]"
+  },
+  "STB_GameTexts_E01_GEN_ClosedCaptioning|E01_01A_BrotherCInterrogation_ThunderRoar_69c05816-c1e2-480c-b148-05040730b113": {
+    "en": "[thunder roars]",
+    "uk": "[гримить грім]"
+  },
+  "STB_GameTexts_E01_GEN_ClosedCaptioning|E01_07A_MurderNight_ThunderRoars_fb590dda-b07e-41e5-a469-06551c6efdb7": {
+    "en": "[thunder roars]",
+    "uk": "[гримить грім]"
+  },
+  "STB_GameTexts_E01_GEN_ClosedCaptioning|E01_02A_IntroPrepareReunion_UpbeatMusic_406dcfac-782d-449b-95bf-bf5f54707ad3": {
+    "en": "[upbeat music playing]",
+    "uk": "[грає бадьора музика]"
+  },
+  "STB_GameTexts_E01_GEN_ClosedCaptioning|E01_05A_ShopWifeMotherArgument_UpbeatSong_1b448b86-09db-4a6f-8378-5abeaa272e5f": {
+    "en": "[upbeat song playing in the background]",
+    "uk": "[на тлі грає бадьора пісня]"
+  },
+  "STB_GameTexts_E01_GEN_ClosedCaptioning|E01_05A_ShopWifeMotherArgument_UpbeatSongMoreLoudly_51a5bd5a-11e5-4cce-87f5-a9bd06664af5": {
+    "en": "[upbeat song plays more loudly]",
+    "uk": "[бадьора пісня звучить голосніше]"
+  },
+  "STB_GameTexts_E01_GEN_ClosedCaptioning|E01_06A_ChiefDroppingVaseMemory_VaseCrash_4cac2b2f-2179-434b-8df9-b356d794fceb": {
+    "en": "[vase breaks]",
+    "uk": "[ваза розбивається]"
+  },
+  "STB_GameTexts_E01_GEN_ClosedCaptioning|E01_03A_WhaleAppearance_WhaleBreathing_5e0d6ecb-57c5-43a3-81ce-90e77bc95a9d": {
+    "en": "[whale breathing]",
+    "uk": "[кит дихає]"
+  },
+  "STB_GameTexts_E01_GEN_ClosedCaptioning|E01_04A_MotherArguePrivateDiary_BrotherCCrying_151634f5-be8f-418b-9e34-a875ccff1b73": {
+    "en": "[young Tyler crying]",
+    "uk": "[маленький Тайлер плаче]"
+  }
+}
