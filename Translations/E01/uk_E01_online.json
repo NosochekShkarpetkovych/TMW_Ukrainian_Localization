@@ -1,0 +1,90 @@
+{
+  "STB_GameTexts_E01_GEN_Online|PC_NoLogin_7448b7c6-d00b-4b4c-81dd-9a340cf23c5b": {
+    "en": "A connected profile is required.",
+    "uk": "Потрібен підключений профіль."
+  },
+  "STB_GameTexts_E01_GEN_Online|XBoxOne_NoLogin_e5d3dd8d-07a3-4921-b183-e77426520a66": {
+    "en": "A profile that is signed in to Xbox Live is required.",
+    "uk": "Потрібен профіль, у якому виконано вхід до Xbox Live."
+  },
+  "STB_GameTexts_E01_GEN_Online|PC_UpdateNeeded_ac952b33-3f62-4c6f-bbd5-9130873b3f31": {
+    "en": "A required update is available on the network. To use this feature, please apply the update.",
+    "uk": "У мережі доступне обов’язкове оновлення. Щоб скористатися цією функцією, установіть його."
+  },
+  "STB_GameTexts_E01_GEN_Online|XBoxOne_UpdateNeeded_a37ca3e0-e71d-4171-aae6-dc542944f70d": {
+    "en": "A required update is available on the network. To use this feature, please apply the update.",
+    "uk": "У мережі доступне обов’язкове оновлення. Щоб скористатися цією функцією, установіть його."
+  },
+  "STB_GameTexts_E01_GEN_Online|PC_SignInWithWrongProfile_7ff4fd2c-071a-468d-b323-73d6472e183b": {
+    "en": "Active profile was signed out. Please sign in to the active profile to resume gameplay.",
+    "uk": "З активного профілю вийшли. Увійдіть у нього, щоб продовжити гру."
+  },
+  "STB_GameTexts_E01_GEN_Online|XBoxOne_SignInWithWrongProfile_779f769e-efa4-44a2-99f5-c1b44fef4ce0": {
+    "en": "Active profile was signed out. Please sign in to the active profile to resume gameplay.",
+    "uk": "З активного профілю вийшли. Увійдіть у нього, щоб продовжити гру."
+  },
+  "STB_GameTexts_E01_GEN_Online|PC_SignInChange_a957f919-efc9-4a6d-b19d-8aa4150297b6": {
+    "en": "Active profile was signed out. Returning to the Title Screen.",
+    "uk": "З активного профілю вийшли. Повернення до початкового екрана."
+  },
+  "STB_GameTexts_E01_GEN_Online|XBoxOne_SignInChange_6ef690da-8752-49d8-b6c0-b1836464cb82": {
+    "en": "Active profile was signed out. Returning to the Title Screen.",
+    "uk": "З активного профілю вийшли. Повернення до початкового екрана."
+  },
+  "STB_GameTexts_E01_GEN_Online|PC_ButCancel_1560e3c7-a639-4551-a50b-b79d8bef6654": {
+    "en": "Cancel",
+    "uk": "Скасувати"
+  },
+  "STB_GameTexts_E01_GEN_Online|XBoxOne_ButCancel_61068fbf-0715-489f-a742-a6e7bac6de62": {
+    "en": "Cancel",
+    "uk": "Скасувати"
+  },
+  "STB_GameTexts_E01_GEN_Online|PC_NetworkError_7034eb16-b138-4f45-a74f-b08506bce63b": {
+    "en": "Cannot connect to the Internet. Please check your connection settings and try again.",
+    "uk": "Не вдалося підключитися до інтернету. Перевірте налаштування з’єднання та спробуйте ще раз."
+  },
+  "STB_GameTexts_E01_GEN_Online|XBoxOne_NetworkError_910990b1-001b-476f-bf6e-f2e878347dbb": {
+    "en": "Cannot connect to the Internet. Please check your connection settings and try again.",
+    "uk": "Не вдалося підключитися до інтернету. Перевірте налаштування з’єднання та спробуйте ще раз."
+  },
+  "STB_GameTexts_E01_GEN_Online|PC_ButContinue_725007d1-7ef3-4481-8fdb-98615ed1e290": {
+    "en": "Continue",
+    "uk": "Продовжити"
+  },
+  "STB_GameTexts_E01_GEN_Online|XBoxOne_ButContinue_7cc599d8-d8e4-4cb5-8119-720aeabaedd8": {
+    "en": "Continue",
+    "uk": "Продовжити"
+  },
+  "STB_GameTexts_E01_GEN_Online|PC_ControllerDisconnected_2802f023-3679-4cc8-85eb-7bf41bf5377b": {
+    "en": "Controller disconnected. Please reconnect your controller.",
+    "uk": "Контролер від’єднано. Під’єднайте його знову."
+  },
+  "STB_GameTexts_E01_GEN_Online|XBoxOne_ControllerDisconnected_8080ea4c-fade-4f85-9dc8-399cb4e7417e": {
+    "en": "Controller disconnected. Please reconnect your controller.",
+    "uk": "Контролер від’єднано. Під’єднайте його знову."
+  },
+  "STB_GameTexts_E01_GEN_Online|PC_ButTitleScreen_a4709e69-46fb-45cf-bc29-c82e24d71d00": {
+    "en": "Return to title screen",
+    "uk": "Повернутися на початковий екран"
+  },
+  "STB_GameTexts_E01_GEN_Online|XBoxOne_ButTitleScreen_58f7f078-29bc-4dfb-9687-31a4b1bfced7": {
+    "en": "Return to title screen",
+    "uk": "Повернутися на початковий екран"
+  },
+  "STB_GameTexts_E01_GEN_Online|PC_ButSignIn_6fc6bca6-2978-42ab-90bb-701dec573c3d": {
+    "en": "Sign in",
+    "uk": "Увійти"
+  },
+  "STB_GameTexts_E01_GEN_Online|XBoxOne_ButSignIn_59693279-ad05-48b8-ac51-45fc5a8bb288": {
+    "en": "Sign in",
+    "uk": "Увійти"
+  },
+  "STB_GameTexts_E01_GEN_Online|PC_ParentalControlLock_2c43cb71-71a4-4b5d-89a3-0eecb852288a": {
+    "en": "Thank you for your interest, we're sorry you are not eligible to play the game due to an age restriction.",
+    "uk": "Дякуємо за інтерес. На жаль, через вікові обмеження ви не можете грати в цю гру."
+  },
+  "STB_GameTexts_E01_GEN_Online|XboxOne_ParentalControlLock_857bcab1-f4c1-4a67-b6b9-639c92651d81": {
+    "en": "Thank you for your interest, we're sorry you are not eligible to play the game due to an age restriction.",
+    "uk": "Дякуємо за інтерес. На жаль, через вікові обмеження ви не можете грати в цю гру."
+  }
+}
