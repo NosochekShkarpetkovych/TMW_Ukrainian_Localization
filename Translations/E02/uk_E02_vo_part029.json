@@ -1,0 +1,402 @@
+{
+  "|6FF8D2AB463BD0C99142A78ED062A474": {
+    "en": "We'll be there.",
+    "uk": "Ми будемо там."
+  },
+  "|59BEA0C24ED609280156138D184B3DA1": {
+    "en": "We'll catch up later, okay?",
+    "uk": "Поговоримо пізніше, гаразд?"
+  },
+  "|4878E7674BCD04898967D2AE6C3DD077": {
+    "en": "We'll catch up later, yeah?",
+    "uk": "Ще поговоримо, добре?"
+  },
+  "|659A2BB7404EF6043F02A99D25656AEC": {
+    "en": "We'll get another buyer.",
+    "uk": "Знайдемо іншого покупця."
+  },
+  "|20FEBE84436987030CADE6A496823323": {
+    "en": "We'll have to fix that.",
+    "uk": "Доведеться це полагодити."
+  },
+  "|182086A44ACEF3075E79FFACCC700E13": {
+    "en": "We'll have to go out to the Buzzard Hole to test that out.",
+    "uk": "Доведеться з'їздити до Баззард-Гоул і випробувати це."
+  },
+  "|077D4ECC405E74D753D8A6A08920D108": {
+    "en": "We'll see each other soon then. [|4210] Stop crying, silly.",
+    "uk": "Скоро знову побачимося. [|4210] Не плач, дурненька."
+  },
+  "|97FA6DF14372A821335E44A6316E7F30": {
+    "en": "We'll see.",
+    "uk": "Побачимо."
+  },
+  "|3D868484489CCEBF950730B42C70882A": {
+    "en": "We're done, because I believe something different then you?",
+    "uk": "Ми закінчили, бо я вірю в інше, ніж ти?"
+  },
+  "|19C6B91B433A2EAE0A70AAB4EFA25AA8": {
+    "en": "We're going to go, I just… I need to feel how I'm gonna feel about it right now.",
+    "uk": "Ми підемо, просто… мені треба зараз зрозуміти, що я з цього приводу відчуваю."
+  },
+  "|C1ED7AD6487B882B3AC55A90BD401528": {
+    "en": "We're here for information. [|1729] And computers are basically information piñatas.",
+    "uk": "Ми прийшли по інформацію. [|1729] А комп'ютери — це, по суті, піньяти з інформацією."
+  },
+  "|438064A444DA0F447D818E9C7B88AFDE": {
+    "en": "We're here to see Chief Brown.",
+    "uk": "Ми прийшли до шефа Брауна."
+  },
+  "|1E5C6EC447E4F740F275F9BB8487D095": {
+    "en": "We're not getting a gun, Sam.",
+    "uk": "Ми не купуватимемо рушницю, Семе."
+  },
+  "|24845A4D42A19F24155A4C95D747D4EA": {
+    "en": "We're not looking for conflict… [|1941] Just answers.",
+    "uk": "Ми не шукаємо конфлікту… [|1941] Лише відповідей."
+  },
+  "|0952747A40061F07804470926EBE703F": {
+    "en": "We've been here before, right?",
+    "uk": "Ми ж уже тут були, правда?"
+  },
+  "|4564C70B4A407B97E99FCF927B228676": {
+    "en": "Welcome to Delos Crossing, where even the beavers have to shop at the Vecchi's.",
+    "uk": "Ласкаво просимо до Делос-Кроссінга, де навіть бобрам доводиться купуватися у «Веккі»."
+  },
+  "|6D7B07454FE44953D531CC8EC3168ED9": {
+    "en": "Well I seem to recall a time you stole an egg, put it on the couch, and sat on it because you wanted a pet chicken?",
+    "uk": "Ну, здається, пам'ятаю, як ти вкрав яйце, поклав його на диван і сів на нього, бо хотів домашню курочку?"
+  },
+  "|2CCD88944E268AF47D85A79D8436612B": {
+    "en": "Well I studied to be a Park Ranger, [|2147] and I'm hoping to do a tour in Denali.",
+    "uk": "Ну, я вчився на рейнджера, [|2147] і сподіваюся пройти практику в Деналі."
+  },
+  "|CF6716E040BB91997B7A9A940A6E608D": {
+    "en": "Well I, uh… [|1643] Figured I might still need to do some maintenance, so uh…",
+    "uk": "Ну, я, е-е… [|1643] Подумав, що, можливо, ще доведеться дещо полагодити, тож…"
+  },
+  "|C8F5EF0E452BC156B9A58E9B5DAF901E": {
+    "en": "Well don't stick your nose in there! [|3242] Like it's a God damn bouquet…",
+    "uk": "Ну, не пхай туди носа! [|3242] Наче це, чорт забирай, букет квітів…"
+  },
+  "|463CBCC541BEDE365E80729862A1CFC9": {
+    "en": "Well now I feel like I'm in his debt.",
+    "uk": "Ну, тепер я почуваюся перед ним у боргу."
+  },
+  "|1188DA4A4FBF6578A2546996ABA3B04A": {
+    "en": "Well now, didn't realize I was talking to a damn Boy Scout.",
+    "uk": "Ну, нічого собі, не знав, що розмовляю з клятим бойскаутом."
+  },
+  "|5AFB55BC4ACC99C211453BBECF29512A": {
+    "en": "Well that's the real question, ain't it?",
+    "uk": "Ну, це ж головне питання, хіба ні?"
+  },
+  "|ED9FA31C4498FD9C321A1E8F5E324567": {
+    "en": "Well the fire alarm went off three times in the span of an hour this morning.",
+    "uk": "Ну, сьогодні вранці пожежна сигналізація спрацювала тричі протягом години."
+  },
+  "|7483B7E943BF889BB5D9D082529AD184": {
+    "en": "Well yeah! You know… People with… [|2863] natural authority!",
+    "uk": "Ну так! Знаєш… Люди з… [|2863] природженим авторитетом!"
+  },
+  "|0047417841DB0A83F9A736962379465C": {
+    "en": "Well! [|1092] It's a good thing I came along when I did!",
+    "uk": "Ну! [|1092] Добре, що я саме вчасно з'явився!"
+  },
+  "|88F9AAB5461D9D162F541BAF064EFCFE": {
+    "en": "Well, I better make sure he doesn't get lost. [|3808] See ya Michael.",
+    "uk": "Ну, краще простежу, щоб він не заблукав. [|3808] Бувай, Майкле."
+  },
+  "|EA58F4924D6916EB93E101842F46D5E7": {
+    "en": "Well, I don't know what more you think I'm going to say. [|3581] I already told you everything.",
+    "uk": "Ну, не знаю, чого ще ти від мене хочеш. [|3581] Я вже все тобі розповів."
+  },
+  "|06FB6A40430D014C069FDDA341F14F46": {
+    "en": "Well, I guess old bears can learn new tricks.",
+    "uk": "Ну, мабуть, старі ведмеді теж можуть навчитися нових трюків."
+  },
+  "|F75ED4F44804DFC4B14DAC8600DC7BCB": {
+    "en": "Well, I guess that explains how he knew his way around.",
+    "uk": "Ну, тепер зрозуміло, звідки він знав дорогу."
+  },
+  "|52E45F164CB184F57A117F8775BAE360": {
+    "en": "Well, I know so… [|2152] Thinking about it got me through the rest of the day…",
+    "uk": "Ну, я знаю… [|2152] Думки про це допомогли мені пережити решту дня…"
+  },
+  "|6A7CA3EA4EF4E454F715CAB2671FEAEC": {
+    "en": "Well, I only know one person who'd bother to decorate a storage box like this.",
+    "uk": "Ну, я знаю лише одну людину, яка стала б прикрашати коробку для зберігання ось так."
+  },
+  "|87F6531B499D71C2119BD6A9B31BB10C": {
+    "en": "Well, I was hoping you would.",
+    "uk": "Ну, я сподівався, що ти погодишся."
+  },
+  "|2DB00F2F44AC55C2B847ED9FD2283957": {
+    "en": "Well, I wasn't planning to stay for more than a few months…",
+    "uk": "Ну, я не планував залишатися довше ніж на кілька місяців…"
+  },
+  "|8C5689D64F653FBFF879549D025B61B8": {
+    "en": "Well, I'll let you work.",
+    "uk": "Ну, не заважатиму тобі працювати."
+  },
+  "|37D5FC884297E56056DF11916A837E98": {
+    "en": "Well, I'll never make that mistake again.",
+    "uk": "Ну, більше я такої помилки не припущуся."
+  },
+  "|1C5944744423E80DC950B7B548E6D439": {
+    "en": "Well, I'm here if you're ever curious.",
+    "uk": "Ну, якщо тобі колись стане цікаво, я тут."
+  },
+  "|D71950864A9EF5919C5DBC9FC165F53C": {
+    "en": "Well, I've done inventory with him before: so, yes.",
+    "uk": "Ну, я вже працював із ним над інвентаризацією, тож так."
+  },
+  "|B876B3A54E8FEA66B29A4B906B4C6770": {
+    "en": "Well, [|730] he's been avoiding us for twenty years, so…",
+    "uk": "Ну, [|730] він уникає нас уже двадцять років, тож…"
+  },
+  "|1267241F49442232C1288793C1C82CB2": {
+    "en": "Well, [|964] we did cover it in like a hundred layers of glue.",
+    "uk": "Ну, [|964] ми ж покрили його десь сотнею шарів клею."
+  },
+  "|B5DA69174B39AF71B8CA93AB5C557E32": {
+    "en": "Well, anyway, I… I dunno about all that, but uh…",
+    "uk": "Ну, я… я не знаю щодо всього цього, але…"
+  },
+  "|904E5114432B1DE36738B9B98C079E80": {
+    "en": "Well, at least I didn't leave a stain.",
+    "uk": "Ну, принаймні я не залишив плями."
+  },
+  "|C26AFF624E84DF778D972182C388F982": {
+    "en": "Well, at least he left us the junker.",
+    "uk": "Ну, принаймні він залишив нам ту розвалюху."
+  },
+  "|E1B544914BEF62B9075352A846CE336F": {
+    "en": "Well, at least the door's open now.",
+    "uk": "Ну, принаймні двері тепер відчинені."
+  },
+  "|6701CC604E357718D887DB9EFE493B45": {
+    "en": "Well, at least we know the entire world didn't vanish.",
+    "uk": "Ну, принаймні ми знаємо, що весь світ не зник."
+  },
+  "|6C39BB394B0E3555A021E2A822CB1B3C": {
+    "en": "Well, don't be a stranger, Tyler!",
+    "uk": "Ну, не пропадай, Тайлере!"
+  },
+  "|9CF1EEC34534DD5A24B0AF9F8DA84B34": {
+    "en": "Well, don't let me stop you.",
+    "uk": "Ну, не буду тебе затримувати."
+  },
+  "|09D16D35492C3E35EEBF4A81E7EE6466": {
+    "en": "Well, girl, [|811] you're lucky I'm picking up the extra shifts, then.",
+    "uk": "Ну, дівчинко, [|811] тобі пощастило, що я беру додаткові зміни."
+  },
+  "|0732756A41500C6945A162B1D7688FA4": {
+    "en": "Well, golly gee, Michael, I think you're swell too! [|3295] You're the cat's pajamas!",
+    "uk": "Ну, хай йому грець, Майкле, ти мені теж дуже подобаєшся! [|3295] Ти просто красунчик!"
+  },
+  "|4FC6BC7A4319867376E24D86871BDB86": {
+    "en": "Well, he's long gone.",
+    "uk": "Ну, він уже давно пішов."
+  },
+  "|B5C4146B426BE527DEF187A12D4DCBA7": {
+    "en": "Well, he's obviously not going to give us the truth.",
+    "uk": "Ну, очевидно, правди він нам не скаже."
+  },
+  "|427530504BA02EDDB17A75B54A82229B": {
+    "en": "Well, her name might've been Mary, [|1606] but I don't think she was a likely candidate for immaculate conception…",
+    "uk": "Ну, її могли звати Мері, [|1606] але навряд чи вона була кандидатом на непорочне зачаття…"
+  },
+  "|F933D022451E8E73A058F38BC62A3F6B": {
+    "en": "Well, here's the crooked tree.  [|2031] But, no Tessa.",
+    "uk": "Ну, ось і криве дерево.  [|2031] Але Тесси немає."
+  },
+  "|C24C70E14E2AB53DC211EFB49F1C4328": {
+    "en": "Well, if by story, you mean using it at Fireweed to get rid of some rats…",
+    "uk": "Ну, якщо під історією ти маєш на увазі, як ми використали це у «Фаєрвід», щоб позбутися щурів…"
+  },
+  "|617A543E4FE063D651241EB665567A23": {
+    "en": "Well, if those kids have a father, [|2834]  [|3084] you really think there’s a court out there that’d let you keep 'em?",
+    "uk": "Ну, якщо в тих дітей є батько, [|2834]  [|3084] ти справді думаєш, що знайдеться суд, який дозволить тобі їх залишити?"
+  },
+  "|5ED6820542D9DD1FBE3FBA8917DEC7F1": {
+    "en": "Well, if we want to get past 'the limits of trust', [|3515] we all need to face what happened.",
+    "uk": "Ну, якщо ми хочемо вийти за «межі довіри», [|3515] нам усім треба прийняти те, що сталося."
+  },
+  "|470C798348E35DED6C8060A276EE34CC": {
+    "en": "Well, if you feel like saying 'I told you so,' now's the time.",
+    "uk": "Ну, якщо хочеш сказати «я ж казав», то зараз саме час."
+  },
+  "|7D1F60944DF2F801230C19A4069EB95A": {
+    "en": "Well, in my house, we don't kill them.",
+    "uk": "Ну, у моєму домі ми їх не вбиваємо."
+  },
+  "|ADD16B0B4093BC0E309AC6AB4ECFB09D": {
+    "en": "Well, it helps to have a good model.",
+    "uk": "Ну, добре, коли є гідний приклад для наслідування."
+  },
+  "|7F19D67C4B1839DF764634A9ACF33223": {
+    "en": "Well, it'd go a lot SLOWER if we got caught. So…",
+    "uk": "Ну, нас би затримали — і все пішло б НАБАГАТО ПОВІЛЬНІШЕ. Тож…"
+  },
+  "|17E2DDFC44383AD11B8A4FAC5EFE2ED5": {
+    "en": "Well, let's say you wanted room for a school [|2517] or a road and didn't give a shit about ethics…",
+    "uk": "Ну, припустімо, тобі потрібне місце для школи [|2517] чи дороги, і тобі начхати на етику…"
+  },
+  "|25BE16EA44CF528CE2D74EBE7D0683A5": {
+    "en": "Well, let's see if we can find any numbers…",
+    "uk": "Ну, подивімося, чи знайдемо якісь номери…"
+  },
+  "|49250F41455282CF7B7B539459F2E048": {
+    "en": "Well, look at Michael -- [|2012] some people actually go to cemeteries willingly. [|5134] People with functional families, I guess.",
+    "uk": "Ну, поглянь на Майкла — [|2012] дехто й справді добровільно ходить на кладовища. [|5134] Мабуть, люди зі здоровими родинами."
+  },
+  "|662603AC47549B2AA4CF88A28B03AD36": {
+    "en": "Well, my mama's been makin' the case Jayna deserves to grow up with family, and she's probably right…",
+    "uk": "Ну, моя мама наполягає, що Джейна заслуговує рости серед рідних, і, мабуть, вона має рацію…"
+  },
+  "|9DE7D5B044C80A4DF5015B81B23EA7E4": {
+    "en": "Well, now, I'm not sure how a thing like that would've come up.",
+    "uk": "Ну, не знаю, як узагалі могла виникнути така розмова."
+  },
+  "|987C654849C7798A3603BB9C79BEA790": {
+    "en": "Well, our mother never actually told us, but… it was me.",
+    "uk": "Ну, наша мати нам так і не сказала, але… це був я."
+  },
+  "|2F5EBA9B4BE0148E911628B217FE52CC": {
+    "en": "Well, see ya.",
+    "uk": "Ну, бувай."
+  },
+  "|88E81D4041D006F0B3BDD48E9004E751": {
+    "en": "Well, that went better than I was afraid it would.",
+    "uk": "Ну, все минуло краще, ніж я боявся."
+  },
+  "|2B6F35224445A4B1BC64A18A28AD02BF": {
+    "en": "Well, that's a picture I definitely don't want to keep.",
+    "uk": "Ну, таку фотографію я точно не хочу залишати."
+  },
+  "|AFFD39AF43D446E88C5DB8A80CAD7822": {
+    "en": "Well, that's all in your head, Ty. [|2654] I'm not sure what else to say.",
+    "uk": "Ну, це все лише у тебе в голові, Тай. [|2654] Не знаю, що ще сказати."
+  },
+  "|A3CE2E2C486709B48077BA9B1540EA3B": {
+    "en": "Well, then that's it for the living room!",
+    "uk": "Ну, от і все з вітальнею!"
+  },
+  "|025F101E4A86BAA9A89765978C8FAA3E": {
+    "en": "Well, this is something I have told your sister before [|2934] and that I'll tell you now.",
+    "uk": "Ну, про це я вже говорив твоїй сестрі [|2934] і тепер скажу тобі."
+  },
+  "|58E3A0F449FBEA9C324A1691A4B2E946": {
+    "en": "Well, this reunion's kind of gone off the rails, huh.",
+    "uk": "Ну, наше возз'єднання якось пішло шкереберть, еге ж?"
+  },
+  "|A3700BE14FF01813D11546A185A59A9B": {
+    "en": "Well, trust me when I say it was the right move.",
+    "uk": "Ну, повір мені: це було правильне рішення."
+  },
+  "|F90FBC4046FB1EC8B6EF1788F08F1B0C": {
+    "en": "Well, uh, [|1233] this letter says you got in…",
+    "uk": "Ну, е-е, [|1233] у цьому листі написано, що тебе прийняли…"
+  },
+  "|712738484FD44333A52EA4B7619A4278": {
+    "en": "Well, uh... we should get moving. [|2801]  [|2802] I hope everything works out for you and your daughter.",
+    "uk": "Ну, е-е… нам уже час вирушати. [|2801]  [|2802] Сподіваюся, у вас із донькою все складеться якнайкраще."
+  },
+  "|A1C7E7D24B0C49887D991FB3649034AD": {
+    "en": "Well, we have an interested buyer! [|2836] Tina’s gonna show him the house day after tomorrow.",
+    "uk": "Ну, у нас є зацікавлений покупець! [|2836] Тіна покаже йому будинок післязавтра."
+  },
+  "|6C25B16942CBA38921FED593915A3B59": {
+    "en": "Well, we were freaks. [|1988] But that's why we were awesome.",
+    "uk": "Ну, ми були дивакуватими. [|1988] Але саме тому ми були крутими."
+  },
+  "|01382C5C400638E715EDF69A9A0947DD": {
+    "en": "Well, we were only four but… yeah. She lost one of her only friends.",
+    "uk": "Ну, нам було лише по чотири, але… так. Вона втратила одну зі своїх єдиних подруг."
+  },
+  "|1C5726084FC676E2F079B78F579B2AB7": {
+    "en": "Well, which way do you think it went?",
+    "uk": "Ну, як думаєш, куди воно пішло?"
+  },
+  "|47C4AD8E456A63664B8C8DAD8DB46EB1": {
+    "en": "Well, why don't we schedule a meeting with the Alaska Wildlife Foundation? [|3638] Try to get their support.",
+    "uk": "Ну, може, домовимося про зустріч із Фондом охорони дикої природи Аляски? [|3638] Спробуємо заручитися їхньою підтримкою."
+  },
+  "|DA3FA31444CAD050C6D358B48B3015ED": {
+    "en": "Well, you gonna clean off the coffee table?",
+    "uk": "Ну, прибереш журнальний столик?"
+  },
+  "|A18CF7AC4CD90C3325F6CAB4A8851FCF": {
+    "en": "Well, you got it?",
+    "uk": "Ну, знайшов?"
+  },
+  "|47EA4BD84DA589E7DAA10CBC7609A4D7": {
+    "en": "Well?",
+    "uk": "Ну?"
+  },
+  "|57EC691940AD43A680DC46A2F1A187DA": {
+    "en": "Well?",
+    "uk": "Ну?"
+  },
+  "|0507F45545067A2A1B49D28B81038365": {
+    "en": "Well?!",
+    "uk": "Ну?!"
+  },
+  "|B9FEF6D24C3F2B0E16A421AD334E08CF": {
+    "en": "Well… See you around, then?",
+    "uk": "Ну… То ще побачимося?"
+  },
+  "|BB219713412C19E22CA7BA99C7D79181": {
+    "en": "Well… maybe we can come back later then?",
+    "uk": "Ну… може, тоді повернемося пізніше?"
+  },
+  "|20DAE8CC46EBAC424CB97FBC1339631C": {
+    "en": "We’re not done with this conversation.",
+    "uk": "Ми ще не закінчили цю розмову."
+  },
+  "|570FD83641DA604D369C7BB7EBC0FDF5": {
+    "en": "Wh-What did you find?",
+    "uk": "Щ-що ти знайшов?"
+  },
+  "|C3A6749749C0904E414BA09D11E218CC": {
+    "en": "Wha-- [|893] What's going on?",
+    "uk": "Що— [|893] Що відбувається?"
+  },
+  "|1AC842CD4E2387D10B86D08B044A2F58": {
+    "en": "What a mess.",
+    "uk": "Який безлад."
+  },
+  "|9842EEA5419BCD081286D28668F15969": {
+    "en": "What about Vole-cano? [|1256] She needs to eat her lunch too!",
+    "uk": "А як же Вулканка? [|1256] Їй теж треба пообідати!"
+  },
+  "|20FFA4DE4DAB01D316A4BEA6CB21F613": {
+    "en": "What about it?",
+    "uk": "І що з того?"
+  },
+  "|9793EE1F4DF095EA8B01AFADF7E6AC9C": {
+    "en": "What about me? [|1056] I wanna clean the fish too!",
+    "uk": "А я? [|1056] Я теж хочу чистити рибу!"
+  },
+  "|393885644BAC155D7CCEC28CB3E37AB3": {
+    "en": "What about that dresser?",
+    "uk": "А як щодо того комода?"
+  },
+  "|3F979A874305ECC22EE4479736825DBA": {
+    "en": "What about these guys? [|1706] I don’t see them being real-life people.",
+    "uk": "А як же ці хлопці? [|1706] Не схоже, що вони справжні люди."
+  },
+  "|61A16D1B435C77F2919D4D809919B0B3": {
+    "en": "What about those missing people posters? [|2653] I could pretend to have seen someone.",
+    "uk": "А як щодо тих плакатів про зниклих? [|2653] Я міг би вдати, ніби когось бачив."
+  },
+  "|293062D54BFD094AD4F01B96D0FE8875": {
+    "en": "What about you? You ever been with a guy?",
+    "uk": "А ти? У тебе колись був хлопець?"
+  },
+  "|CCD80BB54FBC03C388FFD6B085240373": {
+    "en": "What about you? [|1118] Are you sure you didn't see anything?",
+    "uk": "А ти? [|1118] Ти впевнений, що нічого не бачив?"
+  }
+}
