@@ -11,10 +11,6 @@
     "en": "D. WILSON",
     "uk": "Д. ВІЛСОН"
   },
-  "STB_GameTexts_E01_06A_ReceptionComputer|Mail06_Content_13c99685-c3ce-4bf3-9ccd-2137e5ab99dd": {
-    "en": "Girl, you’re preaching to the choir.\nLooking forward to Friday!\n\nK\n\nKayla Bennett\nCo-Executive Director\nJuneau Coalition for Equality (JCE) \n\n-- \n\"When I dare to be powerful -- to use my strength in the service of my vision, then it becomes less and less important whether I am afraid.\" -- Audre Lorde",
-    "uk": "Та ти мені це можеш не пояснювати!\nЧекаю на п’ятницю!\n\nК.\n\nКейла Беннетт\nСпіввиконавча директорка\nКоаліція за рівність Джуно (JCE) \n\n-- \n«Коли я наважуюся бути сильною — спрямовувати свою силу на втілення власного бачення, — страх поступово втрачає для мене значення». — Одрі Лорд"
-  },
   "STB_GameTexts_E01_06A_ReceptionComputer|Mail03_Content_601c0879-bc47-46eb-ae9e-c1b81b5d4f86": {
     "en": "Hello,\nThank you for shopping with us. Your order of \"Just Between Us Season 2 Complete DVD Set\" has been shipped.\nArriving: Saturday, November 7\n\nClick for more info.",
     "uk": "Вітаємо!\nДякуємо за покупку. Ваше замовлення — «Лише між нами», повний комплект DVD другого сезону — уже відправлено.\nОчікувана дата прибуття: Saturday, November 7\n\nНатисніть, щоб дізнатися більше."
@@ -170,5 +166,9 @@
   "STB_GameTexts_E01_06A_ReceptionComputer|User02_Address_f57c9944-e0af-4543-b33f-082ccd336da9": {
     "en": "rjackson@deloscrossingpd.org",
     "uk": "rjackson@deloscrossingpd.org"
+  },
+  "STB_GameTexts_E01_06A_ReceptionComputer|Mail06_Content_13c99685-cec3-4bf3-9ccd-2137e5ab99dd": {
+    "en": "Girl, you’re preaching to the choir.\nLooking forward to Friday!\n\nK\n\nKayla Bennett\nCo-Executive Director\nJuneau Coalition for Equality (JCE) \n\n-- \n\"When I dare to be powerful -- to use my strength in the service of my vision, then it becomes less and less important whether I am afraid.\" -- Audre Lorde",
+    "uk": "Та ти мені це можеш не пояснювати!\nЧекаю на п’ятницю!\n\nК.\n\nКейла Беннетт\nСпіввиконавча директорка\nКоаліція за рівність Джуно (JCE) \n\n-- \n«Коли я наважуюся бути сильною — спрямовувати свою силу на втілення власного бачення, — страх поступово втрачає для мене значення». — Одрі Лорд"
   }
 }
