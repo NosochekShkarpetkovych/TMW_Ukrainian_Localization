@@ -1,0 +1,38 @@
+{
+  "STB_GameTexts_E03_02A_Quests|Main_ObjectiveDescription_EnterKitchen_7e8dc4f7-400b-441c-8dca-27a9c64cf821": {
+    "en": "Check the documents Eddy left for you in the kitchen",
+    "uk": "Перевір документи, які Едді залишив для тебе на кухні."
+  },
+  "STB_GameTexts_E03_02A_Quests|Main_ObjectiveDescription_GatherDocs_54af46f3-862f-47ff-809c-45d230e7264f": {
+    "en": "Gather the ID and paystubs for your rental application",
+    "uk": "Збери посвідчення особи та розрахункові листки для заявки на оренду."
+  },
+  "STB_GameTexts_E03_02A_Quests|Main_ObjectiveDescription_GetReady_fe1ed8ae-b7ad-4c1b-b468-f3b730ca202b": {
+    "en": "Put the missing documents in the folder and get ready to leave",
+    "uk": "Поклади відсутні документи до теки й готуйся виходити."
+  },
+  "STB_GameTexts_E03_02A_Quests|Main_ObjectiveDescription_RetrievePhone_a973a416-96cf-45a5-869e-38521e8b22e5": {
+    "en": "Retrieve your phone",
+    "uk": "Забери свій телефон."
+  },
+  "STB_GameTexts_E03_02A_Quests|Main_ObjectiveDescription_SwitchLightOn_366e79d4-d513-4fea-8bf4-aa32d092b750": {
+    "en": "Switch on the light in the garage",
+    "uk": "Увімкни світло в гаражі."
+  },
+  "STB_GameTexts_E03_02A_Reads|READ_ChiefNote_Read_57e08a7c-0c42-4f2e-9650-64bb4bb82c5c": {
+    "en": "- ID\n- Last pay stubs\n- Employment letter\n- Info sheet",
+    "uk": "- Посвідчення особи\n- Останні розрахункові листки\n- Довідка з місця роботи\n- Інформаційний листок"
+  },
+  "STB_GameTexts_E03_02A_Reads|READ_MagnetAnchorage_Read_685033b0-c25b-4c09-b65d-0806993ba751": {
+    "en": "Anchorage\nVancouver\nDenali",
+    "uk": "Анкоридж\nВанкувер\nДеналі"
+  },
+  "STB_GameTexts_E03_02A_Reads|READ_HerbalTeas_Read_69d0ab4a-97eb-4003-8ac7-553ed36cfff2": {
+    "en": "Chamomile\nPeppermint Tea\nWild Rose Tea\nGinger Tea\n",
+    "uk": "Ромашка\nМ’ятний чай\nЧай із дикої троянди\nІмбирний чай\n"
+  },
+  "STB_GameTexts_E03_02A_Reads|READ_LostNote_Read_5d240465-a948-4770-a940-b820d0b419da": {
+    "en": "Claire : 555-5491",
+    "uk": "Клер: 555-5491"
+  }
+}
