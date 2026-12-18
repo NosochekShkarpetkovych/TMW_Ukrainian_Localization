@@ -1,0 +1,78 @@
+{
+  "STB_GameTexts_E01_GEN_Collectibles|GEN_NotFound_58a42c08-ba0f-4751-a035-e477574dd60c": {
+    "en": "Object not found",
+    "uk": "Об’єкт не знайдено"
+  },
+  "STB_GameTexts_E01_GEN_Collectibles|Frog_Name_6153496e-84d6-400c-8a1e-f09043d41ac4": {
+    "en": "The Big Frog",
+    "uk": "Велика Жаба"
+  },
+  "STB_GameTexts_E01_GEN_Collectibles|Goblins_Name_cf240e5e-3d4c-495a-985e-97c13d93086f": {
+    "en": "The Crafty Goblins",
+    "uk": "Хитрі Гобліни"
+  },
+  "STB_GameTexts_E01_GEN_Collectibles|Lady_Name_9efb41f3-a3ac-4d1a-b2cc-3129d7069d3a": {
+    "en": "The Gold Lady",
+    "uk": "Золота Пані"
+  },
+  "STB_GameTexts_E01_GEN_Collectibles|King_Name_1dbed14e-3b5a-4b20-890c-c9fef5925df9": {
+    "en": "The Ice King",
+    "uk": "Крижаний Король"
+  },
+  "STB_GameTexts_E01_GEN_Collectibles|Hunter_Name_02b4b1f6-f4ba-4142-bae6-3ae78d038ec2": {
+    "en": "The Mad Hunter",
+    "uk": "Божевільний Мисливець"
+  },
+  "STB_GameTexts_E01_GEN_Collectibles|Muskrat_Name_020cc835-84da-4be5-a4dd-b093c85c2b09": {
+    "en": "The Mangy Muskrat",
+    "uk": "Облізла Ондатра"
+  },
+  "STB_GameTexts_E01_GEN_Collectibles|Hag_Name_0fc0deee-d089-4c0b-a21e-d9a8032e5217": {
+    "en": "The Moon Hag",
+    "uk": "Місячна Відьма"
+  },
+  "STB_GameTexts_E01_GEN_Collectibles|Bear_Name_bdf79abb-12eb-488c-a82f-2ce85612f5f7": {
+    "en": "The Old Bear",
+    "uk": "Старий Ведмідь"
+  },
+  "STB_GameTexts_E01_GEN_Collectibles|Pelican_Name_a206e744-3873-4c79-8abf-2b0622558d37": {
+    "en": "The Pious Pelican",
+    "uk": "Побожна Пеліканка"
+  },
+  "STB_GameTexts_E01_GEN_Collectibles|Keeper_Name_c6ca4540-9111-4575-b8a7-8721b1864d30": {
+    "en": "The Secret Keeper",
+    "uk": "Хранителька Таємниць"
+  },
+  "STB_GameTexts_E01_GEN_Collectibles|Moose_Name_7f2ccda1-a572-40a5-8d25-c70307e9c0c5": {
+    "en": "The Stalwart Moose",
+    "uk": "Незламний Лось"
+  },
+  "STB_GameTexts_E01_GEN_Collectibles|Beaver_Name_79bc5ba7-9f8b-40a4-ad63-a3d971fe88f7": {
+    "en": "The Very Old Beaver",
+    "uk": "Дуже Стара Бобриха"
+  },
+  "STB_GameTexts_E01_GEN_Collectibles|Princess_Name_4e46536e-2231-4ff2-a0f3-cc8309447cac": {
+    "en": "The Wise Princess",
+    "uk": "Мудра Принцеса"
+  },
+  "STB_GameTexts_E01_GEN_SceneCaptions|Epilogue_Date_40c4ed12-24c1-47a8-9318-714daf8d63d8": {
+    "en": "6 months later",
+    "uk": "6 місяців потому"
+  },
+  "STB_GameTexts_E01_GEN_SceneCaptions|E01_01A_Location_77a8ce11-7fcd-4633-8918-3166bf1d5127": {
+    "en": "Delos Crossing, Alaska",
+    "uk": "Делос-Кросинг, Аляска"
+  },
+  "STB_GameTexts_E01_GEN_SceneCaptions|E01_02A_Location_eebc6604-f941-446b-aa90-d45fea616bb3": {
+    "en": "Fireweed Residential Center",
+    "uk": "Житловий центр «Фаєрвід»"
+  },
+  "STB_GameTexts_E01_GEN_SceneCaptions|E01_01A_Date_e7de82ba-2b75-4324-b53c-285e415c8f81": {
+    "en": "March 1st, 2005",
+    "uk": "March 1st, 2005"
+  },
+  "STB_GameTexts_E01_GEN_SceneCaptions|E01_02A_Date_89a292e1-07e3-4a7d-ba2a-0bb930b43a46": {
+    "en": "November 2nd, 2015",
+    "uk": "November 2nd, 2015"
+  }
+}
