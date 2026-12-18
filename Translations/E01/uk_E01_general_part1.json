@@ -1,0 +1,230 @@
+{
+  "STB_GameTexts_E01_GEN_CharacterNames|FerryGuy_ShortName_430831fb-6934-47df-b415-a2450c759257": {
+    "en": "Alexander",
+    "uk": "Олександр"
+  },
+  "STB_GameTexts_E01_GEN_CharacterNames|SisterA_ShortName_5ae0981e-1baa-4e09-96ba-0002be699516": {
+    "en": "Alyson",
+    "uk": "Елісон"
+  },
+  "STB_GameTexts_E01_GEN_CharacterNames|BrotherC_ShortNameChild_6fb7a6cc-20cf-43dd-97da-bde32b5c84ec": {
+    "en": "Child",
+    "uk": "Дитина"
+  },
+  "STB_GameTexts_E01_GEN_CharacterNames|Chief_ShortName_5305883d-1130-406e-ac34-74478b5c4ce8": {
+    "en": "Eddy",
+    "uk": "Едді"
+  },
+  "STB_GameTexts_E01_GEN_CharacterNames|Chief_ConsequenceName_76b0cecc-cecc-4f5d-94b0-f17767adb8c4": {
+    "en": "Eddy Brown",
+    "uk": "Едді Браун"
+  },
+  "STB_GameTexts_E01_GEN_CharacterNames|Mother_ShortName_84acce01-1742-4c3d-bf62-425a26c9a771": {
+    "en": "Mary-Ann",
+    "uk": "Мері-Енн"
+  },
+  "STB_GameTexts_E01_GEN_CharacterNames|BestFriend_ShortName_4bbdf477-c19e-4d63-b914-7cf9e4dc3833": {
+    "en": "Michael",
+    "uk": "Майкл"
+  },
+  "STB_GameTexts_E01_GEN_CharacterNames|BestFriend_ConsequenceName_f741f4eb-90fb-4a1e-b309-08a7be87c390": {
+    "en": "Michael Abila",
+    "uk": "Майкл Абіла"
+  },
+  "STB_GameTexts_E01_GEN_CharacterNames|Policeman01_ShortName_f92fd8d3-cdcf-46ca-a400-e3dde6f163b9": {
+    "en": "Officer Greggs",
+    "uk": "Офіцер Ґреггс"
+  },
+  "STB_GameTexts_E01_GEN_CharacterNames|Policeman02_ShortName_ebea7211-5e12-4267-9052-13a45dca1ca0": {
+    "en": "Officer Holt",
+    "uk": "Офіцер Холт"
+  },
+  "STB_GameTexts_E01_GEN_CharacterNames|FisherMan_ShortName_c347b689-4597-4e70-91fc-8855a58970a0": {
+    "en": "Sam",
+    "uk": "Сем"
+  },
+  "STB_GameTexts_E01_GEN_CharacterNames|FisherMan_ConsequenceName_e8e0e3d6-8e4d-47de-9f7a-6d6ce8723235": {
+    "en": "Sam Kansky",
+    "uk": "Сем Кански"
+  },
+  "STB_GameTexts_E01_GEN_CharacterNames|ShopWife_ShortName_57e44243-03ee-4daa-b43e-ba4b9c3eb967": {
+    "en": "Tessa",
+    "uk": "Тесса"
+  },
+  "STB_GameTexts_E01_GEN_CharacterNames|ShopWife_ConsequenceName_63f24f55-60f5-45ab-8cf1-3f11bb2fa739": {
+    "en": "Tessa Vecchi",
+    "uk": "Тесса Веккі"
+  },
+  "STB_GameTexts_E01_GEN_CharacterNames|ShopMan_ShortName_1e49b7c9-0b7e-4b8b-b400-83b37e609374": {
+    "en": "Tom",
+    "uk": "Том"
+  },
+  "STB_GameTexts_E01_GEN_CharacterNames|BrotherA_ShortName_ae62204a-ac28-4a4a-9c61-b234377139f0": {
+    "en": "Tyler",
+    "uk": "Тайлер"
+  },
+  "STB_GameTexts_E01_GEN_CharacterNames|Twins_ConsequenceName_e413f4a7-bcc6-48b1-aae6-ef9376a53d04": {
+    "en": "Tyler & Alyson",
+    "uk": "Тайлер і Елісон"
+  },
+  "STB_GameTexts_E01_GEN_CharacterNames|Unknown_ShortName_5b5e2308-be5c-4b77-babe-7b2daadb7fa6": {
+    "en": "Unknown",
+    "uk": "Невідомо"
+  },
+  "STB_GameTexts_E01_GEN_CharacterNames|SisterC_ShortName_bf354824-a7ec-45d6-859e-58bafa8a185d": {
+    "en": "Young Alyson",
+    "uk": "Юна Елісон"
+  },
+  "STB_GameTexts_E01_GEN_CharacterNames|BrotherC_ShortName_64678c05-1e8a-41b1-9f67-eb560fb6671e": {
+    "en": "Young Tyler",
+    "uk": "Юний Тайлер"
+  },
+  "STB_GameTexts_E01_GEN_SceneNames|E01_04A_Name_666b166c-8978-4a9a-abf6-c339568527d7": {
+    "en": "A Big Wooden House",
+    "uk": "Великий дерев’яний будинок"
+  },
+  "STB_GameTexts_E01_GEN_SceneNames|E01_04C_Name_cdcfaa30-4dec-4cdc-9050-ebebdf21657f": {
+    "en": "Bad Haircut",
+    "uk": "Невдала стрижка"
+  },
+  "STB_GameTexts_E01_GEN_SceneNames|E01_07A_Name_7572eced-c7c4-494b-af4e-e39f6eb14657": {
+    "en": "Blood Oath",
+    "uk": "Клятва кров’ю"
+  },
+  "STB_GameTexts_E01_GEN_SceneNames|E01_ShortName_a23a71ff-4fc3-4994-a634-301ef33584d4": {
+    "en": "Chapter 1",
+    "uk": "Розділ 1"
+  },
+  "STB_GameTexts_E01_GEN_SceneNames|E01_LongName_30b7f6fa-2ba5-4f3e-bf4c-29c22ef02a95": {
+    "en": "Homecoming",
+    "uk": "Повернення додому"
+  },
+  "STB_GameTexts_E01_GEN_SceneNames|E01_02A_Name_0d56450d-8a91-4bad-9236-2b945ec2bf78": {
+    "en": "Long Time No See",
+    "uk": "Давно не бачились"
+  },
+  "STB_GameTexts_E01_GEN_SceneNames|E01_01A_Name_cc8c2c7f-33e8-467e-89b7-f2af48eebe20": {
+    "en": "Orphans",
+    "uk": "Сироти"
+  },
+  "STB_GameTexts_E01_GEN_SceneNames|E01_05A_Name_77896d68-3023-4619-bfd3-8e609f7b955d": {
+    "en": "Rashomon",
+    "uk": "Расьомон"
+  },
+  "STB_GameTexts_E01_GEN_SceneNames|E01_03A_Name_cb30ee42-5dce-4bc2-9f13-a103cceee1b4": {
+    "en": "The Crossing",
+    "uk": "Переправа"
+  },
+  "STB_GameTexts_E01_GEN_SceneNames|E01_06A_Name_ff9f06c4-5cd7-484a-81bf-a9b813749842": {
+    "en": "To Serve And Protect",
+    "uk": "Служити й захищати"
+  },
+  "STB_GameTexts_E01_GEN_SceneNames|E01_04B_Name_d6b1377d-e2ce-4ab0-9e9b-0738453cd19a": {
+    "en": "Uninvited",
+    "uk": "Непроханий гість"
+  },
+  "STB_GameTexts_E01_GEN_TitleScreen|Chapter_Name_96a1b116-cf73-474f-97f7-90c460162896": {
+    "en": "CHAPTER ONE - Homecoming",
+    "uk": "РОЗДІЛ ПЕРШИЙ — Повернення додому"
+  },
+  "STB_GameTexts_E01_GEN_TitleScreen|Chapter_Title1_b585a5d5-1014-4f56-b4a4-0fa0039e8a1a": {
+    "en": "CHAPTER ONE:",
+    "uk": "РОЗДІЛ ПЕРШИЙ:"
+  },
+  "STB_GameTexts_E01_GEN_TitleScreen|Chapter_Title2_795c6c3e-9264-4934-8fa1-a73a412e2af6": {
+    "en": "Homecoming",
+    "uk": "Повернення додому"
+  },
+  "STB_GameTexts_E01_GEN_Tutorials|BogReminder_01_f5fd5497-0db9-4500-9933-7ad1e9b912fa": {
+    "en": "Book of Goblins",
+    "uk": "Книга гоблінів"
+  },
+  "STB_GameTexts_E01_GEN_Tutorials|BondChoice_01_808e5df2-b999-4d13-b016-dfae7c17179a": {
+    "en": "Choose which Memory you want to remember",
+    "uk": "Обери спогад, який хочеш зберегти"
+  },
+  "STB_GameTexts_E01_GEN_Tutorials|TelepathyToggle_01_00da8c06-55fe-4a52-8e50-81fdaa7a7da4": {
+    "en": "Display/hide answers using your Voice",
+    "uk": "Показати/приховати відповіді за допомогою Голосу"
+  },
+  "STB_GameTexts_E01_GEN_Tutorials|DynamicDialogToggle_01_8b196849-4e67-4036-af27-fd3a1d9ad25f": {
+    "en": "Display/hide replies",
+    "uk": "Показати/приховати репліки"
+  },
+  "STB_GameTexts_E01_GEN_Tutorials|BondReminder_01_55c2b6c6-3649-4565-961d-8edf4b0d496d": {
+    "en": "Focus on your Bond",
+    "uk": "Зосередься на Зв’язку"
+  },
+  "STB_GameTexts_E01_GEN_Tutorials|BondFollow_01_75a931ad-1505-4073-9d1f-a659cfc1f07c": {
+    "en": "Follow the Memory",
+    "uk": "Слідуй за спогадом"
+  },
+  "STB_GameTexts_E01_GEN_Tutorials|BondHold_01_ae9ccf08-8785-4d9b-9d95-03802a6b6367": {
+    "en": "Hold to focus on your Bond",
+    "uk": "Утримуй, щоб зосередитися на Зв’язку"
+  },
+  "STB_GameTexts_E01_GEN_Tutorials|DynamicDialogHold_01_57a52369-a702-459e-b9fb-9300c38007cc": {
+    "en": "Hold to reply",
+    "uk": "Утримуй, щоб відповісти"
+  },
+  "STB_GameTexts_E01_GEN_Tutorials|TelepathyHold_01_63ee8a7a-6f44-4f04-bcfd-bb160e27d0ae": {
+    "en": "Hold to speak using your Voice",
+    "uk": "Утримуй, щоб говорити за допомогою Голосу"
+  },
+  "STB_GameTexts_E01_GEN_Tutorials|CameraPad_01_b226ec06-0abe-40a9-8597-70b8f821bbb3": {
+    "en": "Look around",
+    "uk": "Озирнися"
+  },
+  "STB_GameTexts_E01_GEN_Tutorials|CameraPC_01_4a707838-1739-4e85-92aa-f6f894d5e861": {
+    "en": "Look around using the mouse",
+    "uk": "Озирнися за допомогою миші"
+  },
+  "STB_GameTexts_E01_GEN_Tutorials|CollectibleReminder_01_31624348-4348-4498-ada1-137eb8b933bd": {
+    "en": "New collectible!",
+    "uk": "Новий колекційний предмет!"
+  },
+  "STB_GameTexts_E01_GEN_Tutorials|BogOpen_01_df325489-48ae-4d69-8086-6ce1b2ca3271": {
+    "en": "Press to open the Book of Goblins",
+    "uk": "Натисни, щоб відкрити Книгу гоблінів"
+  },
+  "STB_GameTexts_E01_GEN_Tutorials|BondToggle_01_093334d6-742d-4332-860e-7145bf2aa098": {
+    "en": "Toggle the focus on your Bond",
+    "uk": "Увімкнути/вимкнути фокус на Зв’язку"
+  },
+  "STB_GameTexts_E01_GEN_Tutorials|BondSensor_01_0750babd-d5a0-456a-b690-4b1eb90097b9": {
+    "en": "Use the sensor to locate the shared Memory",
+    "uk": "Скористайся сенсором, щоб знайти спільний спогад"
+  },
+  "STB_GameTexts_E01_GEN_Tutorials|Walk_01_89d71c9e-c587-477a-84cb-79a4c97f7cb3": {
+    "en": "WASD: Walk",
+    "uk": "WASD: рух"
+  },
+  "STB_GameTexts_E01_GEN_Tutorials|WalkPad_01_1a024f36-a944-49d0-bc6e-2b3f2d5add48": {
+    "en": "Walk",
+    "uk": "Рух"
+  },
+  "STB_GameTexts_E01_GEN_Tutorials|Collectible_02_57a41d67-6bdc-402d-89f9-ae56bdf5ce7a": {
+    "en": "You can browse them in the Pause menu",
+    "uk": "Переглянути їх можна в меню паузи"
+  },
+  "STB_GameTexts_E01_GEN_Tutorials|Collectible_01_80451923-d9cc-4c1d-a48c-31c1f36d607a": {
+    "en": "You found the first game collectible!",
+    "uk": "Ти знайшов перший колекційний предмет у грі!"
+  },
+  "STB_GameTexts_E01_GEN_NarrativeTextures|E01_02A_FlowerPostIt_209fb12b-ba2a-4ccd-9804-2650a6d6a35b": {
+    "en": "PLEASE GIVE ME (WATER) AND (SUN) THX!",
+    "uk": "БУДЬ ЛАСКА, ДАЙТЕ МЕНІ (ВОДИ) Й (СОНЦЯ). ДЯКИ!"
+  },
+  "STB_GameTexts_E01_GEN_NarrativeTextures|E01_04A_TransgenderChildBook_9f1025ed-25d4-4b32-98b7-b69bdae21736": {
+    "en": "RAISING YOUR TRANSGENDER CHILD",
+    "uk": "ВИХОВАННЯ ТРАНСГЕНДЕРНОЇ ДИТИНИ"
+  },
+  "STB_GameTexts_E01_GEN_NarrativeTextures|E01_04A_TruthSeekersPamphlet_f3288b3d-10b4-420d-84a7-f519d358e02f": {
+    "en": "VIRTUE SEEKERS YOUTH CAMP",
+    "uk": "МОЛОДІЖНИЙ ТАБІР «ШУКАЧІ ЧЕСНОТ»"
+  },
+  "STB_GameTexts_E01_GEN_NarrativeTextures|E01_04A_TruthSeekersPamphletLine2_ba57bc2f-2ad6-42ea-a571-84e869392d5c": {
+    "en": "presented by the alliance for traditional families",
+    "uk": "від Альянсу традиційних родин"
+  }
+}
