@@ -1,0 +1,402 @@
+{
+  "|74E326EC4B150BC289BB76BA14E0B1F8": {
+    "en": "You always say that.",
+    "uk": "Ти завжди так кажеш."
+  },
+  "|E00795C342B153FB9A295BBF05C87971": {
+    "en": "You are allowed to feel however you are feeling about this.",
+    "uk": "Ти маєш право відчувати все, що відчуваєш через це."
+  },
+  "|DEB62410485C1FA08C69B0B01EDFE943": {
+    "en": "You are welcome to walk.",
+    "uk": "Можеш іти пішки, якщо хочеш."
+  },
+  "|F618313B4C8C4CB7E251D0A8ECD895FB": {
+    "en": "You are.",
+    "uk": "Ти такий."
+  },
+  "|FCB2ADC84BB00E95DC350BB3E2147415": {
+    "en": "You are... But I get it.",
+    "uk": "Ти такий… Але я розумію."
+  },
+  "|989C9E5F43F375B73BE448A786A2A453": {
+    "en": "You betcha.",
+    "uk": "Ще б пак."
+  },
+  "|6F896F9E46F69635AD1E3081203A51DA": {
+    "en": "You can keep some of them, if you want.",
+    "uk": "Можеш залишити собі деякі з них, якщо хочеш."
+  },
+  "|22C162CC44A70AAF61DAF6939CE69B4E": {
+    "en": "You can't expect us to keep up.",
+    "uk": "Не можна ж очікувати, що ми встигатимемо за вами."
+  },
+  "|79437BDA48B65ED387EB1AAE3E88C3F8": {
+    "en": "You coming? I don't have any cash.",
+    "uk": "Ти йдеш? У мене немає готівки."
+  },
+  "|8C62357E43895BCF57231695BA52ABC4": {
+    "en": "You could say that about the entire house.",
+    "uk": "Так можна сказати про весь будинок."
+  },
+  "|CA81CC404DC37C313E2FF9923AAA53D5": {
+    "en": "You cutting your hair was what set her off… Right?",
+    "uk": "Саме твоя стрижка її розлютила… Так?"
+  },
+  "|AA54DE134C0B6813A8FBFB8923FEA0A2": {
+    "en": "You do you, girl.",
+    "uk": "Роби, як знаєш, подруго."
+  },
+  "|696AA3824F15A4F065C8A9BD0A01E8E5": {
+    "en": "You don't have to apologize. [|1677]  [|1680] It's… a lot.",
+    "uk": "Тобі не треба вибачатися. [|1677]  [|1680] Це… занадто."
+  },
+  "|63D4732642C9ACFB30B8BAA498E57AE7": {
+    "en": "You don't know her.",
+    "uk": "Ти її не знаєш."
+  },
+  "|0B1599FE4C7596144DC5A78BC95E9A1C": {
+    "en": "You don’t have to thank me.  [|1692] You’re my sister.",
+    "uk": "Тобі не треба мені дякувати.  [|1692] Ти моя сестра."
+  },
+  "|C78F6B4A46FD330EDFC4C9A2B30E9E41": {
+    "en": "You ever solve it?",
+    "uk": "Ти зрештою розгадав це?"
+  },
+  "|78893B6441856EE691E98BBFA489B9D0": {
+    "en": "You ever try bow hunting?",
+    "uk": "Ти коли-небудь полював із луком?"
+  },
+  "|FAF6CC7245CF17BEA3CCA8AA8F883C2C": {
+    "en": "You feeling okay?",
+    "uk": "Ти добре почуваєшся?"
+  },
+  "|5E205A6444A12FC5953BAAA2603843B6": {
+    "en": "You get all of that out of your system?",
+    "uk": "Ну що, випустив пару?"
+  },
+  "|1F79EB014BCF0DF4D9EB53B2EB8B0CC1": {
+    "en": "You get marked a weirdo, and that's it.",
+    "uk": "Тебе запишуть у дивакуваті — і все."
+  },
+  "|1B399D8149601FB76554499E1F620AAC": {
+    "en": "You getting any kind of funny feeling here?",
+    "uk": "Ти тут нічого дивного не відчуваєш?"
+  },
+  "|E7E9AC5147FCEDD4842BB68CB0A7F7AC": {
+    "en": "You getting anything?",
+    "uk": "Щось відчуваєш?"
+  },
+  "|59FB64A74BC5C2B9EF23F98D5B139A42": {
+    "en": "You go where the food is.",
+    "uk": "Ти йдеш туди, де є їжа."
+  },
+  "|1B3128134CBB896C3AAD4B93AA4AF5F4": {
+    "en": "You gonna mope about that for the rest of the day, or what?",
+    "uk": "Ти що, тепер цілий день будеш через це киснути?"
+  },
+  "|186590FA41B8274EB4363AB8EB0329B0": {
+    "en": "You got a better idea how to get in?",
+    "uk": "Маєш кращу ідею, як потрапити всередину?"
+  },
+  "|E860812A426D3BA5BB27F59C75D0AF05": {
+    "en": "You got a plan B?",
+    "uk": "У тебе є план Б?"
+  },
+  "|A767684C4F17409CBF903C8649623BC6": {
+    "en": "You got five seconds to talk me out of defending my property.",
+    "uk": "У тебе є п’ять секунд, щоб відмовити мене захищати свою власність."
+  },
+  "|65B09B6345FF0C426EA7A8874EF8E6F6": {
+    "en": "You got to excuse us old guys.",
+    "uk": "Вибачай уже нас, старих."
+  },
+  "|2BAFACC646EF369B9D5BC782B0F3E9ED": {
+    "en": "You got your license and tag on you?",
+    "uk": "Посвідчення й реєстраційна бирка при тобі?"
+  },
+  "|B20C4AEE45EBB62EFB3521B668AB98B5": {
+    "en": "You had a concussion.",
+    "uk": "У тебе був струс мозку."
+  },
+  "|C7013DBA492D761EA67E8CB37E9DC54A": {
+    "en": "You have a way better memory than me.",
+    "uk": "У тебе пам’ять набагато краща, ніж у мене."
+  },
+  "|9FA6928745A8E72DFA00D69D13823015": {
+    "en": "You have anything else you need to get?",
+    "uk": "Тобі ще щось потрібно купити?"
+  },
+  "|F07A46964B605E202BA02CAD0B87FF0E": {
+    "en": "You have to wonder just what kind of stories it could tell. [|3210]  [|3218] You know, if it it had a mouth.",
+    "uk": "Тільки уяви, які історії воно могло б розповісти. [|3210]  [|3218] Якби, звісно, мало рот."
+  },
+  "|8B7D6F044E90300C778ECAB7255A083B": {
+    "en": "You hear they've been talking about loosening up regulations [|2542]  on trophy hunting again?",
+    "uk": "Чув, вони знову обговорюють послаблення правил [|2542]  полювання заради трофеїв?"
+  },
+  "|0126B96043D8F2C5FA4C68BFAC1C06A8": {
+    "en": "You hearing this?! [|1359] Mary-Ann was looking for a fight!",
+    "uk": "Ти це чуєш?! [|1359] Мері-Енн сама шукала сварки!"
+  },
+  "|EA1DBF9744895C306FC9A08614FDD0BF": {
+    "en": "You hunt?",
+    "uk": "Ти полюєш?"
+  },
+  "|20C68E4245A2BF3BC2E468894B7BFB6D": {
+    "en": "You just always need to have the last word.",
+    "uk": "Тобі завжди треба залишити за собою останнє слово."
+  },
+  "|E72F6C4448EA9B916433D38F22C8600B": {
+    "en": "You keep those, pretty much forever right?",
+    "uk": "Ти ж зберігаєш такі речі мало не вічно, так?"
+  },
+  "|37463A5F4A3C1B4F968A4A97DFC60A44": {
+    "en": "You kidding? [|1021] He NEVER misses a chance to tell customers he won a trout derby.",
+    "uk": "Жартуєш? [|1021] Він НІКОЛИ не проґавить нагоди розповісти покупцям, що переміг у змаганні з лову форелі."
+  },
+  "|39249600496CA205F9C28E973A11F0A7": {
+    "en": "You kids keep changing the rules.",
+    "uk": "Ви, діти, постійно змінюєте правила."
+  },
+  "|3BBCCAA7478FD2B3167AE0847B790E34": {
+    "en": "You know I gotta sweet tooth, sis.",
+    "uk": "Ти ж знаєш, сестричко, я ласун."
+  },
+  "|3D6B32E6436AB3C79F966BBE18A1686D": {
+    "en": "You know civilized people don't do that, right?",
+    "uk": "Ти ж знаєш, що цивілізовані люди так не роблять, правда?"
+  },
+  "|7351FFCE43C575DED1CF729003719791": {
+    "en": "You know what I mean.",
+    "uk": "Ти розумієш, про що я."
+  },
+  "|C29BD5E94644DEB67DC126B756018CE2": {
+    "en": "You know what gift giving means in Tlingit culture.",
+    "uk": "Ти ж знаєш, що означає дарування подарунків у культурі тлінгітів."
+  },
+  "|FA0F8EE64C8845547D1E5B84E01A44D5": {
+    "en": "You know what?",
+    "uk": "А знаєш що?"
+  },
+  "|7C8C9E7143E810A2FB178DB14B49B0B8": {
+    "en": "You know, I actually went looking for it a few years ago?",
+    "uk": "Знаєш, кілька років тому я навіть намагався його знайти."
+  },
+  "|8E15C465473DD792BA2F0493648DAF41": {
+    "en": "You know, I almost convinced myself 'our voice' was just another childhood fantasy.",
+    "uk": "Знаєш, я майже переконав себе, що «наш Голос» — це просто ще одна дитяча фантазія."
+  },
+  "|DED121C9430A526C74161D975B6DF8DC": {
+    "en": "You know, I'm just trying to be me.",
+    "uk": "Знаєш, я просто намагаюся бути собою."
+  },
+  "|B59F0CFB460375CF0D743BA0E4CB036C": {
+    "en": "You know, if Juneau doesn't work out… Maybe I'll join you. [|3270] Sailing into the sunset sounds pretty good right now.",
+    "uk": "Знаєш, якщо з Джуно нічого не вийде… Може, я приєднаюся до тебе. [|3270] Зараз думка поплисти назустріч заходу сонця здається дуже привабливою."
+  },
+  "|99AB41B5424DB1043E851D8A73E8BEC2": {
+    "en": "You know, if there's one thing you gotta give Mary-Ann, [|2651] it's that she let us explore our 'artistic side.'",
+    "uk": "Знаєш, якщо вже в чомусь і можна віддати належне Мері-Енн, [|2651] то в тому, що вона дозволяла нам розвивати свою «творчу жилку»."
+  },
+  "|4B9DF226445E3D2AC98901836D35CACC": {
+    "en": "You know, just plotting world domination.",
+    "uk": "Знаєш, просто планую світове панування."
+  },
+  "|387D5B5849B40DB763EB08A29A64870B": {
+    "en": "You know, since there's no electricity at the house,  [|2136] we should totally make a campfire.",
+    "uk": "Знаєш, оскільки в будинку немає електрики,  [|2136] нам точно варто розпалити багаття."
+  },
+  "|F87AFF914CD2802BD9B30DA1E6EA926A": {
+    "en": "You know, the one the elders say is haunted to spook little kids.",
+    "uk": "Знаєш, те місце, про яке старійшини кажуть, що там водяться привиди, аби лякати малечу."
+  },
+  "|0C22CAA3421BE8BF17FF5486C8605C84": {
+    "en": "You know, we might've actually gotten to the truth if you hadn't lashed out at her.",
+    "uk": "Знаєш, ми, можливо, дісталися б правди, якби ти не накинувся на неї."
+  },
+  "|2A3DC5C94683F314AD1797A2C7CEAF6A": {
+    "en": "You know, you could call him Eddy.",
+    "uk": "Знаєш, можеш називати його Едді."
+  },
+  "|9EB805364854EA040D026FA660AD218C": {
+    "en": "You know: the mailbox is the bandit!… [|3920] Sorry, it was a bad joke.",
+    "uk": "Знаєш: сама поштова скринька і є грабіжником!… [|3920] Вибач, невдалий жарт."
+  },
+  "|6A4B7F9646AC57F37C77348CF6883FB2": {
+    "en": "You know… I really thought I'd locked those memories in some deep, deep part of my brain.",
+    "uk": "Знаєш… Я й справді думав, що замкнув ті спогади десь у найглибшому закутку своєї пам’яті."
+  },
+  "|C54D2C9140E547D5EB743A8DC474AEFB": {
+    "en": "You know…Twins rings. [|1643] Something like that…",
+    "uk": "Знаєш… Каблучки для близнюків. [|1643] Щось таке…"
+  },
+  "|9D0AC1EB40EB7A8BBA00D689E4CAD6AB": {
+    "en": "You locked yourselves in the office so we couldn’t hear.",
+    "uk": "Ви зачинилися в кабінеті, щоб ми нічого не чули."
+  },
+  "|91E5789A4720A530B29160AB711C4B8D": {
+    "en": "You look good in that.",
+    "uk": "Тобі це пасує."
+  },
+  "|FC97E7A94EEDB57376CEDBA2DADC4A1A": {
+    "en": "You looking for something in particular?",
+    "uk": "Ти шукаєш щось конкретне?"
+  },
+  "|9FB9BA144AD8652318E01D855BEF7584": {
+    "en": "You made it?",
+    "uk": "Ти впорався?"
+  },
+  "|F28A73D046897F2C2DF785919C5C8911": {
+    "en": "You may be onto something here, Ronan.",
+    "uk": "Можливо, ти на правильному шляху, Ронане."
+  },
+  "|9A57144943D900F9856824B13DE7FD02": {
+    "en": "You may be right.",
+    "uk": "Можливо, ти маєш рацію."
+  },
+  "|67A14D6743A963CA7762B09F7AF67EE8": {
+    "en": "You mean in Delos?",
+    "uk": "Ти маєш на увазі в Делосі?"
+  },
+  "|32DE26E443A3B054DB06E6A723FD9811": {
+    "en": "You mean, do I believe we could be linked in some other metaphysical way, [|3485] ya know, other than the one that already lets us share thoughts and memories?",
+    "uk": "Ти питаєш, чи вірю я, що нас може пов’язувати ще щось метафізичне, [|3485] крім того зв’язку, який уже дає нам змогу ділитися думками й спогадами?"
+  },
+  "|0DC1A0F64EF47912789D0B816505BEE4": {
+    "en": "You mean, other than not having to live with the thought [|2358] that my mom tried to kill me for being me?",
+    "uk": "Ти маєш на увазі щось інше, ніж можливість не жити з думкою [|2358], що моя мама намагалася вбити мене за те, ким я є?"
+  },
+  "|8890DB264C3DE80D25D57594A76499E9": {
+    "en": "You might find this hard to believe, but friends aren't JUST for loans, Mary-Ann.",
+    "uk": "Можливо, тобі важко в це повірити, але друзі потрібні НЕ ЛИШЕ для позик, Мері-Енн."
+  },
+  "|877D093A4A2FD31F953E16A3A7C99101": {
+    "en": "You might not be quite so excited to see her now.",
+    "uk": "Тепер ти, мабуть, не так уже й радий її бачити."
+  },
+  "|09518CA64A62C986F09312B37F203C51": {
+    "en": "You need a break already, Ronan?",
+    "uk": "Тобі вже потрібна перерва, Ронане?"
+  },
+  "|B203108C4E44FBE72B32A8AAA7C45EEB": {
+    "en": "You need a coffee. Stat.",
+    "uk": "Тобі терміново потрібна кава."
+  },
+  "|BD36792E4D8E72E2662CC69BEC9CDFC6": {
+    "en": "You need a hand with that?",
+    "uk": "Допомогти тобі з цим?"
+  },
+  "|DBB4CB9A406CAD2FE0D99D91793D44D0": {
+    "en": "You need to promise not to freak out.",
+    "uk": "Ти маєш пообіцяти, що не панікуватимеш."
+  },
+  "|47F6C63948692387EE93C2A18FFF9E29": {
+    "en": "You never told me about it.",
+    "uk": "Ти мені ніколи про це не розповідав."
+  },
+  "|471745E94C076572B39706A43CF500FF": {
+    "en": "You okay?",
+    "uk": "Ти в порядку?"
+  },
+  "|58B9BAC7489D2EDB51C410890376F403": {
+    "en": "You okay?",
+    "uk": "Ти в порядку?"
+  },
+  "|5FB44EE041CC8D138A7DCCB755D75A8A": {
+    "en": "You okay?",
+    "uk": "Ти в порядку?"
+  },
+  "|7FF944514DE90CB5EC12DC985E841C51": {
+    "en": "You okay?",
+    "uk": "Ти в порядку?"
+  },
+  "|C460DEB847F6E58807C518B0632FDF58": {
+    "en": "You okay?",
+    "uk": "Ти в порядку?"
+  },
+  "|DF344006404566D09FD84CB476640A75": {
+    "en": "You only live once.",
+    "uk": "Живемо лише раз."
+  },
+  "|F29EB90246885B58A972CDB4AB08A4A6": {
+    "en": "You planning to land a moose  with that?",
+    "uk": "Ти збираєшся завалити лося  цим?"
+  },
+  "|15327B2C44D61B2B9FBA98833EADED2E": {
+    "en": "You read it, didn't you? [|1351] You had no right to do that!",
+    "uk": "Ти прочитав це, так? [|1351] Ти не мав права так робити!"
+  },
+  "|28CC75294181DBDE7A57719FF51CC1C7": {
+    "en": "You ready for this?",
+    "uk": "Готовий?"
+  },
+  "|C1AFC5F84F554DA1913DDB858BC8BA2F": {
+    "en": "You really saved my ass when you caught that.",
+    "uk": "Ти справді мене виручив, коли спіймав того."
+  },
+  "|E2FF64E04519383D19565D95D9001E89": {
+    "en": "You really wanna get into this?",
+    "uk": "Ти справді хочеш у це лізти?"
+  },
+  "|6FDBE0AA4426A0AD9513DBA54B5D045A": {
+    "en": "You really want to go out there?",
+    "uk": "Ти справді хочеш туди вийти?"
+  },
+  "|000761D74F8F4C39F5647A944D6706EA": {
+    "en": "You remember Dan and Shelby?",
+    "uk": "Пам’ятаєш Дена й Шелбі?"
+  },
+  "|E94F5E8F47F5D282FD2590B10E7C0F5B": {
+    "en": "You remember all the urban legends about it?",
+    "uk": "Пам’ятаєш усі міські легенди про це?"
+  },
+  "|B78CC6204901E301048E39B1EEC8C901": {
+    "en": "You remember my brother, Tyler?",
+    "uk": "Пам’ятаєш мого брата Тайлера?"
+  },
+  "|8A31AC8145FA0AF21B6CAA85087981C8": {
+    "en": "You remember that nice young couple who came through town last summer? [|3493] With the funky van?",
+    "uk": "Пам’ятаєш ту милу молоду пару, яка проїжджала через місто минулого літа? [|3493] На тому чудернацькому фургоні?"
+  },
+  "|1C58F97142EAC45BCA718CB31F8515B9": {
+    "en": "You said she was failing us, and called her a bad parent.",
+    "uk": "Ти сказав, що вона підводила нас і була поганою матір’ю."
+  },
+  "|74D2CAC8413A2D93BAF4899F75BA27D0": {
+    "en": "You say Denali like the whole thing's covered in gold leaf. [|3673] It's your dream, huh?",
+    "uk": "Ти говориш про Деналі так, ніби там усе вкрите золотом. [|3673] Це ж твоя мрія, так?"
+  },
+  "|8B41334E43BEABAB3C2E2CAC18956224": {
+    "en": "You see the last episode of Witches of Eldham?",
+    "uk": "Ти бачив останню серію «Відьом Елдгема»?"
+  },
+  "|A4394F6F4813A87E98BBBE9ADC75A44D": {
+    "en": "You seeing what I'm seeing?",
+    "uk": "Ти бачиш те саме, що й я?"
+  },
+  "|21BFA81D46AA33347F08B3AB44251E85": {
+    "en": "You should go enjoy the view!",
+    "uk": "Іди насолоджуйся краєвидом!"
+  },
+  "|3528567542CE0F796433B8BF309EBB02": {
+    "en": "You should have seen Eddy's face [|1523] when I tried to repaint his car.",
+    "uk": "Ти б бачив обличчя Едді, [|1523] коли я спробував перефарбувати його машину."
+  },
+  "|993A9851428435F472B0E78DBB4062AE": {
+    "en": "You spent a lot of time here growing up?",
+    "uk": "Ти багато часу тут проводив, коли ріс?"
+  },
+  "|14C6365047FD94FF4026ADB58A0CD978": {
+    "en": "You spooked her with that talk about the 'program'.",
+    "uk": "Ти налякав її тими розмовами про «програму»."
+  },
+  "|D0B72EBE41F2E0EDCAB0B28183995DCA": {
+    "en": "You spooked her with that talk about the 'program'.",
+    "uk": "Ти налякав її тими розмовами про «програму»."
+  },
+  "|8887C8894E3BD88E9B748BAB24CA0C5B": {
+    "en": "You stay here. Educate the youngsters in classic cinema.",
+    "uk": "Залишайся тут. Просвіщай молодь у класичному кіно."
+  }
+}
