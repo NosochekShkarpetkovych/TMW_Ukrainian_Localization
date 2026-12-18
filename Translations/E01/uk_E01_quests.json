@@ -1,0 +1,158 @@
+{
+  "STB_GameTexts_E01_02A_Quests|Main_ObjectiveDescription_PickBoxUnderBed_47a876f5-e712-4ded-92bb-e062ae040f4e": {
+    "en": "Find old keys.",
+    "uk": "Знайти старі ключі."
+  },
+  "STB_GameTexts_E01_02A_Quests|Main_ObjectiveDescription_FindKeys_72fec426-6eaa-42c1-8499-8e9a2efa677c": {
+    "en": "Find the keys to the old house",
+    "uk": "Знайти ключі від старого будинку"
+  },
+  "STB_GameTexts_E01_02A_Quests|Main_ObjectiveDescription_TakeSisterPicture_d9de0e01-e0e3-4291-aed4-53bf3171f8ae": {
+    "en": "Finish to pack your bag.",
+    "uk": "Закінчити пакувати речі."
+  },
+  "STB_GameTexts_E01_02A_Quests|Main_ObjectiveDescription_LeaveSisterRoom_a63c0737-03d6-4aa5-8552-589b0b67f3b4": {
+    "en": "Go pick up Tyler",
+    "uk": "Забрати Тайлера"
+  },
+  "STB_GameTexts_E01_02A_Quests|Main_ObjectiveDescription_LeaveBrotherRoom_ca6b50bd-e40e-4707-ad4d-4fef12820d90": {
+    "en": "Leave Fireweed",
+    "uk": "Покинути центр «Фаєрвід»"
+  },
+  "STB_GameTexts_E01_02A_Quests|Main_ObjectiveDescription_ExitRoom_3939c5e9-8805-4128-b45d-4898dad6f7d2": {
+    "en": "Leave the place.",
+    "uk": "Піти звідси."
+  },
+  "STB_GameTexts_E01_02A_Quests|Main_ObjectiveDescription_TakeGoblin_ac346231-fa89-499e-922a-65647175269f": {
+    "en": "Pack your Goblin figurine",
+    "uk": "Запакувати фігурку гобліна"
+  },
+  "STB_GameTexts_E01_03A_Quests|Main_ObjectiveDescription_Ending_c29164b2-178d-490c-9d39-047d38e1e940": {
+    "en": "Enter the car to leave the boat.",
+    "uk": "Сісти в машину й зійти з порома."
+  },
+  "STB_GameTexts_E01_03A_Quests|Main_ObjectiveDescription_Exploration_322a32d1-8688-44f1-be6a-45ad918c749e": {
+    "en": "Explore the boat",
+    "uk": "Оглянути пором"
+  },
+  "STB_GameTexts_E01_03A_Quests|Main_ObjectiveDescription_Inspectors_22edfec2-63b3-4292-bba9-d0cf3b9c28b1": {
+    "en": "Talk to Alyson",
+    "uk": "Поговорити з Елісон"
+  },
+  "STB_GameTexts_E01_04A_Quests|Main_ObjectiveDescription_EnterMotherRoom_e836151b-9af2-4d81-a041-0d711951d2e5": {
+    "en": "Enter Mary-Ann's bedroom",
+    "uk": "Увійти до спальні Мері-Енн"
+  },
+  "STB_GameTexts_E01_04A_Quests|Main_ObjectiveDescription_EnterInHouse_f5d57aac-8238-4d4e-9ef4-0f3388fa5835": {
+    "en": "Enter the house through the hatch",
+    "uk": "Увійти до будинку через люк"
+  },
+  "STB_GameTexts_E01_04A_Quests|Main_ObjectiveDescription_FindDiary_171470de-a7d5-4c14-85d4-e4daac8f8efc": {
+    "en": "Find Tyler's old diary",
+    "uk": "Знайти старий щоденник Тайлера"
+  },
+  "STB_GameTexts_E01_04A_Quests|Main_ObjectiveDescription_FindScrewdriver_1a0a76ef-d06a-49d4-9efe-684d7d37fc45": {
+    "en": "Find a screwdriver",
+    "uk": "Знайти викрутку"
+  },
+  "STB_GameTexts_E01_04A_Quests|Main_ObjectiveDescription_FindHatch_5c96bc4e-e06d-4f19-8dbb-8cbebaea29f9": {
+    "en": "Find a way under the house",
+    "uk": "Знайти шлях під будинок"
+  },
+  "STB_GameTexts_E01_04A_Quests|Main_ObjectiveDescription_FindKey_1c17d717-80f8-4f47-8034-b5f81609c0e9": {
+    "en": "Find the key under the Silent Frog",
+    "uk": "Знайти ключ під Мовчазною Жабою"
+  },
+  "STB_GameTexts_E01_04A_Quests|Main_ObjectiveDescription_OpenSouvenirBox_b9ddd0a0-10f3-4a1b-8451-027f243b19c7": {
+    "en": "Find the treasure box in the twin's bedroom",
+    "uk": "Знайти скриньку зі скарбами в кімнаті близнюків"
+  },
+  "STB_GameTexts_E01_04A_Quests|Main_ObjectiveDescription_BarnBond_194b4c7d-0331-4e14-a99b-21a8e8bcea10": {
+    "en": "Follow the Memory in front of the barn",
+    "uk": "Простежити за Спогадом перед сараєм"
+  },
+  "STB_GameTexts_E01_04A_Quests|Main_ObjectiveDescription_MainDoor_74acdb35-6748-4b5c-9b57-aebd63d797cc": {
+    "en": "Open the front door",
+    "uk": "Відчинити вхідні двері"
+  },
+  "STB_GameTexts_E01_04A_Quests|Main_ObjectiveDescription_TakeScrewdriver_4438326d-4d8c-4563-b1f3-4f5ca71d3da9": {
+    "en": "Unlock the shed to reach the screwdriver",
+    "uk": "Відімкнути сарай, щоб дістатися до викрутки"
+  },
+  "STB_GameTexts_E01_04A_Quests|Main_ObjectiveDescription_EnterBasement_1f810d56-2eeb-4c30-a1cd-0aede64cd5af": {
+    "en": "Unscrew the board blocking the way to the crawl space",
+    "uk": "Відкрутити дошку, що закриває прохід у підпілля"
+  },
+  "STB_GameTexts_E01_04A_Quests|Main_ObjectiveDescription_BondDiary_6eebdea0-7834-4ca1-821a-d1bdf70096a0": {
+    "en": "Watch the Memory inside the twin's bedroom",
+    "uk": "Переглянути Спогад у кімнаті близнюків"
+  },
+  "STB_GameTexts_E01_04A_Quests|Main_ObjectiveDescription_ShedBond_275409dc-4ac9-4c49-83de-7af668586646": {
+    "en": "Watch the Memory through the shed window",
+    "uk": "Переглянути Спогад крізь вікно сараю"
+  },
+  "STB_GameTexts_E01_04B_Quests|Main_ObjectiveDescription_Intro_87795add-950f-4f04-ba46-02ccaf701ef7": {
+    "en": "Debrief about the diary",
+    "uk": "Обговорити щоденник"
+  },
+  "STB_GameTexts_E01_04B_Quests|Main_Outro_a2a4f32f-60b7-4ac8-909b-eebe188957e6": {
+    "en": "Leave the house",
+    "uk": "Вийти з будинку"
+  },
+  "STB_GameTexts_E01_04B_Quests|Main_ObjectiveDescription_Gameplay_517ca996-d5fc-4247-a45d-4b1324dcda55": {
+    "en": "Talk to Alyson",
+    "uk": "Поговорити з Елісон"
+  },
+  "STB_GameTexts_E01_05A_Quests|Main_ObjectiveDescription_TryShopWife_a63e5951-22d8-4e63-ab4a-72b050ab54bb": {
+    "en": "Ask Tessa about the uncovered Memories",
+    "uk": "Розпитати Тессу про відкриті Спогади"
+  },
+  "STB_GameTexts_E01_05A_Quests|Main_ObjectiveDescription_LookForMusic_0b133c6f-7a82-4c81-81bb-83ce92a79cdb": {
+    "en": "Ask Tom about the song playing in the memories",
+    "uk": "Розпитати Тома про пісню, що лунає у Спогадах"
+  },
+  "STB_GameTexts_E01_05A_Quests|Main_ObjectiveDescription_BondChoice_11304a0d-06f2-44bd-b7d2-c43fc6ba8ff1": {
+    "en": "Choose whose memory you trust",
+    "uk": "Обрати, чиєму спогаду ти довіряєш"
+  },
+  "STB_GameTexts_E01_05A_Quests|Main_ObjectiveDescription_MeetShopMan_63536d38-c3d5-4283-84ed-1485ec82a394": {
+    "en": "Enter the Vecchi's store",
+    "uk": "Увійти до крамниці Веккі"
+  },
+  "STB_GameTexts_E01_05A_Quests|Main_ObjectiveDescription_ConfrontShopWife_5cfcf789-62c4-4a61-ae48-1ad3a6fe75be": {
+    "en": "Find evidence to confront Tessa",
+    "uk": "Знайти докази, щоб поговорити з Тессою"
+  },
+  "STB_GameTexts_E01_05A_Quests|Main_ObjectiveDescription_MeetBestFriend_6ce2ed7d-10da-41b0-b02b-39da53d823d7": {
+    "en": "Introduce Michael to Tyler",
+    "uk": "Познайомити Майкла з Тайлером"
+  },
+  "STB_GameTexts_E01_05A_Quests|Main_ObjectiveDescription_BondMemory_46366629-4706-46ad-be2b-8341e95083ba": {
+    "en": "Investigate the uncovered Memories",
+    "uk": "Дослідити відкриті Спогади"
+  },
+  "STB_GameTexts_E01_05A_Quests|Main_ObjectiveDescription_PayMeetShopWife_161b3e40-c6fb-4890-8ae2-8b7595764694": {
+    "en": "Pay for the groceries",
+    "uk": "Заплатити за продукти"
+  },
+  "STB_GameTexts_E01_05A_Quests|Main_ObjectiveDescription_Shopping_4760d575-56d4-4568-a10e-5b774d36ccd4": {
+    "en": "Shop for candles, cleaning supplies, snacks and drinks",
+    "uk": "Купити свічки, засоби для прибирання, закуски й напої"
+  },
+  "STB_GameTexts_E01_06A_Quests|Main_ObjectiveDescription_FindChief_9c5fdb19-486a-4d26-8fde-42a5b1f17065": {
+    "en": "Find Uncle Eddy",
+    "uk": "Знайти дядька Едді"
+  },
+  "STB_GameTexts_E01_06A_Quests|Main_ObjectiveDescription_MakeCoffee_329e8486-4dd1-4061-9ca7-4823349140ca": {
+    "en": "Find the break room and have some coffee",
+    "uk": "Знайти кімнату відпочинку й випити кави"
+  },
+  "STB_GameTexts_E01_06A_Quests|Main_ObjectiveDescription_MeetChief_844db0d8-93f8-47dc-bc22-41a42502ccfc": {
+    "en": "Go back to Uncle Eddy's office",
+    "uk": "Повернутися до кабінету дядька Едді"
+  },
+  "STB_GameTexts_E01_06A_Quests|Main_ObjectiveDescription_RememberChildrenPlan_fc3d6a96-fcbd-4450-abe4-d29e2116f397": {
+    "en": "Watch the Memory of the interrogation",
+    "uk": "Переглянути Спогад про допит"
+  }
+}
