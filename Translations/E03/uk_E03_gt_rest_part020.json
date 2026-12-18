@@ -1,0 +1,142 @@
+{
+  "STB_GameTexts_E03_GEN_CharacterNames|Policewoman_Shortname_b3456ec9-f077-4c04-9acf-ce66d9ecc243": {
+    "en": "Denise Wilson",
+    "uk": "Деніз Вілсон"
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_05C_TalkBondChoiceTwins_MaryAnnGrunting_fe134f4e-1f2e-49f9-bab3-59da2fbaded2": {
+    "en": "[Mary-Ann grunting in pain]",
+    "uk": "[Мері-Енн стогне від болю]"
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_02A_Visitors_AwkwardCough_569f4c76-aae2-4883-b533-48d1db371722": {
+    "en": "[awkward coughs]",
+    "uk": "[незграбне покашлювання]"
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_05A_IntroDock_BreathingHeavily_0aee545c-c1d4-4257-8e6f-697819c71a33": {
+    "en": "[breathing heavily]",
+    "uk": "[важке дихання]"
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_05C_ConfrontFatherPart1_CarDoorClosing_e2c7cd8c-0486-4a58-bd75-9cfda277ab06": {
+    "en": "[car door closing]",
+    "uk": "[зачиняються дверцята автомобіля]"
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_05C_ConfrontFatherPart1_CarDoorOpening_ea4c6ab1-4203-43b4-a55d-3bc3a8b7d98b": {
+    "en": "[car door opening]",
+    "uk": "[відчиняються дверцята автомобіля]"
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_05C_ConfrontFatherPart2_CarDrivingAway_b342554c-4f7e-4f5d-b6b6-cd56a92177a5": {
+    "en": "[car driving away]",
+    "uk": "[автомобіль від’їжджає]"
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_05C_ConfrontFatherPart1_CarPullingUp_4f9c1876-7806-4faf-8ab1-5bf46677ea18": {
+    "en": "[car pulling up]",
+    "uk": "[автомобіль під’їжджає]"
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_05A_Transition_Chuckle_2dc02544-eb30-4848-892d-dbf7f07de50e": {
+    "en": "[chuckle]",
+    "uk": "[тихий смішок]"
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_05B_Intro_Chuckle_c532bba1-1bb8-405d-a47c-37e443200212": {
+    "en": "[chuckle]",
+    "uk": "[тихий смішок]"
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_03A_Breakdown_ClockTicking_93f7730a-31dc-43b6-bd90-e55fb2c7a72e": {
+    "en": "[clock ticking]",
+    "uk": "[цокання годинника]"
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_02A_Phone_DistantRinging_54a90d2d-a00c-4f97-b24d-025b3ae0c574": {
+    "en": "[distant ringing]",
+    "uk": "[віддалений дзвін]"
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_01A_SisterNightmare_DistortedHeartbeat_2d883c1e-574a-48ee-8f42-62e6433ce2f1": {
+    "en": "[distorted heartbeat]",
+    "uk": "[спотворене серцебиття]"
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_02A_Visitors_DoorbellRinging_7ff64ebd-00e1-478e-b3cb-abba8efed074": {
+    "en": "[doorbell ringing]",
+    "uk": "[дзвонить дверний дзвінок]"
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_01A_SisterNightmare_EerieMusic_fe225c4a-46ae-4fea-a497-61456c114fff": {
+    "en": "[eerie music playing]",
+    "uk": "[лунає моторошна музика]"
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_05A_FishingGameplay_FishPulling_d89369bf-e261-4310-8443-07a3f162ec07": {
+    "en": "[fish pulling on the line]",
+    "uk": "[риба смикає волосінь]"
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_05B_EnteringTheAttic_Gasp_462282d1-1f0d-4768-bc1b-bf6f3fc23b49": {
+    "en": "[gasp]",
+    "uk": "[різкий вдих]"
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_05C_MurderNightFinal_Gasp_23ec36b5-1c3b-4cc7-a7f2-7297626935bc": {
+    "en": "[gasp]",
+    "uk": "[різкий вдих]"
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_04A_Gameplay_Grunting_1ef18229-da0a-4e12-8e53-956fb92d080b": {
+    "en": "[grunting]",
+    "uk": "[кректіння]"
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_05C_ConfrontFatherPart2_Grunting_46a6ecdd-e40b-4199-8dca-00b9ff8bbb4d": {
+    "en": "[grunting]",
+    "uk": "[кректіння]"
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_06B_BrotherIntro_Grunting_a0f7bbfe-2644-4262-9082-84e295112fce": {
+    "en": "[grunting]",
+    "uk": "[кректіння]"
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_01A_SisterNightmare_HarrowingMusic_492c5d86-c221-4485-8715-f4757e728275": {
+    "en": "[harrowing music]",
+    "uk": "[гнітлива музика]"
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_01A_SisterNightmare_IceBreaking_899a608e-d5a1-4337-97c5-e71174eefac5": {
+    "en": "[ice breaking]",
+    "uk": "[тріск льоду]"
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_02A_WakingUp_MelancholicMusic_3229a92e-3c73-44e6-9b16-b449b1928642": {
+    "en": "[melancholic music playing]",
+    "uk": "[лунає меланхолійна музика]"
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_02A_Phone_NearbyRinging_93c7e57d-1b03-4ab1-a27f-4450ad236cd0": {
+    "en": "[nearby ringing]",
+    "uk": "[дзвін поблизу]"
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_02A_CoffeeEnd_OminousMusic_b3620d86-8930-4021-a77a-2e3848436aa4": {
+    "en": "[ominous music playing]",
+    "uk": "[лунає зловісна музика]"
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_03A_Breakdown_OminousMusic_48a670a7-504e-42c8-aa4f-54685e8f9539": {
+    "en": "[ominous music playing]",
+    "uk": "[лунає зловісна музика]"
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_05C_MurderNightFinal_OminousMusicPlays_d8115780-2ff6-4a4e-bc8b-ed9ad700598a": {
+    "en": "[ominous music plays]",
+    "uk": "[лунає зловісна музика]"
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_05C_ConfrontFatherPart2_OminousSoundPlays_7da132df-d775-4b06-a95f-7aee09cf548c": {
+    "en": "[ominous sound plays]",
+    "uk": "[лунає зловісний звук]"
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_05A_IntroDock_PantingConcentrating_6acbb1e0-1ba0-4523-abe4-9d79c409573f": {
+    "en": "[panting, concentrating]",
+    "uk": "[часто дихає, зосереджуючись]"
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_05C_MurderNightFinal_Panting_754e441b-e466-4425-ab05-2a40706827f7": {
+    "en": "[panting]",
+    "uk": "[часте дихання]"
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_06A_PhoneRinging_b5c86798-633d-4ce5-8b96-3c90b579fd10": {
+    "en": "[phone buzzing]",
+    "uk": "[телефон вібрує]"
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_05A_FishingGameplay_ReelingLine_ea60b52c-32d3-4a0f-8eb0-222d1dd99ec1": {
+    "en": "[reeling the line]",
+    "uk": "[підмотування волосіні]"
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_04A_GP_RadioMusic_89e1564a-095c-438c-b93c-dbafa71ccd2a": {
+    "en": "[rock music playing on radio]",
+    "uk": "[по радіо лунає рок-музика]"
+  },
+  "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_06A_SisterPhoneCallBad_Scoffing_8940daa2-e1b2-4128-8896-02724f3edce6": {
+    "en": "[scoffing]",
+    "uk": "[глузливе фиркання]"
+  }
+}
