@@ -107,10 +107,6 @@
     "en": "You lost your skills…",
     "uk": "Ти вже втратив навички…"
   },
-  "STB_Choices_E01_05A|E01_05A_ConfrontShopWife_SecondArgument_YouPushedGayConversion_D4D7C9DBB66A43158308D177AB22C3E8": {
-    "en": "You pushed \"gay conversion\"",
-    "uk": "Ти наполягала на «конверсійній терапії»"
-  },
   "STB_Choices_E01_05A|E01_05A_ConfrontShopWife_SecondArgument_YouToldHerSheWasFailingUs_EC8E6D489B59476AB6ECA288072E6DD0": {
     "en": "You said she was failing us",
     "uk": "Ти сказала їй, що вона нас підводить"
@@ -134,5 +130,9 @@
   "STB_Choices_E01_05A|E01_05A_InterrogateShopWifeStart_Interrogate_DoYouRememberTheDayYouFoughtWithMaryAnn_139C9CEC89864F248F64B9D07E71DE02": {
     "en": "Your fight with Mary-Ann…",
     "uk": "Твоя сварка з Мері-Енн…"
+  },
+  "STB_Choices_E01_05A|E01_05A_ConfrontShopWife_SecondArgument_YouWereDisapprovingOfTylerBeingTrans_D4D7C9DBB66A43158308D177AB22C3E8": {
+    "en": "You pushed \"gay conversion\"",
+    "uk": "Ти наполягала на «конверсійній терапії»"
   }
 }
