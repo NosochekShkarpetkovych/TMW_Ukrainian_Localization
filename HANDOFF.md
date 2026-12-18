@@ -100,6 +100,11 @@ README.md — публічна презентаційна сторінка дл�
 - `Translations/E02/uk_E02_vo_part008.json` — субтитри VO_E02, рядки 701–800.
 - `Translations/E02/uk_E02_vo_part009.json` — субтитри VO_E02, рядки 801–900.
 - `Translations/E02/uk_E02_vo_part010.json` — субтитри VO_E02, рядки 901–1000.
+- `Translations/E02/uk_E02_vo_part011.json` — субтитри VO_E02, рядки 1001–1100.
+- `Translations/E02/uk_E02_vo_part012.json` — субтитри VO_E02, рядки 1101–1200.
+- `Translations/E02/uk_E02_vo_part013.json` — субтитри VO_E02, рядки 1201–1300.
+- `Translations/E02/uk_E02_vo_part014.json` — субтитри VO_E02, рядки 1301–1400.
+- `Translations/E02/uk_E02_vo_part015.json` — субтитри VO_E02, рядки 1401–1500.
 
 Усього 6 889 ключів. Усі записи мають непорожнє поле `uk`. Для нових E01 choice-файлів ключ має формат `namespace|key`. JSON структуровано як словник `namespace|key` або ідентифікатор ключа → об'єкт `{en, uk}`. Ключі не змінювати.
 
