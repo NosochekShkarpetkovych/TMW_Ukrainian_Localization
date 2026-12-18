@@ -24,6 +24,19 @@
 | Оригінал | Українською |
 |---|---|
 | Book of Goblins | Книга гоблінів |
+| Crafty Goblins | Хитрі гобліни |
+| Big Frog | Велика Жаба |
+| Ice King | Крижаний Король |
+| Ice Troll | Крижаний Троль |
+| Old Bear | Старий Ведмідь |
+| Very Old Beaver | Дуже Стара Бобриха |
+| Mad Hunter | Божевільний Мисливець |
+| Moon Hag | Місячна Відьма |
+| Pious Pelican | Побожна Пеліканка |
+| Stalwart Moose | Незламний Лось |
+| Secret Keeper | Хранителька Таємниць |
+| Muskrat | Ондатра |
+| Gift of Voice | Дар Голосу |
 | Bond | Зв’язок |
 | Delos Crossing | Делос-Кросинг |
 | Voice (ability) | Голос | Надприродна здатність персонажів |
