@@ -231,10 +231,6 @@
     "en": "I know… And her daughter's barely two-years-old… God…",
     "uk": "Знаю… А її донечці ледь виповнилося два роки… Боже…"
   },
-  "|1ACABF8C4AA13D9E20117785F0B599A": {
-    "en": "I know… [|1520] I need some of it too.",
-    "uk": "Знаю… [|1520] Мені теж дещо потрібно."
-  },
   "|D573D0B54C45E26154F0DDA38A4A2C1F": {
     "en": "I like trees too… [|1367] but let's head to the car okay?",
     "uk": "Я теж люблю дерева… [|1367] але ходімо вже до машини, гаразд?"
@@ -398,5 +394,9 @@
   "|BF70C5C44482819DD28B90B9CE6922CB": {
     "en": "I remember being super impressed by him.",
     "uk": "Пам’ятаю, він справляв на мене неабияке враження."
+  },
+  "|1ACABF8C4AA13D9E20117785F0B599A5": {
+    "en": "I know… [|1520] I need some of it too.",
+    "uk": "Знаю… [|1520] Мені теж дещо потрібно."
   }
 }
