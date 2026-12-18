@@ -1,0 +1,118 @@
+{
+  "STB_GameTexts_E01_GEN_Interactions|Prompt_Chat_0aea1a83-82c2-416b-9639-1bba962a15f8": {
+    "en": "Chat",
+    "uk": "Чат"
+  },
+  "STB_GameTexts_E01_GEN_Interactions|Prompt_Close_6548a44e-6403-4fb7-9c17-5e3dfa91e13b": {
+    "en": "Close",
+    "uk": "Закрити"
+  },
+  "STB_GameTexts_E01_GEN_Interactions|Prompt_Crouch_5d384655-83f7-4dd7-adc0-4dd1c1f604d3": {
+    "en": "Crouch",
+    "uk": "Присісти"
+  },
+  "STB_GameTexts_E01_GEN_Interactions|Prompt_Drop_a735bee7-0d2c-4ad5-a76c-a2e7263e5001": {
+    "en": "Drop",
+    "uk": "Впустити"
+  },
+  "STB_GameTexts_E01_GEN_Interactions|Prompt_Examine_dd9b9da8-cade-4a07-a7db-812f1a2c6cee": {
+    "en": "Examine",
+    "uk": "Оглянути"
+  },
+  "STB_GameTexts_E01_GEN_Interactions|Prompt_Insist_e2ad9605-6d59-4e9c-9526-094f5d6ad07f": {
+    "en": "Insist",
+    "uk": "Наполягти"
+  },
+  "STB_GameTexts_E01_GEN_Interactions|Prompt_Join_34f3b345-500d-44ee-9bb2-1ca64525b448": {
+    "en": "Join",
+    "uk": "Приєднатися"
+  },
+  "STB_GameTexts_E01_GEN_Interactions|Prompt_Knock_d10fe528-5b0a-4389-a5b3-f6d7c7ef2f9e": {
+    "en": "Knock",
+    "uk": "Постукати"
+  },
+  "STB_GameTexts_E01_GEN_Interactions|Prompt_Leave_16d5288e-6bb0-44f4-b2e7-935360faba32": {
+    "en": "Leave",
+    "uk": "Вийти"
+  },
+  "STB_GameTexts_E01_GEN_Interactions|Prompt_Look_2e13016f-fbc5-43f7-a1a7-4561827c309a": {
+    "en": "Look",
+    "uk": "Озирнутися"
+  },
+  "STB_GameTexts_E01_GEN_Interactions|Prompt_Move_927fbb62-c369-45d1-86c7-24d9b3419b00": {
+    "en": "Move",
+    "uk": "Рухатися"
+  },
+  "STB_GameTexts_E01_GEN_Interactions|Prompt_Open_721de10a-8d0c-4f8f-8d78-59ee65a4a9a3": {
+    "en": "Open",
+    "uk": "Відчинити"
+  },
+  "STB_GameTexts_E01_GEN_Interactions|Prompt_Press_72d363ce-957b-4f1d-8208-69ea1b33c655": {
+    "en": "Press",
+    "uk": "Натиснути"
+  },
+  "STB_GameTexts_E01_GEN_Interactions|Prompt_Putback_5713e362-bd5e-471a-8a32-568dfe9b0fd4": {
+    "en": "Put back",
+    "uk": "Покласти назад"
+  },
+  "STB_GameTexts_E01_GEN_Interactions|Prompt_Read_aa4aed5a-bc90-4149-9a2f-36c260bb4971": {
+    "en": "Read",
+    "uk": "Прочитати"
+  },
+  "STB_GameTexts_E01_GEN_Interactions|Prompt_Refill_ab79aef7-33d3-4c8c-9854-0c4589ad8098": {
+    "en": "Refill",
+    "uk": "Наповнити"
+  },
+  "STB_GameTexts_E01_GEN_Interactions|Prompt_Remove_3999cbeb-2c7d-4ab9-8d2f-63062fb03455": {
+    "en": "Remove",
+    "uk": "Прибрати"
+  },
+  "STB_GameTexts_E01_GEN_Interactions|Prompt_Sit_cd7ca7b3-9763-4076-87b8-135667d523a1": {
+    "en": "Sit",
+    "uk": "Сісти"
+  },
+  "STB_GameTexts_E01_GEN_Interactions|Prompt_SwitchOff_957090a6-542c-447b-960f-e05d813a356b": {
+    "en": "Switch off",
+    "uk": "Вимкнути"
+  },
+  "STB_GameTexts_E01_GEN_Interactions|Prompt_SwitchOn_a988fc07-7246-4dfb-ad65-20c79727e50c": {
+    "en": "Switch on",
+    "uk": "Увімкнути"
+  },
+  "STB_GameTexts_E01_GEN_Interactions|Prompt_Take_9091da8e-ceee-4f30-840f-4e924c3552a5": {
+    "en": "Take",
+    "uk": "Взяти"
+  },
+  "STB_GameTexts_E01_GEN_Interactions|Prompt_Talk_7c59a9f0-2a3b-4ff6-bc75-d92f069024dd": {
+    "en": "Talk",
+    "uk": "Поговорити"
+  },
+  "STB_GameTexts_E01_GEN_Interactions|Prompt_TurnItem_2d33053e-4a41-4c2b-9f96-4954703c6e82": {
+    "en": "Turn",
+    "uk": "Повернути"
+  },
+  "STB_GameTexts_E01_GEN_Interactions|Prompt_TurnPage_45ac9d48-0b89-4d9e-97c9-8a7867e737d9": {
+    "en": "Turn",
+    "uk": "Перегорнути"
+  },
+  "STB_GameTexts_E01_GEN_Interactions|Prompt_Turn_1a2fb543-9b85-4092-97a6-50ebad03588e": {
+    "en": "Turn",
+    "uk": "Повернути"
+  },
+  "STB_GameTexts_E01_GEN_Interactions|Prompt_Unlock_98cc6a27-b01c-4434-a00c-901f8a3f3aec": {
+    "en": "Unlock",
+    "uk": "Відімкнути"
+  },
+  "STB_GameTexts_E01_GEN_Interactions|Prompt_Unscrew_7c409e46-65b0-4d27-a1c3-58927f89f2ba": {
+    "en": "Unscrew",
+    "uk": "Відкрутити"
+  },
+  "STB_GameTexts_E01_GEN_Interactions|Prompt_Use_cbc67acb-492d-4939-841c-d874fa2b4550": {
+    "en": "Use",
+    "uk": "Використати"
+  },
+  "STB_GameTexts_E01_GEN_Interactions|Prompt_Write_20d4d101-6bd4-449a-b3b8-3fc62b709481": {
+    "en": "Write",
+    "uk": "Написати"
+  }
+}
