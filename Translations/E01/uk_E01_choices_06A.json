@@ -55,10 +55,6 @@
     "en": "I think so…",
     "uk": "Гадаю, так…"
   },
-  "STB_Choices_E01_06A|E01_06A_SleptInCloakroom_SisterFeelings_ItNeverStoppedHurting_679E38F6F558453DA58F7BAAD34E6F35": {
-    "en": "It does still hurt…",
-    "uk": "Але досі болить…"
-  },
   "STB_Choices_E01_06A|E01_06A_OfficerJustinBeaver_AgreeOrNot_ItsNotCreepy_E67335CE6C104C20ABF5D877002A32E1": {
     "en": "It's a local hero!",
     "uk": "Це ж місцева легенда!"
@@ -142,5 +138,9 @@
   "STB_Choices_E01_06A|E01_06A_Armory_AnswerOrNot_StayOutOfThere_94B30A6D95E746AF98D2C51A020DA2EE": {
     "en": "You should stay away",
     "uk": "Тобі краще триматися подалі"
+  },
+  "STB_Choices_E01_06A|E01_06A_SleptInCloakroom_SisterFeelings_ItNeverStoppedHurting_679E38F6B558453DA58F7BAAD34E6F35": {
+    "en": "It does still hurt…",
+    "uk": "Але досі болить…"
   }
 }
