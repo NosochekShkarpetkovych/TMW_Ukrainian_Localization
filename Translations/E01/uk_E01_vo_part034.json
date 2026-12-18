@@ -1,0 +1,402 @@
+{
+  "|458CA6804C3E39E82D0DD7935D1B0E0D": {
+    "en": "Ne-FERRY-ous?",
+    "uk": "Поромно підозріло?"
+  },
+  "|91777F0C401376785F4011B5089A7C64": {
+    "en": "Near the barn.",
+    "uk": "Біля комори."
+  },
+  "|904B5AF044829E27BEEEC699BE73C924": {
+    "en": "Need any help?",
+    "uk": "Допомогти?"
+  },
+  "|FDBF09AA438E68BEEF7CE79F9C6A636A": {
+    "en": "Need help with something?",
+    "uk": "Чимось допомогти?"
+  },
+  "|5112498A4AE8BF3D16A1BDA40AA831BC": {
+    "en": "Need one last look or anything?",
+    "uk": "Хочеш іще раз поглянути чи щось таке?"
+  },
+  "|4C8FFD3047EE7437648E4BB7B2C3BD33": {
+    "en": "Need to go left, I think.",
+    "uk": "Здається, треба повернути ліворуч."
+  },
+  "|F7A4988D4B9E11E3B29F1489C8C44558": {
+    "en": "Nerd.",
+    "uk": "Ботан."
+  },
+  "|537F8F224932C37DD014E9BF9F24E99A": {
+    "en": "Never had the chance, no.",
+    "uk": "Ні, такої нагоди не було."
+  },
+  "|9E5FD7E54E312AD8990385851C3EF5EE": {
+    "en": "Never knew her to hate anyone for… [|2693]  [|2760] Being unconventional.",
+    "uk": "Не пригадую, щоб вона когось ненавиділа за… [|2693]  [|2760] Нетрадиційність."
+  },
+  "|BBD765E9449467DDCBECD98A9F657745": {
+    "en": "Never knew those girls had a brother.",
+    "uk": "І гадки не мав, що в тих дівчат є брат."
+  },
+  "|72CC565B4454C229B64BC48E3DB7ACF9": {
+    "en": "Never mind… [|2054] I'll ask Chief Brown later.",
+    "uk": "Неважливо… [|2054] Пізніше спитаю шефа Брауна."
+  },
+  "|84EF89BD47DB0DD34522309B383D1BB2": {
+    "en": "Never solved it myself… [|2608] Not that I wanted to-- I, ah.",
+    "uk": "Я так і не розгадав цього… [|2608] Не те щоб я хотів… Я, е-е…"
+  },
+  "|522F344142B3F43DECE8B1AE4BABDCEE": {
+    "en": "Nevermind, I'll just grab the cheapest one.",
+    "uk": "Та байдуже, візьму найдешевший."
+  },
+  "|F5C7D3FA46957E28191B538B77B34677": {
+    "en": "Nice job keeping the secret, buddy.",
+    "uk": "Молодець, що зберіг таємницю, друже."
+  },
+  "|8F9AF00C46DFBDEBFD3FE0A09629E107": {
+    "en": "Nice ring. Gift from your boyfriend?",
+    "uk": "Гарна каблучка. Подарунок від хлопця?"
+  },
+  "|3E60447345478D8C744C8781875977C2": {
+    "en": "Nice talk.",
+    "uk": "Гарно поговорили."
+  },
+  "|3CF78E3E4A2A6BAEB11E0F809FA7209A": {
+    "en": "No interested buyers yet…",
+    "uk": "Поки що покупців не знайшлося…"
+  },
+  "|C647C63C4F68E9F208D1319CEED86BA9": {
+    "en": "No it’s not! It’s not okay!",
+    "uk": "Ні, це не так! Усе зовсім не гаразд!"
+  },
+  "|1233AB9943574FFFB2D305B5DDA8F9E5": {
+    "en": "No need to be so dramatic.",
+    "uk": "Не треба так драматизувати."
+  },
+  "|C3F2A16040EDB7F1FA4BF9A8D12C9268": {
+    "en": "No relation.",
+    "uk": "Не родич."
+  },
+  "|0E4F32D246468CCA792F12A3CC2DBBA4": {
+    "en": "No shame in that.",
+    "uk": "І в цьому немає нічого соромного."
+  },
+  "|FE9F9FBB423B611ADEB29EB52C5CA6A8": {
+    "en": "No thanks… [|2245] I mean, I like the photos of us.",
+    "uk": "Ні, дякую… [|2245] Тобто, мені подобаються наші спільні фото."
+  },
+  "|42319065450D736E394F55A4621F14DC": {
+    "en": "No way!",
+    "uk": "Та ну!"
+  },
+  "|FC81E8B741395A6A6AEECBA1E98A7BEF": {
+    "en": "No way! Is that Jet?",
+    "uk": "Не може бути! Це що, Джет?"
+  },
+  "|4F05DCE0426BB46D2C4ABFA4DEB1D6DA": {
+    "en": "No way! The Trout King is still here!",
+    "uk": "Та ну! Король форелі досі тут!"
+  },
+  "|C3B7A3C6452B2A67AE3626A547A92EF7": {
+    "en": "No way! Wait for me!",
+    "uk": "Не може бути! Зачекай на мене!"
+  },
+  "|DA6D52DB4D26EDF1D6298793F27A02FB": {
+    "en": "No way! Wanda still makes these ugly beanies?",
+    "uk": "Та невже! Ванда досі в’яже ці потворні шапки?"
+  },
+  "|EB9F9BF644E493F5EB7E4AA17BA3C012": {
+    "en": "No way! [|1104] I can't believe it's still there!",
+    "uk": "Не може бути! [|1104] Не віриться, що воно досі там!"
+  },
+  "|68D7E7B04A7DF7F1BC36AC8BF71D19FB": {
+    "en": "No way! [|1456] Have you been hiding back here all this time?",
+    "uk": "Та ну! [|1456] Ти весь цей час ховався тут позаду?"
+  },
+  "|AD8D26D342E8AE964A454CBEF8025A28": {
+    "en": "No way, it's still here? [|1601] I thought Tom would've retired him by now.",
+    "uk": "Невже він досі тут? [|1601] Я думав, Том уже відправив його на пенсію."
+  },
+  "|4B6239084115637C37D199A0E49482DE": {
+    "en": "No way.",
+    "uk": "Та ну."
+  },
+  "|E0F8F3AB400BEE1207B8E591E41791A9": {
+    "en": "No way. [|1420] Tom Vecchi's running for office?",
+    "uk": "Не може бути. [|1420] Том Веккі балотується на посаду?"
+  },
+  "|205F0BE14869513818F9038D94800D7F": {
+    "en": "No worries Uncle. [|1274] Uh, hey, you remember this guy?",
+    "uk": "Не хвилюйся, дядьку. [|1274] Е-е, слухай, пам’ятаєш цього хлопця?"
+  },
+  "|2B2D7DB54BBBA02A8631F6A91F6BF754": {
+    "en": "No worries Uncle. [|1642] Hey, you remember this guy?",
+    "uk": "Не хвилюйся, дядьку. [|1642] Слухай, пам’ятаєш цього хлопця?"
+  },
+  "|216209AA4E63DD4C2D1BFDB4131B2A3D": {
+    "en": "No you didn’t.",
+    "uk": "Ні, не зробив."
+  },
+  "|272345FA45232EF6C0D05CA0638AB5EE": {
+    "en": "No you're not.",
+    "uk": "Ні, це не так."
+  },
+  "|4A9ADAD7449D614FB2498690B206914D": {
+    "en": "No! I just had a day, okay?",
+    "uk": "Ні! Просто день видався такий, гаразд?"
+  },
+  "|B7CF8FB141598AEF75C3BEB82CCC1E9B": {
+    "en": "No, I bet we could sell it on the internet.",
+    "uk": "Ні, закладаюся, ми могли б продати це в інтернеті."
+  },
+  "|7FA421914EB06CAEC87921A3F4BBACE3": {
+    "en": "No, I don't want to hear it.",
+    "uk": "Ні, я не хочу цього слухати."
+  },
+  "|299A4E6347B22C45C46F4C92CB17C733": {
+    "en": "No, I just remembered us all sitting here after. [|3396] I fell asleep and woke up really stiff later.",
+    "uk": "Ні, я просто згадав, як ми всі потім сиділи тут. [|3396] Я заснув, а прокинувся весь затерплий."
+  },
+  "|9B4941B24A6B29F1A7A4C2B91A82A074": {
+    "en": "No, I wanna see!",
+    "uk": "Ні, я хочу подивитися!"
+  },
+  "|04663F1C46FC43F4348B94A410C941F2": {
+    "en": "No, I'm pretty she made them special for us.",
+    "uk": "Ні, я майже певен, що вона зробила їх спеціально для нас."
+  },
+  "|453F9B3A4A8C830B61F0B4BC85A25284": {
+    "en": "No, I'm trying to cut out carbs and grease for a while.",
+    "uk": "Ні, я на якийсь час відмовляюся від вуглеводів і жирної їжі."
+  },
+  "|2367103F43E240F5C1CA18BB32269DF2": {
+    "en": "No, I've already done that three times this morning.",
+    "uk": "Ні, я вже тричі робив це сьогодні вранці."
+  },
+  "|C6C93D6A4E97DC1999AD2CBE46A02448": {
+    "en": "No, I… I never asked.",
+    "uk": "Ні, я… я ніколи не питав."
+  },
+  "|3F0BDB73497955459193F581C9AD8EAF": {
+    "en": "No, [|2052] and I think you should go now.",
+    "uk": "Ні, [|2052] і, гадаю, тобі вже час іти."
+  },
+  "|4480E563459287507BE184B3475B5EC2": {
+    "en": "No, and I think you should go now.",
+    "uk": "Ні, і, гадаю, тобі вже час іти."
+  },
+  "|2D6E82074A85063CD0165EB89ABF3833": {
+    "en": "No, and speaking of…",
+    "uk": "Ні, до речі…"
+  },
+  "|B3B0353D4BC57EEA18E34FB4B68F2498": {
+    "en": "No, it ain't hard, but it just... [|2508] takes some getting used to.",
+    "uk": "Ні, це не складно, просто… [|2508] треба трохи звикнути."
+  },
+  "|7AA55D0B4550423129C26092CCA4AFD8": {
+    "en": "No, it should be fine…",
+    "uk": "Ні, усе має бути гаразд…"
+  },
+  "|4FACD50D457EACB34512D1947FB3E06D": {
+    "en": "No, it's fine.",
+    "uk": "Ні, усе гаразд."
+  },
+  "|29EF5EF840660E28D0D7CE85685DF835": {
+    "en": "No, just doing some shopping.",
+    "uk": "Ні, просто дещо купую."
+  },
+  "|85C690BD4D73E7442EC02F9EF7DBC22C": {
+    "en": "No, just sitting.  [|1396] Enjoying the view.",
+    "uk": "Ні, просто сиджу.  [|1396] Милуюся краєвидом."
+  },
+  "|2AE8C32F4FDC7345F0A06AB60837019A": {
+    "en": "No, never mind.",
+    "uk": "Ні, забудь."
+  },
+  "|DAF067734DCF52A01B8E508DDB4C2C03": {
+    "en": "No, no idea. [|1956] But I'm sure it'll turn up when we clean this place out.",
+    "uk": "Ні, гадки не маю. [|1956] Але впевнений, що воно знайдеться, коли ми тут усе приберемо."
+  },
+  "|CCC8890F418823DAEE88DB98207A0588": {
+    "en": "No, no…",
+    "uk": "Ні, ні…"
+  },
+  "|5E3B56BB440F8D7F7679678DCD6DA07B": {
+    "en": "No, really.",
+    "uk": "Ні, справді."
+  },
+  "|9087858D43C5876C6138E5A1D7869526": {
+    "en": "No, thank God. I've been pulling doubles all week.",
+    "uk": "Ні, слава Богу. Увесь тиждень я працював подвійні зміни."
+  },
+  "|9E0DB1664B9DA59DD2CA8AA9E95AD31C": {
+    "en": "No, that's not true.",
+    "uk": "Ні, це неправда."
+  },
+  "|CC98A4824C908D594E8AF3AE9B135541": {
+    "en": "No, that's not true.",
+    "uk": "Ні, це неправда."
+  },
+  "|F2FCF7714C0143D3111FA49DB9FEFC57": {
+    "en": "No, that's someone else's problem now.",
+    "uk": "Ні, тепер це вже чужа проблема."
+  },
+  "|A2453F6446EA5FD4EE2B4BB6E80BF2DF": {
+    "en": "No, the one just beyond it.",
+    "uk": "Ні, той, що трохи далі за ним."
+  },
+  "|60BA70AF4038421379024C98F7160BB6": {
+    "en": "No, we can't.",
+    "uk": "Ні, ми не можемо."
+  },
+  "|4853F64B4013C87EA62F6196B2CC6FDE": {
+    "en": "No, you're right.",
+    "uk": "Ні, ти маєш рацію."
+  },
+  "|848822F64B0A096D3B5A85A845DFDA37": {
+    "en": "No.",
+    "uk": "Ні."
+  },
+  "|9671050544865D7752394482FB0326BD": {
+    "en": "No.",
+    "uk": "Ні."
+  },
+  "|9B1FE99345BB99719266F7B304FFBA03": {
+    "en": "No.",
+    "uk": "Ні."
+  },
+  "|DA445F3F4817A7AB9D07DDA8AC28EF8A": {
+    "en": "No.",
+    "uk": "Ні."
+  },
+  "|EC33AD944A10A121C91BCBB1BF66A72C": {
+    "en": "No.",
+    "uk": "Ні."
+  },
+  "|FABBF1514B773F3E7C67F791A4E17AC8": {
+    "en": "No. No visions. [|2440] We need to play that song again…",
+    "uk": "Ні. Жодних видінь. [|2440] Треба знову ввімкнути ту пісню…"
+  },
+  "|029CE81C4D446C6616F8B4986DB17B9E": {
+    "en": "No. No way.",
+    "uk": "Ні. У жодному разі."
+  },
+  "|584664B34B54D84E1C01B68CF075FFB0": {
+    "en": "No. There's no time for games today.",
+    "uk": "Ні. Сьогодні не до ігор."
+  },
+  "|196DA37B41C508FB626F408C234F2BC3": {
+    "en": "No. Those are hot rod things.",
+    "uk": "Ні. Це деталі для хот-родів."
+  },
+  "|FC5C52F9401469878406D7AB519FC539": {
+    "en": "No. We're all done with fairy tales.",
+    "uk": "Ні. З казками покінчено."
+  },
+  "|FFCEC80841F5730649A89EA1C0EF211F": {
+    "en": "No. [|977]  [|2657] The only way to get this done [|4576]  [|4848] is to do it…",
+    "uk": "Ні. [|977]  [|2657] Єдиний спосіб із цим упоратися [|4576]  [|4848] — це зробити це…"
+  },
+  "|2A08A9AC4F250FAC9C2FC6A8FEF0D640": {
+    "en": "No? What is it?",
+    "uk": "Ні? Що таке?"
+  },
+  "|68ADC44C4DD99CF7701FFBA28256E6F2": {
+    "en": "None that survived.",
+    "uk": "Жоден не вцілів."
+  },
+  "|9AC352D146EBCE7B32B53BA791393567": {
+    "en": "Nope, song stopped again. [|1806] We need to get it restarted.",
+    "uk": "Ні, пісня знову зупинилася. [|1806] Треба знову її запустити."
+  },
+  "|0C22DA0C4420CF911F0B5183F0195CD4": {
+    "en": "Nope.",
+    "uk": "Ні."
+  },
+  "|91800D0547359ED0FA89819C10F4124A": {
+    "en": "Nope.",
+    "uk": "Ні."
+  },
+  "|59CCE8FD41B34C6A4A64A08787B27A2B": {
+    "en": "Nope. It was on the right.",
+    "uk": "Ні. Вона була праворуч."
+  },
+  "|F35799634FB06A0E2A299F8AD366AD1F": {
+    "en": "Nope. Just browsing these fancy ass candles.",
+    "uk": "Ні. Просто розглядаю ці кляті дорогущі свічки."
+  },
+  "|3A35F1334102B36DDF973A94C746CC72": {
+    "en": "Nope. Not the right key.",
+    "uk": "Ні. Не той ключ."
+  },
+  "|DFAA560841BDB735E486B798BFFD007B": {
+    "en": "Nope. Not this one…",
+    "uk": "Ні. Не цей…"
+  },
+  "|A245D7614C4798CCC7337C8933A5EB59": {
+    "en": "Nope. This is it. [|1398]  [|1457] My last ten years, in a bag.",
+    "uk": "Ні. Ось воно. [|1398]  [|1457] Десять останніх років мого життя — в одній торбі."
+  },
+  "|13263C604C5600DE392C0FAAB90E217A": {
+    "en": "Nope. You?",
+    "uk": "Ні. А ти?"
+  },
+  "|8CC648734EE7E25149BEC7B20DB0236B": {
+    "en": "Not a bad view, right?",
+    "uk": "Непоганий краєвид, правда?"
+  },
+  "|33DC3664420E486BD44B1C9F04AA838E": {
+    "en": "Not a woman who looks like a man, Sam. A man.",
+    "uk": "Не жінка, яка схожа на чоловіка, Семе. Чоловік."
+  },
+  "|622711694C18774043651C90D8CF8364": {
+    "en": "Not all… I'm sure the gun she tried to kill us with is still somewhere in there.",
+    "uk": "Не все… Певен, що рушниця, якою вона намагалася нас убити, досі десь там."
+  },
+  "|F3DB5AFC47C640BE60DAD8824703B1DD": {
+    "en": "Not always.",
+    "uk": "Не завжди."
+  },
+  "|E73A0C934244DE3547BC0DA4D70C741C": {
+    "en": "Not as funny as you getting all pouty when I didn't laugh at your jokes.",
+    "uk": "Не так смішно, як ти, коли надуваєшся через те, що я не сміюся з твоїх жартів."
+  },
+  "|954952A44AEEC0472F8432A222C59989": {
+    "en": "Not as well as I thought…",
+    "uk": "Не так добре, як я думав…"
+  },
+  "|5F59DCE147BC93EBFD88BD940A0FA3D8": {
+    "en": "Not at the end.",
+    "uk": "Не наприкінці."
+  },
+  "|566F3353403F2A41A7D23FAE4658A275": {
+    "en": "Not even in your dreams…",
+    "uk": "Навіть не мрій…"
+  },
+  "|7E37FD254E78E1497CA30ABEB62A7C0D": {
+    "en": "Not everything.",
+    "uk": "Не все."
+  },
+  "|EAE9A0B24DFB8DB9205B73BA181AD09A": {
+    "en": "Not from you, not from anyone else in this fucking town!",
+    "uk": "Не від тебе, і не від будь-кого іншого в цьому клятому містечку!"
+  },
+  "|853F98754D8B491BE10CBCA0F6D9BC1E": {
+    "en": "Not getting in this way.",
+    "uk": "Так нам не потрапити всередину."
+  },
+  "|2A8324DD4ADA3AC8E94C50AB00307040": {
+    "en": "Not here…",
+    "uk": "Тільки не тут…"
+  },
+  "|A0D235614DD945C87BE75599088E51BD": {
+    "en": "Not if it means throwing away all our plans!",
+    "uk": "Не якщо для цього доведеться відмовитися від усіх наших планів!"
+  },
+  "|74989BF549C852ED1C8A4D86D513A55C": {
+    "en": "Not like she had the money for solar panels.",
+    "uk": "Наче в неї були гроші на сонячні панелі."
+  }
+}
