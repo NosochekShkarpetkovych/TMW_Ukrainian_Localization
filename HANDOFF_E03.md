@@ -37,7 +37,7 @@
 - `Translations/E03/uk_E03_gt_rest_part013.json` — 4 ключі: стаття, листи Сема та зізнання Тесси.
 - `Translations/E03/uk_E03_gt_rest_part014.json` — 6 ключів: список справ, листи, листівка, фото й стаття.
 - `Translations/E03/uk_E03_gt_rest_part015.json` — 8 ключів: підписи, плейсхолдери, оголошення, вакансії, лист і книжка.
-- `Translations/E03/uk_E03_gt_rest_part021.json` — 4 ключі: стаття, чат, фото-підпис і вірш.
+- `Translations/E03/uk_E03_gt_rest_part016.json` — 4 ключі: стаття, чат, фото-підпис і вірш.
 - `Translations/E03/uk_E03_gt_rest_part017.json` — 9 ключів альтернативного епілогу.
 - `Translations/E03/uk_E03_gt_rest_part018.json` — 10 ключів гілки епілогу 06B.
 - `Translations/E03/uk_E03_gt_rest_part019.json` — 5 ключів: статті, лист і чати.
