@@ -1,0 +1,254 @@
+{
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_Eat_b0449d73-978b-485d-a796-ae015b052998": {
+    "en": "Eat",
+    "uk": "Їсти"
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_Spy_c6867375-596e-40d9-835c-636d5f527ab0": {
+    "en": "Eavesdrop",
+    "uk": "Підслухати"
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_Givenuts_13bec387-4c38-45e1-a52c-d84740ca984d": {
+    "en": "Feed",
+    "uk": "Годувати"
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_Fish_6946365f-ed25-4f3b-9136-2c7ba38edf9e": {
+    "en": "Fish",
+    "uk": "Рибалити"
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_Fix_19165700-68e1-493a-8f48-151e224fa7a5": {
+    "en": "Fix",
+    "uk": "Полагодити"
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_Give_93d20532-079d-45c3-9366-4827e2a35bda": {
+    "en": "Give",
+    "uk": "Дати"
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_GetIn_b9ea80c5-94ad-4ca8-b4c4-e3531317b4c7": {
+    "en": "Go inside",
+    "uk": "Зайти всередину"
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_GetOut_95c71314-ec2b-4146-9d10-d8f7bdd1df00": {
+    "en": "Go outside",
+    "uk": "Вийти надвір"
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_Wash_d16b8086-dc9f-4cda-9e88-4f3fbd1e29c6": {
+    "en": "Help",
+    "uk": "Допомогти"
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_Hug_8e29a4f0-68b7-4569-af8b-5cacc918f1c4": {
+    "en": "Hug",
+    "uk": "Обійняти"
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_InsertCoin_bd5857e0-848b-47b8-9537-eecf84c225d1": {
+    "en": "Insert Coin",
+    "uk": "Вставити монету"
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_LaunchEnd06B_46fd4dfd-ea32-4f89-880e-70280a71bd64": {
+    "en": "LEAVE THE HOUSE FOR GOOD",
+    "uk": "НАЗАВЖДИ ЗАЛИШИТИ БУДИНОК"
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_Lean_703c99c3-4587-413c-a268-5582527c82aa": {
+    "en": "Lean",
+    "uk": "Спертися"
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_Leavehungry_55c11624-d371-42bf-979a-5a10ea77fe17": {
+    "en": "Leave the beehive",
+    "uk": "Залишити вулик"
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_Leavehurt_1fcc9e5b-3d61-4b97-93a5-fb6066ba7fea": {
+    "en": "Leave the thorn",
+    "uk": "Залишити колючку"
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_Lit_c87163f2-e307-43a5-b04b-6dc4f49a8f90": {
+    "en": "Light",
+    "uk": "Запалити"
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_Unlight_b3c642e4-f657-4771-9eb7-51bd64eb9221": {
+    "en": "Light off",
+    "uk": "Вимкнути світло"
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_Light_d95344ac-3bf3-4450-96fc-c2369920ce2e": {
+    "en": "Light on",
+    "uk": "Увімкнути світло"
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_CraftGift_8fc60dc6-1021-408f-a522-67d46495d84f": {
+    "en": "Make a gift",
+    "uk": "Зробити подарунок"
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_Next_cf1ac963-d52c-43af-be31-c17da736de84": {
+    "en": "Next",
+    "uk": "Далі"
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_NextMessage_bfe8e962-5a85-43a3-bf29-1a12e91f18fe": {
+    "en": "Next message",
+    "uk": "Наступне повідомлення"
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_PullRod_c5ad1782-1fc9-49ab-b3ea-b95d2d7d7b0b": {
+    "en": "Pull on the rod",
+    "uk": "Потягнути за вудку"
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_PutBack_27041f25-e99c-4b1d-8645-f4899a1eaafb": {
+    "en": "Put back",
+    "uk": "Покласти на місце"
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_ReelIn_9d4573be-5eac-49bd-83b6-3a564f611a94": {
+    "en": "Reel in",
+    "uk": "Підмотати волосінь"
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_PayRespect_98e9f57b-ad56-467e-80b3-dc5308aa6d95": {
+    "en": "Reflect",
+    "uk": "Поміркувати"
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_Heal_c5d26fe2-577e-4799-b48c-b45d12959832": {
+    "en": "Remove the thorn",
+    "uk": "Вийняти колючку"
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_Scratch_2fb4dc9f-082a-4a4e-be4b-b71d46754b86": {
+    "en": "Scratch",
+    "uk": "Почухати"
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_Search_1d3fbad2-8a98-46ad-af33-93332c86c123": {
+    "en": "Search",
+    "uk": "Пошукати"
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_Select_2ccf6e94-6644-47dc-afe9-366b76450c32": {
+    "en": "Select",
+    "uk": "Обрати"
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_SendPicSister_c4fb5c4f-0cf8-47e1-becb-da20f69ecd97": {
+    "en": "Send picture to Alyson",
+    "uk": "Надіслати фото Елісон"
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_SendPicToBestFriend_3e12ce34-6098-4a53-8d98-54db3158c837": {
+    "en": "Send picture to Michael",
+    "uk": "Надіслати фото Майклу"
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_SendPicBro_bd3ea843-6fdf-4fd2-958b-c23562950e3d": {
+    "en": "Send picture to Tyler",
+    "uk": "Надіслати фото Тайлеру"
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_Place_6ae992cb-999a-431f-ab45-2693b56ede44": {
+    "en": "Set down",
+    "uk": "Покласти"
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_SkipStone_361b70c8-fe06-4fe5-acad-e4a15ff4d31c": {
+    "en": "Skip stone",
+    "uk": "Запустити камінець по воді"
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_Steal_147be1ed-da77-486b-80f0-01344483f97d": {
+    "en": "Steal",
+    "uk": "Вкрасти"
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_TwinsChoice_59f52376-cd56-4adc-884e-4437f6063957": {
+    "en": "Stick to your own memory",
+    "uk": "Довіритися власному спогаду"
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_Take_f493d9eb-a04e-4f3a-8ddf-9a7ddbc96ca0": {
+    "en": "Take",
+    "uk": "Взяти"
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_Touch_5449ae2e-6a72-4d91-9cf4-7f0cded0b89c": {
+    "en": "Touch",
+    "uk": "Торкнутися"
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_TurnOff_171e8fff-450a-4cec-966e-b710431093a2": {
+    "en": "Turn off",
+    "uk": "Вимкнути"
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_Refresh_bb7018ec-c1aa-42c1-a4a1-1ec7d0338693": {
+    "en": "Use",
+    "uk": "Використати"
+  },
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_LaunchEnd06A_d3b43007-5674-4fd0-9af0-eb27de112471": {
+    "en": "WRITE THE FINAL CHAPTER",
+    "uk": "НАПИСАТИ ОСТАННІЙ РОЗДІЛ"
+  },
+  "STB_GameTexts_E03_GEN_NarrativeTextures|E03_06A_FridgeNotes_c976ddb8-49d3-47ef-80bc-d46a66fc953e": {
+    "en": "Call Tyler",
+    "uk": "Зателефонувати Тайлеру"
+  },
+  "STB_GameTexts_E03_GEN_NarrativeTextures|E03_05B_BabyDates_4f0deb8a-9d2c-4531-bf09-234ef4c7689c": {
+    "en": "December 2nd, 1992 - January 31st, 1993",
+    "uk": "2 грудня 1992 року — 31 січня 1993 року"
+  },
+  "STB_GameTexts_E03_GEN_NarrativeTextures|E03_05B_Baby_59164f73-7225-4d13-aca8-de9a610d4b29": {
+    "en": "Leo Ronan",
+    "uk": "Лео Ронан"
+  },
+  "STB_GameTexts_E03_GEN_NarrativeTextures|E03_05B_OnceUponATime_9a9aa6a7-5a2b-4222-b026-d37549318f57": {
+    "en": "Once upon a time, there was a young Princess who felt hopeless...",
+    "uk": "Жила-була юна принцеса, яка втратила надію..."
+  },
+  "STB_GameTexts_E03_GEN_NarrativeTextures|E03_05B_Happiness_2e7abc7d-bdd0-435c-9729-040abde67cae": {
+    "en": "There, she finally found happiness.",
+    "uk": "Там вона нарешті знайшла щастя."
+  },
+  "STB_GameTexts_E03_GEN_NarrativeTextures|E03_01A_YouKilledMe_15ed1716-2cb8-4541-84a9-5796477c9b71": {
+    "en": "YOU KILLED ME",
+    "uk": "ТИ МЕНЕ ВБИЛА"
+  },
+  "STB_GameTexts_E03_GEN_NarrativeTextures|E03_01A_YouKilledYourMother_962f7fbe-a2e2-4487-b9d0-c0bc06b8f210": {
+    "en": "YOU KILLED YOUR MOTHER",
+    "uk": "ТИ ВБИЛА СВОЮ МАТІР"
+  },
+  "STB_GameTexts_E03_GEN_NarrativeTextures|E03_01A_LikeHer_0e32f893-88fd-479e-93fe-5fae76d1c1c9": {
+    "en": "YOU WILL END UP LIKE ME",
+    "uk": "ТИ СТАНЕШ ТАКОЮ, ЯК Я"
+  },
+  "STB_GameTexts_E03_GEN_SceneNames|E03_04A_Name_fc7ababd-b25c-4503-ba5d-d7c4d6fbd7fe": {
+    "en": "Adrift",
+    "uk": "У дрейфі"
+  },
+  "STB_GameTexts_E03_GEN_SceneNames|E03_ShortName_83080d12-e99e-481f-93c9-5c1ea12bec29": {
+    "en": "Chapter 3",
+    "uk": "Розділ 3"
+  },
+  "STB_GameTexts_E03_GEN_SceneNames|E03_05A_Name_1112bbef-39e4-4c69-b793-b80f43fc75af": {
+    "en": "Chosen Family",
+    "uk": "Обрана родина"
+  },
+  "STB_GameTexts_E03_GEN_SceneNames|E03_06A_Name_d788aec8-5700-4743-b3e9-2094a11bdf51": {
+    "en": "Epilogue: A New Chapter",
+    "uk": "Епілог: Новий розділ"
+  },
+  "STB_GameTexts_E03_GEN_SceneNames|E03_06B_Name_eee6f5c0-9f95-465f-bf49-c47bee981f91": {
+    "en": "Epilogue: Lock-Up And Go",
+    "uk": "Епілог: Зачинити й поїхати"
+  },
+  "STB_GameTexts_E03_GEN_SceneNames|E03_LongName_222550c8-be5a-434d-81e8-67a276b03c0b": {
+    "en": "Inheritance",
+    "uk": "Спадок"
+  },
+  "STB_GameTexts_E03_GEN_SceneNames|E03_02A_Name_155b7c34-bd33-4e06-a8af-e210f740ef35": {
+    "en": "Like Mother, Like Daughter",
+    "uk": "Яка мати, така й донька"
+  },
+  "STB_GameTexts_E03_GEN_SceneNames|E03_01A_Name_76ffb70a-a7d8-40a9-8a0a-6d0f7e404902": {
+    "en": "Mad Hunter",
+    "uk": "Божевільний мисливець"
+  },
+  "STB_GameTexts_E03_GEN_SceneNames|E03_03A_Name_c73a1212-468c-4707-89fe-cba583c28bc6": {
+    "en": "Paternity Test",
+    "uk": "Тест на батьківство"
+  },
+  "STB_GameTexts_E03_GEN_SceneNames|E03_05B_Name_b4717b11-25b7-47aa-a1f0-d0741f1108b5": {
+    "en": "Princess And Tiara",
+    "uk": "Принцеса й тіара"
+  },
+  "STB_GameTexts_E03_GEN_SceneNames|E03_05C_Name_188c290a-bfc8-4c93-b47d-6d22a1ae8047": {
+    "en": "Veni, Vidi, Vecchi",
+    "uk": "Veni, Vidi, Vecchi"
+  },
+  "STB_GameTexts_E03_GEN_TitleScreen|Chapter_Name_86f38e2f-13c3-4956-8ba9-decb63b3e4fb": {
+    "en": "CHAPTER THREE - Inheritance",
+    "uk": "РОЗДІЛ ТРЕТІЙ — Спадок"
+  },
+  "STB_GameTexts_E03_GEN_TitleScreen|Chapter_Title1_658fc2a0-3319-49dd-9e28-9ae9018e6564": {
+    "en": "CHAPTER THREE:",
+    "uk": "РОЗДІЛ ТРЕТІЙ:"
+  },
+  "STB_GameTexts_E03_GEN_TitleScreen|Chapter_Title2_c3645f28-20e7-429a-90ce-a84414336822": {
+    "en": "Inheritance",
+    "uk": "Спадок"
+  }
+}
