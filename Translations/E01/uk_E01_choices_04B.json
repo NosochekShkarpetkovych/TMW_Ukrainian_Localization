@@ -1,0 +1,110 @@
+{
+  "STB_Choices_E01_04B|E01_04B_FishermanSellingHouseDial_HelpWithHouse_WeStillHaveHerGun_4C0F917EA56040E8BA421052ACFA2760": {
+    "en": "A few bad memories, too",
+    "uk": "І кілька поганих спогадів теж"
+  },
+  "STB_Choices_E01_04B|E01_04B_CriticalPath_ClearTheAir02_IWantedToTalkToYouAboutThatSooner_513D381B411440CA95D74509F0D71B95": {
+    "en": "Couldn't find the time",
+    "uk": "Не знаходив часу"
+  },
+  "STB_Choices_E01_04B|E01_04B_FishermanSellingHouseDial_MainChoiceNode_AlysonCanYouHearMe_8D5E69C4B3774B9AB8F1FF751006FE6E": {
+    "en": "He's hammered",
+    "uk": "Він п'яний вщент"
+  },
+  "STB_Choices_E01_04B|E01_04B_FishermanSellingHouseDial_ExitConversation_NothingElseToAsk_5763FFFA2766464796EBC7685C09AEB4": {
+    "en": "He's too wasted to help us",
+    "uk": "Він надто п'яний, щоб нам допомогти"
+  },
+  "STB_Choices_E01_04B|E01_04B_FishermanAimingTwins_MoodAnswer_IAmAMan_38C3469BF4104BF5B8A0210F82FB3540": {
+    "en": "I am a man",
+    "uk": "Я чоловік"
+  },
+  "STB_Choices_E01_04B|E01_04B_Mountains_Mountains_ICouldWorkAsARanger_8D3316628C9A4BA09176422A1A9FA0DE": {
+    "en": "I could be a ranger",
+    "uk": "Я міг би стати рейнджером"
+  },
+  "STB_Choices_E01_04B|E01_04B_FishermanSellingHouseDial_ExitConversation_IStillHaveSomeQuestions_6690B2E415EB47CD8D95C49D47132BB4": {
+    "en": "I have more questions",
+    "uk": "У мене ще є запитання"
+  },
+  "STB_Choices_E01_04B|E01_04B_CriticalPath_ClearTheAir03_TheRealTruthIs_9AACBCCCE37D49E1B604154F5517412D": {
+    "en": "I was hiding from everyone",
+    "uk": "Я ховався від усіх"
+  },
+  "STB_Choices_E01_04B|E01_04B_FishermanAimingTwins_MoodAnswer_ImJustMe_009F8398FDEC492AA791796FF2B92984": {
+    "en": "I'm just me",
+    "uk": "Я просто я"
+  },
+  "STB_Choices_E01_04B|E01_04B_CriticalPath_MainChoiceNode_DoWeNeedToClearTheAirAboutSomething_6A677CDC0EF04C8F944CC195C6914BEB": {
+    "en": "Is something wrong?",
+    "uk": "Щось не так?"
+  },
+  "STB_Choices_E01_04B|E01_04B_CriticalPath_ClearTheAir01_WhyAreYouDraggingYourFeet_9EDD7B1C713F49F4B4881FFE229E4C1D": {
+    "en": "It's important to me",
+    "uk": "Для мене це важливо"
+  },
+  "STB_Choices_E01_04B|E01_04B_CriticalPath_AboutTessa_WhatAboutTessa_3D9E18F151A8481787497C733B439DD1": {
+    "en": "Maybe Tessa has answers",
+    "uk": "Можливо, Тесса знає відповіді"
+  },
+  "STB_Choices_E01_04B|E01_04B_CriticalPath_AboutTessa_MustBeNiceToForget_4E3DED3D86C44AACBBAE005C1DCD7453": {
+    "en": "Must be nice to forget…",
+    "uk": "Добре тобі — можеш забути…"
+  },
+  "STB_Choices_E01_04B|E01_04B_FishermanSellingHouseDial_HelpWithHouse_WeDidntAskForYourAdvice_A8532D41D1194389B1DE3BC793089E16": {
+    "en": "No one asked you",
+    "uk": "Тебе ніхто не питав"
+  },
+  "STB_Choices_E01_04B|E01_04B_Glacier_GlacierMemories_RememberTheIceCave_C8BEA447A72447D1864B2963A7EBE10D": {
+    "en": "Remember the Ice Cave?",
+    "uk": "Пам’ятаєш крижану печеру?"
+  },
+  "STB_Choices_E01_04B|E01_04B_Mountains_Mountains_IThinkMaryAnnHadAPlan_3DB9D956AB8A4D839B4FDC0F96B49B36": {
+    "en": "She did have a plan…",
+    "uk": "У неї все ж був план…"
+  },
+  "STB_Choices_E01_04B|E01_04B_Glacier_GlacierMemories_OurMotherThoughtHeWasGoingToDisapear_52A96B8AED4C4B498D487A9BEC8C8991": {
+    "en": "She thought it would melt",
+    "uk": "Вона думала, що він розтане"
+  },
+  "STB_Choices_E01_04B|E01_04B_CriticalPath_ClearTheAir03_IDontHaveToJustifyMyself_C1D612BACF12458D842DB88E3D657C57": {
+    "en": "Stop making it about you",
+    "uk": "Не зводь усе до себе"
+  },
+  "STB_Choices_E01_04B|E01_04B_CriticalPath_ClearTheAir01_ThingsChanged_644EE0AD866F4A678FAA4D962E457927": {
+    "en": "That book changed everything",
+    "uk": "Та книжка все змінила"
+  },
+  "STB_Choices_E01_04B|E01_04B_Lake_LakeMemories_WeTriedToCrossTheFrozenLake_B68639A9C53B4881955CD5B270215B8B": {
+    "en": "That time we tried to cross…",
+    "uk": "Пам’ятаєш, як ми намагалися перейти…"
+  },
+  "STB_Choices_E01_04B|E01_04B_FishermanSellingHouseDial_MainChoiceNode_YouHelpedHerWithTheDoor_9734FB2B6B05434EA40587AE3A5657AA": {
+    "en": "The puzzle on her door?",
+    "uk": "Загадку на її дверях?"
+  },
+  "STB_Choices_E01_04B|E01_04B_CriticalPath_ClearTheAir02_IWasntReady_BF0BB4E294784C279564D1F0ABCA76CE": {
+    "en": "Wasn't ready to come back",
+    "uk": "Я не був готовий повернутися"
+  },
+  "STB_Choices_E01_04B|E01_04B_CriticalPath_MainChoiceNode_ExitSoItIsDecidedThen_FE76E4516B934F5C9FF979A91448BAFD": {
+    "en": "We have a plan?",
+    "uk": "То в нас є план?"
+  },
+  "STB_Choices_E01_04B|E01_04B_Lake_LakeMemories_WeLivedOnAnotherPlanet_E2FDECCC1DC64B4A90FAECF8D8FF4639": {
+    "en": "We lived in our own world",
+    "uk": "Ми жили у власному світі"
+  },
+  "STB_Choices_E01_04B|E01_04B_FishermanSellingHouseDial_MainChoiceNode_ExitTheConversationIThinkWeShouldGo_61281BE5722B469B922538FA8C7D4816": {
+    "en": "We should go…",
+    "uk": "Нам уже час…"
+  },
+  "STB_Choices_E01_04B|E01_04B_FishermanSellingHouseDial_MainChoiceNode_HowWellDidYouKnowOurMother_B494F0FE9C5146A7A678D1E54CEB41B6": {
+    "en": "Were you two close?",
+    "uk": "Ви були близькі?"
+  },
+  "STB_Choices_E01_04B|E01_04B_CriticalPath_MainChoiceNode_DoWeReallyNeedToSellTheHouseImmediately_4F46FB4886BC4924A12BA8A3B412F4C8": {
+    "en": "Why rush the house sale?",
+    "uk": "Навіщо так поспішати з продажем будинку?"
+  }
+}
