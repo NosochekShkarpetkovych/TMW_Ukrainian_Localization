@@ -1089,7 +1089,7 @@
 },
 "Disclaimer_Saving_14fb71bd-2f88-4f34-aa78-330be21d6bdc": {
 "en": "This game saves automatically when you see this icon. Please do not turn off the game while this icon is displayed.",
-"uk": "Коли видно цей значок, гра автоматично зберігається. Не вимикайте її, доки значок на екрані."
+"uk": "Коли видно цей значок, гра автоматично зберігається. Не вимикайте гру, доки цей значок відображається на екрані."
 },
 "PopupMessage_KeyBindingKeyLocked_e13ce102-db60-4863-aab7-5c07649a05db": {
 "en": "This key is locked and cannot be binded.",
