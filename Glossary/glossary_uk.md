@@ -41,6 +41,11 @@
 | Gift of Voice | Дар Голосу |
 | Bond | Зв’язок |
 | Delos Crossing | Делос-Кросинг |
+| barn | сарай |
+| barn loft | горище сараю |
+| storage room | комора |
+| boathouse | елінг |
+| dock (by a lake) | причал |
 | Voice (ability) | Голос | Надприродна здатність персонажів |
 | Rashomon | Расьомон |
 | Camp of the Graced Waters | Табір Благодатних Вод |
