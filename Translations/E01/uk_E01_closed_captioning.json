@@ -25,11 +25,11 @@
   },
   "STB_CustomAttribute_ClosedCaptioningEnum|ClosedCaptioningEnum_Choking up": {
     "en": "Choking up",
-    "uk": "Голос зривається"
+    "uk": "Голос тремтить від сліз"
   },
   "STB_CustomAttribute_ClosedCaptioningEnum|ClosedCaptioningEnum_Chuckling": {
     "en": "Chuckling",
-    "uk": "Підсміюється"
+    "uk": "Хихоче"
   },
   "STB_CustomAttribute_ClosedCaptioningEnum|ClosedCaptioningEnum_Coughing": {
     "en": "Coughing",
@@ -85,11 +85,11 @@
   },
   "STB_CustomAttribute_ClosedCaptioningEnum|ClosedCaptioningEnum_Imitating": {
     "en": "Imitating",
-    "uk": "Передражнює"
+    "uk": "Імітує"
   },
   "STB_CustomAttribute_ClosedCaptioningEnum|ClosedCaptioningEnum_Imitating Uncle Williams' voice": {
     "en": "Imitating Uncle Williams' voice",
-    "uk": "Передражнює голос дядька Вільямса"
+    "uk": "Імітує голос дядька Вільямса"
   },
   "STB_CustomAttribute_ClosedCaptioningEnum|ClosedCaptioningEnum_Imitating buzzer noise": {
     "en": "Imitating buzzer noise",
@@ -193,7 +193,7 @@
   },
   "STB_CustomAttribute_ClosedCaptioningEnum|ClosedCaptioningEnum_Screaming": {
     "en": "Screaming",
-    "uk": "Волання"
+    "uk": "Кричить"
   },
   "STB_CustomAttribute_ClosedCaptioningEnum|ClosedCaptioningEnum_Shaken": {
     "en": "Shaken",
@@ -221,7 +221,7 @@
   },
   "STB_CustomAttribute_ClosedCaptioningEnum|ClosedCaptioningEnum_Surprised breath": {
     "en": "Surprised breath",
-    "uk": "Здивований вдих"
+    "uk": "Різко вдихає від здивування"
   },
   "STB_CustomAttribute_ClosedCaptioningEnum|ClosedCaptioningEnum_Taunting": {
     "en": "Taunting",
@@ -329,7 +329,7 @@
   },
   "STB_GameTexts_E01_GEN_ClosedCaptioning|E01_04A_GEN_MemoryNearby_a3123b27-bcf8-4098-bdff-f82baed33dd5": {
     "en": "[memory nearby]",
-    "uk": "[поруч спогад]"
+    "uk": "[спогад поблизу]"
   },
   "STB_GameTexts_E01_GEN_ClosedCaptioning|E01_04C_HairCut_MotherMumbling_a879a402-d86a-426b-9ef2-f81edb6b5b6f": {
     "en": "[mumbling nervously]",
@@ -373,7 +373,7 @@
   },
   "STB_GameTexts_E01_GEN_ClosedCaptioning|E01_03A_GiftGiving_RingSplash_05cf54cf-caf9-4fc3-a025-3467ae230b07": {
     "en": "[ring splashes]",
-    "uk": "[перстень падає у воду]"
+    "uk": "[каблучка плюскає у воду]"
   },
   "STB_GameTexts_E01_GEN_ClosedCaptioning|E0_04A_MotherArguePrivateDiary_SadMusic_c2087078-0e68-4b03-bb0d-ef1d7cd0c43f": {
     "en": "[sad music playing]",
