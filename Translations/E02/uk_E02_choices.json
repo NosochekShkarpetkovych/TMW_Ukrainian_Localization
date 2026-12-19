@@ -53,7 +53,7 @@
   },
   "STB_Choices_E02_02A|E02_02A_PictureWall_Choice2_ButNotReally_5CB31A2172DF44AD964BE8B2C333A4DE": {
     "en": "Don't worry, I get it…",
-    "uk": "Не хвилюйся, все ясно…"
+    "uk": "Не хвилюйся, я розумію…"
   },
   "STB_Choices_E02_02A|E02_02A_PostItMoldyDresser__FairEnough_FA2C3D84E16746A8A33F5183D9F66110": {
     "en": "Fair enough",
@@ -85,11 +85,11 @@
   },
   "STB_Choices_E02_02A|E02_02A_WolfPee_Choice2_ISenseAStory_D9605B87B70A4893B48433D1979A158B": {
     "en": "I sense a story here…",
-    "uk": "Тут явно є історія…"
+    "uk": "Чую, тут якась історія…"
   },
   "STB_Choices_E02_02A|E02_02A_ChiefArgumentSisterVersionReact_Choice2_IThoughtIRememberedMaryAnnCrying_F2C1CEE61815412A85A5F17DD5F7C974": {
     "en": "I thought I remembered Mary-Ann crying…",
-    "uk": "Здається, Мері-Енн плакала…"
+    "uk": "Здається, я пригадую, як Мері-Енн плакала…"
   },
   "STB_Choices_E02_02A|E02_02A_CarpetStain__IWasSoAfraidOfMaryAnn_914B8CC22C0D47078138CE79B3852807": {
     "en": "I was scared…",
@@ -285,7 +285,7 @@
   },
   "STB_Choices_E02_02A|E02_02A_PostItMoldyDresser__WeCouldCleanItUp_A7E07AD7051D43049C2302662675C5D9": {
     "en": "We could clean it up",
-    "uk": "Можна це прибрати"
+    "uk": "Можемо його відчистити"
   },
   "STB_Choices_E02_02A|E02_02A_PictureWall_Choice3_WereSoLittle_5F333F9650D740479AD6DCBB739A4512": {
     "en": "We're so little.",
@@ -1569,7 +1569,7 @@
   },
   "STB_Choices_E02_06A|E02_06A_GrievingWoman__ImSorryIDidntKnow_AE32F7B6E42C49089D8B5133B4F11824": {
     "en": "I'm sorry, I didn't know.",
-    "uk": "Вибач, я не знаю про це."
+    "uk": "Вибач, я про це не знала."
   },
   "STB_Choices_E02_06A|E02_06A_ConfrontShopWifeArgument__PleaseItsImportantForUs_5B908541C70F4F709185552C088F79DC": {
     "en": "It's important for us.",
@@ -1581,7 +1581,7 @@
   },
   "STB_Choices_E02_06A|E02_06A_ConfrontShopWifeArgument__SheWasJustACharityCaseToYou_31591A678A7B4042883C8A0D684AE1B2": {
     "en": "Mary-Ann was just a charity case to you.",
-    "uk": "Мері-Енн була для тебе лише благодійною справою."
+    "uk": "Для тебе Мері-Енн була лише людиною, якій ти допомагала з жалю."
   },
   "STB_Choices_E02_06A|E02_06A_GrievingWoman__MaybeYouCouldTravel_73E4EFF39812437397EA22F065EFE2BF": {
     "en": "Maybe travel around?",
@@ -1773,7 +1773,7 @@
   },
   "STB_Choices_E02_06A|E02_06A_ConfrontShopWifeArgument__YouUsedToBeThereForHer_3A6E7666C4164CE98AF5CAF00CD91718": {
     "en": "You weren't always like that.",
-    "uk": "Ти не завжди така людина."
+    "uk": "Ти не завжди була такою."
   },
   "STB_Choices_E02_06A|E02_06A_GrievingWoman__YoureThinkingOfStayingInDelos_6990AE31266A433A8F6AB62A35B5E229": {
     "en": "You're thinking of staying in Delos?",
