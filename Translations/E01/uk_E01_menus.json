@@ -197,11 +197,11 @@
   },
   "Hud_BondSisterChoice_ac2e766c-0d2d-474e-96ca-55ed7234b92c": {
     "en": "Choose Alyson's memory",
-    "uk": "Обрати спогад Елісон"
+    "uk": "Обрати Спогад Елісон"
   },
   "Hud_BondBrotherChoice_c1656a51-cdf3-4bf0-9bf9-caff43692521": {
     "en": "Choose Tyler's memory",
-    "uk": "Обрати спогад Тайлера"
+    "uk": "Обрати Спогад Тайлера"
   },
   "SettingTooltip_HoldInput_b4767b08-beb7-4721-b625-7c1271e409e1": {
     "en": "Choosing \"No,\" replaces long button holds with a simple press.",
@@ -417,11 +417,11 @@
   },
   "Hud_BondFindDistanceAim_ea3a101c-1b1f-405c-abc9-3fb8eccd3717": {
     "en": "Find the right distance and aim for the Memory",
-    "uk": "Знайдіть потрібну відстань і наведіться на спогад"
+    "uk": "Знайдіть потрібну відстань і наведіться на Спогад"
   },
   "Hud_BondFollowMemory_54911431-2b6c-4c7f-926f-73db056d0821": {
     "en": "Follow the Memory",
-    "uk": "Прямуйте за спогадом"
+    "uk": "Прямуйте за Спогадом"
   },
   "Language_French_0ed95278-a614-4e42-a48b-5e0e192bc5b1": {
     "en": "French",
@@ -493,11 +493,11 @@
   },
   "Hud_BondHoldValid_9058d45a-5442-42c4-b087-e39c1f7b5bd6": {
     "en": "Hold to accept the Memory",
-    "uk": "Утримуйте, щоб прийняти спогад"
+    "uk": "Утримуйте, щоб прийняти Спогад"
   },
   "Hud_BondHoldActivate_ce15d9d2-1114-4c0e-87d8-11ea4787b200": {
     "en": "Hold to activate your Memory",
-    "uk": "Утримуйте, щоб активувати спогад"
+    "uk": "Утримуйте, щоб активувати Спогад"
   },
   "Hud_HoldToAnswer_74049946-6290-4f8e-8839-95012d808f59": {
     "en": "Hold to answer",
@@ -505,7 +505,7 @@
   },
   "Hud_BondHoldVisualize_a1c4959f-fbd9-4e64-a2d6-fce8fe447214": {
     "en": "Hold to visualize the Memory",
-    "uk": "Утримуйте, щоб побачити спогад"
+    "uk": "Утримуйте, щоб побачити Спогад"
   },
   "Misc_CameraAutoFollowDescription_c60e08c5-e39c-4823-a42a-7b90c49029e2": {
     "en": "If the player is sensitive to camera movement when not in their control, it will avoid motion sickness",
@@ -1013,7 +1013,7 @@
   },
   "Hud_BondTwinChoice_ac961314-e44b-41b6-8857-8e0f1996629b": {
     "en": "Stick to your memory",
-    "uk": "Тримайтеся свого спогаду"
+    "uk": "Тримайтеся свого Спогаду"
   },
   "StorageFormat_ArchivePuzzle_50e2cdfe-b8b3-472a-9dac-181ec292297e": {
     "en": "Storage: {0}",
