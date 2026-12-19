@@ -25,11 +25,11 @@
   },
   "STB_GameTexts_E01_GEN_Online|PC_SignInChange_a957f919-efc9-4a6d-b19d-8aa4150297b6": {
     "en": "Active profile was signed out. Returning to the Title Screen.",
-    "uk": "З активного профілю вийшли. Повернення до початкового екрана."
+    "uk": "З активного профілю вийшли. Повернення на титульний екран."
   },
   "STB_GameTexts_E01_GEN_Online|XBoxOne_SignInChange_6ef690da-8752-49d8-b6c0-b1836464cb82": {
     "en": "Active profile was signed out. Returning to the Title Screen.",
-    "uk": "З активного профілю вийшли. Повернення до початкового екрана."
+    "uk": "З активного профілю вийшли. Повернення на титульний екран."
   },
   "STB_GameTexts_E01_GEN_Online|PC_ButCancel_1560e3c7-a639-4551-a50b-b79d8bef6654": {
     "en": "Cancel",
@@ -65,11 +65,11 @@
   },
   "STB_GameTexts_E01_GEN_Online|PC_ButTitleScreen_a4709e69-46fb-45cf-bc29-c82e24d71d00": {
     "en": "Return to title screen",
-    "uk": "Повернутися на початковий екран"
+    "uk": "Повернутися на титульний екран"
   },
   "STB_GameTexts_E01_GEN_Online|XBoxOne_ButTitleScreen_58f7f078-29bc-4dfb-9687-31a4b1bfced7": {
     "en": "Return to title screen",
-    "uk": "Повернутися на початковий екран"
+    "uk": "Повернутися на титульний екран"
   },
   "STB_GameTexts_E01_GEN_Online|PC_ButSignIn_6fc6bca6-2978-42ab-90bb-701dec573c3d": {
     "en": "Sign in",
