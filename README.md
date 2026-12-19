@@ -1,8 +1,8 @@
 <div align="center">
 
-# Tell Me Why — українська локалізація
+# Tell Me Why — українська текстова локалізація
 
-**Неофіційний український переклад сюжетної пригоди Tell Me Why для Windows / Steam**
+**Неофіційний текстовий український переклад сюжетної пригоди Tell Me Why для Windows / Steam**
 
 <p>
   <img src="https://img.shields.io/badge/МОВА-УКРАЇНСЬКА-287f91?style=for-the-badge" alt="Українська мова">
