@@ -77,7 +77,7 @@
   },
   "STB_Choices_E03_05B|E03_05B_PlaceCollectible__TheMangryMuskrat_D3BA6095CABB4642BD393BDA01CE582E": {
     "en": "The Mangry Muskrat",
-    "uk": "Сердитий Ондатр"
+    "uk": "Сердита Ондатра"
   },
   "STB_Choices_E03_05B|E03_05B_PlaceCollectible__TheMoonHag_933B719542DA4CD08E647980E942D32E": {
     "en": "The Moon Hag",
@@ -89,7 +89,7 @@
   },
   "STB_Choices_E03_05B|E03_05B_PlaceCollectible__ThePiousPelican_0FED925C5DA0447897F49F972E7F8D72": {
     "en": "The Pious Pelican",
-    "uk": "Побожний Пелікан"
+    "uk": "Побожна Пеліканка"
   },
   "STB_Choices_E03_05B|E03_05B_PlaceCollectible__TheSecretKeeper_4CAD2755FC6B483B93939EB9DA466DB8": {
     "en": "The Secret Keeper",
@@ -97,11 +97,11 @@
   },
   "STB_Choices_E03_05B|E03_05B_PlaceCollectible__TheStalwartMoose_64B666443B7B441F9D476A958061191D": {
     "en": "The Stalwart Moose",
-    "uk": "Непохитний Лось"
+    "uk": "Незламний Лось"
   },
   "STB_Choices_E03_05B|E03_05B_PlaceCollectible__TheVeryOldBeaver_C3C412112AB64932B6504786434BF696": {
     "en": "The Very Old Beaver",
-    "uk": "Дуже Старий Бобер"
+    "uk": "Дуже Стара Бобриха"
   },
   "STB_Choices_E03_05B|E03_05B_PlaceCollectible__TheWisePrincess_D73641094EE24F11B8A78D8A8B741CF6": {
     "en": "The Wise Princess",
@@ -185,11 +185,11 @@
   },
   "STB_Choices_E03_05C|E03_05C_FinalBondDecision__Angry_4318AE2F99FD437F8898C5940BD2758A": {
     "en": "Angry",
-    "uk": "Злий"
+    "uk": "Злість"
   },
   "STB_Choices_E03_05C|E03_05C_FinalBondDecision__Angry_61A9677CEA614E8C8A1E840336435A98": {
     "en": "Angry",
-    "uk": "Злий"
+    "uk": "Злість"
   },
   "STB_Choices_E03_05C|E03_05C_FinalBondDecision__SevereTheBond_AB8AA56327ED4A8C91F233D67513A572": {
     "en": "Break the Bond",
@@ -201,11 +201,11 @@
   },
   "STB_Choices_E03_05C|E03_05C_FinalBondDecision__Empty_60B95F3ED0754F368A3B77FA1094CD63": {
     "en": "Empty",
-    "uk": "Порожньо"
+    "uk": "Порожнеча"
   },
   "STB_Choices_E03_05C|E03_05C_FinalBondDecision__Empty_F62578AF93BD44C99AE9312802ED8A59": {
     "en": "Empty",
-    "uk": "Порожньо"
+    "uk": "Порожнеча"
   },
   "STB_Choices_E03_05C|E03_05C_FinalBondDecision__IDontFeelLikeJokingAround_6466C937090B49659DDC78C471C6713D": {
     "en": "I don't feel like joking around",
@@ -317,11 +317,11 @@
   },
   "STB_Choices_E03_05C|E03_05C_FinalBondDecision__Relieved_1D00C0424DA4474196C62B472111A5DC": {
     "en": "Relieved",
-    "uk": "Полегшено"
+    "uk": "Полегшення"
   },
   "STB_Choices_E03_05C|E03_05C_FinalBondDecision__Relieved_3E21AE5881F840B38B8037CF4ABE2C7D": {
     "en": "Relieved",
-    "uk": "Полегшено"
+    "uk": "Полегшення"
   },
   "STB_Choices_E03_05C|E03_05C_FinalBondDecision__SevereTheBond_4E1CCB318F3040E0B0B1EC0D568106F8": {
     "en": "Severe the Bond",
