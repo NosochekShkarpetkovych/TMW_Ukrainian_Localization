@@ -425,7 +425,7 @@
   },
   "STB_Choices_E02_03A|E02_03A_ArrivalViewpoint__ShehadabuyerbutIsaidnoLie_F7299410DE7F4B53B1396551BF4FE131": {
     "en": "She had a buyer but I said no. (Lie)",
-    "uk": "У неї був покупець, але я кажу «ні». (Брехня)"
+    "uk": "У неї був покупець, але я сказав «ні». (Брехня)"
   },
   "STB_Choices_E02_03A|E02_03A_ArrivalViewpoint__ShellShowTheHouseToABuyer_4DD0C6204EC74227870E4AB0777F0963": {
     "en": "She'll show the house to a buyer.",
@@ -673,7 +673,7 @@
   },
   "STB_Choices_E02_04A|E02_04A_TalkChiefAfterApology__ISawTheFireweedInvoice_4A794D658FD44692AD1AF3E108539623": {
     "en": "I saw the Fireweed invoice",
-    "uk": "Мені трапляється рахунок із Fireweed"
+    "uk": "Я бачив рахунок від «Фаєрвід»."
   },
   "STB_Choices_E02_04A|E02_04A_TalkPoliceWoman_FireweedReply_IShouldGo_095EB3B2B44846169E7B2CD9269E2F18": {
     "en": "I should go",
@@ -721,7 +721,7 @@
   },
   "STB_Choices_E02_04A|E02_04A_PersonalCorrespondance_SummerProgram_ItSaysHereBrownDeclinedYourAcceptance_4D54E7A315714FE7ACA80066098DDB2C": {
     "en": "It says here Brown declined your acceptance.",
-    "uk": "Тут сказано, що Браун відхиляє твою заяву."
+    "uk": "Тут сказано, що Браун відхилив твою заяву."
   },
   "STB_Choices_E02_04A|E02_04A_TalkPoliceWoman_FireweedReply_ItWasntMuch_86480DBBE024476DBD52223D05A6999D": {
     "en": "It was tough work",
@@ -1109,7 +1109,7 @@
   },
   "STB_Choices_E02_04A|E02_04A_ChiefApology__YouTookHerOnHerWord_75F8AA37A0444BDEBBD6E06DD1C841D8": {
     "en": "You took her on her word?",
-    "uk": "Ти віриш їй на слово?"
+    "uk": "Ти повірив їй на слово?"
   },
   "STB_Choices_E02_05A|E02_05A_BrotherGuessesFinalPart__11_565BB67E8B4347A4869C766EBC752C1A": {
     "en": "11",
@@ -1201,7 +1201,7 @@
   },
   "STB_Choices_E02_05A|E02_05A_ShopManBusy__HowDidSheHearAboutIt_4B6DA850FEAA41858C7550014473284B": {
     "en": "How did she hear about it?",
-    "uk": "Звідки вона про це дізнається?"
+    "uk": "Звідки вона про це дізналася?"
   },
   "STB_Choices_E02_05A|E02_05A_ChillSpotMayorCampaign__HowDoYouFeelAboutTomsIdeas_1F8DE654AA954A0D9404E17AB32438EE": {
     "en": "How do you feel about Tom's ideas?",
@@ -1325,11 +1325,11 @@
   },
   "STB_Choices_E02_05A|E02_05A_InspectorShopMan_Choice01_TessaReportedMaryAnn_6F13544DD78A49AAB1469B5909CEC5FE": {
     "en": "Tessa reported Mary-Ann",
-    "uk": "Тесса доносить на Мері-Енн"
+    "uk": "Тесса донесла на Мері-Енн"
   },
   "STB_Choices_E02_05A|E02_05A_TalkToBestFriendGEN__TessaReportedMaryAnn_0376D1CE442A4E73B61B3A6F8BB7096B": {
     "en": "Tessa reported Mary-Ann",
-    "uk": "Тесса доносить на Мері-Енн"
+    "uk": "Тесса донесла на Мері-Енн"
   },
   "STB_Choices_E02_05A|E02_05A_InspectorShopMan_Choice01_ThankYouTom_115FD50C31E2463CAD2D2CA6F0B439D4": {
     "en": "Thank you, Tom",
