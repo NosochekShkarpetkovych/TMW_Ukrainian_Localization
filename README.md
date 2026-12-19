@@ -133,4 +133,4 @@ Tell Me Why, її персонажі, сюжет і матеріали нале�
 
 ## Вихідні дані епізоду 3
 
-Оригінальні JSON-джерела E03 збережені в репозиторії: [`Sources/E03/`](https://github.com/NosochekShkarpetkovych/TMW_Ukrainian_Localization/tree/main/Sources/E03). Там є `GT_choices.json`, `GT_rest.json` і `VO_source_part001.json`–`VO_source_part026.json`. Інструкції для продовження роботи та актуальний стан — у [`HANDOFF_E03.md`](HANDOFF_E03.md).
+Оригінальні JSON-джерела E03 збережені в репозиторії: [`Sources/E03/`](https://github.com/NosochekShkarpetkovych/TMW_Ukrainian_Localization/tree/main/Sources/E03). Там є `GT_choices.json`, `GT_rest.json` і `VO_source_part001.json`–`VO_source_part026.json`.
