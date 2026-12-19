@@ -1,7 +1,7 @@
 {
   "STB_GameTexts_E01_02A_Reads|FireweedAchievements_Read_3ad16c0d-da10-4446-844a-35443daca607": {
     "en": "\"Fireweed Youth Center student art to show at Grind House\"\nTyler Ronan, 20, matches young Tlingit artist with favorite local venue ",
-    "uk": "«Твори студентів молодіжного центру “Фаєрвід” покажуть у Grind House»\nТайлер Ронан, 20 років, допоміг молодому тлінкітському художнику знайти майданчик для виставки у своєму улюбленому місцевому закладі "
+    "uk": "«Твори студентів молодіжного центру “Фаєрвід” покажуть у Grind House»\nТайлер Ронан, 20 років, допоміг молодому тлінгітському художнику знайти майданчик для виставки у своєму улюбленому місцевому закладі "
   },
   "STB_GameTexts_E01_02A_Reads|SisShelfBooks_Read_440ddfbd-ed1c-4f34-bf2d-abca204247f5": {
     "en": "\"Nightwatch: Alaska\" by Arnald Tiri",
@@ -29,7 +29,7 @@
   },
   "STB_GameTexts_E01_02A_Reads|TripNotebook_Read_fe75d384-3ff2-47bc-baa6-9724a2edae02": {
     "en": "Cannery Road to Ferry\nTake red line\nExit ferry and go left on Ferry Road/route 21\n45 miles, right on I-86 East\nAt second roundabout go left on Cullen (look for blue farmhouse)\n35 miles, stay on business road\n7717 Cullen",
-    "uk": "Від Cannery Road до порома\nЇдь червоною лінією\nЗійди з порома й поверни ліворуч на Ferry Road/маршрут 21\nЗа 45 миль поверни праворуч на I-86 East\nНа другому кільці поверни ліворуч на Cullen (шукай синій фермерський будинок)\nЗа 35 миль тримайся ділової дороги\n7717 Cullen"
+    "uk": "Від Cannery Road до порома\nРухайся червоним маршрутом\nЗійди з порома й поверни ліворуч на Ferry Road/маршрут 21\nЗа 45 миль поверни праворуч на I-86 East\nНа другому кільці поверни ліворуч на Cullen (шукай синій фермерський будинок)\nЗа 35 миль тримайся бізнес-маршруту\n7717 Cullen"
   },
   "STB_GameTexts_E01_02A_Reads|SisterLetter_Read_8942a70e-2de0-4de9-84bd-ad621305533d": {
     "en": "Dear Tyler,\n\nI know what you're thinking: A letter? \n\nWhy all weird and formal? What's wrong with email? \n\nWell, I figured 'Hey bro, just wanted to give my twin a shout before reuniting after ten years of swank juvie' is more like letter territory. Whatever. You'll thank me when we're 90 and the machines have taken over, and you still have something to read by candle light. See? \nAlways thinking ahead!\nAnyway, I can’t believe you’ll be out for real in a few weeks! WHAAAT?! AMAZING!!! I’m definitely going to be awkward when I see you so please try not to notice, okay?\nHow’s your last month going? Are you sad about leaving your mentees? \nI bet they're going to miss you! \nI got my tires replaced so I’m all good to pick you up (And you can save the snark when you see my ride. She’s been through a lot and we can't all be car guys!). Anyway the Vecchis let me take the day off so we can go straight to the old house and get it ready for the sale and everything. Can't wait to never think about that place again.\n\nI really can't wait to see you, I don’t know if I made that clear. :)\n\nLove you!\n\nAlyson",
@@ -101,7 +101,7 @@
   },
   "STB_GameTexts_E01_02A_Reads|Calendar_Read_7ac2c50b-4c58-437b-93b4-8a0dabddc932": {
     "en": "Testosterone\nRefill T RX",
-    "uk": "Тестостерон\nПовторний рецепт на T"
+    "uk": "Тестостерон\nПовторний рецепт на тестостерон"
   },
   "STB_GameTexts_E01_02A_Reads|GraveRisenPoster_Read_eae439a9-3060-4177-8343-fc99d2b5b361": {
     "en": "The Grave Risen",
@@ -109,7 +109,7 @@
   },
   "STB_GameTexts_E01_02A_Reads|BookTrans_Read_832a772d-e492-4b51-bcba-6fb4f0eb357f": {
     "en": "The Transgender Man’s Guide to Healthy Masculinity\nAlex Green",
-    "uk": "Посібник для трансгендерних чоловіків зі здорової маскулінності\nАлекс Ґрін"
+    "uk": "Посібник зі здорової маскулінності для трансгендерних чоловіків\nАлекс Ґрін"
   },
   "STB_GameTexts_E01_02A_Reads|LibraryBook1_Read_d7f87274-ccea-470c-862b-52e0aeb30ff2": {
     "en": "This Ranger's Life: How I learned to stop worrying and work in the National Park System",
