@@ -36,6 +36,7 @@
 | Stalwart Moose | Незламний Лось |
 | Secret Keeper | Хранителька Таємниць |
 | Muskrat | Ондатра |
+| Mangy Muskrat | Облізла Ондатра | Ім’я персонажа в «Книзі гоблінів» |
 | Tlingit people | Тлінгіти |
 | Tlingit (adjective) | тлінгітський |
 | Gift of Voice | Дар Голосу |
@@ -48,6 +49,7 @@
 | dock (by a lake) | причал |
 | police chief | начальник поліції |
 | Voice (ability) | Голос | Надприродна здатність персонажів |
+| gift of speech | дар мовлення | Звичайна здатність говорити; не плутати з надприродним Gift of Voice |
 | Rashomon | Расьомон |
 | Camp of the Graced Waters | Табір Благодатних Вод |
 | Camp of the Transitional Spirit | Табір Перехідного Духу |
