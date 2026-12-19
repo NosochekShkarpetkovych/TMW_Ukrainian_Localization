@@ -13,7 +13,7 @@
   },
   "STB_GameTexts_E01_06A_Read|OilSpillsReport_Read_be3297dd-8943-4f92-b00c-0d4c79e28cf8": {
     "en": "Ayawditee Beach still closed for oil cleanup",
-    "uk": "Пляж Аявдіті й досі закритий через прибирання нафтових забруднень"
+    "uk": "Пляж Аявдіті й досі закритий через очищення від нафтового забруднення"
   },
   "STB_GameTexts_E01_06A_Read|ChiefDoor_Read_95a7feba-101e-471e-ab05-3c3a1a5442b2": {
     "en": "CHIEF EDWARD BROWN",
@@ -25,11 +25,11 @@
   },
   "STB_GameTexts_E01_06A_Read|DaysWithoutBearPoster_Read_46ad6aee-1762-4b26-9561-a5da8607cbea": {
     "en": "Days without bear sighting: 4",
-    "uk": "Днів без зустрічей із ведмедями: 4"
+    "uk": "Днів без зустрічі з ведмедем: 4"
   },
   "STB_GameTexts_E01_06A_Read|BirthdayCard_Read_91352192-4cb5-4d61-9db4-0d247ed439db": {
     "en": "HAPPY 29TH BIRTHDAY DENISE! \nKeep up the good work! Eddy\n\nAnother year to prove that older doesn’t really mean wiser! Have a kickass day, Dee Dee! Dan\n\nEnjoy your last year of youth before joining the bitter thirty year old lady club! Don't waste it! Rosie\n\nHope you enjoy those spicy chocolates! Happy birthday Dee! Joshua\n\nHappy birthday! You don’t look a day over a hundred :) Maria",
-    "uk": "З 29-М ДНЕМ НАРОДЖЕННЯ, ДЕНІЗЕ! \nТак тримати! Едді\n\nЩе один рік, щоб довести: старший не означає мудріший! Відірвися на повну, Ді Ді! Ден\n\nНасолоджуйся останнім роком молодості, перш ніж приєднаєшся до клубу озлоблених тридцятирічних панянок! Не змарнуй його! Розі\n\nСподіваюся, тобі сподобаються ті гострі шоколадки! З днем народження, Ді! Джошуа\n\nЗ днем народження! На вигляд тобі не даси й сотні років :) Марія"
+    "uk": "З 29-м ДНЕМ НАРОДЖЕННЯ, ДЕНІЗЕ! \nТак тримати! Едді\n\nЩе один рік, щоб довести: старший не означає мудріший! Відірвися на повну, Ді Ді! Ден\n\nНасолоджуйся останнім роком молодості, перш ніж приєднаєшся до клубу озлоблених тридцятирічних панянок! Не змарнуй його! Розі\n\nСподіваюся, тобі сподобаються ті гострі шоколадки! З днем народження, Ді! Джошуа\n\nЗ днем народження! На вигляд тобі не даси й сотні років :) Марія"
   },
   "STB_GameTexts_E01_06A_Read|HappyBirthday_Read_b678baa6-dbcb-490b-a410-0b72f2b6997b": {
     "en": "Happy birthday Denise!! Aly",
@@ -57,7 +57,7 @@
   },
   "STB_GameTexts_E01_06A_Read|RideForm_Read_e1e916de-4308-496b-a8b7-cda054e0ffbf": {
     "en": "Let us take you for a ride!\nWant to see what a police officer does on the job?\nRegister for the ride-along program!\n\nFor more info ask for Chief Brown at 373-1815\n\nTALK TO CHIEF BROWN FOR INFORMATION!",
-    "uk": "Дозвольте покатати вас!\nХочете побачити, чим займається поліцейський на службі?\nЗапишіться на програму патрулювання разом із поліцією!\n\nДокладніше запитуйте у шефа Брауна за номером 373-1815\n\nЗА ІНФОРМАЦІЄЮ ЗВЕРТАЙТЕСЯ ДО ШЕФА БРАУНА!"
+    "uk": "Дозвольте покатати вас!\nХочете побачити, чим займається поліцейський на службі?\nЗапишіться на програму патрулювання разом із поліцією!\n\nДокладніше запитуйте в начальника поліції Брауна за номером 373-1815\n\nЗА ІНФОРМАЦІЄЮ ЗВЕРТАЙТЕСЯ ДО НАЧАЛЬНИКА ПОЛІЦІЇ БРАУНА!"
   },
   "STB_GameTexts_E01_06A_Read|LockerRoom_Read_a8e13021-e149-40ff-a0ac-a3a75f662c66": {
     "en": "Locker Room",
@@ -65,11 +65,11 @@
   },
   "STB_GameTexts_E01_06A_Read|BanditLastLocations_Read_8964e470-469d-4a2a-8861-03ff963e3ff2": {
     "en": "MAILBOX BANDIT INVESTIGATION\nCONFIRMED LOCATIONS\n\n3538 W Fuqua\n2141 W Governors \n7234 SW Fwy",
-    "uk": "РОЗСЛІДУВАННЯ СПРАВИ ПОШТОВОГО ГРАБІЖНИКА\nПІДТВЕРДЖЕНІ МІСЦЯ\n\n3538 W Fuqua\n2141 W Governors \n7234 SW Fwy"
+    "uk": "РОЗСЛІДУВАННЯ СПРАВИ ПОШТОВОГО ГРАБІЖНИКА\nПІДТВЕРДЖЕНІ МІСЦЯ ЗЛОЧИНІВ\n\n3538 W Fuqua\n2141 W Governors \n7234 SW Fwy"
   },
   "STB_GameTexts_E01_06A_Read|MiningKillsSalmon_Read_c69d92e5-90b5-4dc7-8275-7cef7d244602": {
     "en": "MINING KILLS SALMON\nProtect salmon's habitat !",
-    "uk": "ВИДОБУТОК ЗНИЩУЄ ЛОСОСЯ\nЗАХИСТІМО СЕРЕДОВИЩЕ ЙОГО ІСНУВАННЯ!"
+    "uk": "ВИДОБУТОК ЗНИЩУЄ ЛОСОСЯ\nЗАХИСТІМО СЕРЕДОВИЩЕ ІСНУВАННЯ ЛОСОСЯ!"
   },
   "STB_GameTexts_E01_06A_Read|InvestigationBoard_Read_9b4b8f24-8208-4249-a41a-e1e3aa6c4e63": {
     "en": "Mailbox Bandit",
