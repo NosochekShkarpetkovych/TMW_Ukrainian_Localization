@@ -225,7 +225,7 @@
   },
   "STB_GameTexts_E01_GEN_Achievements|13_Name_b6905a83-2d7d-44f2-8009-860fa60fe5f0": {
     "en": "Put A Ring On It",
-    "uk": "Одягнути каблучку"
+    "uk": "Надягнути каблучку"
   },
   "STB_GameTexts_E01_GEN_Achievements|39_Name_19a5cd90-eb5e-4040-a44c-33af897e7ecd": {
     "en": "Puzzle Stuff",
@@ -337,6 +337,6 @@
   },
   "STB_GameTexts_E01_GEN_Achievements|01_Description_bd4b8065-7c7c-4ad7-97ef-1e1ea10de362": {
     "en": "You completed Chapter One",
-    "uk": "Ти завершив розділ перший"
+    "uk": "Ти завершив перший розділ"
   }
 }
