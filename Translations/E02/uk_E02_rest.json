@@ -1185,7 +1185,7 @@
   },
   "STB_GameTexts_E02_06A_Reads|READ_Grave07_READ_1ce050c2-7dd6-49f5-8a46-a624fc154db7": {
     "en": "Here lies Robin Becker\n\nBorn November 27, 1930\nDied September 12, 2010\n\nMay You Rest In Peace",
-    "uk": "Тут спочиває Робін Беккер\n\nНародився 27 листопада 1930\nПомер 12 вересня 2010\n\nСпочивайте з миром"
+    "uk": "Тут спочиває Робін Беккер\n\nНародився 27 листопада 1930\nПомер 12 вересня 2010\n\nСпочивай з миром"
   },
   "STB_GameTexts_E02_06A_Reads|READ_Grave05_READ_e5dfce50-12a8-42b4-a229-f82fea39639b": {
     "en": "In Loving Memory of Dustin Lewis\n\nAugust 26, 1943 - July 10, 2002",
@@ -1197,7 +1197,7 @@
   },
   "STB_GameTexts_E02_06A_Reads|READ_GraveShopwifeParents_READ_3542426e-aca8-4077-969d-62f85fb66f4a": {
     "en": "Lorna-Elena Corazon DeLeon \nApril 10th, 1941 - February 2nd, 2013\n\nDevoted Wife, Loving Mother\n\nRoman Gabriel DeLeon \nJanuary 13th, 1938 - October 8th, 2007\n\nLoyal Husband, Caring Father",
-    "uk": "Лорна-Олена Корасон Деледеон \n10 квітня 1941 – 2 лютого 2013\n\nВідданій дружині, люблячій матері\n\nРоман Габріель Деледеон \n13 січня 1938 – 8 жовтня 2007\n\nВірному чоловікові, дбайливому батькові"
+    "uk": "Лорна-Олена Корасон ДеЛеон \n10 квітня 1941 – 2 лютого 2013\n\nВідданій дружині, люблячій матері\n\nРоман Габріель Деледеон \n13 січня 1938 – 8 жовтня 2007\n\nВірному чоловікові, дбайливому батькові"
   },
   "STB_GameTexts_E02_06A_Reads|READ_CemeteryEntranceSign_READ_b4b384e3-844f-40ba-93ff-ce813672b613": {
     "en": "Mary-Ann Ronan\nJuly 8th, 1967 - March 1st, 2005",
@@ -1261,7 +1261,7 @@
   },
   "STB_GameTexts_E02_GEN_CharacterNames|OCSWorker_Shortname_0d1b3c3a-db0d-4bca-85cc-b4a01172b826": {
     "en": "OCS Worker",
-    "uk": "Працівник ОСК"
+    "uk": "Працівник Управління у справах дітей"
   },
   "STB_GameTexts_E02_GEN_CharacterNames|Policewoman_Shortname_0483a069-3640-4145-b80c-181f7b244e39": {
     "en": "Officer Wilson",
@@ -1725,7 +1725,7 @@
   },
   "STB_GameTexts_E02_GEN_Menus|ArchivePuzzle_ArchiveManagerTitle2_79f512a6-135f-4cb3-b02d-f4f54034070a": {
     "en": "Delos Crossing Police",
-    "uk": "Поліція Делос-Кросинг"
+    "uk": "Поліція Делос-Кросингу"
   },
   "STB_GameTexts_E02_GEN_Menus|ArchivePuzzle_InChargeFormat_64919c3a-3145-41a1-8b4d-88e2ba835058": {
     "en": "In Charge: {0}",
