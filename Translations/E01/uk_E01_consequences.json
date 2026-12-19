@@ -9,7 +9,7 @@
   },
   "STB_GameTexts_E01_GEN_Consequences|E01_03A_EddyGift_Disappointed_DescriptionNoStat_a912c061-17cb-4bc1-9d77-2b728eb76d33": {
     "en": "Alyson was disappointed that Tyler didn't accept Eddy's peace offering.",
-    "uk": "Елісон засмутилася, що Тайлер не прийняв мирний подарунок Едді."
+    "uk": "Елісон засмутилася, що Тайлер не прийняв подарунок Едді на знак примирення."
   },
   "STB_GameTexts_E01_GEN_Consequences|E01_03A_EddyGift_Angry_DescriptionNoStat_9bbe9fa3-2d70-45e3-99fe-417f93bf55d7": {
     "en": "Alyson was furious Tyler disregarded Eddy and his gift.",
@@ -17,7 +17,7 @@
   },
   "STB_GameTexts_E01_GEN_Consequences|E01_03A_EddyGift_Happy_DescriptionNoStat_7d2f71f8-d7b6-4f12-8877-3a285428a441": {
     "en": "Alyson was happy that Tyler accepted Eddy's peace offering.",
-    "uk": "Елісон зраділа, що Тайлер прийняв мирний подарунок Едді."
+    "uk": "Елісон зраділа, що Тайлер прийняв подарунок Едді на знак примирення."
   },
   "STB_GameTexts_E01_GEN_Consequences|E01_06A_Eddy_Betrayed_DescriptionNoStat_fc77d49b-b9d0-4ca1-864e-90d9dcb28b9d": {
     "en": "Eddy felt rejected by Alyson when she didn't side with him at the station.",
@@ -37,7 +37,7 @@
   },
   "STB_GameTexts_E01_GEN_Consequences|E01_05A_Tessa_Angry_DescriptionNoStat_ec81e2d5-b791-408d-bd82-0cee124cde9a": {
     "en": "Tessa shut out the twins about Mary-Ann.",
-    "uk": "Тесса відсторонилася від близнюків, коли йшлося про Мері-Енн."
+    "uk": "Тесса не захотіла нічого розповідати близнюкам про Мері-Енн."
   },
   "STB_GameTexts_E01_GEN_Consequences|E01_04B_Sam_FeelBad_DescriptionNoStat_b63cbe49-9846-4074-8057-8b4875a7feed": {
     "en": "Tyler earned Sam's respect.",
@@ -49,7 +49,7 @@
   },
   "STB_GameTexts_E01_GEN_Consequences|E01_05A_BondChoice_Disappointed_DescriptionNoStat_3956942e-85a5-44d8-b00d-e3ef16e94eff": {
     "en": "Tyler felt unrecognized by Alyson's lack of trust at the store.",
-    "uk": "Тайлер відчув, що Елісон його не визнає, бо не довіряє йому в крамниці."
+    "uk": "Тайлер відчув, що Елісон не визнає його заслуг, бо не довіряє йому в крамниці."
   },
   "STB_GameTexts_E01_GEN_Consequences|E01_04B_Sam_Misunderstand_DescriptionNoStat_4ac4de7d-3f88-4a4a-a336-394eaeb45dc0": {
     "en": "Tyler protected himself against Sam's aggression.",
@@ -57,7 +57,7 @@
   },
   "STB_GameTexts_E01_GEN_Consequences|E01_06A_SideWithTyler_Betrayed_DescriptionNoStat_80b8664c-0586-41c4-bd9f-1c0746abc789": {
     "en": "Tyler sensed a rift between him and Alyson when she sided with Eddy at the station.",
-    "uk": "Тайлер відчув, що між ним і Елісон пролягла тріщина, коли вона стала на бік Едді у відділку."
+    "uk": "Тайлер відчув відчуження між собою й Елісон, коли вона стала на бік Едді у відділку."
   },
   "STB_GameTexts_E01_GEN_Consequences|E01_06A_SideWithTyler_Happy_DescriptionNoStat_49c94374-82ad-4163-9eea-ac9cda5049de": {
     "en": "Tyler was reassured of his bond to Alyson when she sided with him at the station.",
@@ -73,7 +73,7 @@
   },
   "STB_GameTexts_E01_GEN_Consequences|E01_04A_Puzzle_Disappointed_Description_8e511127-da52-4d29-b589-6dc17c0c0c5a": {
     "en": "You and {Percentage} % busted open the door puzzle",
-    "uk": "Ти та ще {Percentage} % гравців силоміць подолали головоломку з дверима"
+    "uk": "Ти та ще {Percentage} % гравців силоміць відчинили двері з головоломкою"
   },
   "STB_GameTexts_E01_GEN_Consequences|E01_04B_Sam_FeelBad_Description_da87f2d1-1742-4d8c-aaa9-6511c0989302": {
     "en": "You and {Percentage} % called out Sam",
@@ -137,7 +137,7 @@
   },
   "STB_GameTexts_E01_GEN_Consequences|E01_04A_Puzzle_Disappointed_DescriptionOther_ee54ad64-7624-4adb-9725-1ac654c66a9c": {
     "en": "{Percentage} % busted open the door puzzle",
-    "uk": "{Percentage} % гравців силоміць подолали головоломку з дверима"
+    "uk": "{Percentage} % гравців силоміць відчинили двері з головоломкою"
   },
   "STB_GameTexts_E01_GEN_Consequences|E01_04B_Sam_FeelBad_DescriptionOther_268dde39-adc5-46fb-9fd6-fb1301cda410": {
     "en": "{Percentage} % called out Sam",
