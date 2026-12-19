@@ -609,7 +609,7 @@
   },
   "STB_GameTexts_E02_04A_ComputerChief|User03_LongName_9d560ff2-7b90-4ff6-bf47-753520e84eb7": {
     "en": "Chief Eddy Brown",
-    "uk": "Шеф Едді Браун"
+    "uk": "Начальник поліції Едді Браун"
   },
   "STB_GameTexts_E02_04A_ComputerChief|Mail04_Subject_702b28d4-5d86-404e-a26b-c8defdd90e83": {
     "en": "City Council Event Reminder",
@@ -629,15 +629,15 @@
   },
   "STB_GameTexts_E02_04A_ComputerChief|Mail02_Content_2d73dc8e-7533-4110-9462-53457dc4b293": {
     "en": "Good Morning Chief,\n\nTessa and I would love to have you over for dinner on Thursday night. And I know you cannot say no to her roasted salmon! I didn't catch it myself, but its this morning's catch.\n\nLooking forward to seeing you,\n\nThomas Vecchi\nVENI, VIDI, VECCHI\nTom Vecchi for Mayor",
-    "uk": "Доброго ранку, шефе!\n\nМи з Тессою були б раді бачити вас у четвер увечері на вечері. І я знаю, що ви не відмовитеся від її запеченого лосося! Я спіймав його не сам, але це улов сьогоднішнього ранку.\n\nЧекаємо на вас,\n\nТомас Веккі\nПРИЙШОВ, ПОБАЧИВ, ВЕККІ\nТом Веккі в мери"
+    "uk": "Доброго ранку, пане начальнику!\n\nМи з Тессою будемо раді, якщо ви завітаєте до нас на вечерю в четвер. І я знаю, що ви не відмовитеся від її запеченого лосося! Я спіймав його не сам, але це сьогоднішній улов.\n\nЧекаємо на вас,\n\nТомас Веккі\nПРИЙШОВ, ПОБАЧИВ, ВЕККІ\nТом Веккі в мери"
   },
   "STB_GameTexts_E02_04A_ComputerChief|Mail03_Content_226644fe-2e4c-4961-a1a3-d5b8e1221268": {
     "en": "Good morning everyone,\n\nPlease remember your presence is required Wednesday, November 11th at 1300 hrs. I need us all there so speak now if you can't attend and I'll reschedule. As I said this morning we'll be talking about \"Implicit Bias.\" This is not punishment and has nothing to do with the dismissal of Randy Spears. We all can benefit from this discussion no matter who we are.\n\nI've attached some reading material we'll be discussing and am available if there are any questions.\n\nChief Eddy Brown",
-    "uk": "Доброго ранку всім!\n\nНагадую: ваша присутність обов’язкова в середу, 11 листопада, о 13:00. Потрібно, щоб були всі, тож кажіть зараз, якщо не можете прийти, і я перенесу. Як я вже казав сьогодні вранці, говоритимемо про «неявну упередженість». Це не покарання і не має стосунку до звільнення Ренді Спірса. Ця розмова корисна всім нам, ким би ми не були.\n\nЯ додав матеріали для читання, які ми обговорюватимемо, і готовий відповісти на запитання.\n\nШеф Едді Браун"
+    "uk": "Доброго ранку всім!\n\nНагадую: ваша присутність обов’язкова в середу, 11 листопада, о 13:00. Потрібно, щоб були всі, тож кажіть зараз, якщо не можете прийти, і я перенесу. Як я вже казав сьогодні вранці, говоритимемо про «неявну упередженість». Це не покарання і не має стосунку до звільнення Ренді Спірса. Ця розмова корисна всім нам, ким би ми не були.\n\nЯ додав матеріали для читання, які ми обговорюватимемо, і готовий відповісти на запитання.\n\nНачальник поліції Едді Браун"
   },
   "STB_GameTexts_E02_04A_ComputerChief|Mail01_Content_678c3420-d124-41f2-a17e-06ec65f133a5": {
     "en": "Hi Chief,\n\nRegarding your request this morning about the Ronan case #R68653 – It hasn't been digitized yet so you can find the paper originals in the archives for other references about the case. Transcripts of phone calls have been taken out, but you can find the digitized calls through the appendix.\n\nLet me know if you need anything else.\n\nThomas Arbor\nDelos Crossing Police Department",
-    "uk": "Доброго дня, шефе!\n\nЩодо вашого сьогоднішнього запиту про справу Ронан №R68653: її ще не оцифрували, тож паперові оригінали та інші матеріали справи шукайте в архіві. Розшифровки телефонних дзвінків вилучено, але оцифровані записи дзвінків можна знайти через додаток.\n\nДайте знати, якщо знадобиться щось іще.\n\nТомас Арбор\nПоліцейський департамент Делос-Кросингу"
+    "uk": "Доброго дня, пане начальнику!\n\nЩодо вашого сьогоднішнього запиту про справу Ронан №R68653: її ще не оцифрували, тож паперові оригінали та інші матеріали справи шукайте в архіві. Розшифровки телефонних дзвінків вилучено, але оцифровані записи дзвінків можна знайти через додаток.\n\nДайте знати, якщо знадобиться щось іще.\n\nТомас Арбор\nПоліцейський департамент Делос-Кросингу"
   },
   "STB_GameTexts_E02_04A_ComputerChief|Mail03_Subject_6a853ba7-e6e6-47b6-b225-c45a8f840ec3": {
     "en": "Implicit Bias Training",
@@ -1109,7 +1109,7 @@
   },
   "STB_GameTexts_E02_05A_Reads|READ_PamphletMayor_Read_5cb91f6d-74b5-4c44-b429-5ac5586c1381": {
     "en": "VOTE TOM VECCHI FOR MAYOR\nFor You\nTrusted Neighbor, Successful Business-Owner, Loving Family Man",
-    "uk": "ГОЛОСУЙТЕ ЗА ТОМА ВЕККІ В МЕРИ\nДля вас\nНадійний сусід, успішний власник бізнесу, люблячий сім’янин"
+    "uk": "ГОЛОСУЙТЕ ЗА ТОМА ВЕККІ НА ПОСАДУ МЕРА\nДля вас\nНадійний сусід, успішний власник бізнесу, люблячий сім’янин"
   },
   "STB_GameTexts_E02_05A_Reads|READ_VoteVecchi_Read_d5e88548-f21a-4535-b48c-b04162022a61": {
     "en": "VOTE VECCHI!\nTESSA",
