@@ -89,7 +89,7 @@
   },
   "PopupMessage_ReturnMainMenu_d02a116a-7448-48ec-b9b8-46a0103764a9": {
     "en": "Are you sure you want to go back to the main menu and lose unsaved progression?",
-    "uk": "Повернутися до головного меню й втратити незбережений прогрес?"
+    "uk": "Ви впевнені, що хочете повернутися до головного меню й втратити незбережений прогрес?"
   },
   "PopupMessage_ReturnMainMenuIsolation_5f593506-a14b-4bba-bfaf-d6e8da7798f3": {
     "en": "Are you sure you want to go back to the main menu?",
@@ -953,7 +953,7 @@
   },
   "MenuTitle_PrivacyandDataTracking_783436f0-05c6-4e69-84fc-6eae8a55b04b": {
     "en": "Settings: Privacy and Data Tracking",
-    "uk": "Налаштування: конфіденційність"
+    "uk": "Налаштування: конфіденційність і відстеження даних"
   },
   "MenuTitle_Video_44dac02e-4f8c-4412-b807-de55d360ac8c": {
     "en": "Settings: Video",
