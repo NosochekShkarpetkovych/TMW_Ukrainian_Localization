@@ -29,7 +29,7 @@
   },
   "STB_GameTexts_E03_05B_Quests|Main_ObjectiveDescription_ClimbUpTrapDoor_f93781cb-9816-4bfb-98b8-fc844f2069d8": {
     "en": "Find a way to climb up the trap door",
-    "uk": "Знайди спосіб піднятися до люка."
+    "uk": "Знайди спосіб піднятися через люк."
   },
   "STB_GameTexts_E03_05B_Quests|Main_ObjectiveDescription_AccessBarnLoft_54dd30fb-f69e-4888-b300-12c01e7baa12": {
     "en": "Find out how to access the barn loft",
@@ -45,7 +45,7 @@
   },
   "STB_GameTexts_E03_03A_BreathingGameplay|InputPad_Tutorial_acb4f2d5-d573-4fad-af7e-f32d4e8288b8": {
     "en": "Hold to match the expanding circle",
-    "uk": "Утримуй кнопку, щоб відповідати колу, яке збільшується."
+    "uk": "Утримуй кнопку, доки коло збільшується."
   },
   "STB_GameTexts_E03_03A_BreathingGameplay|Start_Tutorial_356139e4-fc7f-4c0d-8994-4051bb443826": {
     "en": "Press once to start the app",
@@ -53,10 +53,10 @@
   },
   "STB_GameTexts_E03_03A_BreathingGameplay|ReleasePad_Tutorial_f534ee80-59b9-4e6b-a057-6791f24c9df0": {
     "en": "Release to match the shrinking circle",
-    "uk": "Відпусти кнопку, щоб відповідати колу, яке зменшується."
+    "uk": "Відпусти кнопку, коли коло зменшується."
   },
   "STB_GameTexts_E03_03A_BreathingGameplay|InputKeyboard_Tutorial_6d5e61ec-c15f-4026-94ee-2beadb58fe21": {
     "en": "Time your hold and release to help Alyson breathe",
-    "uk": "Правильно чергуй натискання й відпускання, щоб допомогти Елісон дихати."
+    "uk": "Своєчасно натискай і відпускай кнопку, щоб допомогти Елісон відновити дихання."
   }
 }

@@ -12,8 +12,8 @@
 | Tessa Vecchi | Тесса Веккі | |
 | Mary-Ann Ronan | Мері-Енн Ронан | |
 | Michael Abila | Майкл Абіла | |
-| Sam Kansky | Сем Кански | |
-| Kanski | Кански | Звіряти написання з контекстом |
+| Sam Kansky | Сем Канскі | |
+| Kanski | Канскі | Звіряти написання з контекстом |
 | Greggs | Ґреггс | |
 | Holt | Холт | |
 | Olivar | Олайвар | |
@@ -36,9 +36,16 @@
 | Stalwart Moose | Незламний Лось |
 | Secret Keeper | Хранителька Таємниць |
 | Muskrat | Ондатра |
+| Tlingit people | Тлінгіти |
+| Tlingit (adjective) | тлінгітський |
 | Gift of Voice | Дар Голосу |
 | Bond | Зв’язок |
 | Delos Crossing | Делос-Кросинг |
+| barn | сарай |
+| barn loft | горище сараю |
+| storage room | комора |
+| boathouse | елінг |
+| dock (by a lake) | причал |
 | Voice (ability) | Голос | Надприродна здатність персонажів |
 | Rashomon | Расьомон |
 | Camp of the Graced Waters | Табір Благодатних Вод |

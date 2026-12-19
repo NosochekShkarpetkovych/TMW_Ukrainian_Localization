@@ -29,15 +29,15 @@
   },
   "STB_GameTexts_E01_05A_Reads|MailboxThief_Read_713aa8ed-7fc4-498f-8cbd-f42b405e9b8e": {
     "en": "DELOS CROSSING POLICE DEPARTMENT (LOGO)\nCRIME ALERT\nRecently we have had multiple incidents of mail theft occurring in and around Delos Crossing.\nResidents have reported letters and packages stolen from mailboxes particularly in the East Point and Almeda sections.\nDelos Crossing Police Dept encourages all residents to increase awareness and consider purchase of locking mail boxes.\nPlease report any suspisous activity immediately. \nIf you have any information regarding potential suspects, call Chief Brown at (555) 373-1815.",
-    "uk": "ПОЛІЦЕЙСЬКИЙ ВІДДІЛОК ДЕЛОС-КРОСИНГА (ЛОГОТИП)\nУВАГА: КРАДІЖКИ\nОстаннім часом у Делос-Кросингу та його околицях почастішали випадки крадіжок пошти.\nМешканці повідомляють про викрадення листів і посилок із поштових скриньок, особливо в районах Іст-Пойнт та Аламеда.\nПоліція Делос-Кросинга закликає всіх мешканців бути пильними й розглянути можливість придбання поштових скриньок із замками.\nНегайно повідомляйте про будь-яку підозрілу діяльність. \nЯкщо вам щось відомо про можливих підозрюваних, зателефонуйте шефу поліції Брауну: (555) 373-1815."
+    "uk": "ПОЛІЦЕЙСЬКИЙ ВІДДІЛОК ДЕЛОС-КРОСИНГА (ЛОГОТИП)\nУВАГА: КРАДІЖКИ\nОстаннім часом у Делос-Кросингу та його околицях почастішали випадки крадіжок пошти.\nМешканці повідомляють про викрадення листів і посилок із поштових скриньок, особливо в районах Іст-Пойнт та Аламеда.\nПоліція Делос-Кросингу закликає всіх мешканців бути пильними й розглянути можливість придбання поштових скриньок із замками.\nНегайно повідомляйте про будь-яку підозрілу діяльність. \nЯкщо вам щось відомо про можливих підозрюваних, зателефонуйте начальнику поліції Брауну: (555) 373-1815."
   },
   "STB_GameTexts_E01_05A_Reads|ShopWifeNotebookPage1_Read_bab7b776-505c-4ad6-b05a-0c33c2e4539a": {
     "en": "Elijah\n\n- June: $24 for meal at the restaurant PAID OFF\n\n- September: $11, doll for the kid",
-    "uk": "Елайджа\n\n- June: $24 за обід у ресторані — СПЛАЧЕНО\n\n- September: $11, лялька для дитини"
+    "uk": "Елайджа\n\n- Червень: $24 за обід у ресторані — СПЛАЧЕНО\n\n- Вересень: $11, лялька для дитини"
   },
   "STB_GameTexts_E01_05A_Reads|ShopWifeNotebookPage2_Read_843ad58f-415b-43b6-8747-2502fd032b3e": {
     "en": "Eric B\n\n- February: $50\n\n- March: PAID OFF February's debt\n\n- September: $20 for gas PAID IN FULL\n",
-    "uk": "Ерік Б.\n\n- February: $50\n\n- March: БОРГ ЗА February ПОГАШЕНО\n\n- September: $20 за бензин — СПЛАЧЕНО ПОВНІСТЮ\n"
+    "uk": "Ерік Б.\n\n- Лютий: $50\n\n- Березень: БОРГ ЗА ЛЮТИЙ ПОГАШЕНО\n\n- Вересень: $20 за бензин — СПЛАЧЕНО ПОВНІСТЮ\n"
   },
   "STB_GameTexts_E01_05A_Reads|ItemDrinksWater_Read_dee0f38c-e7a7-4df6-ac81-b8aeaa36d439": {
     "en": "Glaglawata",
@@ -57,7 +57,7 @@
   },
   "STB_GameTexts_E01_05A_Reads|ShopWifeNotebookClue_Read_6147b8b7-3c40-4857-beb7-9686ead41473": {
     "en": "Mary-Ann\n \n - April: $50 for gas PAID OFF\n \n - May: $37  groceries + $30 new jacket for Alyson. PAID OFF (helped at store)\n \n - June: $21 for medicine PAID OFF\n \n - August: $40 groceries PAID OFF (helped during rush, inventory)\n \n - October: $140 for washing machine repairs. NO SHOW\n \n - November: $55 (new shoes for kids). CHECK BOUNCED\n \n - December: NO SHOW. Not returning calls\n \n - January: NO SHOW.",
-    "uk": "Мері-Енн\n \n - April: $50 за бензин — СПЛАЧЕНО\n \n - May: $37  за продукти + $30 за нову куртку для Елісон. СПЛАЧЕНО (допомагала в крамниці)\n \n - June: $21 за ліки — СПЛАЧЕНО\n \n - August: $40 за продукти — СПЛАЧЕНО (допомагала під час напливу покупців, з інвентаризацією)\n \n - October: $140 за ремонт пральної машини. НЕ З’ЯВИЛАСЯ\n \n - November: $55 (нове взуття для дітей). ЧЕК НЕ ПРОЙШОВ\n \n - December: НЕ З’ЯВИЛАСЯ. На дзвінки не відповідає\n \n - January: НЕ З’ЯВИЛАСЯ."
+    "uk": "Мері-Енн\n \n - Квітень: $50 за бензин — СПЛАЧЕНО\n \n - Травень: $37  за продукти + $30 за нову куртку для Елісон. СПЛАЧЕНО (допомагала в крамниці)\n \n - Червень: $21 за ліки — СПЛАЧЕНО\n \n - Серпень: $40 за продукти — СПЛАЧЕНО (допомагала під час напливу покупців, з інвентаризацією)\n \n - Жовтень: $140 за ремонт пральної машини. НЕ З’ЯВИЛАСЯ\n \n - Листопад: $55 (нове взуття для дітей). ЧЕК НЕ ПРОЙШОВ\n \n - Грудень: НЕ З’ЯВИЛАСЯ. На дзвінки не відповідає\n \n - Січень: НЕ З’ЯВИЛАСЯ."
   },
   "STB_GameTexts_E01_05A_Reads|ItemDrinksJuice_Read_3f34d9dc-bc5b-4d3e-bf96-13a4897a7a57": {
     "en": "Minute Papillon",
@@ -101,7 +101,7 @@
   },
   "STB_GameTexts_E01_05A_Reads|ChoirAd_Read_c4c18dff-55e5-47f4-a350-839f0a434d05": {
     "en": "The Delos Dulcets Live!\nFREE CONCERT!\nA Catholic Halloween Celebration!\nFriday. October 30th, 2015 @ 7.30 in St. Stephen's Church, Delos Crossing",
-    "uk": "The Delos Dulcets наживо!\nБЕЗКОШТОВНИЙ КОНЦЕРТ!\nКатолицьке святкування Гелловіну!\nFriday. October 30th, 2015 @ 7.30 у церкві Святого Стефана, Делос-Кросинг"
+    "uk": "The Delos Dulcets наживо!\nБЕЗКОШТОВНИЙ КОНЦЕРТ!\nКатолицьке святкування Гелловіну!\nП’ятниця, 30 жовтня 2015 року, о 19:30 у церкві Святого Стефана в Делос-Кросингу"
   },
   "STB_GameTexts_E01_05A_Reads|RoadBillboard_Read_88c84af5-ab06-4201-8c01-b6c512bb657a": {
     "en": "VENI VIDI VECCHI\n\nGROCERIES\nPHARMACEUTICALS\nHUNTING AND FISHING GEAR\nTESSA'S CAFE",

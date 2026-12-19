@@ -31,7 +31,7 @@
     "en": "Go outside",
     "uk": "Вийти надвір"
   },
-  "STB_GameTexts_E03_GEN_Interactions|Prompt_Wash_d16b8086-dc9f-4cda-9e88-4f3fbd1e29c6": {
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_Wash_d16b8086-dc9f-4cda-9e88-4f3bcd7d26c6": {
     "en": "Help",
     "uk": "Допомогти"
   },
@@ -83,7 +83,7 @@
     "en": "Next message",
     "uk": "Наступне повідомлення"
   },
-  "STB_GameTexts_E03_GEN_Interactions|Prompt_PullRod_c5ad1782-1fc9-49ab-b3ea-b95d2d7d7b0b": {
+  "STB_GameTexts_E03_GEN_Interactions|Prompt_PullRod_c5ad1782-1fc9-49ab-b3ea-b95bd1e342a6": {
     "en": "Pull on the rod",
     "uk": "Потягнути за вудку"
   },
