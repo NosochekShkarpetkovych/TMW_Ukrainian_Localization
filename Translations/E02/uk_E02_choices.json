@@ -1541,11 +1541,11 @@
   },
   "STB_Choices_E02_06A|E02_06A_GrievingWoman__IWasInAResidentialCenter_CE4E97C526884F60BAE34EE506C40A6D": {
     "en": "I was in a residential center.",
-    "uk": "Я з реабілітаційного центру."
+    "uk": "Я була в реабілітаційному центрі."
   },
   "STB_Choices_E02_06A|E02_06A_GrievingWoman__IWasInCollege_483920BE9CC3439B856A5C5BDE6E913C": {
     "en": "I was in college.",
-    "uk": "Я з коледжу."
+    "uk": "Я навчалася в коледжі."
   },
   "STB_Choices_E02_06A|E02_06A_ScenicRouteIntimateSequence__IWouldntBeHereWithoutYou_6DD35EA152A2473B9B2ED08A1FF312D5": {
     "en": "I wouldn't be here without you",
@@ -1685,7 +1685,7 @@
   },
   "STB_Choices_E02_06A|E02_06A_ShopWifeRedemptionConclusion_TessaCemeteryChoice5_WhatChangedYourMind_CA1C6EC7447B46DE912C07050109999A": {
     "en": "What changed your mind?",
-    "uk": "Чому ти передумуєш?"
+    "uk": "Що змусило тебе передумати?"
   },
   "STB_Choices_E02_06A|E02_06A_BestFriend__OnSecondThoughtNeverMind_30B6B17C07574D9A989E283ABFED671C": {
     "en": "What does it say on your uncle's grave?",
@@ -1725,19 +1725,19 @@
   },
   "STB_Choices_E02_06A|E02_06A_ConfrontShopWifeArgument__YouAbandonedMaryAnn_1AB4207FB914478AA3818B70EB09C922": {
     "en": "You abandoned Mary-Ann.",
-    "uk": "Ти кидаєш Мері-Енн."
+    "uk": "Ти покинула Мері-Енн."
   },
   "STB_Choices_E02_06A|E02_06A_ShopWifeRedemptionArgument__YouCouldveDoneBetter_1F493A2C720E4FDA8EE2841344A5A432": {
     "en": "You could've done better",
-    "uk": "Ти можеш краще"
+    "uk": "Ти могла б повестися краще"
   },
   "STB_Choices_E02_06A|E02_06A_ShopWifeRedemptionArgument__YouDestroyedOurFamily_12FACB8C030D495BB0DF76D3E1A3549B": {
     "en": "You destroyed our family",
-    "uk": "Ти руйнуєш нашу сім’ю"
+    "uk": "Ти зруйнувала нашу сім’ю"
   },
   "STB_Choices_E02_06A|E02_06A_ShopWifeRedemptionArgument__YouStillCareAboutHer_19EABDD4463841E5BFC5DA49A5BE838D": {
     "en": "You did what you had to",
-    "uk": "Ти робиш те, що мусиш"
+    "uk": "Ти зробила те, що мусила"
   },
   "STB_Choices_E02_06A|E02_06A_ChitChatCemetery__YouDoHaveTheLookOfAKiller_43187442B5CF4AE8805696F7FFB63FCE": {
     "en": "You do look like a killer",
@@ -1769,7 +1769,7 @@
   },
   "STB_Choices_E02_06A|E02_06A_BestFriend__SoundsLikeYouAndYourUncleWereClose_7B143E5504A648F4A0BB01C58C90A289": {
     "en": "You were close to your uncle, huh?",
-    "uk": "У вас із дядьком була близькість, га?"
+    "uk": "Ви з дядьком були близькі, так?"
   },
   "STB_Choices_E02_06A|E02_06A_ConfrontShopWifeArgument__YouUsedToBeThereForHer_3A6E7666C4164CE98AF5CAF00CD91718": {
     "en": "You weren't always like that.",
@@ -1789,11 +1789,11 @@
   },
   "STB_Choices_E02_07A|E02_07A_FiguringOutStrangerIdentity__HeCameForTheLetters_234621F6EAA340A986D9956079B466DA": {
     "en": "He came for these letters",
-    "uk": "Він приходить по ці листи"
+    "uk": "Він прийшов по ці листи"
   },
   "STB_Choices_E02_07A|E02_07A_FiguringOutStrangerIdentity__HeKnewToLookInTheBarn_842A44CAAD7C4FDAB6E8B4D65A1E5730": {
     "en": "He knew where to look",
-    "uk": "Він знає, де шукати"
+    "uk": "Він знав, де шукати"
   },
   "STB_Choices_E02_07A|E02_07A_FiguringOutStrangerIdentity__HeWasWearingFishingGear_E03CB7D1250A4083ACE59E641FBF6ADF": {
     "en": "He was wearing fishing gear…",
@@ -1817,7 +1817,7 @@
   },
   "STB_Choices_E02_07A|E02_07A_ReluctantAlysonPierTest_ReactionBondOliviaRunningAwayChoice_YouOweItToMe_7079984C03D74C73BE56B40B97152F23": {
     "en": "You owe it to me.",
-    "uk": "Ти мені це винен."
+    "uk": "Ти мені це винна."
   },
   "STB_GameTexts_E02_02A_BondChoices|Brother_ChiefArgument_f2613eae-ecff-4608-a7ad-4ef51d4c724d": {
     "en": "Mary-Ann was angry",
