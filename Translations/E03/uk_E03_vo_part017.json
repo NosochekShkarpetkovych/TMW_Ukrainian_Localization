@@ -61,7 +61,7 @@
   },
   "|BCA685D34969630FC5B2F682B58B8AC7": {
     "en": "Permitting violation, unlawful possession of game…",
-    "uk": "Порушення правил дозволу, незаконне володіння дичиною…"
+    "uk": "Порушення умов дозволу, незаконне володіння дичиною…"
   },
   "|F14DB1584C29D0093DE056AC611C6589": {
     "en": "Phone should be somewhere nearby…",
@@ -285,7 +285,7 @@
   },
   "|2EB17C1E4CB16CCAA466F687B0F0C974": {
     "en": "See that ladder? [|1754] Sam told me the barn has a loft. [|4393] He helped her build it. [|6203] Apparently, she never told anyone about it.",
-    "uk": "Бачиш драбину? [|1754] Сем казав, що в коморі є горище. [|4393] Він допоміг їй його збудувати. [|6203] Схоже, вона нікому про нього не розповідала."
+    "uk": "Бачиш драбину? [|1754] Сем казав, що в сараї є горище. [|4393] Він допоміг їй його збудувати. [|6203] Схоже, вона нікому про нього не розповідала."
   },
   "|645C41E34AB0E9302B94B48E15B7527D": {
     "en": "See that red thing on the wall, next to Sam?",
@@ -393,7 +393,7 @@
   },
   "|D490C553423896926B998795E9C5ADD6": {
     "en": "She repaired the water leak.",
-    "uk": "Вона полагодила протікання води."
+    "uk": "Вона усунула протікання."
   },
   "|2167B6394B15268022B252A8605690EE": {
     "en": "She reported Mary-Ann to social services.",
