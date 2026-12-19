@@ -5,7 +5,7 @@
   },
   "STB_GameTexts_E03_GEN_Consequences|E03_03A_Eddy_DidNotConfess_Description_8b1e9366-9236-45cc-a886-5defd23119da": {
     "en": "You and {Percentage} % did not confess the truth",
-    "uk": "Ви та ще {Percentage} % гравців не зізналися в правді"
+    "uk": "Ви та ще {Percentage} % гравців не зізналися"
   },
   "STB_GameTexts_E03_GEN_Consequences|E03_05A_Michael_DidNotKiss_Description_94cfe2b7-8ce4-4e3f-9505-f76a884e7d54": {
     "en": "You and {Percentage} % did not kiss Michael",
@@ -53,7 +53,7 @@
   },
   "STB_GameTexts_E03_GEN_Consequences|E03_03A_Eddy_DidNotConfess_DescriptionOther_ebf5eec3-3719-491e-969c-1ed9c8ce76dc": {
     "en": "{Percentage} % did not confess the truth",
-    "uk": "{Percentage} % гравців не зізналися в правді"
+    "uk": "{Percentage} % гравців не зізналися"
   },
   "STB_GameTexts_E03_GEN_Consequences|E03_05A_Michael_DidNotKiss_DescriptionOther_ff0afeac-7812-47ea-b6d5-8603c827fa19": {
     "en": "{Percentage} % did not kiss Michael",
