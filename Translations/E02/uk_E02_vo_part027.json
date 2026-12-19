@@ -105,7 +105,7 @@
   },
   "|2B82EF7043089063FE6D36A5E67B3448": {
     "en": "Turn right when you exit the station and follow the side of the building.",
-    "uk": "Вийдеш із дільниці — поверни праворуч і йди вздовж будівлі."
+    "uk": "Вийдеш із відділку поліції — поверни праворуч і йди вздовж будівлі."
   },
   "|DD124DB74AEA20DDC6939D8752F28C23": {
     "en": "Turned over every stone, huh?",
@@ -113,7 +113,7 @@
   },
   "|A8BB54BB44BD485C222FF697941F2E4D": {
     "en": "Turns out Tessa reported our mother to social services. [|3394] With Chief Brown's help, of course.",
-    "uk": "Виявилося, це Тесса заявила на нашу матір до соціальної служби. [|3394] Звісно, за допомоги шефа Брауна."
+    "uk": "Виявилося, це Тесса заявила на нашу матір до соцслужби. [|3394] Звісно, за допомоги начальника поліції Брауна."
   },
   "|5049B166491FB213E8264FBB1E83DA27": {
     "en": "Turns out a circuit was a little worse for the wear.",
@@ -213,7 +213,7 @@
   },
   "|E26EC1524953D6A42021359152AC1EC6": {
     "en": "T… Twelve Cannery Road.  [|3678] Please… Hurry…",
-    "uk": "Т… Дванадцята дорога Коннері.  [|3678] Будь ласка… Поквапся…"
+    "uk": "Т… 12 Каннері-Роуд. [|3678] Будь ласка… Поквапся…"
   },
   "|0BFDEA524B12ECE0E03FA8965C2D9830": {
     "en": "Ugh god, I can still taste it… [|2316] Put it away!",
@@ -249,7 +249,7 @@
   },
   "|5CDC3A834086DAA0B7ACAF9E22A5D57B": {
     "en": "Ugh, amen. [|1779] You should give dancing a try.",
-    "uk": "Фу, от і я про те. [|1779] Тобі варто спробувати потанцювати."
+    "uk": "Ох, і не кажи. [|1779] Тобі варто спробувати танці."
   },
   "|195869CB45AA88A40B4BDABC3420B71E": {
     "en": "Ugh, lovely.",
