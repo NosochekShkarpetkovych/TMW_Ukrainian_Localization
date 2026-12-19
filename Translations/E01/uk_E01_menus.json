@@ -65,7 +65,7 @@
 },
 "Hud_BondAimMemory_f9ea6f90-38af-446c-8bdd-e5bcc0089e8d": {
 "en": "Aim for the Memory",
-"uk": "Цільтеся в спогад"
+"uk": "Наведіться на спогад"
 },
 "SettingName_AllowDataTracking_f84d3698-e1db-4981-94a3-9de881b7b2a0": {
 "en": "Allow Data Tracking",
@@ -421,7 +421,7 @@
 },
 "Hud_BondFollowMemory_54911431-2b6c-4c7f-926f-73db056d0821": {
 "en": "Follow the Memory",
-"uk": "Слідуйте за спогадом"
+"uk": "Прямуйте за спогадом"
 },
 "Language_French_0ed95278-a614-4e42-a48b-5e0e192bc5b1": {
 "en": "French",
@@ -513,7 +513,7 @@
 },
 "Disclaimer_Suicide1_b8b8b0b9-41ee-480b-bd95-c70e30e62bb4": {
 "en": "If you or anyone you know are struggling with suicidal thoughts or experiencing emotional crisis, you can find help using these resources. You matter, and we need you in the world.",
-"uk": "Якщо ви або хтось із ваших знайомих бореться з думками про самогубство чи переживає емоційну кризу, за цими контактами можна отримати допомогу. Ви важливі, і ви потрібні цьому світу."
+"uk": "Якщо ви або хтось із ваших знайомих має думки про самогубство чи переживає емоційну кризу, за цими контактами можна отримати допомогу. Ви важливі, і ви потрібні цьому світу."
 },
 "PasswordPuzzle_IncorrectPassword_19e6ff51-c405-4da1-ad04-99b81b36b1cd": {
 "en": "Incorrect Password",
