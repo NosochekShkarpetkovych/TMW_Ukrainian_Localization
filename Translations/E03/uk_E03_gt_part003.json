@@ -137,7 +137,7 @@
   },
   "STB_Choices_E03_05A|E03_05A_OutroDock__MakeAMove_98BE5F1E254C4BA08E76C7816F3A0000": {
     "en": "Make a move",
-    "uk": "Зробити крок"
+    "uk": "Зробити перший крок"
   },
   "STB_Choices_E03_05A|E03_05A_FishingLake__Romantic_DA1ECD2C5EAA4D3E95BEDED0C632E5E4": {
     "en": "Maybe you could be it",
@@ -221,7 +221,7 @@
   },
   "STB_Choices_E03_05A|E03_05A_FishingLakeOptionals__VecchisSellsThat_B62BCE7ED9F349F7B466F5CDAE9E9D11": {
     "en": "Vecchis sells cardamom?",
-    "uk": "У Vecchi продають кардамон?"
+    "uk": "У крамниці Веккі продають кардамон?"
   },
   "STB_Choices_E03_05A|E03_05A_FishingLake__NoPointLookingBack_FA6642FF7E6849E6834678DD0A137758": {
     "en": "We weren't that close",
@@ -353,7 +353,7 @@
   },
   "STB_Choices_E03_05B|E03_05B_MournBrother__IWishWedHeardAboutHimSooner_A876F58A8D7A4CE9AEF9F3AD4FA28DE6": {
     "en": "I'm overwhelmed",
-    "uk": "Мене це переповнює"
+    "uk": "Мені важко впоратися з усім цим."
   },
   "STB_Choices_E03_05B|E03_05B_Intro__ImSorry_F2621A4C40DF4CD7A1655B950AA19B90": {
     "en": "I'm sorry",
