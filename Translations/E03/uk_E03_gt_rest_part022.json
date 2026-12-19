@@ -89,7 +89,7 @@
   },
   "STB_GameTexts_E03_GEN_Interactions|Prompt_Break_8402f234-fb87-4e5d-a60e-44b05cd7b36f": {
     "en": "Break open",
-    "uk": "Відкрити силою"
+    "uk": "Відчинити силоміць"
   },
   "STB_GameTexts_E03_GEN_Interactions|Prompt_Choose_826032c8-3344-4e12-a00d-ad4655346a1b": {
     "en": "Choose",
@@ -137,6 +137,6 @@
   },
   "STB_GameTexts_E03_GEN_Interactions|Prompt_GiveHoney_51b16878-09e4-404d-97e7-cdae983db9da": {
     "en": "Drop the beehive",
-    "uk": "Опустити вулик"
+    "uk": "Скинути вулик"
   }
 }
