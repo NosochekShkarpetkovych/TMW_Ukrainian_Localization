@@ -1,0 +1,402 @@
+{
+  "STB_Choices_E03_02A|E03_02A_GiftCrafting_ColorChoice_Blue_28FEA2F9F4DA4A1DB1D4FAD1B07EF4EB": {
+    "en": "Blue",
+    "uk": "Синій"
+  },
+  "STB_Choices_E03_02A|E03_02A_CoffeeInspector__INeedToGetAway_E321B1674E214D1CA4477AD2C78F81E3": {
+    "en": "Can't wait to leave",
+    "uk": "Не дочекаюся, коли поїду"
+  },
+  "STB_Choices_E03_02A|E03_02A_GiftCrafting_ColorChoice_Color1_A8A45279270F458EB780EBC44D9FBEEC": {
+    "en": "Color1",
+    "uk": "Колір 1"
+  },
+  "STB_Choices_E03_02A|E03_02A_GiftCrafting_RibbonChoice_Color1_E99105E4DD534D479FA1515D6EE3E5E3": {
+    "en": "Color1",
+    "uk": "Колір 1"
+  },
+  "STB_Choices_E03_02A|E03_02A_GiftCrafting_ColorChoice_Color2_C78E89857C81455CBD9B5F4909EB795A": {
+    "en": "Color2",
+    "uk": "Колір 2"
+  },
+  "STB_Choices_E03_02A|E03_02A_GiftCrafting_RibbonChoice_Color2_F470255CA3E941738214908F2E346858": {
+    "en": "Color2",
+    "uk": "Колір 2"
+  },
+  "STB_Choices_E03_02A|E03_02A_WakingUp__CraftBracelet_8D09510442A7453B9B184504C6C13355": {
+    "en": "Craft bracelet",
+    "uk": "Зробити браслет"
+  },
+  "STB_Choices_E03_02A|E03_02A_WakingUp__CraftFrame_20C09EF351874A669A6F31EA858D8DC8": {
+    "en": "Craft frame",
+    "uk": "Зробити рамку"
+  },
+  "STB_Choices_E03_02A|E03_02A_GiftCrafting_DesignChoice_Design1_0C2E219E006844FF81A0FA237D108E60": {
+    "en": "Design1",
+    "uk": "Дизайн 1"
+  },
+  "STB_Choices_E03_02A|E03_02A_GiftCrafting_DesignChoice_Design2_91D87B58826E4FC4A6166BEA7F2F39CB": {
+    "en": "Design2",
+    "uk": "Дизайн 2"
+  },
+  "STB_Choices_E03_02A|E03_02A_CoffeeEnd__DontTellMichaelAboutTheBond_E5E7D7B428E541B198DF9C03E91F4F2A": {
+    "en": "Don't tell Michael about the Bond",
+    "uk": "Не розповідати Майклу про Зв’язок"
+  },
+  "STB_Choices_E03_02A|E03_02A_CoffeeEnd__DontTellMichaelAboutTheMemories_0AF20452F00E4A83855301D976E98B95": {
+    "en": "Don't tell Michael about the Memories",
+    "uk": "Не розповідати Майклу про Спогади"
+  },
+  "STB_Choices_E03_02A|E03_02A_CoffeeEnd__DontTellMichaelAboutTheMemories_E54CDDE23A0E4135B9695948D4999D84": {
+    "en": "Don't tell Michael about the Memories",
+    "uk": "Не розповідати Майклу про Спогади"
+  },
+  "STB_Choices_E03_02A|E03_02A_CoffeeTalk__EverythingsGoingToShit_541F2578B9D44A9C91E0B4947F6EEE81": {
+    "en": "Everything's going to shit",
+    "uk": "Усе котиться під три чорти"
+  },
+  "STB_Choices_E03_02A|E03_02A_TalkingWithCoffee__EverythingsGoingToShit_41A5592EE93E4F44B36173884D9D1E3F": {
+    "en": "Everything's going to shit",
+    "uk": "Усе котиться під три чорти"
+  },
+  "STB_Choices_E03_02A|E03_02A_GiftCrafting_DesignChoice_Fierce_046AF24103974194AEFC11060323514A": {
+    "en": "Fierce",
+    "uk": "Зухвала"
+  },
+  "STB_Choices_E03_02A|E03_02A_GiftCrafting_DesignChoice_MoonMoon_DF323B0C8ADE4492B6B442F724D7429E": {
+    "en": "Funny",
+    "uk": "Кумедна"
+  },
+  "STB_Choices_E03_02A|E03_02A_Visitors__HeWantsTheTruth_06C707A595F7472FBC9790D35216F850": {
+    "en": "He wants the truth",
+    "uk": "Він хоче правди"
+  },
+  "STB_Choices_E03_02A|E03_02A_CoffeeEnd__Whatever_672A0E9CFCE44BC684825516A92CBE2C": {
+    "en": "He's a loner",
+    "uk": "Він самітник"
+  },
+  "STB_Choices_E03_02A|E03_02A_Visitors__HesBusy_6630F5EBFB2F4C21A9C651632BECAD68": {
+    "en": "He's busy",
+    "uk": "Він зайнятий"
+  },
+  "STB_Choices_E03_02A|E03_02A_Visitors__HesBusy_F457AEAD6AE74FE199B66119B525084E": {
+    "en": "He's busy",
+    "uk": "Він зайнятий"
+  },
+  "STB_Choices_E03_02A|E03_02A_CoffeeEnd__HesGotHisOwnPlans_19DC8EEA85EA4F59B8B21D80AF2D8C00": {
+    "en": "He's got his own plans",
+    "uk": "У нього власні плани"
+  },
+  "STB_Choices_E03_02A|E03_02A_CoffeeEnd__HesGotHisOwnPlans_735D33BC5DA6451F9D147DC6930B5DF3": {
+    "en": "He's got his own plans",
+    "uk": "У нього власні плани"
+  },
+  "STB_Choices_E03_02A|E03_02A_Visitors__HesPushingIt_B5895FE59DE34CD298A75CED3B90EC9C": {
+    "en": "He's pushing it",
+    "uk": "Він уже перегинає палицю"
+  },
+  "STB_Choices_E03_02A|E03_02A_CoffeeEnd__WhatDoYouThinkOfHim_63199287DEF64E6FA33E1EB5389969B6": {
+    "en": "Him and I are so different",
+    "uk": "Ми з ним зовсім різні"
+  },
+  "STB_Choices_E03_02A|E03_02A_CoffeeInspector__HowAreYou_1F49601FFC4742D5AA39D4CBA770B1CE": {
+    "en": "How are you?",
+    "uk": "Як ти?"
+  },
+  "STB_Choices_E03_02A|E03_02A_CoffeeEnd__ICantLetHimDown_44A0053B7D0742E2A407CB6E03882B2D": {
+    "en": "I can't let him down",
+    "uk": "Я не можу його підвести"
+  },
+  "STB_Choices_E03_02A|E03_02A_CoffeeEnd__ICantLetHimDown_EE775225014A48D68CD6A6CA08F5CBD6": {
+    "en": "I can't let him down",
+    "uk": "Я не можу його підвести"
+  },
+  "STB_Choices_E03_02A|E03_02A_Visitors__IHopeShesOkay_F4D605B83F9B47EFBDFA08AFE546BC48": {
+    "en": "I hope she's okay",
+    "uk": "Сподіваюся, з нею все гаразд"
+  },
+  "STB_Choices_E03_02A|E03_02A_CoffeeInspector__ImFreakedOutAboutMyself_5EBF519ECAAC42A98D98F0EF1202205B": {
+    "en": "I'm freaked out today",
+    "uk": "Мені сьогодні моторошно"
+  },
+  "STB_Choices_E03_02A|E03_02A_CoffeeTalk__ImLosingMyMind_DAC0B1CAFFD4429FAB13FB2FC02F1543": {
+    "en": "I'm losing my mind",
+    "uk": "Я втрачаю глузд"
+  },
+  "STB_Choices_E03_02A|E03_02A_Visitors__ImSorryItWentThatWay_8A89716AE6324D4586C7AC4DAEB8E17C": {
+    "en": "I'm sorry it went that way…",
+    "uk": "Шкода, що все так вийшло…"
+  },
+  "STB_Choices_E03_02A|E03_02A_CoffeeEnd__IntenseFlashbacks_6C31035A1AED41009C8DE277800A25CA": {
+    "en": "Intense flashbacks",
+    "uk": "Нав’язливі спогади"
+  },
+  "STB_Choices_E03_02A|E03_02A_CoffeeEnd__ItDoesntChangeAnything_A714EE47A74D4878920397DBB0AF088B": {
+    "en": "It doesn't change anything",
+    "uk": "Це нічого не змінює"
+  },
+  "STB_Choices_E03_02A|E03_02A_CoffeeEnd__ItDoesntChangeAnything_E97E70D1D7674A0F8F1FB02A0EF63394": {
+    "en": "It doesn't change anything",
+    "uk": "Це нічого не змінює"
+  },
+  "STB_Choices_E03_02A|E03_02A_CoffeeEnd__Sometimes_29C87606AD4248DDB367D80389955162": {
+    "en": "It was too expensive…",
+    "uk": "Це було надто дорого…"
+  },
+  "STB_Choices_E03_02A|E03_02A_CoffeeEnd__ManyMissingPieces_CEE9D2BF40AA47BB8801CE5E416697BD": {
+    "en": "Many missing pieces",
+    "uk": "Багато чого не сходиться"
+  },
+  "STB_Choices_E03_02A|E03_02A_GiftCrafting_DesignChoice_Minimalist_21F865397BC04D8893BAA22AE4E39F52": {
+    "en": "Minimalist",
+    "uk": "Мінімалістичний"
+  },
+  "STB_Choices_E03_02A|E03_02A_GiftCrafting_ColorChoice_Natural_7835DEB49C3C4DDB8546FF661F41AA92": {
+    "en": "Natural",
+    "uk": "Природний"
+  },
+  "STB_Choices_E03_02A|E03_02A_CoffeeEnd__NoOneKnows_C6791ADCECD84B6A870BD39DF263D579": {
+    "en": "No one knows",
+    "uk": "Ніхто не знає"
+  },
+  "STB_Choices_E03_02A|E03_02A_CoffeeEnd__No_11E18939C5CC4CB586BFE2287AA33B9E": {
+    "en": "Not my thing.",
+    "uk": "Це не моє."
+  },
+  "STB_Choices_E03_02A|E03_02A_CoffeSmallTalk__NotReally_8019966D95FD49A3A5B870DDB7BB7AE5": {
+    "en": "Not really…",
+    "uk": "Не дуже…"
+  },
+  "STB_Choices_E03_02A|E03_02A_CoffeeInspector__NotReally_684ECE643265481482F1D863932D7415": {
+    "en": "Not really…",
+    "uk": "Не дуже…"
+  },
+  "STB_Choices_E03_02A|E03_02A_TalkingWithCoffee__NotReally_22962060940F443CB91DFE6D45E02672": {
+    "en": "Not really…",
+    "uk": "Не дуже…"
+  },
+  "STB_Choices_E03_02A|E03_02A_CoffeeEnd__NoNothing_F9B7C5C7645C44F09D3D2976F95AA1B7": {
+    "en": "No…",
+    "uk": "Ні…"
+  },
+  "STB_Choices_E03_02A|E03_02A_Explore__PICKUP_D55C82D0DFE549908728B674ED393BF6": {
+    "en": "PICK UP",
+    "uk": "ПІДІБРАТИ"
+  },
+  "STB_Choices_E03_02A|E03_02A_GiftCrafting_PhotoChoice_Photo1_DE03E74789484FE0843C1006D0B2E749": {
+    "en": "Photo1",
+    "uk": "Фото 1"
+  },
+  "STB_Choices_E03_02A|E03_02A_GiftCrafting_PhotoChoice_Photo2_9DFC984F74A7449C9DC88F98A3CC649E": {
+    "en": "Photo2",
+    "uk": "Фото 2"
+  },
+  "STB_Choices_E03_02A|E03_02A_GiftCrafting_ColorChoice_Purple_419E9DE2A90F415C94049C1E059D2649": {
+    "en": "Purple",
+    "uk": "Фіолетовий"
+  },
+  "STB_Choices_E03_02A|E03_02A_TalkingWithCoffee__SheDeservedIt_7B25E58D8DB9471C9421886B85A595B0": {
+    "en": "She deserved it.",
+    "uk": "Вона на це заслужила."
+  },
+  "STB_Choices_E03_02A|E03_02A_Visitors__SheHadItComing_43C5A927C3A741B09D77D8A3A89865C1": {
+    "en": "She had it coming",
+    "uk": "Так їй і треба"
+  },
+  "STB_Choices_E03_02A|E03_02A_TalkingWithCoffee__SheReportedMaryAnn_495854B5DAF74D579CC263446659EFA5": {
+    "en": "She reported Mary-Ann",
+    "uk": "Вона донесла на Мері-Енн"
+  },
+  "STB_Choices_E03_02A|E03_02A_CoffeeEnd__HearThoughts_954F394271354E5C8E3D7A7831094B6C": {
+    "en": "She's there for real",
+    "uk": "Вона справді там"
+  },
+  "STB_Choices_E03_02A|E03_02A_CoffeeEnd__TellMichaelAboutTheBond_865365D1B24348DFBAE949433662812F": {
+    "en": "Tell Michael about the Bond",
+    "uk": "Розповісти Майклу про Зв’язок"
+  },
+  "STB_Choices_E03_02A|E03_02A_CoffeeEnd__TellMichaelAboutTheMemories_8A99FA446D824E178F1051BC4907DA5B": {
+    "en": "Tell Michael about the Memories",
+    "uk": "Розповісти Майклу про Спогади"
+  },
+  "STB_Choices_E03_02A|E03_02A_CoffeeTalk__ThankYou_7C8E171F66DC43938E355358DFAFC0E4": {
+    "en": "Thank you",
+    "uk": "Дякую"
+  },
+  "STB_Choices_E03_02A|E03_02A_CoffeeEnd__ThatCouldWork_35E98A56694A4D8E8C1F13A04CE02BC5": {
+    "en": "That could work",
+    "uk": "Це може спрацювати"
+  },
+  "STB_Choices_E03_02A|E03_02A_CoffeeEnd__ThatdBeCool_22569152CCEA4DE29CA6EB18F2E746AE": {
+    "en": "That could work",
+    "uk": "Було б непогано"
+  },
+  "STB_Choices_E03_02A|E03_02A_CoffeeEnd__ThinkImBeingAnAsshole_BF4806DB12AD479182B76259F572D478": {
+    "en": "Think I'm being an asshole?",
+    "uk": "Думаєш, я поводжуся як мудак?"
+  },
+  "STB_Choices_E03_02A|E03_02A_CoffeeTalk__TylerAndIFought_F1E07799A1F545EC9ADE11B0A717F6CE": {
+    "en": "Tyler and I fought",
+    "uk": "Ми з Тайлером посварилися"
+  },
+  "STB_Choices_E03_02A|E03_02A_TalkingWithCoffee__TylerAndIFought_C4D2DC1945914DE986C7EB71FFE7B205": {
+    "en": "Tyler and I fought",
+    "uk": "Ми з Тайлером посварилися"
+  },
+  "STB_Choices_E03_02A|E03_02A_CoffeSmallTalk__WeCorneredTessa_2A6385D0F302479FB1CC58D77341D37D": {
+    "en": "We cornered Tessa",
+    "uk": "Ми притиснули Тессу"
+  },
+  "STB_Choices_E03_02A|E03_02A_CoffeeInspector__WeCorneredTessa_FCCAABA4081B4B2ABE113900E63EA02D": {
+    "en": "We cornered Tessa",
+    "uk": "Ми притиснули Тессу"
+  },
+  "STB_Choices_E03_02A|E03_02A_Visitors__WeHadAFight_192F5AFF49FA43EF9A8188E51C023C45": {
+    "en": "We had a fight",
+    "uk": "Ми посварилися"
+  },
+  "STB_Choices_E03_02A|E03_02A_Visitors__WeHadAFight_9C917775D6D443B0AF17E09A0227F446": {
+    "en": "We had a fight",
+    "uk": "Ми посварилися"
+  },
+  "STB_Choices_E03_02A|E03_02A_CoffeSmallTalk__WeJustHadQuestions_4EF36E955CB44A2E97DBF1F26D1740DA": {
+    "en": "We just asked questions",
+    "uk": "Ми просто ставили запитання"
+  },
+  "STB_Choices_E03_02A|E03_02A_CoffeeInspector__WeJustHadQuestions_E59F03569DFF4CCCBCAA0B2F0FE8233F": {
+    "en": "We just asked questions",
+    "uk": "Ми просто ставили запитання"
+  },
+  "STB_Choices_E03_02A|E03_02A_TalkingWithCoffee__WeJustAskedQuestions_B518C8287ED4487F952513BA8B6C900A": {
+    "en": "We just asked questions",
+    "uk": "Ми просто ставили запитання"
+  },
+  "STB_Choices_E03_02A|E03_02A_TalkingWithCoffee__WeJustAskedQuestions_EB0650BF34204B058121083541E6B079": {
+    "en": "We just asked questions",
+    "uk": "Ми просто ставили запитання"
+  },
+  "STB_Choices_E03_02A|E03_02A_Visitors__WeNeededToUnderstand_F9D216A5110D404B98B3F132DFB39EDE": {
+    "en": "We needed to understand",
+    "uk": "Нам потрібно було все зрозуміти"
+  },
+  "STB_Choices_E03_02A|E03_02A_CoffeeEnd__TylerAndIShareThoughts_B039171497084482B9A4850B558E10F0": {
+    "en": "We'd share thoughts",
+    "uk": "Ми могли б ділитися думками"
+  },
+  "STB_Choices_E03_02A|E03_02A_CoffeeTalk__WhatsUpWithTom_7ED14488B19F47BAB6338F680075B553": {
+    "en": "What's up with Tom?",
+    "uk": "Що там із Томом?"
+  },
+  "STB_Choices_E03_02A|E03_02A_TalkingWithCoffee__WhatsUpWithHim_D9D5D16A8D7344D4BBDEF7C24600C939": {
+    "en": "What's up with him?",
+    "uk": "Що з ним?"
+  },
+  "STB_Choices_E03_02A|E03_02A_CoffeeEnd__HesALoner_C9443E7FE42644DDB91BE6B67690F719": {
+    "en": "Won't do any good",
+    "uk": "Це нічого не дасть"
+  },
+  "STB_Choices_E03_02A|E03_02A_CoffeeEnd__WontDoAnyGood_5967206BF8AF4502A94ED57CDE146794": {
+    "en": "Won't do any good",
+    "uk": "Це нічого не дасть"
+  },
+  "STB_Choices_E03_02A|E03_02A_TalkingWithCoffee__WhatAreYouDoingHere_FCE118A0F41348528C65CD837BB2BBB7": {
+    "en": "You're free now",
+    "uk": "Тепер ти вільна"
+  },
+  "STB_Choices_E03_03A|E03_03A_BailingOut__AKid_EEB1610C3B1541B0B4DEF1BB43AE1B92": {
+    "en": "A kid?",
+    "uk": "Дитина?"
+  },
+  "STB_Choices_E03_03A|E03_03A_SiblingTalk__AKid_5A52EF843EF34F5CBC44D392DE1335C9": {
+    "en": "A kid?",
+    "uk": "Дитина?"
+  },
+  "STB_Choices_E03_03A|E03_03A_Confession__ALotGoingOn_7F8D3B2BE0F342C69C60087463A26397": {
+    "en": "A lot going on",
+    "uk": "Багато всього відбувається"
+  },
+  "STB_Choices_E03_03A|E03_03A_Confession__ThinkImCrazy_5934BA9D426442D193C09FF8DA5D6236": {
+    "en": "Am I'm crazy?",
+    "uk": "Я що, божеволію?"
+  },
+  "STB_Choices_E03_03A|E03_03A_BailingOut__AnAnimal_DAC0C7D50CB0447B9597828907F1301C": {
+    "en": "An animal?",
+    "uk": "Тварина?"
+  },
+  "STB_Choices_E03_03A|E03_03A_SiblingTalk__ARaccoon_7EE8EA3626FC4610954EC84AF7509BDF": {
+    "en": "An animal?",
+    "uk": "Єнот?"
+  },
+  "STB_Choices_E03_03A|E03_03A_WaitForFriend__HowIsCrimeDoing_17BAE93691104D45A038817390ABE382": {
+    "en": "Crime in Delos Crossing?",
+    "uk": "Як там зі злочинністю в Делос-Кросингу?"
+  },
+  "STB_Choices_E03_03A|E03_03A_SiblingTalk__DontWannaTalkAboutThat_24A563ADEA9944548E185228B1A54B8B": {
+    "en": "Don't wanna talk about that.",
+    "uk": "Не хочу про це говорити."
+  },
+  "STB_Choices_E03_03A|E03_03A_SiblingTalk__DontWannaTalkAboutThat_CDBC4C1D923A4FED9630F7C720885D50": {
+    "en": "Don't want to talk about it",
+    "uk": "Не хочу про це говорити"
+  },
+  "STB_Choices_E03_03A|E03_03A_Confession__HeCaredAboutUs_93E19B4B067F4D8B8C87862388F7155C": {
+    "en": "He brought our Goblins?",
+    "uk": "Він приніс наших гоблінів?"
+  },
+  "STB_Choices_E03_03A|E03_03A_Confession__HeTaughtItWasHisFault_30906D7454FC4243955B112AE52BC30F": {
+    "en": "He thought it was his fault",
+    "uk": "Він думав, що це його провина"
+  },
+  "STB_Choices_E03_03A|E03_03A_Confession__WasHeCloseWithOurMom_9DAA85E1566D490280011C8BD9D0F83B": {
+    "en": "How close was he to Mary-Ann?",
+    "uk": "Наскільки близькими були його стосунки з Мері-Енн?"
+  },
+  "STB_Choices_E03_03A|E03_03A_Confession__DONTCONFESSTOEDDY_093DCA6EE1FE4943A13B25EE7313E29A": {
+    "en": "I can't move on",
+    "uk": "Я не можу рухатися далі"
+  },
+  "STB_Choices_E03_03A|E03_03A_Confession__IFailedHim_E4FF99662B3E4102902C5FCB1DB21473": {
+    "en": "I failed him",
+    "uk": "Я його підвів"
+  },
+  "STB_Choices_E03_03A|E03_03A_Confession__IFeelWrong_BE575EA32A5A4123A7E6F88DE2946766": {
+    "en": "I feel wrong",
+    "uk": "Мені якось не по собі"
+  },
+  "STB_Choices_E03_03A|E03_03A_Confession__CONFESSTOEDDY_A23FB2DDD1A24C998FEBE0DEE45A838A": {
+    "en": "I killed Mary-Ann",
+    "uk": "Я вбив Мері-Енн"
+  },
+  "STB_Choices_E03_03A|E03_03A_Confession__IWannaForget_DB5A9942D72841F1B0F092FEC24D39D8": {
+    "en": "I wanna forget",
+    "uk": "Я хочу все забути"
+  },
+  "STB_Choices_E03_03A|E03_03A_Confession__ItWasAMistake_617B973ED93445CB817B334DA1D6E814": {
+    "en": "It was a mistake",
+    "uk": "Це була помилка"
+  },
+  "STB_Choices_E03_03A|E03_03A_WaitForFriend__Nevermind_322911B9308142C88C456FCB207CF167": {
+    "en": "Never mind",
+    "uk": "Неважливо"
+  },
+  "STB_Choices_E03_03A|E03_03A_SiblingTalk__NoneOfYourBusiness_2EDCDADE37764325AC79D287008E2A99": {
+    "en": "None of your business",
+    "uk": "Не твоя справа"
+  },
+  "STB_Choices_E03_03A|E03_03A_SiblingTalk__NoneOfYourBusiness_1222C2FAD82F4823ADBF2DEC9B5D3433": {
+    "en": "None of your business.",
+    "uk": "Не твоя справа."
+  },
+  "STB_Choices_E03_03A|E03_03A_WaitForFriend__SheHasSecrets_93F8E164CB4E40B0A457C8A696D02CD2": {
+    "en": "She has secrets.",
+    "uk": "У неї є таємниці."
+  },
+  "STB_Choices_E03_03A|E03_03A_WaitForFriend__SheJustFiredMe_98D4FB14A3CD49CEAC3915848CDD49AD": {
+    "en": "She just fired me.",
+    "uk": "Вона мене щойно звільнила."
+  },
+  "STB_Choices_E03_03A|E03_03A_WaitForFriend__ShesHardworking_392F3A9EFC804995A1008F7768EF9E19": {
+    "en": "She's hard-working.",
+    "uk": "Вона працьовита."
+  }
+}
