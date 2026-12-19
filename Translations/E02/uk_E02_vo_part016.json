@@ -5,7 +5,7 @@
   },
   "|DA4F44AB4D8460340778009C5933C58C": {
     "en": "Is that Chief Brown?",
-    "uk": "Це шеф Браун?"
+    "uk": "Це начальник поліції Браун?"
   },
   "|4B239C2B4B04608F458BA8B756BD3499": {
     "en": "Is that all you got?!",
@@ -93,7 +93,7 @@
   },
   "|E62F04834D34CEA004B029A6472293F3": {
     "en": "Is this Chief Brown?",
-    "uk": "Це шеф Браун?"
+    "uk": "Це начальник поліції Браун?"
   },
   "|8EA4DD7A4E46F76B64B8C09FFF8EDEBA": {
     "en": "Is this a bad time?",
@@ -169,7 +169,7 @@
   },
   "|CBD3B1964F74CC3C6B707EA57799B863": {
     "en": "It mentionned Child Services. [|2372] Search for that?",
-    "uk": "Тут згадувалася соцслужба. [|2372] Пошукати це?"
+    "uk": "Тут є згадка про соцслужбу. [|2372] Пошукати?"
   },
   "|A09139674AE7AEDC4484BDA5BC4A4751": {
     "en": "It never hurts to say hello.",
@@ -277,7 +277,7 @@
   },
   "|3D9FF1A643BAEA36BD5EFE8145277D7B": {
     "en": "It's been rotting in here for a decade! [|2171] I don't think there's anything salvagable.",
-    "uk": "Воно тут гниє вже десять років! [|2171] Не думаю, що звідси ще щось можна врятувати."
+    "uk": "Воно тут гниє вже десять років! [|2171] Не думаю, що хоч щось можна врятувати."
   },
   "|2AB086534C53C33FB743AC82E9E8C63C": {
     "en": "It's cool. [|1596] So, I'll get more of those if I get to know you better?",
@@ -285,7 +285,7 @@
   },
   "|49641D6C4704234998611396F779A87C": {
     "en": "It's dealing with other people  [|1514] that's been way harder than figuring myself out.",
-    "uk": "Мені набагато важче знаходити спільну мову з іншими людьми  [|1514] ніж розібратися в собі."
+    "uk": "Мені набагато важче знаходити спільну мову з іншими людьми, [|1514] ніж розібратися в собі."
   },
   "|32CF367C4B4B03084B5700BD0BA65FE5": {
     "en": "It's fine. [|1105] You did it. It's done. [|2662] Let's move on…",
