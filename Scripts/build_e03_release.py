@@ -2,12 +2,12 @@
 """Build a complete Ukrainian E03 PAK for Tell Me Why (UE4 PAK v5).
 
 Inputs:
-  - original E3 localization PAK (source of LOCRES keys / structure)
+  - original E03 localization PAK (source of LOCRES keys / structure)
   - current Ukrainian PAK (source of the 7 Cyrillic-capable .ufont assets)
   - Translations/E03 JSON directory
 
 The output uses the Content mount point and contains only E03 localization
-resources for en/en-US plus the seven E03 font assets. It does not modify inputs.
+resources for en/en-US plus the seven shared font assets. It does not modify inputs.
 """
 from __future__ import annotations
 import argparse
