@@ -1,7 +1,7 @@
 {
   "|4F408AFD401E58E92A58418C7F15253C": {
     "en": "He got arrested for public intoxication last week and… That was not his first offense.",
-    "uk": "Минулого тижня його заарештували за появу в громадському місці в нетверезому стані і… Це було не вперше."
+    "uk": "Минулого тижня його заарештували за пияцтво в громадському місці, і… Це вже не перше таке порушення."
   },
   "|6F6334A74CA91F001057F48CC6242D3E": {
     "en": "He knew Mary-Ann pretty well, and he was in charge of her case.",
@@ -29,7 +29,7 @@
   },
   "|14494E6E47CCEC320D73738F243F0220": {
     "en": "He was Mary-Ann's creation. [|2578] She made all the creepy characters.",
-    "uk": "Це було створіння Мері-Енн. [|2578] Вона вигадала всіх моторошних персонажів."
+    "uk": "Він був витвором уяви Мері-Енн. [|2578] Вона вигадала всіх моторошних персонажів."
   },
   "|2F4F6B69439CF265EABB91B2F151635A": {
     "en": "He was doing the best he could with a truly shitty situation.",
@@ -69,7 +69,7 @@
   },
   "|2373F41744653D871104F3AE4AC5770F": {
     "en": "Heard that a lot today, Chief Brown.",
-    "uk": "Чув це сьогодні вже не раз, шефе Брауне."
+    "uk": "Чув це сьогодні вже не раз, начальнику Брауне."
   },
   "|E91519C348A89D37493C9FBBE262E0C3": {
     "en": "Heck yes! [|1086] They're scrappy, they're survivors, and they give zero fucks.",
@@ -97,7 +97,7 @@
   },
   "|E59390C24C6A40EB701F60BD27E9772D": {
     "en": "Her file?",
-    "uk": "Її особова справа?"
+    "uk": "Її справа?"
   },
   "|D9DD3C624C0D3D7CBC63CE911D148DAE": {
     "en": "Her worldview is… [|1738] narrow. [|3306] Even by Delos Crossing standards.",
@@ -157,6 +157,6 @@
   },
   "|DA3101004D7CBC780AD0B89AE6DA8D3E": {
     "en": "Hey Tyler: candy or chips?",
-    "uk": "Гей, Тайлере: цукерки чи чипси?"
+    "uk": "Гей, Тайлере, цукерки чи чипси?"
   }
 }
