@@ -21,7 +21,7 @@
   },
   "STB_GameTexts_E01_GEN_Achievements|12_Description_180068b9-a1b8-4006-bfef-1a6d3302e23e": {
     "en": "Break down the door to Mary-Ann's room",
-    "uk": "Виламати двері до кімнати Мері-Енн"
+    "uk": "Виламати двері в кімнату Мері-Енн"
   },
   "STB_GameTexts_E01_GEN_Achievements|21_Name_99521262-78ed-472a-9222-8a17cb1e300d": {
     "en": "Broken Bond",
@@ -153,7 +153,7 @@
   },
   "STB_GameTexts_E01_GEN_Achievements|27_Description_d67aaa46-6115-4cf6-823f-eb8737df90e2": {
     "en": "Guess correctly each character of the book",
-    "uk": "Правильно вгадати кожного персонажа з книжки"
+    "uk": "Правильно вгадати всіх персонажів книжки"
   },
   "STB_GameTexts_E01_GEN_Achievements|10_Name_f70d142a-6782-4f08-bfe0-38e9443ae574": {
     "en": "Hacking 101",
@@ -317,7 +317,7 @@
   },
   "STB_GameTexts_E01_GEN_Achievements|30_Name_f07643a5-be2b-4a5e-a2cc-412f277e87a2": {
     "en": "To donate, to throw, to keep",
-    "uk": "Подарувати, викинути чи залишити"
+    "uk": "Пожертвувати, викинути чи залишити"
   },
   "STB_GameTexts_E01_GEN_Achievements|35_Description_077a4dfd-04fe-4ed4-ae5e-410e25496374": {
     "en": "Uncover the princess lost treasure location",
@@ -337,6 +337,6 @@
   },
   "STB_GameTexts_E01_GEN_Achievements|01_Description_bd4b8065-7c7c-4ad7-97ef-1e1ea10de362": {
     "en": "You completed Chapter One",
-    "uk": "Ти завершив перший розділ"
+    "uk": "Завершити перший розділ"
   }
 }
