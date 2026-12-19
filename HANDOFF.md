@@ -82,7 +82,7 @@ README.md — публічна презентаційна сторінка дл�
 - `TME-WindowsNoEditor-ZZZ_Ukrainian_E01_P.pak` — 3 740 369 байтів; SHA-256 `893cdda7f0638706f85ca7d5803555eed317f921316a075d3139bdb74db9134c`. Самі байти PAK не змінювалися під час узгодження імені.
 - Опублікований ZIP у [релізі v0.1.0](https://github.com/NosochekShkarpetkovych/TMW_Ukrainian_Localization/releases/tag/v0.1.0): 1 484 934 байти; SHA-256 `23c390156781bbe161e367736a74a744995fefd52ac052083ce8065fc9f0d880`. Усередині один PAK з узгодженою назвою `TME-WindowsNoEditor-ZZZ_Ukrainian_E01_P.pak`.
 - Історичний локальний ZIP до перейменування внутрішнього PAK: 1 484 146 байтів; SHA-256 `0274e8d98c52818c0497978a33afb4385dfcd9d9a26cf9c7facb345f2f04b216` — більше не використовувати для поширення.
-- Звіт збірки перейменованого PAK має назву `TME-WindowsNoEditor-ZZZ_Ukrainian_E01_P.build-report.json`.
+- Звіт збірки E01: `TME-WindowsNoEditor-ZZZ_Ukrainian_E01_P.build-report.json`.
 
 **Що лишилося:** перевірити цей PAK у самій Windows / Steam-версії гри (меню, тексти GT, записи, вибори, субтитри VO, відображення кирилиці) і перевірити повернення до оригінальної мови після видалення PAK. Реліз v0.1.0 опубліковано; повноцінну сумісність не вважати підтвердженою до практичного тесту в грі.
 
@@ -421,7 +421,7 @@ GT_E01 повністю покриває 1 390 ключів оригінальн
 - Перший прохід перекладу в GitHub: GT choices 435/435, GT_rest 345/345, VO 2 567/2 567.
 - Опублікований реліз E03 v0.3.0 містить `TME-WindowsNoEditor-ZZZ_Ukrainian_E03_P.pak`; asset ZIP перевірено після повторного завантаження з Releases.
 - Опублікований повний комплект v1.0.0 містить `TME-WindowsNoEditor-ZZZ_Ukrainian_E01_P.pak`, `TME-WindowsNoEditor-ZZZ_Ukrainian_E02_P.pak` та `TME-WindowsNoEditor-ZZZ_Ukrainian_E03_P.pak`.
-- Вступний рядок VO `Once upon a time, in a deep and ancient forest,` присутній у перекладному JSON і в зібраному LOCRES. Після попереднього відображення англійських субтитрів пакети перейменовано з суфіксом `_P.pak`, щоб скористатися пріоритетом patch-монтування. Це потрібно підтвердити в самій грі.
+- Вступний рядок VO `Once upon a time, in a deep and ancient forest,` присутній у перекладному JSON і в зібраному LOCRES. Раніше він відображався англійською попри наявний український рядок; потрібно перевірити в грі, чи підхоплюється поточний E03 PAK і чи застосовується його VO LOCRES.
 - Під час складання E03 два інтерактивні GT-ключі було зіставлено за унікальним англійським текстом через різницю GUID. Їх треба перевірити під час QA:
   - `Prompt_Wash_d16b8086-dc9f-4cda-9e88-4f3fbd1e29c6` → ключ PAK `Prompt_Wash_d16b8086-dc9f-4cda-9e88-4f3bcd7d26c6`.
   - `Prompt_PullRod_c5ad1782-1fc9-49ab-b3ea-b95d2d7d7b0b` → ключ PAK `Prompt_PullRod_c5ad1782-1fc9-49ab-b3ea-b95bd1e342a6`.
@@ -460,4 +460,4 @@ GT_E01 повністю покриває 1 390 ключів оригінальн
 | [v0.3.0](https://github.com/NosochekShkarpetkovych/TMW_Ukrainian_Localization/releases/tag/v0.3.0) | `TellMeWhy_Ukrainian_E03_Windows_Steam.zip` | 1 336 268 | `f9e6f35bc73e2230fdbf9d1a6bbdae73057577d7d9996dd8c912d19baa3fb75c` | `TME-WindowsNoEditor-ZZZ_Ukrainian_E03_P.pak` |
 | [v1.0.0](https://github.com/NosochekShkarpetkovych/TMW_Ukrainian_Localization/releases/tag/v1.0.0) | `TellMeWhy_Ukrainian_E01-E03_Windows_Steam.zip` | 4 239 840 | `e9e8c6161ec90416d6e145be888e8aa122d2e8fd05001f38eac3506dfed1c2e5` | `E01_P.pak`, `E02_P.pak`, `E03_P.pak` |
 
-В усіх чотирьох ZIP внутрішній склад перевірено; PAK-дані залишилися байт-у-байт незмінними — змінено лише назви файлів і перепаковано ZIP. У Release v1.0.0 залишено один канонічний ZIP; зайвий актив із суфіксом `.1.zip` видалено.
+У всіх чотирьох опублікованих ZIP внутрішній склад перевірено повторним завантаженням. Кожен епізод має узгоджене ім'я PAK; у Release v1.0.0 залишився один канонічний ZIP.
