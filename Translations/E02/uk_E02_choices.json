@@ -133,7 +133,7 @@
   },
   "STB_Choices_E02_02A|E02_02A_Guardrail_ChoiceThrow_Leave_0FA84AE8620A45DCAF81D9C029BCA66C": {
     "en": "Leave",
-    "uk": "Вийти"
+    "uk": "Не кидати"
   },
   "STB_Choices_E02_02A|E02_02A_EmptyPot_Choice2_PreposterousAccusation_58FB549283B543A3ABE570FFD681AF35": {
     "en": "Liar!",
@@ -241,7 +241,7 @@
   },
   "STB_Choices_E02_02A|E02_02A_PictureWall_Choice3_ThankGodForSecondPuberty_5A0FB89A2957460992D6AB71D1AB29D0": {
     "en": "Thank god for second puberty!",
-    "uk": "Слава богу за другий пубертат!"
+    "uk": "Слава богу, що буває другий пубертат!"
   },
   "STB_Choices_E02_02A|E02_02A_CarpetStain_CarpetStainReply_ThatWouldBeMine_2E89BFA76D9C454697F0D9515FB2D10B": {
     "en": "That would be mine.",
@@ -265,7 +265,7 @@
   },
   "STB_Choices_E02_02A|E02_02A_FurniturePostIt_FurnitureChoice7_TooBig_A54046BC35544CFA8727BE4D761AD356": {
     "en": "Too big for city life",
-    "uk": "Для міста замалий розмах"
+    "uk": "Завеликий для міського житла"
   },
   "STB_Choices_E02_02A|E02_02A_DiningTable_FurnitureChoiceTable_Throw_6454A5EA34DA4866825B226757F1B20D": {
     "en": "Trash",
