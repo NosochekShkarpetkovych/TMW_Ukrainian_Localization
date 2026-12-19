@@ -41,6 +41,7 @@
 | Tlingit (adjective) | тлінгітський |
 | Gift of Voice | Дар Голосу |
 | Bond | Зв’язок |
+| Memory (supernatural vision) | Спогад | Надприродне бачення близнюків; відрізняти від звичайного спогаду |
 | Delos Crossing | Делос-Кросинг |
 | barn | сарай |
 | barn loft | горище сараю |
