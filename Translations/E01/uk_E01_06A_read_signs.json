@@ -9,7 +9,7 @@
   },
   "STB_GameTexts_E01_06A_Read|ArmoryDoor_Read_a8a7fbe6-bbab-4841-88e8-0c19bb24a801": {
     "en": "Armory",
-    "uk": "Арсенал"
+    "uk": "Зброярня"
   },
   "STB_GameTexts_E01_06A_Read|OilSpillsReport_Read_be3297dd-8943-4f92-b00c-0d4c79e28cf8": {
     "en": "Ayawditee Beach still closed for oil cleanup",
@@ -101,7 +101,7 @@
   },
   "STB_GameTexts_E01_06A_Read|WaitingLine_Read_32b2034f-06ed-4c92-97f6-9011e2119933": {
     "en": "PLEASE\nWAIT IN LINE\nTHANK YOU !",
-    "uk": "БУДЬ ЛАСКА,\nСТАНЬТЕ В ЧЕРГУ\nДЯКУЄМО!"
+    "uk": "БУДЬ ЛАСКА,\nСТАНЬТЕ В ЧЕРГУ.\nДЯКУЄМО!"
   },
   "STB_GameTexts_E01_06A_Read|PasswordPostIt_Read_139201db-df61-4b8b-aa34-208a77a5e3fa": {
     "en": "Password: Winner on my 20th bday",
@@ -113,7 +113,7 @@
   },
   "STB_GameTexts_E01_06A_Read|PrivateDoor_Read_100b6496-8ce6-42fe-b624-80ce21f32106": {
     "en": "Private",
-    "uk": "Приватне"
+    "uk": "Службове приміщення"
   },
   "STB_GameTexts_E01_06A_Read|ReceptionDoor_Read_31729a2f-420b-4e08-a926-788e9d8f7a37": {
     "en": "Reception",
@@ -149,7 +149,7 @@
   },
   "STB_GameTexts_E01_06A_Read|KitchenAdvice01_Read_dae56cfe-41a9-45a0-8766-386efaa4ddfd": {
     "en": "Wash your own Cups and Dishes!!",
-    "uk": "Мийте власні чашки й посуд!!"
+    "uk": "Мийте свої чашки й посуд!"
   },
   "STB_GameTexts_E01_06A_Read|Woof_Read_961abb4c-5ead-4e27-86a1-62da361927c2": {
     "en": "Woof!",
