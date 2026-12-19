@@ -54,6 +54,7 @@
 | Camp of the Graced Waters | Табір Благодатних Вод |
 | Camp of the Transitional Spirit | Табір Перехідного Духу |
 | Virtue Seekers Youth Camp | Молодіжний табір «Шукачі чеснот» |
+| Veni, Vidi, Vecchi | Veni, Vidi, Vecchi | Торгова назва; зберігати латинкою |
 
 | Fireweed | Фаєрвід | Назва житлового центру; у повній назві — «Житловий центр “Фаєрвід”» |
 | Fireweed Residential Center | Житловий центр «Фаєрвід» | |
