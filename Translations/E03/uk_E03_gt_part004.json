@@ -1,0 +1,402 @@
+{
+  "STB_Choices_E03_05B|E03_05B_GoToBarn__MaybeTheresNoAttic_B0C53135389B4A579D399421086319C9": {
+    "en": "Maybe there's no loft",
+    "uk": "Можливо, горища взагалі немає"
+  },
+  "STB_Choices_E03_05B|E03_05B_ChildhoodPanel__NeverMind_E973A50F57E14B22A0B60587378C74CD": {
+    "en": "Never mind",
+    "uk": "Не зважай"
+  },
+  "STB_Choices_E03_05B|E03_05B_EscapePanel__Nevermind_48E15CF88D924C41A69BE789D9410AC4": {
+    "en": "Nevermind",
+    "uk": "Забудь"
+  },
+  "STB_Choices_E03_05B|E03_05B_EscapePanel__Nevermind_798B1A4A90B74467AB52D03AC4998B9D": {
+    "en": "Nevermind",
+    "uk": "Забудь"
+  },
+  "STB_Choices_E03_05B|E03_05B_EscapePanel__NoThanks_4086611604B14A3FA2B7AAB06F32FEC5": {
+    "en": "No thanks",
+    "uk": "Ні, дякую"
+  },
+  "STB_Choices_E03_05B|E03_05B_MournBrother__ItWasWorthIt_204BC2BDD3FC416BB3D91867C31F7068": {
+    "en": "Now we can move on",
+    "uk": "Тепер можемо рухатися далі"
+  },
+  "STB_Choices_E03_05B|E03_05B_PlaceCollectible__OneCraftyGoblin_CE919947B46246429CB1AEAF02E19E61": {
+    "en": "One Crafty goblin",
+    "uk": "Один хитрий гоблін"
+  },
+  "STB_Choices_E03_05B|E03_05B_EscapePanel__Please_9F74D2EEA221410789D49E2C8636E32B": {
+    "en": "Please",
+    "uk": "Будь ласка"
+  },
+  "STB_Choices_E03_05B|E03_05B_FIndBabyPictureCrowbar__SheHidSoManyThingsFromUs_7BEC9E135F204BD6A7491BE3B748C89F": {
+    "en": "She hid so many things from us",
+    "uk": "Вона так багато від нас приховувала"
+  },
+  "STB_Choices_E03_05B|E03_05B_FindBabyPicture__SheHidSoManyThingsFromUs_D25CC4889A8D4FB0B2F0D1A3F17E3DD2": {
+    "en": "She hid so many things from us",
+    "uk": "Вона так багато від нас приховувала"
+  },
+  "STB_Choices_E03_05B|E03_05B_MournBrother__SheLiedToUs_1AA9712ADEBD4E11A7820DEE47B6E6FE": {
+    "en": "She lied to us",
+    "uk": "Вона нам брехала"
+  },
+  "STB_Choices_E03_05B|E03_05B_FIndBabyPictureCrowbar__SheTriedToTellUs_86B55B02690945859371ABDA0DE78F02": {
+    "en": "She tried to tell us",
+    "uk": "Вона намагалася нам розповісти"
+  },
+  "STB_Choices_E03_05B|E03_05B_FindBabyPicture__SheTriedToTellUs_76352065C2604518BAEE962C2C3C574E": {
+    "en": "She tried to tell us",
+    "uk": "Вона намагалася нам розповісти"
+  },
+  "STB_Choices_E03_05B|E03_05B_MournBrother__SheTriedToTellUs_3011EB1552394AB6972572443431BB19": {
+    "en": "She tried to tell us",
+    "uk": "Вона намагалася нам розповісти"
+  },
+  "STB_Choices_E03_05B|E03_05B_PlaceCollectible__TheBigFrog_232401EA31834F06A36BEDAF834E0FF6": {
+    "en": "The Big Frog",
+    "uk": "Велика Жаба"
+  },
+  "STB_Choices_E03_05B|E03_05B_PlaceCollectible__TheGoldLady_DD730405F11B410CB1824C6F4E02AA99": {
+    "en": "The Gold Lady",
+    "uk": "Золота Пані"
+  },
+  "STB_Choices_E03_05B|E03_05B_ChildhoodPanel__Nevermind_8AD72C9056774ECAA7E6855118271AC2": {
+    "en": "The Gold Lady whispering…?",
+    "uk": "Золота Пані шепоче…?"
+  },
+  "STB_Choices_E03_05B|E03_05B_PlaceCollectible__TheIceKing_60A939624462419AA4FB8740EDB3D678": {
+    "en": "The Ice king",
+    "uk": "Крижаний Король"
+  },
+  "STB_Choices_E03_05B|E03_05B_PlaceCollectible__TheMadHunter_1C87BA3277A2437C8B097B52A5254000": {
+    "en": "The Mad Hunter",
+    "uk": "Божевільний Мисливець"
+  },
+  "STB_Choices_E03_05B|E03_05B_PlaceCollectible__TheMangryMuskrat_D3BA6095CABB4642BD393BDA01CE582E": {
+    "en": "The Mangry Muskrat",
+    "uk": "Сердитий Ондатр"
+  },
+  "STB_Choices_E03_05B|E03_05B_PlaceCollectible__TheMoonHag_933B719542DA4CD08E647980E942D32E": {
+    "en": "The Moon Hag",
+    "uk": "Місячна Відьма"
+  },
+  "STB_Choices_E03_05B|E03_05B_PlaceCollectible__TheOldBear_A128A9CA2A944D7BBE5762409DA82153": {
+    "en": "The Old Bear",
+    "uk": "Старий Ведмідь"
+  },
+  "STB_Choices_E03_05B|E03_05B_PlaceCollectible__ThePiousPelican_0FED925C5DA0447897F49F972E7F8D72": {
+    "en": "The Pious Pelican",
+    "uk": "Побожний Пелікан"
+  },
+  "STB_Choices_E03_05B|E03_05B_PlaceCollectible__TheSecretKeeper_4CAD2755FC6B483B93939EB9DA466DB8": {
+    "en": "The Secret Keeper",
+    "uk": "Хранитель Таємниць"
+  },
+  "STB_Choices_E03_05B|E03_05B_PlaceCollectible__TheStalwartMoose_64B666443B7B441F9D476A958061191D": {
+    "en": "The Stalwart Moose",
+    "uk": "Непохитний Лось"
+  },
+  "STB_Choices_E03_05B|E03_05B_PlaceCollectible__TheVeryOldBeaver_C3C412112AB64932B6504786434BF696": {
+    "en": "The Very Old Beaver",
+    "uk": "Дуже Старий Бобер"
+  },
+  "STB_Choices_E03_05B|E03_05B_PlaceCollectible__TheWisePrincess_D73641094EE24F11B8A78D8A8B741CF6": {
+    "en": "The Wise Princess",
+    "uk": "Мудра Принцеса"
+  },
+  "STB_Choices_E03_05B|E03_05B_ChildhoodPanel__HintAboutTheWeather_1BB3B8A9E4EA413B94251F2799843664": {
+    "en": "The animals…?",
+    "uk": "Тварини…?"
+  },
+  "STB_Choices_E03_05B|E03_05B_ChildhoodPanel__HintAboutThePrincessPet_B64019EA890948E9A5D079CADFEE0EAD": {
+    "en": "The buildings…?",
+    "uk": "Будівлі…?"
+  },
+  "STB_Choices_E03_05B|E03_05B_EscapePanel__TheCastle_0F7218FECC664C548E0AC2CDFE921407": {
+    "en": "The castle",
+    "uk": "Замок"
+  },
+  "STB_Choices_E03_05B|E03_05B_EscapePanel__TheClock_8D8D3A21357C4C13AF8FAD6A48CAD9AE": {
+    "en": "The clock",
+    "uk": "Годинник"
+  },
+  "STB_Choices_E03_05B|E03_05B_EscapePanel__TheDinnerParty_5D389046D76F404ABA1D28CB0EDD6E81": {
+    "en": "The dinner party",
+    "uk": "Званий обід"
+  },
+  "STB_Choices_E03_05B|E03_05B_EscapePanel__TheFlowers_0B271089F7354BEC9201D706AABDA913": {
+    "en": "The flowers",
+    "uk": "Квіти"
+  },
+  "STB_Choices_E03_05B|E03_05B_EscapePanel__TheFlowers_5ED5FCABA7704A4ABBE54B4E48754265": {
+    "en": "The flowers",
+    "uk": "Квіти"
+  },
+  "STB_Choices_E03_05B|E03_05B_PlaceCollectible__TheOtherCraftyGoblin_E84A1F09AA6846089A381D8A8FF68589": {
+    "en": "The other Crafty Goblin",
+    "uk": "Інший Хитрий Гоблін"
+  },
+  "STB_Choices_E03_05B|E03_05B_EscapePanel__TheWoodenHouse_35596B55AD564F98BDF20480E99B0913": {
+    "en": "The wooden house",
+    "uk": "Дерев'яний будинок"
+  },
+  "STB_Choices_E03_05B|E03_05B_EscapePanel__TheWoodenHouse_B8F7D2ECD12B418D8DF277E194225E9C": {
+    "en": "The wooden house",
+    "uk": "Дерев'яний будинок"
+  },
+  "STB_Choices_E03_05B|E03_05B_LeaveAttic__MaybeNot_5064561A771E4EAF8CF03E7383331DB7": {
+    "en": "We can keep looking",
+    "uk": "Можемо пошукати ще"
+  },
+  "STB_Choices_E03_05B|E03_05B_BarnChitChat__WeMightNotLikeWhatWellFind_508B11DED3B0498382712E8CDCF4D782": {
+    "en": "We don't have to do this",
+    "uk": "Ми не зобов'язані це робити"
+  },
+  "STB_Choices_E03_05B|E03_05B_FindGMotherLetter__WhyWouldSheHideThis_D9636A4408C44918B529519A5E8C1983": {
+    "en": "Why would she hide this?",
+    "uk": "Навіщо їй було це приховувати?"
+  },
+  "STB_Choices_E03_05B|E03_05B_EscapePanel__Please_66EFFA8BF10A4938AA3C922E6ACEB6A1": {
+    "en": "Yeah, I'm stuck…",
+    "uk": "Так, я зайшов у глухий кут…"
+  },
+  "STB_Choices_E03_05B|E03_05B_LeaveAttic__YesLetsGo_993BDDC9514E48739989D462B5E72F1D": {
+    "en": "Yeah, let's go",
+    "uk": "Так, ходімо"
+  },
+  "STB_Choices_E03_05B|E03_05B_Intro__YoureBeingDramatic_92B49D300013490B8CC381A6B895F081": {
+    "en": "You're being dramatic",
+    "uk": "Ти драматизуєш"
+  },
+  "STB_Choices_E03_05B|E03_05B_BreakChest__YoureRight_EB9626E94A364F969ED5D697DBB4255D": {
+    "en": "You're right",
+    "uk": "Ти маєш рацію"
+  },
+  "STB_Choices_E03_05C|E03_05C_ConfrontFatherPart1_Choice01_AboutMaryAnn_B5DEE28F40DE4B349811E34535051E13": {
+    "en": "About Mary-Ann…",
+    "uk": "Про Мері-Енн…"
+  },
+  "STB_Choices_E03_05C|E03_05C_ConfrontFatherPart1_Choice01_AboutTheBarn_A6A169C81CD646D7B17B0A6474315453": {
+    "en": "About the barn…",
+    "uk": "Про комору…"
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__Angry_4318AE2F99FD437F8898C5940BD2758A": {
+    "en": "Angry",
+    "uk": "Злий"
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__Angry_61A9677CEA614E8C8A1E840336435A98": {
+    "en": "Angry",
+    "uk": "Злий"
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__SevereTheBond_AB8AA56327ED4A8C91F233D67513A572": {
+    "en": "Break the Bond",
+    "uk": "Розірвати зв'язок"
+  },
+  "STB_Choices_E03_05C|E03_05C_ConfrontFatherPart1__YouHaveToMakeThisRight_F4D46A20C50347689E4CC2B54AEC4219": {
+    "en": "DONOTDELETE",
+    "uk": "DONOTDELETE"
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__Empty_60B95F3ED0754F368A3B77FA1094CD63": {
+    "en": "Empty",
+    "uk": "Порожньо"
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__Empty_F62578AF93BD44C99AE9312802ED8A59": {
+    "en": "Empty",
+    "uk": "Порожньо"
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__IDontFeelLikeJokingAround_6466C937090B49659DDC78C471C6713D": {
+    "en": "I don't feel like joking around",
+    "uk": "Мені зараз не до жартів"
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__IDontKnow_21AD107ECC0E4706A26C3EB15A3843BA": {
+    "en": "I don't know",
+    "uk": "Не знаю"
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__IDontKnow_258B2DDE02CF4A36B3D2695123B2E396": {
+    "en": "I don't know",
+    "uk": "Не знаю"
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__IDontWannaLoseWhatMakesUsSpecial_5970C4C59DDA413FA602A5C0294ACDF3": {
+    "en": "I don't wanna lose what makes us special",
+    "uk": "Я не хочу втратити те, що робить нас особливими"
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__IDontWantItToHappenAgain_AE0B5BAEDB924DA7B54FCBA3789D1367": {
+    "en": "I don't want it to happen again",
+    "uk": "Я не хочу, щоб це повторилося"
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__IFeelLikeShit_A7D72B0393774357BC5BF6A08360A077": {
+    "en": "I feel like shit",
+    "uk": "Мені паскудно"
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__IHopeNot_B0D9107056964D9C89CC38D789281EAD": {
+    "en": "I hope not",
+    "uk": "Сподіваюся, що ні"
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__IShouldveBeenThereToday_DA7C46CEFA0F40E292D46F9841222F7A": {
+    "en": "I should've been there today",
+    "uk": "Я мав бути там сьогодні"
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__ImNotInTheMoodToDrink_D7839899CB1E444A9C0B0E39E2B84EC1": {
+    "en": "I'm not in the mood to drink",
+    "uk": "Я не хочу зараз пити"
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__ImShaken_D79D47DA58CD42F2B043B1EE5B6177D8": {
+    "en": "I'm shaken",
+    "uk": "Я приголомшений"
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__NeitherDoI_5C8D0745D706473BB3F1276769FC5A54": {
+    "en": "If major choice x = false",
+    "uk": "If major choice x = false"
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__TenYearsApartWillDoThat_2252ABB1FBD340D0881AD2BD42964546": {
+    "en": "If major choice x = true",
+    "uk": "If major choice x = true"
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__ItKeepsUsFromHavingAHealthyRelationship_50DC730D4711416DA6F616276CFDCEB0": {
+    "en": "It keeps us from having a healthy relationship",
+    "uk": "Через це ми не можемо мати здорові стосунки"
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__ItMessesWithMyBrain_89DAE95C61B64F1892CE7DB1EAADF277": {
+    "en": "It messes with my brain",
+    "uk": "Це вивертає мені мізки"
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__ItMessesWithMyBrain_FB0BC4EE669F41B1BB0822A0362B969D": {
+    "en": "It messes with my brain",
+    "uk": "Це вивертає мені мізки"
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__KeepTheBond_60F45558D1784943A8E911775C121F5B": {
+    "en": "Keep the Bond",
+    "uk": "Зберегти зв'язок"
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__KeepTheBond_6E70756DA1B34157B9F977058F68BD88": {
+    "en": "Keep the Bond",
+    "uk": "Зберегти зв'язок"
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__KeepTheBond_79144D8DB71F47D2AC5876181217325B": {
+    "en": "Keep the Bond",
+    "uk": "Зберегти зв'язок"
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__KeepTheBond_7C9294F0C370475A945FAD5803FAD65C": {
+    "en": "Keep the Bond",
+    "uk": "Зберегти зв'язок"
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__KeepTheBond_F2EBE6497BE54737A171430BB8A5169A": {
+    "en": "Keep the Bond",
+    "uk": "Зберегти зв'язок"
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__Maybe_4A4742CBF5DC4AC19C47E31A151B6F98": {
+    "en": "Maybe",
+    "uk": "Можливо"
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__Maybe_A9CB7997D7A943868B035102D4C3106B": {
+    "en": "Maybe",
+    "uk": "Можливо"
+  },
+  "STB_Choices_E03_05C|E03_05C_ConfrontFatherPart1__MaybeYouDid_47E19AE788434FAF854025F3C4516EB7": {
+    "en": "Maybe you did",
+    "uk": "Можливо, і справді"
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__NotOurVoicesFault_E66CFEE3025941BC905C0A22B4055092": {
+    "en": "Not our voice's fault",
+    "uk": "Наш голос тут ні до чого"
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__NothingMoreIWannaFindOut_1EAD7FB4E63E4695B75AD2A174452068": {
+    "en": "Nothing more I wanna find out",
+    "uk": "Я більше нічого не хочу з'ясовувати"
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__OurBondIsResponsibleForWhatHappened_5A5A04210EED4A5FAB3596EF66484657": {
+    "en": "Our Bond is responsible for what happened",
+    "uk": "У тому, що сталося, винен наш зв'язок"
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__OurVoiceIsGettingTooDangerous_5CE0BBE7E33C4A35890DF07C7B3D089B": {
+    "en": "Our voice is getting too dangerous",
+    "uk": "Наш голос стає надто небезпечним"
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__Relieved_1D00C0424DA4474196C62B472111A5DC": {
+    "en": "Relieved",
+    "uk": "Полегшено"
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__Relieved_3E21AE5881F840B38B8037CF4ABE2C7D": {
+    "en": "Relieved",
+    "uk": "Полегшено"
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__SevereTheBond_4E1CCB318F3040E0B0B1EC0D568106F8": {
+    "en": "Severe the Bond",
+    "uk": "Розірвати зв'язок"
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__SevereTheBond_954DDC4AFE78484DAFCC3653A2521729": {
+    "en": "Severe the Bond",
+    "uk": "Розірвати зв'язок"
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__SevereTheBond_D788D773CA974A6AA21170CC5F1C859D": {
+    "en": "Severe the Bond",
+    "uk": "Розірвати зв'язок"
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__SevereTheBond_F045EAE3D0104CD3B41719EA1201E488": {
+    "en": "Severe the Bond",
+    "uk": "Розірвати зв'язок"
+  },
+  "STB_Choices_E03_05C|E03_05C_ConfrontFatherPart1__SheAlreadyKnows_02A9E31D6B3B4DAABE331525F0512792": {
+    "en": "She already knows",
+    "uk": "Вона вже знає"
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__Sorry_0A877352BE9640B29A2872E5EFCC6213": {
+    "en": "Sorry",
+    "uk": "Вибач"
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__TBD_69A983FA488B403E9E2F317F6380A8EC": {
+    "en": "TBD",
+    "uk": "TBD"
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__ThatWontHappenAgain_00C0B6CD5076471CA0965A700D616243": {
+    "en": "That won't happen again",
+    "uk": "Це більше не повториться"
+  },
+  "STB_Choices_E03_05C|E03_05C_ConfrontFatherPart1__ThatsBullshit_04CC3DE0D569406F8FF9ACEEF7AB711A": {
+    "en": "That's bullshit",
+    "uk": "Це повна маячня"
+  },
+  "STB_Choices_E03_05C|E03_05C_ConfrontFatherPart1__ThisIsGonnaTankYourCampaign_DFC3D35698334A9EBB8E7E892D50BC42": {
+    "en": "This is gonna tank your campaign",
+    "uk": "Це зруйнує твою передвиборчу кампанію"
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__ThisWasImportantToMe_DBB64F934BB144C79E2F250CAD7649EF": {
+    "en": "This was important to me",
+    "uk": "Для мене це було важливо"
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__HeWasManipulatingUs_B76A782B025E41639C8FA6F274C42629": {
+    "en": "Tom was manipulating us",
+    "uk": "Том нами маніпулював"
+  },
+  "STB_Choices_E03_05C|E03_05C_ConfrontFatherPart1__WannaAskHimSomethingElse_31585B98AC644B788131E38B753643BF": {
+    "en": "Wanna ask him something else?",
+    "uk": "Хочеш запитати його про щось іще?"
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__WeCanDoWithoutIt_5A15BB3E747540AABF3D60C71E6619D0": {
+    "en": "We can do without it",
+    "uk": "Ми можемо обійтися без цього"
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__WeCanFindAnswersWithoutIt_BBA1766EE4A24648B6F7AE4C889BAB6D": {
+    "en": "We can find answers without it",
+    "uk": "Ми можемо знайти відповіді й без цього"
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__DoesntMeanWeHaveToStopUsingOurVoice_EA5B03878A304A53B906D62DDEF5E2E4": {
+    "en": "We don't have to give up our voice",
+    "uk": "Нам не обов'язково відмовлятися від нашого голосу"
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__WeNeedToBeOurOwnPerson_AE2B857E95BE466490CE52D9E945BACC": {
+    "en": "We need to be our own person",
+    "uk": "Ми маємо бути самостійними"
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__WeNeedToBeOurOwnPersons_3C48AE127C004D03811B54100ED90555": {
+    "en": "We need to be our own persons",
+    "uk": "Ми маємо бути самостійними"
+  },
+  "STB_Choices_E03_05C|E03_05C_FinalBondDecision__WeNeedToBeOurOwnPersons_BB0401BB0EF74D18A252E90ED99D7E81": {
+    "en": "We need to be our own persons",
+    "uk": "Ми маємо бути самостійними"
+  }
+}
