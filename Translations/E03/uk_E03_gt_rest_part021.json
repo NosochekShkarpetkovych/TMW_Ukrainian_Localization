@@ -45,7 +45,7 @@
   },
   "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_02A_Phone_VeryCloseRinging_cd8bd6be-ebe8-47f4-939f-2518daf62e88": {
     "en": "[very close ringing]",
-    "uk": "[дуже гучний дзвін поруч]"
+    "uk": "[дзвін зовсім поруч]"
   },
   "STB_GameTexts_E03_GEN_ClosedCaptioning|E03_03A_PoliceStation_WomanCalling_1c07af01-b063-421b-b6d3-f97c578e677a": {
     "en": "[woman calling out to Wilson]",
@@ -57,7 +57,7 @@
   },
   "STB_GameTexts_E03_GEN_Consequences|E03_05C_MurderChoice_Twins_DescriptionNoStat_3cbae4db-53b2-4634-a71d-3229f110c9ee": {
     "en": "Alyson felt that standing by the twins memory was the right thing",
-    "uk": "Елісон вважала, що правильно довіритися спогадам близнюків"
+    "uk": "Елісон вважала, що треба вірити спогадам близнюків"
   },
   "STB_GameTexts_E03_GEN_Consequences|E03_05B_AtticPuzzle_Broke_DescriptionNoStat_13c2c670-e9eb-40ec-91bd-1b86cee8eb85": {
     "en": "Alyson was disappointed Tyler forced the chest open",
@@ -117,6 +117,6 @@
   },
   "STB_GameTexts_E03_GEN_Consequences|E03_03A_Eddy_Confess_Description_24321955-0e96-4a66-96f3-1f307360b777": {
     "en": "You and {Percentage} % confessed the truth",
-    "uk": "Ви та ще {Percentage} % гравців зізналися в правді"
+    "uk": "Ви та ще {Percentage} % гравців зізналися"
   }
 }
