@@ -5,7 +5,7 @@
   },
   "|91777F0C401376785F4011B5089A7C64": {
     "en": "Near the barn.",
-    "uk": "Біля комори."
+    "uk": "Біля сараю."
   },
   "|904B5AF044829E27BEEEC699BE73C924": {
     "en": "Need any help?",
@@ -41,7 +41,7 @@
   },
   "|72CC565B4454C229B64BC48E3DB7ACF9": {
     "en": "Never mind… [|2054] I'll ask Chief Brown later.",
-    "uk": "Неважливо… [|2054] Пізніше спитаю шефа Брауна."
+    "uk": "Неважливо… [|2054] Пізніше спитаю начальника поліції Брауна."
   },
   "|84EF89BD47DB0DD34522309B383D1BB2": {
     "en": "Never solved it myself… [|2608] Not that I wanted to-- I, ah.",
@@ -361,7 +361,7 @@
   },
   "|E73A0C934244DE3547BC0DA4D70C741C": {
     "en": "Not as funny as you getting all pouty when I didn't laugh at your jokes.",
-    "uk": "Не так смішно, як ти, коли надуваєшся через те, що я не сміюся з твоїх жартів."
+    "uk": "Не так смішно, як коли ти надуваєшся, бо я не сміюся з твоїх жартів."
   },
   "|954952A44AEEC0472F8432A222C59989": {
     "en": "Not as well as I thought…",
