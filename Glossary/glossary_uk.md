@@ -36,6 +36,8 @@
 | Stalwart Moose | Незламний Лось |
 | Secret Keeper | Хранителька Таємниць |
 | Muskrat | Ондатра |
+| Tlingit people | Тлінгіти |
+| Tlingit (adjective) | тлінгітський |
 | Gift of Voice | Дар Голосу |
 | Bond | Зв’язок |
 | Delos Crossing | Делос-Кросинг |
