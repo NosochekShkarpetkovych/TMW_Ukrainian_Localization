@@ -1,0 +1,402 @@
+{
+  "STB_Choices_E03_03A|E03_03A_SiblingTalk__SorryAboutThat_DCE09DF332824D96AC58A99FB02121EB": {
+    "en": "Sorry about that…",
+    "uk": "Вибач…"
+  },
+  "STB_Choices_E03_03A|E03_03A_SiblingTalk__SorryAboutThat_DE74078E59F748ECBD57E3C8E256AFDB": {
+    "en": "Sorry about that…",
+    "uk": "Вибач…"
+  },
+  "STB_Choices_E03_03A|E03_03A_Confession__ItsNotTrue_AA4C09D677E7483AB5D929F5A1B0F386": {
+    "en": "That's not true",
+    "uk": "Це неправда"
+  },
+  "STB_Choices_E03_03A|E03_03A_WaitForFriend__TheBestLiesToo_39CF38257C084466A009AB7E62A18F2A": {
+    "en": "The best lies too.",
+    "uk": "Навіть найкращі брешуть."
+  },
+  "STB_Choices_E03_03A|E03_03A_SiblingTalk__TheWhat_7F9A7FE748014CF898CB7E4D9BD619B7": {
+    "en": "The what?",
+    "uk": "Що саме?"
+  },
+  "STB_Choices_E03_03A|E03_03A_WaitForFriend__VacationSoon_A611A78BED6440F0B41DB7679C181D0E": {
+    "en": "Vacation plans?",
+    "uk": "Плани на відпустку?"
+  },
+  "STB_Choices_E03_03A|E03_03A_BailingOut__TheWhat_A310583EF78D44EF9D41AF87441B1AD9": {
+    "en": "Wait, what?",
+    "uk": "Стривай, що?"
+  },
+  "STB_Choices_E03_03A|E03_03A_SiblingTalk__WeDidWhatWeHadTo_28B34928FB3146A09D7641205DD9AD26": {
+    "en": "We did what we had to",
+    "uk": "Ми зробили те, що мусили"
+  },
+  "STB_Choices_E03_03A|E03_03A_SiblingTalk__WeDidWhatWeHadTo_656D8280EE4949E4905892A6791C9D3D": {
+    "en": "We did what we had to.",
+    "uk": "Ми зробили те, що мусили."
+  },
+  "STB_Choices_E03_03A|E03_03A_SiblingTalk__WhatDoYouMean_84F686D8CF1140BF8A8E26A2513101BA": {
+    "en": "What do you mean?",
+    "uk": "Що ти маєш на увазі?"
+  },
+  "STB_Choices_E03_03A|E03_03A_SiblingTalk__WhatDoYouMean_D2FE34AB6C3E40169F201CFF1BB7398F": {
+    "en": "What do you mean?",
+    "uk": "Що ти маєш на увазі?"
+  },
+  "STB_Choices_E03_04A|E03_04A_EngineManual_Question_A_66169ADDB5AD4850B7C509AE66024599": {
+    "en": "A",
+    "uk": "А"
+  },
+  "STB_Choices_E03_04A|E03_04A_EngineManual_Question_A_B7E7E21FC9974C41AF1AEB97DDD3865C": {
+    "en": "A",
+    "uk": "А"
+  },
+  "STB_Choices_E03_04A|E03_04A_PuzzleQuestion_Question_A_92A0E588A5344D3D98F319E577C4261D": {
+    "en": "A",
+    "uk": "А"
+  },
+  "STB_Choices_E03_04A|E03_04A_BananaSign_BoatStoryOne_AnotherTimeThen_FD764DD360DC4F9B98B794011599E829": {
+    "en": "And this was the banana's fault?",
+    "uk": "І це все через банан?"
+  },
+  "STB_Choices_E03_04A|E03_04A_BananaSign_BoatStoryTwo_AndYouBlameTheBanana_6CB2D4F0935348B3AF22707211B804CF": {
+    "en": "And you blamed the banana?",
+    "uk": "І ти звинуватив у цьому банан?"
+  },
+  "STB_Choices_E03_04A|E03_04A_AfterArrival_ToneAboutFight_AreYouOkay_AF3AE200C6C04DA2B4D2B73312E0BCB4": {
+    "en": "Are you okay?",
+    "uk": "Ти як?"
+  },
+  "STB_Choices_E03_04A|E03_04A_ArrivingBoathouse_DockFightReaction_AreYouOkay_2B66FE1F00C0441E82A4128299F3FE26": {
+    "en": "Are you okay?",
+    "uk": "Ти як?"
+  },
+  "STB_Choices_E03_04A|E03_04A_FishermanSmallTalk_FishermanQuestionOne_AreYouOkay_1CCBD6D8C35C4E79AF424A785D184B95": {
+    "en": "Are you okay?",
+    "uk": "Ти як?"
+  },
+  "STB_Choices_E03_04A|E03_04A_EngineManual_Question_B_957F8F8319134EB8863A38886F5440B5": {
+    "en": "B",
+    "uk": "Б"
+  },
+  "STB_Choices_E03_04A|E03_04A_EngineManual_Question_B_ADF39BED353E46449DD9025272DA3584": {
+    "en": "B",
+    "uk": "Б"
+  },
+  "STB_Choices_E03_04A|E03_04A_PuzzleQuestion_Question_B_EF63687B30974F71B27D4C12DA88AD78": {
+    "en": "B",
+    "uk": "Б"
+  },
+  "STB_Choices_E03_04A|E03_04A_FishermanSmallTalk_FishermanQuestionBrother_BackAtTheHouse_1CCABAC222C2494BBD82632AFC0781C1": {
+    "en": "Back at the house",
+    "uk": "Удома"
+  },
+  "STB_Choices_E03_04A|E03_04A_EngineFixed_BelievingFisherman_ThenTellMeSomething_82FCF77E3E3940DEB6586D2424233090": {
+    "en": "But you were so close",
+    "uk": "А ти ж був такий близький до мети"
+  },
+  "STB_Choices_E03_04A|E03_04A_EngineManual_Question_C_42C631CFDACE4822BFAF225C0DA5FEF3": {
+    "en": "C",
+    "uk": "В"
+  },
+  "STB_Choices_E03_04A|E03_04A_EngineManual_Question_C_E5DC4361150D4D30B2295A1E96B2162F": {
+    "en": "C",
+    "uk": "В"
+  },
+  "STB_Choices_E03_04A|E03_04A_PuzzleQuestion_Question_C_7C699D94723F4EA6BCA4D08FE904BFFF": {
+    "en": "C",
+    "uk": "В"
+  },
+  "STB_Choices_E03_04A|E03_04A_Boat_BoatReactTwo_ChangeTheBoatsName_2697317060C94291B612D9B9A7F19FF0": {
+    "en": "Change the boat's name",
+    "uk": "Перейменувати човен"
+  },
+  "STB_Choices_E03_04A|E03_04A_FishermanSmallTalk_BoatReactTwo_ChangeTheBoatsName_9794D4B11EC546108F5E697E26F3B652": {
+    "en": "Change the boat's name",
+    "uk": "Перейменувати човен"
+  },
+  "STB_Choices_E03_04A|E03_04A_FishermanSmallTalk_BoatReactTwo_ChangeTheBoatsName_9ECE987FED1E407684DC48ABF631CA6D": {
+    "en": "Change the boat's name",
+    "uk": "Перейменувати човен"
+  },
+  "STB_Choices_E03_04A|E03_04A_FishermanSmallTalk_BoatReactTwo_ChangeTheBoatsName_C767CB4EDB2B4DD8BD6AC4FF4960B639": {
+    "en": "Change the boat's name",
+    "uk": "Перейменувати човен"
+  },
+  "STB_Choices_E03_04A|E03_04A_SouvenirBox_MovieOpinion_DidYouLikeIt_12C10546D8314F6E9B1E0860FA1FA904": {
+    "en": "Did you like it?",
+    "uk": "Тобі сподобалося?"
+  },
+  "STB_Choices_E03_04A|E03_04A_FishermanSmallTalk_FishermanQuestionTwo_DrivingBy_4CB2DEB0AFB74C289C023A58D91E3514": {
+    "en": "Driving by",
+    "uk": "Просто хотів перевірити, як ти"
+  },
+  "STB_Choices_E03_04A|E03_04A_FishermanSmallTalk_FishermanQuestionTwo_DrivingBy_76E1945349C4401ABE70FAE03E4A199E": {
+    "en": "Driving by",
+    "uk": "Просто хотів перевірити, як ти"
+  },
+  "STB_Choices_E03_04A|E03_04A_PregnantMotherPicture_MajorChoiceSix_Enough_D78FE39F15EB4FABB59D10E0FC0B346B": {
+    "en": "Enough!",
+    "uk": "Досить!"
+  },
+  "STB_Choices_E03_04A|E03_04A_AfterArrival_BrotherTruth_FiguredWrong_DD9700C5D151443A8A7162C3C2EAE412": {
+    "en": "Figured wrong.",
+    "uk": "Неправильно зрозумів."
+  },
+  "STB_Choices_E03_04A|E03_04A_FishermanSmallTalk_FishermanQuestionThree_FiguredWrong_B45478816C3D4D05B898BA96CA535B1A": {
+    "en": "Figured wrong.",
+    "uk": "Неправильно зрозумів."
+  },
+  "STB_Choices_E03_04A|E03_04A_FishermanSmallTalk_FishermanQuestionThree_FiguredWrong_DC007B7B917542D3A0B55C2D6AAE84B4": {
+    "en": "Figured wrong.",
+    "uk": "Неправильно зрозумів."
+  },
+  "STB_Choices_E03_04A|E03_04A_SearchTool__FiguredWrong_5D028A004E694B13BD4D25F6D5042810": {
+    "en": "Figured wrong.",
+    "uk": "Неправильно зрозумів."
+  },
+  "STB_Choices_E03_04A|E03_04A_Boat_BoatReactOne_HeavingDown_18A68B97CC224E9C9F23E56008AC0A50": {
+    "en": "Haul out?",
+    "uk": "Витягнути човен на берег?"
+  },
+  "STB_Choices_E03_04A|E03_04A_BookShelves__IDidntKnowYouLikedStars_5581E7242B0A46C18A20127B390E1AC1": {
+    "en": "I didn't know you like astronomy",
+    "uk": "Не знав, що тобі подобається астрономія"
+  },
+  "STB_Choices_E03_04A|E03_04A_AfterArrival_BrotherReply_IDontKnow_9C2472F5A3064A7EA745B9D9E090B7B5": {
+    "en": "I don't know.",
+    "uk": "Не знаю."
+  },
+  "STB_Choices_E03_04A|E03_04A_FishermanSmallTalk_FishermanQuestionTwo_IWantedToTalk_D315AA6EAA8B4E7B985789CEE579E605": {
+    "en": "I wanted to talk",
+    "uk": "Я хотів поговорити"
+  },
+  "STB_Choices_E03_04A|E03_04A_FishermanSmallTalk_FishermanQuestionTwo_IWantedToTalk_3374D3A175FE45A195F2C58F257DB3CB": {
+    "en": "I wanted to talk.",
+    "uk": "Я хотів поговорити."
+  },
+  "STB_Choices_E03_04A|E03_04A_FishermanSmallTalk_FishermanQuestionTwo_IWantedToTalk_8DCC52384E4947868DAB97711F1DCE4D": {
+    "en": "I wanted to talk.",
+    "uk": "Я хотів поговорити."
+  },
+  "STB_Choices_E03_04A|E03_04A_BananaSign_BoatStoryOne_ImListening_0B2DCC3F7613454D9FDD3586746B5E95": {
+    "en": "I'm listening…",
+    "uk": "Я слухаю…"
+  },
+  "STB_Choices_E03_04A|E03_04A_EngineFixed_BelievingFishermanTwo_IDontUnderstandHer_A0195F6F77C543F785B4C3A13FDCC78C": {
+    "en": "I'm sick of her secrets.",
+    "uk": "Мені набридли її таємниці."
+  },
+  "STB_Choices_E03_04A|E03_04A_HouseArgument_MajorChoice16_ImSorry_609CC079F24B474991733C58DBD1E2C6": {
+    "en": "I'm sorry.",
+    "uk": "Вибач."
+  },
+  "STB_Choices_E03_04A|E03_04A_HouseArgument__ImSorry_4E4DE1E02AC846ABB8F128789773F785": {
+    "en": "I'm sorry.",
+    "uk": "Вибач."
+  },
+  "STB_Choices_E03_04A|E03_04A_ArrivingBoathouse_DockFightReaction_ItLooksPainful_9C093A6F24C94FB7864E2C76EA422A6E": {
+    "en": "It looks painful…",
+    "uk": "Схоже, боляче…"
+  },
+  "STB_Choices_E03_04A|E03_04A_PregnantMotherPicture_MajorChoiceSix_ItMightHelpToTalk_956D891D43A04F11A8BCEFE959CFD491": {
+    "en": "It might help to talk.",
+    "uk": "Можливо, розмова допоможе."
+  },
+  "STB_Choices_E03_04A|E03_04A_SouvenirBox_MovieOpinion_ShedReadUsExcerpts_A90395601DED474FB98678336E230BAA": {
+    "en": "It was a book?",
+    "uk": "То це була книжка?"
+  },
+  "STB_Choices_E03_04A|E03_04A_Sextant_SisterReaction_Beautiful_4AF328644760442685F10E2D6F76B332": {
+    "en": "It's beautiful",
+    "uk": "Як гарно"
+  },
+  "STB_Choices_E03_04A|E03_04A_FishermanSmallTalk_FishermanQuestionTwo_DrivingBy_BE87998188B14D3E94C13B5EA352F2B5": {
+    "en": "Just checking on you",
+    "uk": "Просто хотів перевірити, як ти"
+  },
+  "STB_Choices_E03_04A|E03_04A_Sextant_SisterReaction_Outdated_9863A7A93EF9473DBD4D4780F35256D1": {
+    "en": "Kind of outdated…",
+    "uk": "Трохи застарілий…"
+  },
+  "STB_Choices_E03_04A|E03_04A_Boat_BoatReactThree_LauraIsDoingFine_3C721DCAC45F41268737069E642F2B54": {
+    "en": "Laura is doing fine.",
+    "uk": "У Лори все добре."
+  },
+  "STB_Choices_E03_04A|E03_04A_FishermanSmallTalk_BoatReactThree_LauraIsDoingFine_C1ADD63D42F64E45AB337E15416BC1F7": {
+    "en": "Laura is doing fine.",
+    "uk": "У Лори все добре."
+  },
+  "STB_Choices_E03_04A|E03_04A_FishermanSmallTalk_BoatReactThree_LauraIsDoingFine_EB97D30FEF034C2D9D2F7BF1DAB5B02B": {
+    "en": "Laura is doing fine.",
+    "uk": "У Лори все добре."
+  },
+  "STB_Choices_E03_04A|E03_04A_FishermanSmallTalk_BoatReactThree_LauraIsDoingFine_C363A616B7CB461CA840EA66FFC0DEBB": {
+    "en": "Laura's fine.",
+    "uk": "З Лорою все гаразд."
+  },
+  "STB_Choices_E03_04A|E03_04A_HouseArgument_MajorChoice16_LookAtYourself_A04A696DCDE64EF9B1D49E18BBA087E2": {
+    "en": "Let Mary-Ann go!",
+    "uk": "Відпусти Мері-Енн!"
+  },
+  "STB_Choices_E03_04A|E03_04A_HouseArgument__LookAtYourself_E58C7384FB354AB186A96BE532B7F609": {
+    "en": "Look at yourself.",
+    "uk": "Подивися на себе."
+  },
+  "STB_Choices_E03_04A|E03_04A_EngineFixed_BelievingFishermanTwo_ThatDoesntProveAThing_8A9E44602F7E40069B6D516905DF009C": {
+    "en": "None of this proves anything.",
+    "uk": "Це нічого не доводить."
+  },
+  "STB_Choices_E03_04A|E03_04A_EngineManual_Question_No_4273F71E32124D57BA3D28536E184270": {
+    "en": "No…",
+    "uk": "Ні…"
+  },
+  "STB_Choices_E03_04A|E03_04A_EngineManual_Question_No_8F1BD23F8CD5426ABB5022DCCEE4655E": {
+    "en": "No…",
+    "uk": "Ні…"
+  },
+  "STB_Choices_E03_04A|E03_04A_PuzzleQuestion_Question_No_60F126B4E6124084BE0DABF621C93833": {
+    "en": "No…",
+    "uk": "Ні…"
+  },
+  "STB_Choices_E03_04A|E03_04A_AfterArrival_ToneAboutFight_OnAnotherPersonsFace_6C2733BC76C24DAEB7973CB1B7EB1C3D": {
+    "en": "On another person's face?",
+    "uk": "На обличчі іншої людини?"
+  },
+  "STB_Choices_E03_04A|E03_04A_ArrivingBoathouse_DockFightReaction_OnAnotherPersonsFist_3134555BA131461E8E233881D9CC42D6": {
+    "en": "On another person's fist?",
+    "uk": "На кулаці іншої людини?"
+  },
+  "STB_Choices_E03_04A|E03_04A_ArrivingBoathouse_DockFightReaction_OnAnotherPersonsFist_C46F2448648F42B79E8EA52098781F36": {
+    "en": "On another person's fist?",
+    "uk": "На кулаці іншої людини?"
+  },
+  "STB_Choices_E03_04A|E03_04A_FishermanSmallTalk_HouseChoice_PhysicallyPainful_80720DA22A044B87A771297E24F1B1CC": {
+    "en": "Physically painful.",
+    "uk": "Фізично боляче."
+  },
+  "STB_Choices_E03_04A|E03_04A_FishermanSmallTalk_HouseChoice_PhysicallyPainful_F795E8AC88F94700B2EB31DF8844FAFA": {
+    "en": "Physically painful.",
+    "uk": "Фізично боляче."
+  },
+  "STB_Choices_E03_04A|E03_04A_FishermanSmallTalk__PhysicallyPainful_1DF77076CF034DB4835FB5AA81D239C1": {
+    "en": "Physically painful.",
+    "uk": "Фізично боляче."
+  },
+  "STB_Choices_E03_04A|E03_04A_Boat_BoatReactTwo_SawHerTheOtherNight_37061C42BC9A4D2BAF1B65E463A97B58": {
+    "en": "Saw her the other night",
+    "uk": "Бачив її нещодавно ввечері"
+  },
+  "STB_Choices_E03_04A|E03_04A_FishermanSmallTalk_BoatReactTwo_SawHerTheOtherNight_707EFC608D5146AA9652477485EC0BFD": {
+    "en": "Saw her the other night",
+    "uk": "Бачив її нещодавно ввечері"
+  },
+  "STB_Choices_E03_04A|E03_04A_FishermanSmallTalk_BoatReactTwo_SawHerTheOtherNight_88CD05F73D4C4E94960A4336D9BD4F55": {
+    "en": "Saw her the other night",
+    "uk": "Бачив її нещодавно ввечері"
+  },
+  "STB_Choices_E03_04A|E03_04A_FishermanSmallTalk_BoatReactTwo_SawHerTheOtherNight_A6F90F4FC4F6475481BA7C6656D3D495": {
+    "en": "Saw her the other night",
+    "uk": "Бачив її нещодавно ввечері"
+  },
+  "STB_Choices_E03_04A|E03_04A_FishermanSmallTalk_HouseChoice_Slow_5F8C87A2D44F41EDB7DCE1E70622E491": {
+    "en": "Slow.",
+    "uk": "Повільно."
+  },
+  "STB_Choices_E03_04A|E03_04A_FishermanSmallTalk_HouseChoice_Slow_68A56A6450184C23A94658454E6CF687": {
+    "en": "Slow.",
+    "uk": "Повільно."
+  },
+  "STB_Choices_E03_04A|E03_04A_FishermanSmallTalk__Slow_B3D5AA786D1C47498E944BF35E66FFCE": {
+    "en": "Slow.",
+    "uk": "Повільно."
+  },
+  "STB_Choices_E03_04A|E03_04A_BananaSign_BoatStoryTwo_SoWhatHappenedNext_3C6B0AE30F254352ACB08216CA05B371": {
+    "en": "So what happened next?",
+    "uk": "І що було далі?"
+  },
+  "STB_Choices_E03_04A|E03_04A_EngineFixed_BelievingFisherman_IDontBelieveYou_1EBC92674D8647EDA8B14C933729095B": {
+    "en": "Stop lying!",
+    "uk": "Досить брехати!"
+  },
+  "STB_Choices_E03_04A|E03_04A_SearchTool_ManualAsk_Sure_B21C1F787A254B7F86625083135404B2": {
+    "en": "Sure",
+    "uk": "Авжеж"
+  },
+  "STB_Choices_E03_04A|E03_04A_AfterArrival_FishermanState_SureYoureOkay_67C999E073E946E69AAF95658998A382": {
+    "en": "Sure you're okay?",
+    "uk": "Точно все гаразд?"
+  },
+  "STB_Choices_E03_04A|E03_04A_Boat_BoatReactOne_NoFishingTrips_29832BCBDA594FBFA70E2B127BEC21A7": {
+    "en": "That's a long time",
+    "uk": "Давно це було"
+  },
+  "STB_Choices_E03_04A|E03_04A_SearchTool_ManualAsk_ThatsNotWhyImHere_9AB7677A1C264A45AEF1C1F9A676AE2E": {
+    "en": "That's not why I'm here",
+    "uk": "Я прийшов не через це"
+  },
+  "STB_Choices_E03_04A|E03_04A_FishermanSmallTalk_FishermanQuestionOne_TroubleOnTheDocks_477E086BFFBD42B7A13F13AEEED81AC3": {
+    "en": "Trouble on the docks?",
+    "uk": "На причалі якісь проблеми?"
+  },
+  "STB_Choices_E03_04A|E03_04A_FishermanSmallTalk_FishermanQuestionBrother_WeHadAFight_546CE78DAC3C4F89A7E875450E153F75": {
+    "en": "We had a fight",
+    "uk": "Ми посварилися"
+  },
+  "STB_Choices_E03_04A|E03_04A_AfterArrival_BrotherTruth_WeHadAFight_48C4D76635814B048AB9A675A21AEB7B": {
+    "en": "We had a fight.",
+    "uk": "Ми посварилися."
+  },
+  "STB_Choices_E03_04A|E03_04A_FishermanSmallTalk_FishermanQuestionThree_WeHadAFight_2949753208DC404B9EEA6C168DE220C5": {
+    "en": "We had a fight.",
+    "uk": "Ми посварилися."
+  },
+  "STB_Choices_E03_04A|E03_04A_FishermanSmallTalk_FishermanQuestionThree_WeHadAFight_392C95D565E341DB9E479D0B7526EEF3": {
+    "en": "We had a fight.",
+    "uk": "Ми посварилися."
+  },
+  "STB_Choices_E03_04A|E03_04A_SearchTool__WeHadAFight_225C8F27BB1D49059ED6EAB5BFCCA9D9": {
+    "en": "We had a fight.",
+    "uk": "Ми посварилися."
+  },
+  "STB_Choices_E03_04A|E03_04A_BookShelves__IThoughtItLackedDebt_594D815F700247C38BE3751A69F01C7A": {
+    "en": "We have something in common",
+    "uk": "У нас є дещо спільне"
+  },
+  "STB_Choices_E03_04A|E03_04A_AfterArrival_FishermanState_WhatAreYouDoing_2ADA871C11EA4D6A8FDA958686B1701E": {
+    "en": "What are you doing?",
+    "uk": "Що ти робиш?"
+  },
+  "STB_Choices_E03_04A|E03_04A_TravellingPictures_TravellingPicturesOne_WhatDidYouDo_FFF1389697C5445092EC1F1BB78C76D4": {
+    "en": "What did you do?",
+    "uk": "Що ти зробив?"
+  },
+  "STB_Choices_E03_04A|E03_04A_AfterArrival_BrotherReply_WhatHappenedToYourFace_219D1C1DDBD24DD1AD300983785B08EA": {
+    "en": "What happened to your face?",
+    "uk": "Що сталося з твоїм обличчям?"
+  },
+  "STB_Choices_E03_04A|E03_04A_TravellingPictures_TravellingPicturesOne_WhereDidYouTravel_95547AD28FEE42AEA9D47B6B0E99EF34": {
+    "en": "Where did you travel?",
+    "uk": "Де ти побував?"
+  },
+  "STB_Choices_E03_04A|E03_04A_Boat_BoatReactThree_WhyDontYouTalkToHer_AAFCA213E3784479AA832CFE5C159BF4": {
+    "en": "Why don't you talk to her?",
+    "uk": "Чому б тобі з нею не поговорити?"
+  },
+  "STB_Choices_E03_04A|E03_04A_FishermanSmallTalk_BoatReactThree_WhyDontYouTalkToHer_09105E17259F4A57A34CB25162F3B50B": {
+    "en": "Why don't you talk to her?",
+    "uk": "Чому б тобі з нею не поговорити?"
+  },
+  "STB_Choices_E03_04A|E03_04A_FishermanSmallTalk_BoatReactThree_WhyDontYouTalkToHer_AA3F4FBE10B44743A8878710BB2E8F2F": {
+    "en": "Why don't you talk to her?",
+    "uk": "Чому б тобі з нею не поговорити?"
+  },
+  "STB_Choices_E03_04A|E03_04A_FishermanSmallTalk_BoatReactThree_WhyDontYouTalkToHer_C5B3B15AB9E845E580AFEF6072A1FB16": {
+    "en": "Why don't you talk to her?",
+    "uk": "Чому б тобі з нею не поговорити?"
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__Platonic_7A019BCAAA7B4751897F8F714EE171BA": {
+    "en": "*Platonic*",
+    "uk": "*Платонічно*"
+  }
+}
