@@ -97,26 +97,26 @@
   },
   "STB_GameTexts_E03_GEN_Consequences|E03_05C_Bond_Kept_DescriptionNoStat_99f08f61-5c71-4bab-ab78-442fb5e1e4da": {
     "en": "The twins trusted their bond and kept their voice",
-    "uk": "Близнюки поклалися на свій зв’язок і зберегли свій голос"
+    "uk": "Близнюки поклалися на свій зв’язок і зберегли свій Голос"
   },
   "STB_GameTexts_E03_GEN_Consequences|E03_05C_Bond_Broken_DescriptionNoStat_45ba07c0-11b2-4459-a696-71d3ab945a49": {
     "en": "The twins' bond was broken and they discarded their voice",
-    "uk": "Зв’язок між близнюками розірвався, і вони відмовилися від свого голосу"
+    "uk": "Зв’язок між близнюками розірвався, і вони відмовилися від свого Голосу"
   },
   "STB_GameTexts_E03_GEN_Consequences|E03_05C_MurderChoice_Tom_Description_8a5f1a58-0499-4135-b320-05257f3caa8f": {
     "en": "You and {Percentage} % believed in Tom's testimony",
-    "uk": "Ви та ще {Percentage} % повірили свідченням Тома"
+    "uk": "Ви та ще {Percentage} % гравців повірили свідченням Тома"
   },
   "STB_GameTexts_E03_GEN_Consequences|E03_05C_MurderChoice_Twins_Description_1ace5334-314d-4233-a410-d18d7244ebaa": {
     "en": "You and {Percentage} % believed in the twins memory",
-    "uk": "Ви та ще {Percentage} % повірили спогадам близнюків"
+    "uk": "Ви та ще {Percentage} % гравців повірили спогадам близнюків"
   },
   "STB_GameTexts_E03_GEN_Consequences|E03_05B_AtticPuzzle_Solve_Description_5af5a3ac-d0ca-4d6a-b0fc-2aa57e199c22": {
     "en": "You and {Percentage} % completed the puzzle",
-    "uk": "Ви та ще {Percentage} % розгадали загадку"
+    "uk": "Ви та ще {Percentage} % гравців розгадали загадку"
   },
   "STB_GameTexts_E03_GEN_Consequences|E03_03A_Eddy_Confess_Description_24321955-0e96-4a66-96f3-1f307360b777": {
     "en": "You and {Percentage} % confessed the truth",
-    "uk": "Ви та ще {Percentage} % зізналися в правді"
+    "uk": "Ви та ще {Percentage} % гравців зізналися в правді"
   }
 }
