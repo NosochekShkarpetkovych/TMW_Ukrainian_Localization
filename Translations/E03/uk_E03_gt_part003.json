@@ -1,0 +1,402 @@
+{
+  "STB_Choices_E03_05A|E03_05A_GoingToFish__AlrightButNotForLong_2D286C20E9804529AD940459E880E3DD": {
+    "en": "Alright",
+    "uk": "Гаразд"
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLakeOptionals__TryingToImpressMe_0FCDDA6983D241EFBA2EF947F85CD41C": {
+    "en": "Did you make that up to impress me?",
+    "uk": "Ти це вигадав, щоб справити на мене враження?"
+  },
+  "STB_Choices_E03_05A|E03_05A_GoingToFish__ThatSoundsMadeUp_A1C0EE63276046BC88DFBC64160ED089": {
+    "en": "Did you make that up?",
+    "uk": "Ти це вигадав?"
+  },
+  "STB_Choices_E03_05A|E03_05A_OutroDock__StayBack_5FD8B4B65965495FB08150D814067CAC": {
+    "en": "Do nothing",
+    "uk": "Нічого не робити"
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake___5CC0B1B5F3824934A84432E5D6740511": {
+    "en": "Everyone moves on…",
+    "uk": "Усі йдуть далі…"
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__Flirt_1C3B7F7693A54E53A3996D97D55626E2": {
+    "en": "Flirt",
+    "uk": "Фліртувати"
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__GoAhead_886B1384543F47C0B15A35EC33D98BEB": {
+    "en": "Go ahead",
+    "uk": "Давай"
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__Sure_1958DAC7467B496BB1438E124BD749F1": {
+    "en": "Go ahead",
+    "uk": "Давай"
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__ItDoesSoundNice_E032612870B24FF584CC62985BC7E24D": {
+    "en": "Hard to argue with that",
+    "uk": "Із цим важко сперечатися"
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake___9D7E030241EA4B2EA755DF70C774E710": {
+    "en": "How big is your family?",
+    "uk": "У тебе велика родина?"
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__IAlreadyMadeUpMyMind_0386B61112264C0481BBB837A440FFB0": {
+    "en": "I already made up my mind",
+    "uk": "Я вже все вирішив"
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__IDidntReallyThinkAboutThat_20F27C419AC7462CA755B60DAFB784FD": {
+    "en": "I didn’t really think about that",
+    "uk": "Я про це особливо не замислювався"
+  },
+  "STB_Choices_E03_05A|E03_05A_TalkOnDock__Alright_D00597C556424BF5A163F3A9033B0D44": {
+    "en": "I don't know",
+    "uk": "Не знаю"
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__IDontNeedAnyoneElse_E66CCE5B643249EDB9664350C1C8B1BF": {
+    "en": "I don't need anyone else",
+    "uk": "Мені більше ніхто не потрібен"
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__DidntFindTheRightPersonYet_BA67D9801D4844958CB2A28563045374": {
+    "en": "I never met the right person",
+    "uk": "Я ще не зустрів ту саму людину"
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__IdRatherNotTalkAboutIt_B354BD573A5A4A37BE1922AC0D9648A3": {
+    "en": "I never really thought about it",
+    "uk": "Я ніколи особливо про це не замислювався"
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__IPushedHerTooHard_91CB7910292645BF9EF4FB9407AEDBE9": {
+    "en": "I pushed her too hard",
+    "uk": "Я надто на неї тиснув"
+  },
+  "STB_Choices_E03_05A|E03_05A_TalkOnDock__IPushedHerTooHard_47DB0522A5614D0CB7E4E9888A81DAC9": {
+    "en": "I pushed her too hard",
+    "uk": "Я надто на неї тиснув"
+  },
+  "STB_Choices_E03_05A|E03_05A_TalkOnDock__IPushedHerTooHard_7B9FA8E88AA8414DA315B845171AAA1B": {
+    "en": "I pushed her too hard",
+    "uk": "Я надто на неї тиснув"
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__IllThinkAboutIt_69CA523DCADD4693BC78BDC7B7FDBA11": {
+    "en": "I think I'd like that",
+    "uk": "Гадаю, мені б це сподобалося"
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__IThinkItMightJustNotBeForMe_6DC2A444A6CE43908B6644E8EF014F1E": {
+    "en": "I think it might just not be for me",
+    "uk": "Мабуть, це просто не для мене"
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__IWasTheKidWhoKilledHisMom_7B348D04DEF245E2B229ED84A221CF3B": {
+    "en": "I was the kid who killed his mom",
+    "uk": "Я той хлопець, через якого загинула його мама"
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLakeOptionals__IllPass_2A3C4F707C924CE1BDADED6481840D1B": {
+    "en": "I'll pass",
+    "uk": "Я пас"
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__IllPass_E60D6DC1371140408AB359EEEE44C732": {
+    "en": "I'll pass",
+    "uk": "Я пас"
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__NeverHadAnyone_89DEE7EDF8894E7A9FA9DD7A0C1F71BB": {
+    "en": "I'm good on my own",
+    "uk": "Мені й самому добре"
+  },
+  "STB_Choices_E03_05A|E03_05A_TalkOnDock__NotInTheMood_93586150A761472F85625DF40C4076F1": {
+    "en": "I'm not in the mood",
+    "uk": "Я не в настрої"
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__No_26DF967C480A403BB4BB71883BE73DA1": {
+    "en": "I'm sorry, but…",
+    "uk": "Вибач, але…"
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__IveGotYou_FE71C1A0C0954BB1B62B8866068E7E2D": {
+    "en": "I've got you",
+    "uk": "Я з тобою"
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__ItMightBeTooLate_A772FAC1D6DA486D8CE04E91E5998CD6": {
+    "en": "It might be too late",
+    "uk": "Можливо, вже запізно"
+  },
+  "STB_Choices_E03_05A|E03_05A_TalkOnDock__ItMightBeTooLate_4BE688D8A01F49898F6F15F2F58F7031": {
+    "en": "It might be too late",
+    "uk": "Можливо, вже запізно"
+  },
+  "STB_Choices_E03_05A|E03_05A_TalkOnDock__ItMightBeTooLate_A2C0D89E2C6546D9923BA61E6C1B2B72": {
+    "en": "It might be too late",
+    "uk": "Можливо, вже запізно"
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__CouldItBeYou_F82F917C886041C2B1CD57CE744B5A69": {
+    "en": "It would be dumb to shoot you down",
+    "uk": "Було б нерозумно тобі відмовляти"
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__IllBeAlrightOnMyOwn_D65E544ED631478589D206BADA4BCC65": {
+    "en": "It's just not for me",
+    "uk": "Це просто не для мене"
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__SomeoneLikeYou_231355C264664AE5B81BB21D265DEEA2": {
+    "en": "It's just not for me",
+    "uk": "Це просто не для мене"
+  },
+  "STB_Choices_E03_05A|E03_05A_OutroDock__MakeAMove_98BE5F1E254C4BA08E76C7816F3A0000": {
+    "en": "Make a move",
+    "uk": "Зробити крок"
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__Romantic_DA1ECD2C5EAA4D3E95BEDED0C632E5E4": {
+    "en": "Maybe you could be it",
+    "uk": "Можливо, саме ти — та сама людина"
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__NoSmoochies_4ED78B6E2F2F478783871FAB6F1DDA33": {
+    "en": "NoSmoochies",
+    "uk": "Без цьомчиків"
+  },
+  "STB_Choices_E03_05A|E03_05A_GoingToFish__NotInTheMood_14C3D54C09A74EE0AA0780528CB2FC90": {
+    "en": "Not in the mood",
+    "uk": "Не в настрої"
+  },
+  "STB_Choices_E03_05A|E03_05A_GoingToFish__NotInTheMood_5D1648EB326E4A3995E9EDEAF97F73AB": {
+    "en": "Not in the mood",
+    "uk": "Не в настрої"
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__NotMyThing_E4D3ACB07B72464E8F92778D085F13B3": {
+    "en": "Not my thing",
+    "uk": "Це не моє"
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake___C81E94C451C046C3B3462957F41380F8": {
+    "en": "Not my thing",
+    "uk": "Це не моє"
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__TooEarlyToMakePlans_3D1542A477654A4A939246FDAC48B187": {
+    "en": "Not now…",
+    "uk": "Не зараз…"
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__NotSureIdFitIn_3D6E6D3CF81345D2B28DB4B3086D5950": {
+    "en": "Not sure I'd fit in",
+    "uk": "Не впевнений, що впишуся"
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__NotFlirt_8C18510A5C464FCD8C55A1CA34ED15C2": {
+    "en": "NotFlirt",
+    "uk": "Не фліртувати"
+  },
+  "STB_Choices_E03_05A|E03_05A_TalkOnDock__SheCantRunAwayForever_32ACD6BE7A1F42E2BEF24244F57C93A4": {
+    "en": "She can't run away forever",
+    "uk": "Вона не може вічно тікати"
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__ShesNotTheSame_D358070F140F4F82AFD16613D85FAEA2": {
+    "en": "She's not the same",
+    "uk": "Вона вже не та"
+  },
+  "STB_Choices_E03_05A|E03_05A_TalkOnDock__ShesNotTheSame_34DABA4D95CE4040B7D3F5E5C3889D80": {
+    "en": "She's not the same",
+    "uk": "Вона вже не та"
+  },
+  "STB_Choices_E03_05A|E03_05A_TalkOnDock__ShesNotTheSame_ADC3EFC6FE144EFDBFD2AEB1881FE423": {
+    "en": "She's not the same",
+    "uk": "Вона вже не та"
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__Smoochies_272B0393EF8949DD9C2C459783B948B0": {
+    "en": "Smoochies",
+    "uk": "Цьомчики"
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__SomeoneLikeYou_3E008496794E4977AE47EE968DDE311B": {
+    "en": "Someone like you?",
+    "uk": "Хтось такий, як ти?"
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__SomeoneLikeYou_4655733F70654E04B1F85A0C6FEB96D2": {
+    "en": "Someone like you?",
+    "uk": "Хтось такий, як ти?"
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__SoundsLikeADeal_8CB8020B7478480ABFCA1067A0C9DF81": {
+    "en": "Sounds like a deal",
+    "uk": "Домовилися"
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__Thanks_B877F68BF62B4596B5BFB5C00A8577D4": {
+    "en": "Thanks",
+    "uk": "Дякую"
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake___36AFF55173D0485996AA9A3753B99E01": {
+    "en": "They sound like it",
+    "uk": "Схоже, що так"
+  },
+  "STB_Choices_E03_05A|E03_05A_TalkOnDock__DidYouMakeThatUp_3D44C542EBAF4495B61E072EFBEF0635": {
+    "en": "Uh, was that you?",
+    "uk": "Е-е, це був ти?"
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLakeOptionals__VecchisSellsThat_B62BCE7ED9F349F7B466F5CDAE9E9D11": {
+    "en": "Vecchis sells cardamom?",
+    "uk": "У Vecchi продають кардамон?"
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__NoPointLookingBack_FA6642FF7E6849E6834678DD0A137758": {
+    "en": "We weren't that close",
+    "uk": "Ми не були такими близькими"
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__Yes_0A5F8F3C7A074836BE292A413AB720D2": {
+    "en": "We're in total agreement",
+    "uk": "Ми цілком згодні"
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__ShesNotTheSame_A244BBA76E8A40D388D33EB678A81422": {
+    "en": "We're too different",
+    "uk": "Ми надто різні"
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLakeOptionals__SoundsLikeADeal_1CF6A0F10EBB445BB56A59DAF2E1755E": {
+    "en": "Works for me",
+    "uk": "Мене влаштовує"
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__WhyNot_8F314169974D450DAE7195669E03F4E1": {
+    "en": "Yeah, sure…",
+    "uk": "Ага, звісно…"
+  },
+  "STB_Choices_E03_05A|E03_05A_GoingToFish__YouCallThatAFishingRod_B5D763403DD94C529FE7FED2396A5B12": {
+    "en": "You call that a fishing rod?",
+    "uk": "І це ти називаєш вудкою?"
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__YouGotMeThere_8D25E1E84ECB49C387A0CA5F13794CDC": {
+    "en": "You got me there",
+    "uk": "Тут нічого не заперечиш"
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__YouGotMeThere_ABC7EC7F2DFA4857BCC07A5827DC1123": {
+    "en": "You got me there",
+    "uk": "Тут нічого не заперечиш"
+  },
+  "STB_Choices_E03_05A|E03_05A_FishingLake__NotMyThing_2291119E444840C18A623F9A6DA37E0D": {
+    "en": "You still want to risk it with me?",
+    "uk": "Ти й досі хочеш ризикнути зі мною?"
+  },
+  "STB_Choices_E03_05A|E03_05A_TalkOnDock__YoureRight_68F92CD59B994EE29354BAB90091268F": {
+    "en": "You're right",
+    "uk": "Ти маєш рацію"
+  },
+  "STB_Choices_E03_05B|E03_05B_TalkFindAttic__CanWeTrustHim_E39E82EE81F34956BEB739951765DD72": {
+    "en": "And you believe him?",
+    "uk": "І ти йому віриш?"
+  },
+  "STB_Choices_E03_05B|E03_05B_TalkFindAttic__IDidntThinkHeWasTheOne_84B664986C634910AC7B4A200A5BFFC6": {
+    "en": "Arson's not his style",
+    "uk": "Підпал — це не в його стилі"
+  },
+  "STB_Choices_E03_05B|E03_05B_BreakChest__BreakOpen_05577A542C154A8789595FB2F25FD25E": {
+    "en": "Break open",
+    "uk": "Зламати"
+  },
+  "STB_Choices_E03_05B|E03_05B_BreakChest__BreakOpen_A5B48405B16649D79C1678063F073F7B": {
+    "en": "Break open",
+    "uk": "Зламати"
+  },
+  "STB_Choices_E03_05B|E03_05B_Chest__BreakOpen_83CEB4031B814236B37E19AD789BF4CB": {
+    "en": "Break open",
+    "uk": "Зламати"
+  },
+  "STB_Choices_E03_05B|E03_05B_Chest__BreakOpen_BFEA97D59E0B49ABB183D05E5D1C1AE4": {
+    "en": "Break open",
+    "uk": "Зламати"
+  },
+  "STB_Choices_E03_05B|E03_05B_Intro__DontBeLikeThat_DC786E8EB0EF410DAA041A36622A9771": {
+    "en": "Don't be like that",
+    "uk": "Не поводься так"
+  },
+  "STB_Choices_E03_05B|E03_05B_Intro__DontBeLikeThat_F3F676FDD89547448E2522EA141B16AA": {
+    "en": "Don't be like that",
+    "uk": "Не поводься так"
+  },
+  "STB_Choices_E03_05B|E03_05B_Chest__EnterCode_40A844BE1FC8498AB2DE81421975C609": {
+    "en": "Enter code",
+    "uk": "Ввести код"
+  },
+  "STB_Choices_E03_05B|E03_05B_Chest__EnterCode_B0D6531E65BE4EF99B71160C6998D92F": {
+    "en": "Enter code",
+    "uk": "Ввести код"
+  },
+  "STB_Choices_E03_05B|E03_05B_BreakChest__EnterCode_92A365F66CEC44208A3785F5E2FEAE83": {
+    "en": "Enter the code",
+    "uk": "Ввести код"
+  },
+  "STB_Choices_E03_05B|E03_05B_ChildhoodPanel__HintAboutThePrincessHouse_109B5871BD694F2FAAAC67AE378E5173": {
+    "en": "Her activities…?",
+    "uk": "Її заняття…?"
+  },
+  "STB_Choices_E03_05B|E03_05B_TalkFindAttic__WhyWouldYouTrustHim_4EA02D6203724CA9B0C9F1AA592ABB3D": {
+    "en": "How can you trust him?",
+    "uk": "Як ти можеш йому довіряти?"
+  },
+  "STB_Choices_E03_05B|E03_05B_EscapePanel__NoThanks_5FADBD45F96643A991B36A7EE1AA37A2": {
+    "en": "I can do it",
+    "uk": "Я впораюся"
+  },
+  "STB_Choices_E03_05B|E03_05B_MournBrother__IShouldFeelMoreSad_C4DD186D1F7A44BC91BDE451997F7382": {
+    "en": "I feel numb",
+    "uk": "Я нічого не відчуваю"
+  },
+  "STB_Choices_E03_05B|E03_05B_Intro__IGetIt_13E9F2DCAE4E4BD29F5C96F57DDE1255": {
+    "en": "I get it",
+    "uk": "Я розумію"
+  },
+  "STB_Choices_E03_05B|E03_05B_TalkFindAttic__IShouldveBeenThere_04075960F5114DBF9FF057B1B0846224": {
+    "en": "I should have been there",
+    "uk": "Я мав бути там"
+  },
+  "STB_Choices_E03_05B|E03_05B_Intro__IWasBeingPolite_7B7B352C8F21443E85E3A5E771F96D96": {
+    "en": "I was being polite",
+    "uk": "Я просто був ввічливим"
+  },
+  "STB_Choices_E03_05B|E03_05B_Intro__IWasBeingPolite_EBDF748CBE38486BBF56811FCE9867DB": {
+    "en": "I was being polite",
+    "uk": "Я просто був ввічливим"
+  },
+  "STB_Choices_E03_05B|E03_05B_BarnChitChat__IllProtectYou_A052AA1550A84689B9B1B0670661670E": {
+    "en": "I'll protect you",
+    "uk": "Я тебе захищу"
+  },
+  "STB_Choices_E03_05B|E03_05B_BreakChest__WeAlreadyLooseToomMuchTime_F807639BD5164E52800D803120ABDA1A": {
+    "en": "I'm done with games",
+    "uk": "З мене досить цих ігор"
+  },
+  "STB_Choices_E03_05B|E03_05B_Intro__ImFine_78B58DF1EB8F41169F62B6138432D38E": {
+    "en": "I'm fine",
+    "uk": "Усе гаразд"
+  },
+  "STB_Choices_E03_05B|E03_05B_MournBrother__IWishWedHeardAboutHimSooner_A876F58A8D7A4CE9AEF9F3AD4FA28DE6": {
+    "en": "I'm overwhelmed",
+    "uk": "Мене це переповнює"
+  },
+  "STB_Choices_E03_05B|E03_05B_Intro__ImSorry_F2621A4C40DF4CD7A1655B950AA19B90": {
+    "en": "I'm sorry",
+    "uk": "Вибач"
+  },
+  "STB_Choices_E03_05B|E03_05B_MournBrother__ImSorryItHadToGoThisWay_7EE630E5DF0547679751FD8E4398AA6D": {
+    "en": "I'm sorry",
+    "uk": "Вибач"
+  },
+  "STB_Choices_E03_05B|E03_05B_ChildhoodPanel__ImStillFiguringItOut_4CF87CA313E8472380D30EBC442C8336": {
+    "en": "I'm still figuring it out",
+    "uk": "Я ще сам у всьому розбираюся"
+  },
+  "STB_Choices_E03_05B|E03_05B_MadHunterPanel__ImStillFiguringItOut_66A2F5F981B5466D927C40021D1D2D0A": {
+    "en": "I'm still figuring it out",
+    "uk": "Я ще сам у всьому розбираюся"
+  },
+  "STB_Choices_E03_05B|E03_05B_ChildhoodPanel__ImStumped_BDF26CDA579B4D6F80B604CCF8C57CAF": {
+    "en": "I'm stumped",
+    "uk": "Я геть розгубився"
+  },
+  "STB_Choices_E03_05B|E03_05B_MadHunterPanel__ImStumped_D2E6FDF1C57045CA9976B634F379A7A0": {
+    "en": "I'm stumped",
+    "uk": "Я геть розгубився"
+  },
+  "STB_Choices_E03_05B|E03_05B_BarnChitChat__ImSureItsFine_C66031D7025C4A3C8BC5BBB4297791AF": {
+    "en": "It's probably just storage",
+    "uk": "Мабуть, це просто комора"
+  },
+  "STB_Choices_E03_05B|E03_05B_BreakChest__Leave_423C1384FAFF4519AF3D7646800B04CA": {
+    "en": "Leave",
+    "uk": "Піти"
+  },
+  "STB_Choices_E03_05B|E03_05B_FindGMotherLetter__LetsNotGetAheadOfOurselves_0B6792FADBD94B71A5C1D14C49DD260F": {
+    "en": "Let's not get ahead of ourselves",
+    "uk": "Не забігаймо наперед"
+  },
+  "STB_Choices_E03_05B|E03_05B_GoToBarn__MaryAnnBeingMaryAnn_A800BF8E58DA4D059757AAFA0B4B23CF": {
+    "en": "Mary-Ann being Mary-Ann",
+    "uk": "Мері-Енн просто така, як завжди"
+  },
+  "STB_Choices_E03_05B|E03_05B_GoToBarn__SheProbablyDid_FE52FD893BB94EA6A8D6EC6A462B4AD7": {
+    "en": "Maybe she did",
+    "uk": "Можливо, так і є"
+  }
+}
