@@ -65,7 +65,7 @@
   },
   "STB_GameTexts_E01_05A_Reads|NoParking_Read_362ffcbb-bd27-4675-9211-5f927b07bee9": {
     "en": "No Parking\nAny Time",
-    "uk": "Стоянку заборонено\nУ будь-який час"
+    "uk": "Паркування заборонено\nв будь-який час"
   },
   "STB_GameTexts_E01_05A_Reads|ItemCleaningOrganic_Read_38dd8907-1fa5-4965-983e-1f5cbd8a0ac8": {
     "en": "Organiclean\nAll surface",
@@ -117,6 +117,6 @@
   },
   "STB_GameTexts_E01_05A_Reads|EmployeePlanning_Read_3ed79e09-dfc7-4f23-a571-ff819fb291c0": {
     "en": "WEEK OF NOV 2 - NOV 8\n\nMichael\nMonday: 9-5\nTuesday: 9-5\nWednesday: 9-5\nThursday: off buzzard hole\nFriday: off buzzard hole\nSaturday: 12-8\nSunday: 9-5\n\nAlyson\nMonday: off (family)\nTuesday: off\nWednesday: 9-5\nThursday: 9-5\nFriday: 9-5\nSaturday: 9-5\nSunday: 9-5",
-    "uk": "WEEK OF NOV 2 - NOV 8\n\nМайкл\nПонеділок: 9-5\nВівторок: 9-5\nСереда: 9-5\nЧетвер: вихідний у Баззард-Гоул\nП’ятниця: вихідний у Баззард-Гоул\nСубота: 12-8\nНеділя: 9-5\n\nЕлісон\nПонеділок: вихідний (родинні справи)\nВівторок: вихідний\nСереда: 9-5\nЧетвер: 9-5\nП’ятниця: 9-5\nСубота: 9-5\nНеділя: 9-5"
+    "uk": "ТИЖДЕНЬ 2–8 ЛИСТОПАДА\n\nМайкл\nПонеділок: 9-5\nВівторок: 9-5\nСереда: 9-5\nЧетвер: вихідний у Баззард-Гоул\nП’ятниця: вихідний у Баззард-Гоул\nСубота: 12-8\nНеділя: 9-5\n\nЕлісон\nПонеділок: вихідний (родинні справи)\nВівторок: вихідний\nСереда: 9-5\nЧетвер: 9-5\nП’ятниця: 9-5\nСубота: 9-5\nНеділя: 9-5"
   }
 }
