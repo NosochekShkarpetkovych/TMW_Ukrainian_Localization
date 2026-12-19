@@ -65,7 +65,7 @@
 
 PAK та ZIP пройшли технічну перевірку: архів містить один PAK, структура пакета перечитана, у ресурсах є 917/917 GT та 3 416/3 416 VO-записів. Пакет ще потребує фінальної перевірки запуском гри на Windows.
 
-**Завантаження:** [реліз E02 v0.2.0](https://github.com/NosochekShkarpetkovych/TMW_Ukrainian_Localization/releases/tag/v0.2.0).
+**Завантаження:** [реліз E02 v0.2.0](https://github.com/NosochekShkarpetkovych/TMW_Ukrainian_Localization/releases/tag/v0.2.0). Нотатки: [Releases/v0.2.0-Episode-2.md](Releases/v0.2.0-Episode-2.md).
 
 ## Третій випуск — версія 0.3.0 (епізод 3)
 
@@ -82,7 +82,7 @@ PAK та ZIP пройшли технічну перевірку: архів мі
 
 Підготовлено спільний ZIP `TellMeWhy_Ukrainian_E01-E03_Windows_Steam.zip`, що містить три PAK-файли з узгодженими назвами `TME-WindowsNoEditor-ZZZ_Ukrainian_E01_P.pak`, `TME-WindowsNoEditor-ZZZ_Ukrainian_E02_P.pak` і `TME-WindowsNoEditor-ZZZ_Ukrainian_E03_P.pak`. Суфікс `_P.pak` використано для пріоритетного монтування patch-пакетів Unreal Engine.
 
-Завантаження: [повний комплект v1.0.0 — E01–E03](https://github.com/NosochekShkarpetkovych/TMW_Ukrainian_Localization/releases/tag/v1.0.0). Нотатки: [Releases/v1.0.0-Episodes-1-3.md](Releases/v1.0.0-Episodes-1-3.md). Спільний архів пройшов перевірку складу та повторного читання всіх трьох PAK-файлів. Суфікс `_P.pak` має забезпечити пріоритет пакетів; після оновлення назв потрібно перевірити відображення субтитрів безпосередньо в самій грі.
+Завантаження: [повний комплект v1.0.0 — E01–E03](https://github.com/NosochekShkarpetkovych/TMW_Ukrainian_Localization/releases/tag/v1.0.0). Нотатки: [Releases/v1.0.0-Episodes-1-3.md](Releases/v1.0.0-Episodes-1-3.md). Спільний архів пройшов перевірку складу та повторного читання всіх трьох PAK-файлів. Суфікс `_P.pak` використано для пріоритетного монтування patch-пакетів Unreal Engine. Наступний етап — перевірити відображення субтитрів безпосередньо в самій грі та виправляти знайдені проблеми.
 
 ## Установлення
 
