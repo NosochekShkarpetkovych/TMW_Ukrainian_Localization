@@ -97,7 +97,7 @@
   },
   "PopupMessage_KeepVideoSettings_93baa96b-bc92-4542-83d5-f76f95465ed9": {
     "en": "Are you sure you want to keep these settings ? Previous settings will be restored in {TimeValue} seconds.",
-    "uk": "Зберегти ці налаштування? Попередні буде відновлено за {TimeValue} с."
+    "uk": "Ви впевнені, що хочете залишити ці налаштування? Попередні буде відновлено за {TimeValue} с."
   },
   "PopupMessage_ResetSettings_943e2101-84ae-44c0-80bc-af3716a35b96": {
     "en": "Are you sure you want to reset the settings?",
