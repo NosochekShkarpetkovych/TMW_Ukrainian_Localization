@@ -249,11 +249,11 @@
   },
   "STB_Choices_E03_05C|E03_05C_FinalBondDecision__NeitherDoI_5C8D0745D706473BB3F1276769FC5A54": {
     "en": "If major choice x = false",
-    "uk": "If major choice x = false"
+    "uk": "Якщо основний вибір x = false"
   },
   "STB_Choices_E03_05C|E03_05C_FinalBondDecision__TenYearsApartWillDoThat_2252ABB1FBD340D0881AD2BD42964546": {
     "en": "If major choice x = true",
-    "uk": "If major choice x = true"
+    "uk": "Якщо основний вибір x = true"
   },
   "STB_Choices_E03_05C|E03_05C_FinalBondDecision__ItKeepsUsFromHavingAHealthyRelationship_50DC730D4711416DA6F616276CFDCEB0": {
     "en": "It keeps us from having a healthy relationship",
