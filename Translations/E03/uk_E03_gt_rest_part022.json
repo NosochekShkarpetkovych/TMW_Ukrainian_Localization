@@ -1,83 +1,83 @@
 {
   "STB_GameTexts_E03_GEN_Consequences|E03_04A_Sam_TookBottle_Description_6cc98db7-f81a-4612-aa95-b9f455d0665c": {
     "en": "You and {Percentage} % confronted Sam with his addiction",
-    "uk": "Ви та ще {Percentage} % протистояли залежності Сема разом із ним"
+    "uk": "Ви та ще {Percentage} % гравців поговорили із Семом про його залежність"
   },
   "STB_GameTexts_E03_GEN_Consequences|E03_03A_Eddy_DidNotConfess_Description_8b1e9366-9236-45cc-a886-5defd23119da": {
     "en": "You and {Percentage} % did not confess the truth",
-    "uk": "Ви та ще {Percentage} % не зізналися в правді"
+    "uk": "Ви та ще {Percentage} % гравців не зізналися в правді"
   },
   "STB_GameTexts_E03_GEN_Consequences|E03_05A_Michael_DidNotKiss_Description_94cfe2b7-8ce4-4e3f-9505-f76a884e7d54": {
     "en": "You and {Percentage} % did not kiss Michael",
-    "uk": "Ви та ще {Percentage} % не поцілували Майкла"
+    "uk": "Ви та ще {Percentage} % гравців не поцілували Майкла"
   },
   "STB_GameTexts_E03_GEN_Consequences|E03_05B_AtticPuzzle_Broke_Description_c408a80c-c448-4677-a742-c83dd9d5833e": {
     "en": "You and {Percentage} % forced the chest open",
-    "uk": "Ви та ще {Percentage} % силоміць відчинили скриню"
+    "uk": "Ви та ще {Percentage} % гравців силоміць відчинили скриню"
   },
   "STB_GameTexts_E03_GEN_Consequences|E03_05C_Bond_Kept_Description_3a4335cc-8f23-46c3-97f5-e1bfe9a382b2": {
     "en": "You and {Percentage} % held on to the voice",
-    "uk": "Ви та ще {Percentage} % зберегли свій голос"
+    "uk": "Ви та ще {Percentage} % гравців зберегли свій Голос"
   },
   "STB_GameTexts_E03_GEN_Consequences|E03_05A_Michael_Kiss_Description_e7b01149-f89b-455b-bfce-e44eb11ea6eb": {
     "en": "You and {Percentage} % kissed Michael",
-    "uk": "Ви та ще {Percentage} % поцілували Майкла"
+    "uk": "Ви та ще {Percentage} % гравців поцілували Майкла"
   },
   "STB_GameTexts_E03_GEN_Consequences|E03_05C_Bond_Broken_Description_b28cc230-c5a7-4216-9f49-425986e92a08": {
     "en": "You and {Percentage} % let go of the voice",
-    "uk": "Ви та ще {Percentage} % відпустили свій голос"
+    "uk": "Ви та ще {Percentage} % гравців відмовилися від свого Голосу"
   },
   "STB_GameTexts_E03_GEN_Consequences|E03_04A_Sam_LeftToDrink_Description_0acc9cbb-51d6-4b36-91e4-7497c146cd08": {
     "en": "You and {Percentage} % listened to Sam's story",
-    "uk": "Ви та ще {Percentage} % вислухали історію Сема"
+    "uk": "Ви та ще {Percentage} % гравців вислухали історію Сема"
   },
   "STB_GameTexts_E03_GEN_Consequences|E03_05C_MurderChoice_Tom_DescriptionOther_5328f1d0-76fd-4606-83ad-08f391dbdc7a": {
     "en": "{Percentage} % believed in Tom's testimony",
-    "uk": "{Percentage} % повірили свідченням Тома"
+    "uk": "{Percentage} % гравців повірили свідченням Тома"
   },
   "STB_GameTexts_E03_GEN_Consequences|E03_05C_MurderChoice_Twins_DescriptionOther_33aa68aa-9a9b-46e9-b306-ff5a194f7d01": {
     "en": "{Percentage} % believed in the twins memory",
-    "uk": "{Percentage} % повірили спогадам близнюків"
+    "uk": "{Percentage} % гравців повірили спогадам близнюків"
   },
   "STB_GameTexts_E03_GEN_Consequences|E03_05B_AtticPuzzle_Solve_DescriptionOther_5cc679ea-05a5-4d52-afb3-ced0dd9bed04": {
     "en": "{Percentage} % completed the puzzle",
-    "uk": "{Percentage} % розгадали загадку"
+    "uk": "{Percentage} % гравців розгадали загадку"
   },
   "STB_GameTexts_E03_GEN_Consequences|E03_03A_Eddy_Confess_DescriptionOther_f85290a5-1431-4440-a99c-3cefed6e39ad": {
     "en": "{Percentage} % confessed the truth",
-    "uk": "{Percentage} % зізналися в правді"
+    "uk": "{Percentage} % гравців зізналися в правді"
   },
   "STB_GameTexts_E03_GEN_Consequences|E03_04A_Sam_TookBottle_DescriptionOther_8f9566f2-4b16-45bb-a1cf-bcb5715570c1": {
     "en": "{Percentage} % confronted Sam with his addiction",
-    "uk": "{Percentage} % протистояли залежності Сема разом із ним"
+    "uk": "{Percentage} % гравців поговорили із Семом про його залежність"
   },
   "STB_GameTexts_E03_GEN_Consequences|E03_03A_Eddy_DidNotConfess_DescriptionOther_ebf5eec3-3719-491e-969c-1ed9c8ce76dc": {
     "en": "{Percentage} % did not confess the truth",
-    "uk": "{Percentage} % не зізналися в правді"
+    "uk": "{Percentage} % гравців не зізналися в правді"
   },
   "STB_GameTexts_E03_GEN_Consequences|E03_05A_Michael_DidNotKiss_DescriptionOther_ff0afeac-7812-47ea-b6d5-8603c827fa19": {
     "en": "{Percentage} % did not kiss Michael",
-    "uk": "{Percentage} % не поцілували Майкла"
+    "uk": "{Percentage} % гравців не поцілували Майкла"
   },
   "STB_GameTexts_E03_GEN_Consequences|E03_05B_AtticPuzzle_Broke_DescriptionOther_f7071e53-b7da-45f8-a81a-4e12a9951086": {
     "en": "{Percentage} % forced the chest open",
-    "uk": "{Percentage} % силоміць відчинили скриню"
+    "uk": "{Percentage} % гравців силоміць відчинили скриню"
   },
   "STB_GameTexts_E03_GEN_Consequences|E03_05C_Bond_Kept_DescriptionOther_d4c09ef2-8773-45e3-bd74-46283b8e5df3": {
     "en": "{Percentage} % held on to their voice",
-    "uk": "{Percentage} % зберегли свій голос"
+    "uk": "{Percentage} % гравців зберегли свій Голос"
   },
   "STB_GameTexts_E03_GEN_Consequences|E03_05A_Michael_Kiss_DescriptionOther_51b6898f-3b9f-4648-b16e-a6f5b7bd2908": {
     "en": "{Percentage} % kissed Michael",
-    "uk": "{Percentage} % поцілували Майкла"
+    "uk": "{Percentage} % гравців поцілували Майкла"
   },
   "STB_GameTexts_E03_GEN_Consequences|E03_05C_Bond_Broken_DescriptionOther_69b7f905-c321-4f28-8cb1-365ca785d389": {
     "en": "{Percentage} % let go of their voice",
-    "uk": "{Percentage} % відпустили свій голос"
+    "uk": "{Percentage} % гравців відмовилися від свого Голосу"
   },
   "STB_GameTexts_E03_GEN_Consequences|E03_04A_Sam_LeftToDrink_DescriptionOther_3ce2c456-0ef5-48e7-9784-ac575bc9f69d": {
     "en": "{Percentage} % listened to Sam's story",
-    "uk": "{Percentage} % вислухали історію Сема"
+    "uk": "{Percentage} % гравців вислухали історію Сема"
   },
   "STB_GameTexts_E03_GEN_Interactions|Prompt_AskToSee_9784a8a4-79b6-4691-81bd-b1becacad421": {
     "en": "Ask to see",
