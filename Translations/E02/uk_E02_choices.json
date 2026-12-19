@@ -1,1838 +1,1838 @@
 {
-"STB_Choices_E02_02A|E02_02A_FurniturePostIt_FurnitureChoice7_AndYetKindaCharming_B796999F9E8B448A8A307063620DC2C0": {
-"en": "And yet, kinda charming?",
-"uk": "І все ж по-своєму мило?"
-},
-"STB_Choices_E02_02A|E02_02A_ChiefArgumentSisterVersionReact_Choice2_AreYouSureHeWasThatCold_BBD75E0B0EE5427DA235746CC49CB61B": {
-"en": "Are you sure he was that cold?",
-"uk": "Він справді був такий холодний?"
-},
-"STB_Choices_E02_02A|E02_02A_OldCar_Choice1_BeMyGuest_50A3D300B0844A9D9BF2A5D68B3286B2": {
-"en": "Be my guest",
-"uk": "Прошу"
-},
-"STB_Choices_E02_02A|E02_02A_PictureWall_Choice3_BookOfGloblinsAgain_C8BA00A41E834FA5BFB671B1CF805B3B": {
-"en": "Book of Globlins. Again.",
-"uk": "«Книга гоблінів». Знову."
-},
-"STB_Choices_E02_02A|E02_02A_PostItStove_FurnitureChoice2_BulkyWaste_BE671717D20F4A82A365CDFF9C5D1BEE": {
-"en": "Bulky waste",
-"uk": "Великогабаритне сміття"
-},
-"STB_Choices_E02_02A|E02_02A_PictureWall_Choice2_WhatDoYouMean_54DE5E50A07A46379346191E9DC3D8F2": {
-"en": "But what?",
-"uk": "Але що?"
-},
-"STB_Choices_E02_02A|E02_02A_PuzzleSelectFuse_ChoiceFuseSlot1_Cancel_B7BEDA3563CA4234B9FCC8139A3D3C9C": {
-"en": "Cancel",
-"uk": "Скасувати"
-},
-"STB_Choices_E02_02A|E02_02A_PuzzleSelectFuse_ChoiceFuseSlot2_Cancel_B6DBC5F923954AC386B43B5216EDFFAC": {
-"en": "Cancel",
-"uk": "Скасувати"
-},
-"STB_Choices_E02_02A|E02_02A_PuzzleSelectFuse_ChoiceFuseSlot3_Cancel_7836F7C63F70464A8B2B32255882E92F": {
-"en": "Cancel",
-"uk": "Скасувати"
-},
-"STB_Choices_E02_02A|E02_02A_PuzzleSelectFuse_ChoiceFuseSlot4_Cancel_D1466DCECAAB4812BB1CC96013B19F4A": {
-"en": "Cancel",
-"uk": "Скасувати"
-},
-"STB_Choices_E02_02A|E02_02A_PuzzleSelectFuse_ChoiceFuseSlot5_Cancel_2F503788D89A43FC8799AE5523B2BAC3": {
-"en": "Cancel",
-"uk": "Скасувати"
-},
-"STB_Choices_E02_02A|E02_02A_BoGClues_PuzzleValidation_Yes_E20530AA5F0F45A790397341FAB1EA35": {
-"en": "Definitely",
-"uk": "Однозначно"
-},
-"STB_Choices_E02_02A|E02_02A_PictureWall_Choice4_DidntTherapyHelp_38A11CB562B7472B9F48C2EBAACFBB86": {
-"en": "Did therapy help?",
-"uk": "Терапія допомогла?"
-},
-"STB_Choices_E02_02A|E02_02A_PictureWall_Choice2_ButNotReally_5CB31A2172DF44AD964BE8B2C333A4DE": {
-"en": "Don't worry, I get it…",
-"uk": "Не хвилюйся, все ясно…"
-},
-"STB_Choices_E02_02A|E02_02A_PostItMoldyDresser__FairEnough_FA2C3D84E16746A8A33F5183D9F66110": {
-"en": "Fair enough",
-"uk": "Справедливо"
-},
-"STB_Choices_E02_02A|E02_02A_FurniturePostIt_ChoiceClean_Fine_27BB0A9F321A443CB2D57BDA59E0AE0C": {
-"en": "Fine",
-"uk": "Гаразд"
-},
-"STB_Choices_E02_02A|E02_02A_FurniturePostIt_Choice1_ForYourForestShack_1F70F8B570B34A6F8FAB3C51F0F1DBD2": {
-"en": "For your forest shack?",
-"uk": "Для твоєї лісової хатини?"
-},
-"STB_Choices_E02_02A|E02_02A_ChiefArgumentSisterVersionReact_Choice1_ThereMustBeAnExplanation_FCA8AE6E79494B11A34D3C10B55DDEF8": {
-"en": "He must have had reasons",
-"uk": "Мабуть, були причини"
-},
-"STB_Choices_E02_02A|E02_02A_PictureWall_Choice1_IDontWantThem_A3EB5A8E94FD4D5BBBDE89E26E71DDCF": {
-"en": "I don't want them",
-"uk": "Мені вони не потрібні"
-},
-"STB_Choices_E02_02A|E02_02A_Spiderwebs_Choice1_Gross_264EB1D83D35433B8ADFBABAA692F80E": {
-"en": "I hate spiders",
-"uk": "Ненавиджу павуків"
-},
-"STB_Choices_E02_02A|E02_02A_ChiefArgumentSisterVersionReact_Choice1_IDontKnow_EA90360093864DBFAB826150FEC33622": {
-"en": "I have no idea",
-"uk": "Без поняття"
-},
-"STB_Choices_E02_02A|E02_02A_WolfPee_Choice2_ISenseAStory_D9605B87B70A4893B48433D1979A158B": {
-"en": "I sense a story here…",
-"uk": "Тут явно є історія…"
-},
-"STB_Choices_E02_02A|E02_02A_ChiefArgumentSisterVersionReact_Choice2_IThoughtIRememberedMaryAnnCrying_F2C1CEE61815412A85A5F17DD5F7C974": {
-"en": "I thought I remembered Mary-Ann crying…",
-"uk": "Здається, Мері-Енн плакала…"
-},
-"STB_Choices_E02_02A|E02_02A_CarpetStain__IWasSoAfraidOfMaryAnn_914B8CC22C0D47078138CE79B3852807": {
-"en": "I was scared…",
-"uk": "Було страшно…"
-},
-"STB_Choices_E02_02A|E02_02A_PictureWall_Choice4_YouGettingTopSurgerySoon_D40013B15C244299AD9E005FB0BB1CE0": {
-"en": "I'm sorry about that",
-"uk": "Мені шкода"
-},
-"STB_Choices_E02_02A|E02_02A_OldCar_Choice1_YoudWasteYourTime_E37E57952B5D4ABFBF9FC372B795FDCB": {
-"en": "It's a waste of time",
-"uk": "Це марна трата часу"
-},
-"STB_Choices_E02_02A|E02_02A_EmptyPot_Choice3_ButItsEmpty_2064D3AE9D944E148977FECB4CD182BB": {
-"en": "It's empty",
-"uk": "Тут порожньо"
-},
-"STB_Choices_E02_02A|E02_02A_BarnDoorPartOne_ChoiceKey_JustOpenTheDoor_55979AE07F1A471F905965FB2C785088": {
-"en": "Just open the door",
-"uk": "Просто відчини двері"
-},
-"STB_Choices_E02_02A|E02_02A_DiningTable_FurnitureChoiceTable_Keep_29CD60DBB6CA47D9A7514D2625DD1BDF": {
-"en": "Keep",
-"uk": "Залишити"
-},
-"STB_Choices_E02_02A|E02_02A_FurniturePostIt_FurnitureChoice6_Keep_751AA1E4665D4A60A0C856C69BCB0020": {
-"en": "Keep",
-"uk": "Залишити"
-},
-"STB_Choices_E02_02A|E02_02A_PostItMoldyDresser_KeepOrTrash_Keep_12BA9865081B4F338F3B532B76FEE594": {
-"en": "Keep",
-"uk": "Залишити"
-},
-"STB_Choices_E02_02A|E02_02A_PostItStove_FurnitureChoice2_Keep_B30A97905786475DB69DBE805609F245": {
-"en": "Keep",
-"uk": "Залишити"
-},
-"STB_Choices_E02_02A|E02_02A_PostItTableChairs_FurnitureChoice3_Keep_1841F119911C4F3C94ADE6C594E12DFC": {
-"en": "Keep",
-"uk": "Залишити"
-},
-"STB_Choices_E02_02A|E02_02A_Guardrail_ChoiceThrow_Leave_0FA84AE8620A45DCAF81D9C029BCA66C": {
-"en": "Leave",
-"uk": "Вийти"
-},
-"STB_Choices_E02_02A|E02_02A_EmptyPot_Choice2_PreposterousAccusation_58FB549283B543A3ABE570FFD681AF35": {
-"en": "Liar!",
-"uk": "Брехня!"
-},
-"STB_Choices_E02_02A|E02_02A_MadeUpSandwiches_Choice1_AllOutOfPickles_79D870C74B22428D8050B2D136CC39DA": {
-"en": "No pickles, ketchup maybe?",
-"uk": "Без огірків, може, з кетчупом?"
-},
-"STB_Choices_E02_02A|E02_02A_BoGClues_PuzzleValidation_OnSecondThought_F06ADE6F6F144F65AC4C24069B8A3331": {
-"en": "On second thought…",
-"uk": "Хоча, якщо подумати…"
-},
-"STB_Choices_E02_02A|E02_02A_PuzzleSelectFuse_ChoiceFuseSlot1_Place15AmpFuse_774DDC536FE3487585D6D33731E97859": {
-"en": "Place 15 Amp fuse",
-"uk": "Вставити запобіжник 15 А"
-},
-"STB_Choices_E02_02A|E02_02A_PuzzleSelectFuse_ChoiceFuseSlot2_Place15AmpFuse_3CF8C295FA9D4613AA7CAB8562089DE8": {
-"en": "Place 15 Amp fuse",
-"uk": "Вставити запобіжник 15 А"
-},
-"STB_Choices_E02_02A|E02_02A_PuzzleSelectFuse_ChoiceFuseSlot3_Place15AmpFuse_559BADBFCB8C4ADA8B1AA50950F9FBA9": {
-"en": "Place 15 Amp fuse",
-"uk": "Вставити запобіжник 15 А"
-},
-"STB_Choices_E02_02A|E02_02A_PuzzleSelectFuse_ChoiceFuseSlot4_Place15AmpFuse_6F08B9F13EE54834B6656170CB3191F7": {
-"en": "Place 15 Amp fuse",
-"uk": "Вставити запобіжник 15 А"
-},
-"STB_Choices_E02_02A|E02_02A_PuzzleSelectFuse_ChoiceFuseSlot5_Place15AmpFuse_3DC5EC8DE1DA41D8A599AAA917290C1D": {
-"en": "Place 15 Amp fuse",
-"uk": "Вставити запобіжник 15 А"
-},
-"STB_Choices_E02_02A|E02_02A_PuzzleSelectFuse_ChoiceFuseSlot1_Place20AmpFuse_15A52700C0F944808CA346AC3E239950": {
-"en": "Place 20 Amp fuse",
-"uk": "Вставити запобіжник 20 А"
-},
-"STB_Choices_E02_02A|E02_02A_PuzzleSelectFuse_ChoiceFuseSlot2_Place20AmpFuse_FC1E495DE7484823B65B69493F088338": {
-"en": "Place 20 Amp fuse",
-"uk": "Вставити запобіжник 20 А"
-},
-"STB_Choices_E02_02A|E02_02A_PuzzleSelectFuse_ChoiceFuseSlot3_Place20AmpFuse_F4DBB75C572A474E9940D995B78D3125": {
-"en": "Place 20 Amp fuse",
-"uk": "Вставити запобіжник 20 А"
-},
-"STB_Choices_E02_02A|E02_02A_PuzzleSelectFuse_ChoiceFuseSlot4_Place20AmpFuse_FFB21B079D4946DDB0794C1FC48FE3A8": {
-"en": "Place 20 Amp fuse",
-"uk": "Вставити запобіжник 20 А"
-},
-"STB_Choices_E02_02A|E02_02A_PuzzleSelectFuse_ChoiceFuseSlot5_Place20AmpFuse_82D8D99C2C62494886DCFF765ECFCA22": {
-"en": "Place 20 Amp fuse",
-"uk": "Вставити запобіжник 20 А"
-},
-"STB_Choices_E02_02A|E02_02A_PuzzleSelectFuse_ChoiceFuseSlot1_Place30AmpFuse_70C22751B4A54AD68DFCE44BC45EA101": {
-"en": "Place 30 Amp fuse",
-"uk": "Вставити запобіжник 30 А"
-},
-"STB_Choices_E02_02A|E02_02A_PuzzleSelectFuse_ChoiceFuseSlot2_Place30AmpFuse_9462EB4401AF4D39B070B7D628747378": {
-"en": "Place 30 Amp fuse",
-"uk": "Вставити запобіжник 30 А"
-},
-"STB_Choices_E02_02A|E02_02A_PuzzleSelectFuse_ChoiceFuseSlot3_Place30AmpFuse_595B810605AE4E72820C866F6361D4E6": {
-"en": "Place 30 Amp fuse",
-"uk": "Вставити запобіжник 30 А"
-},
-"STB_Choices_E02_02A|E02_02A_PuzzleSelectFuse_ChoiceFuseSlot4_Place30AmpFuse_7BA939F71FFB477FAB01B60C0ADC097E": {
-"en": "Place 30 Amp fuse",
-"uk": "Вставити запобіжник 30 А"
-},
-"STB_Choices_E02_02A|E02_02A_PuzzleSelectFuse_ChoiceFuseSlot5_Place30AmpFuse_FC90FED37EA3486E8AD2A02C347D25E1": {
-"en": "Place 30 Amp fuse",
-"uk": "Вставити запобіжник 30 А"
-},
-"STB_Choices_E02_02A|E02_02A_Spiderwebs_Choice1_AreYouCooingAtASpider_99225944DD1F48F7B651E0154E3F69B9": {
-"en": "Really?…",
-"uk": "Справді?…"
-},
-"STB_Choices_E02_02A|E02_02A_Aquarium_Choice1_RememberThatSparrow_291AB98D906942BFAFAE6AD76EEA7617": {
-"en": "Remember that sparrow?",
-"uk": "Пам’ятаєш того горобчика?"
-},
-"STB_Choices_E02_02A|E02_02A_DiningTable_FurnitureChoiceTable_Donate_162CCC9CEC144DC79572F512A0E74355": {
-"en": "Sell",
-"uk": "Продати"
-},
-"STB_Choices_E02_02A|E02_02A_DiningTable_FurnitureChoiceTable_Sell_52754144BBA34EB89FE23B8E76760B2A": {
-"en": "Sell",
-"uk": "Продати"
-},
-"STB_Choices_E02_02A|E02_02A_PostItTableChairs_FurnitureChoice3_Sell_42AA2472F06D433C941004C619A0E343": {
-"en": "Sell",
-"uk": "Продати"
-},
-"STB_Choices_E02_02A|E02_02A_FurniturePostIt_ChoiceClean_Now_8AE4084472934B5B8BE3ADDFEA0282E1": {
-"en": "Seriously?",
-"uk": "Серйозно?"
-},
-"STB_Choices_E02_02A|E02_02A_Aquarium_Choice1_SheLovedAnimals_011FDCBA802B4D1C8A45A3240FEF5552": {
-"en": "She loved animals.",
-"uk": "Вона любила тварин."
-},
-"STB_Choices_E02_02A|E02_02A_GunMount_FishermanReaction_HeSeemedSoSad_D87AF76257C046CB8B99B1FADCA19819": {
-"en": "Something got to him",
-"uk": "Щось його дістало"
-},
-"STB_Choices_E02_02A|E02_02A_PictureWall_Choice3_ThankGodForSecondPuberty_5A0FB89A2957460992D6AB71D1AB29D0": {
-"en": "Thank god for second puberty!",
-"uk": "Дякую другому пубертату!"
-},
-"STB_Choices_E02_02A|E02_02A_CarpetStain_CarpetStainReply_ThatWouldBeMine_2E89BFA76D9C454697F0D9515FB2D10B": {
-"en": "That would be mine.",
-"uk": "Це було б моє."
-},
-"STB_Choices_E02_02A|E02_02A_GunMount_FishermanReaction_CmonStopThat_B72F5375FF6B47108A200383C6A166D8": {
-"en": "That's not cool",
-"uk": "Це негарно"
-},
-"STB_Choices_E02_02A|E02_02A_PictureWall_Choice1_TheyreHappyMemories_DA66DD833C5F4662832E5D9182760875": {
-"en": "They're happy memories",
-"uk": "Це щасливі спогади"
-},
-"STB_Choices_E02_02A|E02_02A_Guardrail_ChoiceThrow_ThrowAtPaperPlane_25367D84461547D4B563E32306C3F731": {
-"en": "Throw at Paper Plane",
-"uk": "Кинути в літачок"
-},
-"STB_Choices_E02_02A|E02_02A_Guardrail_ChoiceThrow_ThrowAtTyler_7309AA9AC8FB4EF8B235DC100F1001C7": {
-"en": "Throw at Tyler",
-"uk": "Кинути в Тайлера"
-},
-"STB_Choices_E02_02A|E02_02A_FurniturePostIt_FurnitureChoice7_TooBig_A54046BC35544CFA8727BE4D761AD356": {
-"en": "Too big for city life",
-"uk": "Для міста замалий розмах"
-},
-"STB_Choices_E02_02A|E02_02A_DiningTable_FurnitureChoiceTable_Throw_6454A5EA34DA4866825B226757F1B20D": {
-"en": "Trash",
-"uk": "Викинути"
-},
-"STB_Choices_E02_02A|E02_02A_FurniturePostIt_FurnitureChoice6_Trash_293F8025A2F6430D910E927F2D971681": {
-"en": "Trash",
-"uk": "Викинути"
-},
-"STB_Choices_E02_02A|E02_02A_PostItMoldyDresser_KeepOrTrash_Trash_4ADDE919EFB54D6B8B0C24D20261BCEB": {
-"en": "Trash",
-"uk": "Викинути"
-},
-"STB_Choices_E02_02A|E02_02A_PostItTableChairs_FurnitureChoice3_Donate_A885AB6D6D19441580F5D144B87D2AF1": {
-"en": "Trash",
-"uk": "Викинути"
-},
-"STB_Choices_E02_02A|E02_02A_PostItMoldyDresser__WeCouldCleanItUp_A7E07AD7051D43049C2302662675C5D9": {
-"en": "We could clean it up",
-"uk": "Можна це прибрати"
-},
-"STB_Choices_E02_02A|E02_02A_PictureWall_Choice3_WereSoLittle_5F333F9650D740479AD6DCBB739A4512": {
-"en": "We're so little.",
-"uk": "Ми такі маленькі."
-},
-"STB_Choices_E02_02A|E02_02A_FurniturePostIt_FurnitureChoice4_UnlessYouWantIt_FFDCD0B11374439388BDBD613FE42230": {
-"en": "What about you?",
-"uk": "А ти?"
-},
-"STB_Choices_E02_02A|E02_02A_WolfPee_Choice2_WhyIsThereWolfPeeInOurGarage_249E48C6D8CA4DCCAF9693CD5B207827": {
-"en": "What's it doing here?!",
-"uk": "Що воно тут робить?!"
-},
-"STB_Choices_E02_02A|E02_02A_BarnDoorPartOne_ChoiceChores_WhatsWrongWithTheBox_1BB02A03AB7D4BBCA09069BE232E7E92": {
-"en": "What's wrong with the fuse box?",
-"uk": "Що не так зі щитком?"
-},
-"STB_Choices_E02_02A|E02_02A_EmptyPot_Choice2_WhateverYouSayHorseFace_70E62D89EFD941DE80CD76D6A896AEE4": {
-"en": "Whatever you say",
-"uk": "Як скажеш"
-},
-"STB_Choices_E02_02A|E02_02A_MadeUpSandwiches_Choice1_ErhGross_D44EB4B9E9F54AADB60DA82D52B723A0": {
-"en": "Why'd you remind me?",
-"uk": "Навіщо це нагадувати?"
-},
-"STB_Choices_E02_02A|E02_02A_FurniturePostIt_FurnitureChoice4_Yes_C7CEA25763F2420DA0B4D4F986FB21B9": {
-"en": "Yes",
-"uk": "Так"
-},
-"STB_Choices_E02_02A|E02_02A_FurniturePostIt_Choice1_YouSureAboutThat_287CAF6D4CEE4ED58C644E9B21BCE7F8": {
-"en": "You like the mold smell?",
-"uk": "Тобі подобається запах цвілі?"
-},
-"STB_Choices_E02_02A|E02_02A_BarnDoorPartOne_ChoiceChores_YouDidALotAroundHere_2D299F764338418C80824428E0D07CFA": {
-"en": "You really helped Mary-Ann",
-"uk": "Ти дуже допомагаєш Мері-Енн"
-},
-"STB_Choices_E02_02A|E02_02A_BarnDoorPartOne_ChoiceKey_YouStillHaveOurKeys_7CE56E4B09CC42A89C70A19483C7729F": {
-"en": "You still have our keys?!",
-"uk": "У тебе досі є наші ключі?!"
-},
-"STB_Choices_E02_02A|E02_02A_PictureWall_Choice3_YouStillStruggleWithThat_2A194FB50E3742BE876143282251EC2F": {
-"en": "You still struggle with that?",
-"uk": "Тебе це досі мучить?"
-},
-"STB_Choices_E02_02A|E02_02A_CarpetStain__YoureNoBetter_5971AEE611C94EB4B84CFC843B8F6D6B": {
-"en": "You were no better!",
-"uk": "Ти не краще!"
-},
-"STB_Choices_E02_02A|E02_02A_EmptyPot_Choice3_YoureADork_A1858F2178444D438ECE89FA138EF040": {
-"en": "You're no wizard",
-"uk": "Чарівник із тебе ніякий"
-},
-"STB_Choices_E02_02A|E02_02A_EmptyPot_Choice1_YoureWelcomeToCheck_C9CEA5BE7D744AD6B7EE262008FA31C0": {
-"en": "You're welcome to check",
-"uk": "Можеш перевірити"
-},
-"STB_Choices_E02_02A|E02_02A_EmptyPot_Choice1_YourWhatNow_FCBCCBFA953F46E695A35EDB47CFE781": {
-"en": "Your what now?",
-"uk": "Твій хто?"
-},
-"STB_Choices_E02_03A|E02_03A_MoodInspector__AboutTheHouseSale_5228B4081D5A4015BACC346930043190": {
-"en": "About the house sale…",
-"uk": "Щодо продажу будинку…"
-},
-"STB_Choices_E02_03A|E02_03A_MoodInspector__AboutTheHouseSale_A76444580A4441E2A7A65BD511F7B831": {
-"en": "About the house sale…",
-"uk": "Щодо продажу будинку…"
-},
-"STB_Choices_E02_03A|E02_03A_MoodInspector__AboutTheHouseSale_BF43AFD647C34243AA4C0A6896B8BB77": {
-"en": "About the house sale…",
-"uk": "Щодо продажу будинку…"
-},
-"STB_Choices_E02_03A|E02_03A_PhoneCall__AcceptTheAppointment_29BAEB6F39074F538B552CA5B516C440": {
-"en": "Accept The appointment",
-"uk": "Прийти на зустріч"
-},
-"STB_Choices_E02_03A|E02_03A_MoodInspector__AreYouGonnaSulkAllDay_FEAEE4DE980644BB80C5B1C1F9A27C9F": {
-"en": "Are you gonna sulk all day?",
-"uk": "Цілий день дутимешся?"
-},
-"STB_Choices_E02_03A|E02_03A_MoodInspector__CallMichael_9BE9235FE7E0410B83DFF5A49BC69127": {
-"en": "Call Michael?",
-"uk": "Подзвонити Майклу?"
-},
-"STB_Choices_E02_03A|E02_03A_MoodInspector__ComeOnHelpMeOut_09D7ED03258E4E2EAC69BAF0C02EC818": {
-"en": "Come on, help me out…",
-"uk": "Ну ж бо, допоможи…"
-},
-"STB_Choices_E02_03A|E02_03A_MoodInspector__ComeOnHelpMeOut_D1454EA12A294401AD70E01940DA5F04": {
-"en": "Come on, help me out…",
-"uk": "Ну ж бо, допоможи…"
-},
-"STB_Choices_E02_03A|E02_03A_MoodInspector__DidntKnowYouWereALoner_6E84192C0602403E9610B62815FE797B": {
-"en": "Didn't know you were a loner",
-"uk": "Не знала, що ти одинак"
-},
-"STB_Choices_E02_03A|E02_03A_MoodInspector__EddyWarnedMeAboutYouComingBack_7B8AACBA13634056A8C01C04290BA280": {
-"en": "Eddy warned me about this",
-"uk": "Едді мене про це попереджав"
-},
-"STB_Choices_E02_03A|E02_03A_BackToCar__HellSayHesBusy_D63E10D839B64E94929EA53449C2FB43": {
-"en": "He'll say he's too busy",
-"uk": "Скаже, що зайнятий"
-},
-"STB_Choices_E02_03A|E02_03A_BackToCar__HesOverprotective_B44A3E2AEED44CA58D70D0E36BDB65FE": {
-"en": "He's overprotective",
-"uk": "Він надто опікується"
-},
-"STB_Choices_E02_03A|E02_03A_MoodInspector__ILikeThisViewOfOurHometown_7C9BD959B7BC4DEBA3C9F1313D398DB3": {
-"en": "I like this view",
-"uk": "Мені подобається цей краєвид"
-},
-"STB_Choices_E02_03A|E02_03A_PhoneCall__RefuseTheAppointment_8FDD73CEB16F4B6FA059DCAD732D12EC": {
-"en": "It's not the right time",
-"uk": "Зараз не час"
-},
-"STB_Choices_E02_03A|E02_03A_PhoneCall__AcceptTheAppointment_B9968D27B08A47A6801D8357EBEA6569": {
-"en": "Let's do it",
-"uk": "Зробімо це"
-},
-"STB_Choices_E02_03A|E02_03A_MoodInspector__NeverMind_E6C044720E144BF380F23E755D14345F": {
-"en": "Never mind…",
-"uk": "Забудь…"
-},
-"STB_Choices_E02_03A|E02_03A_PlayingSnowReact__NoOneElseCouldPlayWithUs_73DC37D625AC455BBA2133CB628DC584": {
-"en": "No one else could play with us",
-"uk": "Більше ніхто не міг із нами гратися"
-},
-"STB_Choices_E02_03A|E02_03A_MoodInspector__ReallyWannaLiveInTheWild_7D6784B3013E48098D290599056D76EE": {
-"en": "Really wanna live in the wild?",
-"uk": "Справді хочеш жити в глушині?"
-},
-"STB_Choices_E02_03A|E02_03A_PhoneCall__RefuseTheAppointment_A59300F92ADC4E35B159BF017976BF61": {
-"en": "Refuse The appointment",
-"uk": "Відмовитися від зустрічі"
-},
-"STB_Choices_E02_03A|E02_03A_ArrivalViewpoint__ShehadabuyerbutIsaidnoLie_F7299410DE7F4B53B1396551BF4FE131": {
-"en": "She had a buyer but I said no. (Lie)",
-"uk": "У неї був покупець, але я кажу «ні». (Брехня)"
-},
-"STB_Choices_E02_03A|E02_03A_ArrivalViewpoint__ShellShowTheHouseToABuyer_4DD0C6204EC74227870E4AB0777F0963": {
-"en": "She'll show the house to a buyer.",
-"uk": "Вона покаже будинок покупцю."
-},
-"STB_Choices_E02_03A|E02_03A_MoodInspector__ThatWeWouldntGetEachOther_D83799A0659F41FD9CC66B8BE73928B7": {
-"en": "That we wouldn't get along",
-"uk": "Що ми не поладнаємо"
-},
-"STB_Choices_E02_03A|E02_03A_MoodInspector__ThatReallyWhatYouThink_5F77D35B992647A1A8E7ED64F7E8C893": {
-"en": "That's what you think?",
-"uk": "Отже, ти так думаєш?"
-},
-"STB_Choices_E02_03A|E02_03A_MoodInspector__WannaLeave_55918B4F80C84873B1AEEC7830D6E256": {
-"en": "Wanna leave?",
-"uk": "Хочеш піти?"
-},
-"STB_Choices_E02_03A|E02_03A_PlayingSnowReact__WeLookedLikeTinyFreaks_DF355C50957B43BF8E5C7BB24362DA4A": {
-"en": "We looked like little freaks",
-"uk": "Ми були як малі диваки"
-},
-"STB_Choices_E02_03A|E02_03A_MoodInspector__WhosGonnaVisitYou_5B26AB2CF9F14BE39F98F487712E354C": {
-"en": "Who's gonna visit you?",
-"uk": "Хто тебе провідуватиме?"
-},
-"STB_Choices_E02_03A|E02_03A_MoodInspector__BONDYouGonnaSulkAllDay_B2660877487A4060AC21A3C14D6DEAD8": {
-"en": "You gonna sulk all day?",
-"uk": "Цілий день дутимешся?"
-},
-"STB_Choices_E02_03A|E02_03A_MoodInspector__YouJustShutPeopleOut_5296735AC8984921AA63034C5223BDA9": {
-"en": "You shut people out",
-"uk": "Ти відгороджуєшся від людей"
-},
-"STB_Choices_E02_03A|E02_03A_MoodInspector__ReallyWannaLiveInTheWild_D9275A18DCCF420F95AC132F427536C7": {
-"en": "You still wanna live in the wild?",
-"uk": "Досі хочеш жити в глушині?"
-},
-"STB_Choices_E02_03A|E02_03A_MoodInspector__YouStillWannaLiveInTheWild_5AE63B78C8F14D15A3620BCA9615DEC5": {
-"en": "You still wanna live in the wild?",
-"uk": "Досі хочеш жити в глушині?"
-},
-"STB_Choices_E02_04A|E02_04A_ChiefDismissal_ChoiceTone_TalkedToGreggsWereHereForOurCaseFile_A75503985E434C51B1DB50C6C7E7E884": {
-"en": "(Talked to Greggs) We're here for our case file.",
-"uk": "(Після розмови з Ґреґґсом) Ми по нашу справу."
-},
-"STB_Choices_E02_04A|E02_04A_LookingForRefBox_RefOne_ReferenceNumber_854032506B1843098680D945DBC81904": {
-"en": "About that file number?",
-"uk": "Щодо номера справи…"
-},
-"STB_Choices_E02_04A|E02_04A_LookingForRefBox_RefTwo_ReferenceNumber_03D951AA10F54CA4B8938919C9D9156B": {
-"en": "About that file number?",
-"uk": "Щодо номера справи…"
-},
-"STB_Choices_E02_04A|E02_04A_TalkPoliceWoman_HubCasualConvo_TheJCE_6F4820B9D25D4F7D9A99DD4BC6481EC8": {
-"en": "About the JCE…",
-"uk": "Щодо JCE…"
-},
-"STB_Choices_E02_04A|E02_04A_TalkPoliceMan_CasualConvo_Actually_BD29D8640FEF47E4A71D7FF5BD36B2D5": {
-"en": "Access to Mary-Ann's file?",
-"uk": "Доступ до справи Мері-Енн?"
-},
-"STB_Choices_E02_04A|E02_04A_ExitBrother_LeavingExcuseOne_StayInside_4B0A873E00BA4210993E8E0C38430833": {
-"en": "Actually no",
-"uk": "Власне, ні"
-},
-"STB_Choices_E02_04A|E02_04A_PoliceWomanSisterChat__ActuallyImOskar_91CD8CB09A114E5DBE170EB344F55411": {
-"en": "Actually, it's Bernard",
-"uk": "Власне, це Бернард"
-},
-"STB_Choices_E02_04A|E02_04A_TalkPoliceMan__Actually_D022FA8622D344E6A767A65C063C8BBD": {
-"en": "Actually…",
-"uk": "Власне…"
-},
-"STB_Choices_E02_04A|E02_04A_ChiefApology__AlrightButOneStepAtATime_B90057B6E0144F4889BC3E615E6E0508": {
-"en": "Alright. But one step at a time.",
-"uk": "Гаразд. Але крок за кроком."
-},
-"STB_Choices_E02_04A|E02_04A_ChiefApology__Alyson_1B92FF3A1875480899CDF2C576CBB464": {
-"en": "Alyson?",
-"uk": "Елісон?"
-},
-"STB_Choices_E02_04A|E02_04A_AccessDoorLocked__AnyIdea_BDC1673CAAED40CB87B8B6E717C22F2D": {
-"en": "Any Idea?",
-"uk": "Є ідеї?"
-},
-"STB_Choices_E02_04A|E02_04A_FindingAnotherWayUp_BrotherPlan_FiredrillNote_A569119A20DF41FCBF0D9AEE27F38282": {
-"en": "Any fire exits?",
-"uk": "Є пожежні виходи?"
-},
-"STB_Choices_E02_04A|E02_04A_TalkPoliceManDynDial__Apparently_CFC8BAABEEBB4E2DBDDB6B1433E1A148": {
-"en": "Apparently.",
-"uk": "Схоже на те."
-},
-"STB_Choices_E02_04A|E02_04A_TalkPoliceMan__Apparently_0E8B292FFB254EC89EAAB55FAA66D6AC": {
-"en": "Apparently.",
-"uk": "Схоже на те."
-},
-"STB_Choices_E02_04A|E02_04A_AfterDismissalTwins_ChoiceObjective_ArchiveRoom_63BEE23BB379459F912F0A3A2EB6D55E": {
-"en": "Archive Room",
-"uk": "Архів"
-},
-"STB_Choices_E02_04A|E02_04A_AfterDismissalTwins_ChoiceObjective_ArchiveRoom_AB7A3E563E31482F869632BEA6F21BED": {
-"en": "Archive Room",
-"uk": "Архів"
-},
-"STB_Choices_E02_04A|E02_04A_CaughtByChief__Assertive_29B933AF7D6C463E86BA2B2DAE3DC384": {
-"en": "Are you kidding me?!",
-"uk": "Ви знущаєтеся?!"
-},
-"STB_Choices_E02_04A|E02_04A_BuildingMap__BackToSquareOne_584B6DA05801480B80ABFAFCBF5CAF1C": {
-"en": "Back to square one.",
-"uk": "Знову на старті."
-},
-"STB_Choices_E02_04A|E02_04A_ChiefApology__Bullshit_BCAA030DFEA84B5087539699063E5749": {
-"en": "Bullshit!",
-"uk": "Маячня!"
-},
-"STB_Choices_E02_04A|E02_04A_AccessDoorLocked__CanYouHumTheTuneAgain_E1E793A7DA96428799ACD67483E1A4B5": {
-"en": "Can you hum the tune again?",
-"uk": "Можеш ще раз наспівати?"
-},
-"STB_Choices_E02_04A|E02_04A_TalkPoliceWoman_DelosReply_CantWaitToLeave_2D4238085FD84F32A939AC5DFC849A3C": {
-"en": "Can't wait to leave",
-"uk": "Не терпиться поїхати"
-},
-"STB_Choices_E02_04A|E02_04A_FindingAnotherWayUp_BrotherPlan_MapOfTheBuilding_724CA474E9E34699A34BE677BDEC14F3": {
-"en": "Check the building map?",
-"uk": "Глянути план будівлі?"
-},
-"STB_Choices_E02_04A|E02_04A_TalkPoliceWoman_HubCasualConvo_PoliceWork_50A35E1784AD4D39AA94B7B58971C839": {
-"en": "Do you like being a cop?",
-"uk": "Тобі подобається служити в поліції?"
-},
-"STB_Choices_E02_04A|E02_04A_TalkPoliceWoman_JLCReply_HowIsThatTakenAroundHere_C56A3F3D5E214A899DF2016FEC5BE05A": {
-"en": "Do your colleagues know?",
-"uk": "Твої колеги знають?"
-},
-"STB_Choices_E02_04A|E02_04A_EmailReaction__DoesHeSupportTom_C8A05391A8DB4C88A03F69D9D67A45A1": {
-"en": "Does Eddy support him?",
-"uk": "Едді його підтримує?"
-},
-"STB_Choices_E02_04A|E02_04A_TalkPoliceWoman_FuturePlans_DreamingOfDenali_E8F022A509694427ACB158FDDCC1E2F5": {
-"en": "Dreaming of Denali",
-"uk": "Мрії про Деналі"
-},
-"STB_Choices_E02_04A|E02_04A_SearchRequest__EddyBrownSocial_2363DC784045485DA1AA59EFE4E6F171": {
-"en": "Eddy Brown Social",
-"uk": "Соцмережі Едді Брауна"
-},
-"STB_Choices_E02_04A|E02_04A_AfterDismissalTwins_ChoiceObjective_EddysOffice_365D035D893D47029512AC9DCAF72037": {
-"en": "Eddy's office",
-"uk": "Кабінет Едді"
-},
-"STB_Choices_E02_04A|E02_04A_AfterDismissalTwins_ChoiceObjective_EddysOffice_EC6F76AB17E249FBA91E49C97484D80D": {
-"en": "Eddy's office",
-"uk": "Кабінет Едді"
-},
-"STB_Choices_E02_04A|E02_04A_ChiefDismissal_ChoiceToneTwo_FineWellWait_7E61C7A17D514EF49389F4212E7BCE1B": {
-"en": "Fine. We'll wait.",
-"uk": "Гаразд. Ми почекаємо."
-},
-"STB_Choices_E02_04A|E02_04A_SearchRequest__Fireweed_D5FC76E52AC8476BA049F0C86C074BB2": {
-"en": "Fireweed",
-"uk": "Fireweed"
-},
-"STB_Choices_E02_04A|E02_04A_SisterPressureBarks_StallingChiefTwo_GetHimIntoHisOffice_7516235C0A1F47B4B1406430BD177078": {
-"en": "Get him into his office",
-"uk": "Заманити його в кабінет"
-},
-"STB_Choices_E02_04A|E02_04A_LookingForRefBox_RefOne_GiveMeAMinute_EE31C69C60CF487D9734D23946F44D93": {
-"en": "Give me a minute",
-"uk": "Дайте хвилинку"
-},
-"STB_Choices_E02_04A|E02_04A_ChiefDismissal_ChoicePaperwork_GotBetterThingsToDo_ACE722FE152E46DB8D84A78795B68233": {
-"en": "Got better things to do?",
-"uk": "Немає цікавіших справ?"
-},
-"STB_Choices_E02_04A|E02_04A_ExitBrother_LeavingExcuseOne_Leaving_76B1C51DA6AD41E280D2D76F67F9ED77": {
-"en": "Gotta get going",
-"uk": "Мушу йти"
-},
-"STB_Choices_E02_04A|E02_04A_TalkPoliceMan_VisitReason_GottaGetGoing_6D1FD28CFE574F58A98116C58ACFF515": {
-"en": "Gotta get going",
-"uk": "Мушу йти"
-},
-"STB_Choices_E02_04A|E02_04A_FindingAnotherWayUp_BrotherPlan_Greggs_F3FFE52472E547D7885CE8D15FE2C1FF": {
-"en": "Greggs mentioned something",
-"uk": "Ґреґґс дещо згадує"
-},
-"STB_Choices_E02_04A|E02_04A_TalkPoliceWoman_DelosReply_HappyToBeBack_5E133D54871440519573275956AE0753": {
-"en": "Happy to see Alyson",
-"uk": "Радий бачити Елісон"
-},
-"STB_Choices_E02_04A|E02_04A_TalkPoliceWoman_FuturePlans_HardToPlanAnything_EC00F81ACA1948899CA1B7F078AB29D7": {
-"en": "Hard to plan anything",
-"uk": "Важко щось планувати"
-},
-"STB_Choices_E02_04A|E02_04A_AfterDismissalTwins_ChoiceNotAngry_HeKeepsLying_7A014580A172446A8EDDE8555BFC95AA": {
-"en": "He keeps lying!",
-"uk": "Він і далі бреше!"
-},
-"STB_Choices_E02_04A|E02_04A_EmailReaction__Figures_40CEF008E44A46AEBE91807CAEC72FEA": {
-"en": "He wants the police vote, huh?",
-"uk": "Йому потрібні голоси поліції, га?"
-},
-"STB_Choices_E02_04A|E02_04A_PoliceWomanSisterChat__Hello_69147F6BFC5247D58D428849D628D7E6": {
-"en": "Hello!",
-"uk": "Привіт!"
-},
-"STB_Choices_E02_04A|E02_04A_TalkPoliceWoman_JCEReaction_Why_8539F3B1A09240EC9A832F4827396203": {
-"en": "How come?",
-"uk": "Чому так?"
-},
-"STB_Choices_E02_04A|E02_04A_AccessDoorLocked__HowDidThatTuneGo_892037497E534436B69464A16A386540": {
-"en": "How did that tune go?",
-"uk": "Як там та мелодія?"
-},
-"STB_Choices_E02_04A|E02_04A_TalkPoliceWoman_JLCReply_HowIsThatTakenAroundHere_4E069B2F76EC4AFDAE641406BF0685CA": {
-"en": "How is that taken around here?",
-"uk": "Як тут до цього ставляться?"
-},
-"STB_Choices_E02_04A|E02_04A_ChiefDismissal_ChoicePaperwork_HowLongExactly_6F8248D6B2C947EFACA6C0B65AFBD0F4": {
-"en": "How long exactly?",
-"uk": "Скільки саме?"
-},
-"STB_Choices_E02_04A|E02_04A_TalkPoliceMan_CasualConvo_BusyDay_E28B9D126E394830AB8BB8AE4CFB9B5B": {
-"en": "How's your day?",
-"uk": "Як минає день?"
-},
-"STB_Choices_E02_04A|E02_04A_TalkPoliceWoman_JCEReaction_IdBeTerrifiedToo_A72C441B131B46BF85B4A10A6686AD7C": {
-"en": "I can relate",
-"uk": "Мені це знайоме"
-},
-"STB_Choices_E02_04A|E02_04A_TalkPoliceWoman_FireweedReply_ILovedWorkingWithThoseKids_50EC8AF193B247DC98B7ADD2CD4A0EBF": {
-"en": "I loved working with those kids",
-"uk": "Мені подобалося працювати з тими дітьми"
-},
-"STB_Choices_E02_04A|E02_04A_TalkPoliceWoman_FireweedReply_ILovedWorkingWithThoseKids_BBD2EBEA8D5D4165AD908ECD71DC2F74": {
-"en": "I loved working with those kids.",
-"uk": "Мені подобалося працювати з тими дітьми."
-},
-"STB_Choices_E02_04A|E02_04A_ExitBrother_LeavingExcuseOne_CigBreak_1E636D2E14654B19B3151B323D75EE5B": {
-"en": "I need a smoke",
-"uk": "Треба покурити"
-},
-"STB_Choices_E02_04A|E02_04A_TalkChiefAfterApology__ISawTheFireweedInvoice_4A794D658FD44692AD1AF3E108539623": {
-"en": "I saw the Fireweed invoice",
-"uk": "Мені трапляється рахунок із Fireweed"
-},
-"STB_Choices_E02_04A|E02_04A_TalkPoliceWoman_FireweedReply_IShouldGo_095EB3B2B44846169E7B2CD9269E2F18": {
-"en": "I should go",
-"uk": "Мені пора"
-},
-"STB_Choices_E02_04A|E02_04A_TalkChiefAfterApology__IShouldApologizeToo_0B5A8EA83FBB410C88C773306E803B38": {
-"en": "I wanna apologize",
-"uk": "Хочу вибачитися"
-},
-"STB_Choices_E02_04A|E02_04A_TalkChiefAfterApology__WillSeeYouAround_0BCFB3AEB5C540F2AD1823A000C733C8": {
-"en": "I'll see you around…",
-"uk": "Побачимося…"
-},
-"STB_Choices_E02_04A|E02_04A_BuildingMap__WereSurroundedByCops_D1715BDDEA184AE9B3EFB66A275EF672": {
-"en": "I'm a bad actor",
-"uk": "Актор із мене поганий"
-},
-"STB_Choices_E02_04A|E02_04A_SisterPressureBarks_StallingChiefOne_ImComingOut_426E2F260C594B41844E698BB38F52F0": {
-"en": "I'm coming out",
-"uk": "Я зізнаюся"
-},
-"STB_Choices_E02_04A|E02_04A_PoliceWomanSisterChat__ImNotHovering_CD2D9FFFD13B4D48A6AFABC119533C3E": {
-"en": "I'm not hovering!",
-"uk": "Я не стою над душею!"
-},
-"STB_Choices_E02_04A|E02_04A_ExitBrother_LeavingExcuseTwo_Dunno_F4A231FB9A1E4B8D97B00644357FE685": {
-"en": "I'm not sure",
-"uk": "Важко сказати"
-},
-"STB_Choices_E02_04A|E02_04A_AfterDismissalTwins__ImNotWaitingAround_D56F32FE5DF242ABA1892CC16BF1262E": {
-"en": "I'm not waiting around.",
-"uk": "Я не чекатиму."
-},
-"STB_Choices_E02_04A|E02_04A_ChiefApology__ImSorryItsNotThatEasy_52317B2492C84320839E54EBD1A60797": {
-"en": "I'm sorry. It's not that easy.",
-"uk": "Вибач. Це не так просто."
-},
-"STB_Choices_E02_04A|E02_04A_TalkPoliceMan_VisitReasonTwo_InformationAboutRecords_23860A54E9724041BE9EF14F4020509C": {
-"en": "Information about records",
-"uk": "Відомості про архіви"
-},
-"STB_Choices_E02_04A|E02_04A_BuildingMap__IsntThereAKeyThatOpensIt_CFA15172DD83430881B506837E02025F": {
-"en": "Isn't there a key that opens it?",
-"uk": "Хіба немає ключа, який це відчиняє?"
-},
-"STB_Choices_E02_04A|E02_04A_PersonalCorrespondance_SummerProgram_ItSaysHereBrownDeclinedYourAcceptance_4D54E7A315714FE7ACA80066098DDB2C": {
-"en": "It says here Brown declined your acceptance.",
-"uk": "Тут сказано, що Браун відхиляє твою заяву."
-},
-"STB_Choices_E02_04A|E02_04A_TalkPoliceWoman_FireweedReply_ItWasntMuch_86480DBBE024476DBD52223D05A6999D": {
-"en": "It was tough work",
-"uk": "Робота була важка"
-},
-"STB_Choices_E02_04A|E02_04A_TalkPoliceWoman_FireweedReply_ItWasntMuch_41444B42DE8C4A53BA87095402DD9509": {
-"en": "It wasn't much.",
-"uk": "Нічого особливого."
-},
-"STB_Choices_E02_04A|E02_04A_LookingForRefBox_RefTwo_ItdBeEasierWithYouHere_E16F01CE438A4B58B1931C3550350E5B": {
-"en": "It'd be easier with you here",
-"uk": "З тобою тут було б легше"
-},
-"STB_Choices_E02_04A|E02_04A_TalkPoliceMan_FirstMeetingTwo_Thanks_12AF8A80C9F2433AA4CC835251BC9E65": {
-"en": "It's been a while",
-"uk": "Давно не бачилися"
-},
-"STB_Choices_E02_04A|E02_04A_AfterDismissalTwins_ChoiceAngry_ItsHim_9C1F2703E06C4BB795647754C2A73B8F": {
-"en": "It's him!",
-"uk": "Це він!"
-},
-"STB_Choices_E02_04A|E02_04A_TalkPoliceWoman_JLCReply_JLC_9B37D8C8732D4ECC95AD6CAE5F145944": {
-"en": "JLC?",
-"uk": "JLC?"
-},
-"STB_Choices_E02_04A|E02_04A_ChiefCar__PlantIncriminatingProof_3A40C08A5D1F41339423872ABE6018DE": {
-"en": "Just curious",
-"uk": "Просто цікаво"
-},
-"STB_Choices_E02_04A|E02_04A_Entering_ChoiceOfficeStart_JustHelpMe_12156532834148FFA5C859A9D755B29B": {
-"en": "Just help me.",
-"uk": "Просто допоможи."
-},
-"STB_Choices_E02_04A|E02_04A_ChiefApology__JustLikeThatHuh_7A0208CA79C3495F86BE8758F7B307F7": {
-"en": "Just like that, huh?",
-"uk": "Отак просто, га?"
-},
-"STB_Choices_E02_04A|E02_04A_ChiefApology__JustLikeThatHuh_E5FE6FEA300549A3922354494CA6870B": {
-"en": "Just like that, huh?",
-"uk": "Отак просто, га?"
-},
-"STB_Choices_E02_04A|E02_04A_Entering_ChoiceOfficeStart_KeepWatchThen_B28C3EB72D43417B84D72C800AF6BA92": {
-"en": "Keep watch, then.",
-"uk": "Тоді вартуй."
-},
-"STB_Choices_E02_04A|E02_04A_Diversions__LetsDoIt_28BE2D4B6A1340F983495BF7B64443D6": {
-"en": "Let's do it.",
-"uk": "Зробімо це."
-},
-"STB_Choices_E02_04A|E02_04A_Diversions__LetsDoIt_64EC11FB01FC4C77A78F34D38F8F4163": {
-"en": "Let's do it.",
-"uk": "Зробімо це."
-},
-"STB_Choices_E02_04A|E02_04A_Diversions__LetsDoIt_725C0B229CBE4D179591D19AB28FC81E": {
-"en": "Let's do it.",
-"uk": "Зробімо це."
-},
-"STB_Choices_E02_04A|E02_04A_Diversions__LetsDoIt_DB12C5709240403EA303058A144C681B": {
-"en": "Let's do it.",
-"uk": "Зробімо це."
-},
-"STB_Choices_E02_04A|E02_04A_CaughtByChief__Conciliatory_854874EF94FD4A1C880F442DDD7FB89E": {
-"en": "Let's talk in private",
-"uk": "Поговорімо наодинці"
-},
-"STB_Choices_E02_04A|E02_04A_AccessDoorLocked_CasefileObjective_LetsTryTheArchives_66E35524CB694973AA0F3C8F79A11E0D": {
-"en": "Let's try the archives.",
-"uk": "Спробуймо архів."
-},
-"STB_Choices_E02_04A|E02_04A_TalkPoliceMan_FirstMeeting_LongTimeNoSee_9FD8530CEE584319A591C49F94156D82": {
-"en": "Long time no see",
-"uk": "Скільки літ, скільки зим"
-},
-"STB_Choices_E02_04A|E02_04A_SearchRequest__MaryAnnComplaints_5A5BE09C8D4A4CD29108D7AD78FEE3FB": {
-"en": "Mary Ann Complaints",
-"uk": "Скарги на Мері-Енн"
-},
-"STB_Choices_E02_04A|E02_04A_SearchRequest__MaryAnnDeath_1A63E7CFFB2944D6A71108AB19638475": {
-"en": "Mary Ann Death",
-"uk": "Смерть Мері-Енн"
-},
-"STB_Choices_E02_04A|E02_04A_SearchRequest__MaryAnnMentalHealth_F8FD44082CDE4F6F9A030FE04D7B0DEE": {
-"en": "Mary Ann Mental Health",
-"uk": "Психічне здоров’я Мері-Енн"
-},
-"STB_Choices_E02_04A|E02_04A_SearchRequest__MaryAnnMurderNight_1C7623A6031941258D9CAF18A2EDA5B1": {
-"en": "Mary Ann Murder Night",
-"uk": "Ніч убивства Мері-Енн"
-},
-"STB_Choices_E02_04A|E02_04A_EnterArchive__MaryAnnRonanDeath_D226879C5DF649F7883A2E5747E7997B": {
-"en": "Mary-Ann Ronan, Death.",
-"uk": "Мері-Енн Ронан, смерть."
-},
-"STB_Choices_E02_04A|E02_04A_SearchRequest__MaryAnnRonanDeath_4FCD9D6851DD488098C0B7558DFC423E": {
-"en": "Mary-Ann Ronan, Death.",
-"uk": "Мері-Енн Ронан, смерть."
-},
-"STB_Choices_E02_04A|E02_04A_EnterArchive__MaryAnnRonanMarch1st2005_ED9C65C8EA0F4DEFBFB84059DEA961BA": {
-"en": "Mary-Ann Ronan, March 1st 2005",
-"uk": "Мері-Енн Ронан, 1 березня 2005"
-},
-"STB_Choices_E02_04A|E02_04A_SearchRequest__MaryAnnRonanMarch1st2005_778D9200349548DA94E42BF5EF859926": {
-"en": "Mary-Ann Ronan, March 1st 2005",
-"uk": "Мері-Енн Ронан, 1 березня 2005"
-},
-"STB_Choices_E02_04A|E02_04A_TurnBack__MyStomach_DB08496E9E0347A1B8559779CF503E65": {
-"en": "My guts…",
-"uk": "Мене аж вивертає…"
-},
-"STB_Choices_E02_04A|E02_04A_TalkPoliceMan_VisitReasonOne_NeonLightsAndStuffyOdor_CD2EC88E4BE54395A12E5FB0E47B3843": {
-"en": "Neon lights and musky smell.",
-"uk": "Неонові вогні й мускусний запах."
-},
-"STB_Choices_E02_04A|E02_04A_TalkPoliceMan_VisitReason_NeonLightsAndMuskySmell_0CD25E304AE349069D75D33CF52B2C09": {
-"en": "Neon lights and smelly food",
-"uk": "Неонові вогні й смердюча їжа"
-},
-"STB_Choices_E02_04A|E02_04A_AccessDoorLocked__Nevermind_954911068AFE4B3DA4DC4D88E7E7154F": {
-"en": "Nevermind",
-"uk": "Пусте"
-},
-"STB_Choices_E02_04A|E02_04A_Diversions__Nevermind_1C1751D2A75A4342AF6E8E5DBFBBFFB1": {
-"en": "Nevermind",
-"uk": "Пусте"
-},
-"STB_Choices_E02_04A|E02_04A_Diversions__Nevermind_96D6FDF47B034D39A19FB0D9CAD060AF": {
-"en": "Nevermind",
-"uk": "Пусте"
-},
-"STB_Choices_E02_04A|E02_04A_Diversions__Nevermind_D47563AC373B4DF894F44721D6B7A17E": {
-"en": "Nevermind",
-"uk": "Пусте"
-},
-"STB_Choices_E02_04A|E02_04A_Diversions__Nevermind_E06EFE348273430DAC8E0AD4BD6EC334": {
-"en": "Nevermind",
-"uk": "Пусте"
-},
-"STB_Choices_E02_04A|E02_04A_AccessDoorLocked_CasefileObjective_Nevermind_C37A71BB1CAA495FB0D0D78C1D195816": {
-"en": "Nevermind.",
-"uk": "Пусте."
-},
-"STB_Choices_E02_04A|E02_04A_TalkPoliceMan__NoButThankYou_F551A7451B734B14A2D03CC67B853025": {
-"en": "No, but thank you.",
-"uk": "Ні, але дякую."
-},
-"STB_Choices_E02_04A|E02_04A_ChiefApology__ImSorryItsNotThatEasy_9C4FC752C79B404480D530500D8D58C7": {
-"en": "No, its not that easy",
-"uk": "Ні, все не так просто"
-},
-"STB_Choices_E02_04A|E02_04A_TalkPoliceManWithSister_JoinigPoliceChoice_NotMyThing_A62437861E0745709B6C027C71BF5733": {
-"en": "Not my thing",
-"uk": "Це не моє"
-},
-"STB_Choices_E02_04A|E02_04A_TalkPoliceMan__NotMyThing_9E74470E205449728C5039F5DFDCF9F4": {
-"en": "Not my thing",
-"uk": "Це не моє"
-},
-"STB_Choices_E02_04A|E02_04A_TalkPoliceMan__NotMyThing_BF4729516AC84F91A1E04D9D39B2633A": {
-"en": "Not my thing",
-"uk": "Це не моє"
-},
-"STB_Choices_E02_04A|E02_04A_ChiefDismissal_ChoiceToneTwo_NotOurProblem_695F732303BA422DA022D8BC79AD1DC0": {
-"en": "Not our problem.",
-"uk": "Не наша проблема."
-},
-"STB_Choices_E02_04A|E02_04A_BuildingMap__NotReally_718F2AF834A34E0CACF8BB472878DC71": {
-"en": "Not really…",
-"uk": "Не дуже…"
-},
-"STB_Choices_E02_04A|E02_04A_PersonalCorrespondance_SummerProgram_NothingJustTheRejectionLetter_22655291B02843D9BCDB51FD877964A3": {
-"en": "Nothing. Just the rejection letter.",
-"uk": "Нічого. Лише лист із відмовою."
-},
-"STB_Choices_E02_04A|E02_04A_SearchRequest__OCS_DB131352730748539CDC4DD2F9187281": {
-"en": "OCS",
-"uk": "OCS"
-},
-"STB_Choices_E02_04A|E02_04A_TalkPoliceMan_VisitReasonOne_OfficialRecordsActually_D6D8C696E24D45BDA6D20D09A188DD7E": {
-"en": "Official records, actually.",
-"uk": "Власне, офіційні записи."
-},
-"STB_Choices_E02_04A|E02_04A_TalkPoliceManDynDial__OurCasefile_F04DAE4C99074DF78394C9BB033EECE2": {
-"en": "Our casefile.",
-"uk": "Наша справа."
-},
-"STB_Choices_E02_04A|E02_04A_TalkPoliceMan__OurCasefile_6A507AF57FA742F187FD6F032BD9B88B": {
-"en": "Our casefile.",
-"uk": "Наша справа."
-},
-"STB_Choices_E02_04A|E02_04A_TurnBack__Peachy_29EAA6390AF045CAACED045C965B9C46": {
-"en": "Peachy!",
-"uk": "Чудово!"
-},
-"STB_Choices_E02_04A|E02_04A_ChitChatOfficers_PoliceWorkReply_PeopleLikeMe_FA516F3CAA104E7AB126769D395A7DE8": {
-"en": "People like me?",
-"uk": "Таких, як я?"
-},
-"STB_Choices_E02_04A|E02_04A_TalkPoliceManWithSister_JoinigPoliceChoice_PeopleLikeMe_8961DF65E98A409E80B79FE290DEEDDC": {
-"en": "People like me?",
-"uk": "Таких, як я?"
-},
-"STB_Choices_E02_04A|E02_04A_TalkPoliceMan_PoliceWorkReply_PeopleLikeMe_E4F5D28BEB22437084FD0DE3505EA10A": {
-"en": "People like me?",
-"uk": "Таких, як я?"
-},
-"STB_Choices_E02_04A|E02_04A_TalkPoliceMan__PoepleLikeMe_37B715FCABA145CD9A7DA5FA533E56B3": {
-"en": "People like me?",
-"uk": "Таких, як я?"
-},
-"STB_Choices_E02_04A|E02_04A_TalkPoliceMan__PoepleLikeMe_55E3E46850B843D9A63F46F31F43BE09": {
-"en": "Poeple like me?",
-"uk": "Таких, як я?"
-},
-"STB_Choices_E02_04A|E02_04A_TalkPoliceWoman_JLCReply_Really_984655C119D14F84A12600EC871EC6E7": {
-"en": "Really?!",
-"uk": "Справді?!"
-},
-"STB_Choices_E02_04A|E02_04A_SearchRequest__RecordedCallsToStation_C2D86FD4F07040A79F8979C366D20EAC": {
-"en": "Recorded Calls To Station",
-"uk": "Записи дзвінків у відділок"
-},
-"STB_Choices_E02_04A|E02_04A_SearchRequest__SamKanski_4FDFA9E7EE1142778718BF294AB1BCDF": {
-"en": "Sam Kanski",
-"uk": "Сем Кенскі"
-},
-"STB_Choices_E02_04A|E02_04A_SisterPressureBarks_StallingChiefTwo_SayIWentForASmoke_5B6A40D369714825AA6898CFE200EC53": {
-"en": "Say I went for a smoke",
-"uk": "Сказати, що я на перекурі"
-},
-"STB_Choices_E02_04A|E02_04A_SisterPressureBarks_StallingChiefTwo_TellHimImInTheBathroom_D5B7168F8ACF4ECCA2CBFD6FB07FE185": {
-"en": "Say I'm in the bathroom",
-"uk": "Сказати, що я у вбиральні"
-},
-"STB_Choices_E02_04A|E02_04A_TalkPoliceWoman_JCEReply_SeeYouAround_360A35B4ED704379B87143DA66A46F64": {
-"en": "See you around",
-"uk": "Побачимося"
-},
-"STB_Choices_E02_04A|E02_04A_TalkPoliceWoman_HubCasualConvo_SeeYouAround_0F9654423A0843D49F0E57D58B3DD08D": {
-"en": "See you!",
-"uk": "До зустрічі!"
-},
-"STB_Choices_E02_04A|E02_04A_ChiefApology__SheWasStrugglingAndYouReportedHer_6D67DAF563D648E6AD5C9A279572377E": {
-"en": "She was struggling and you reported her!",
-"uk": "Їй було важко, а ти на неї доносиш!"
-},
-"STB_Choices_E02_04A|E02_04A_ChiefApology__SheWasStrugglingAndYouReportedHer_6F7341718F834F48B80EF8DB14F8F29B": {
-"en": "She was struggling!",
-"uk": "Їй було важко!"
-},
-"STB_Choices_E02_04A|E02_04A_ExitBrother_LeavingExcuseTwo_Bathroom_6BD8B19657314B0BA7BBF3A76A2C1079": {
-"en": "She's in the bathroom",
-"uk": "Вона у вбиральні"
-},
-"STB_Choices_E02_04A|E02_04A_ChiefCar__SlashHisTires_F50DE3BE35D740AFB8AFEEAF99C501C2": {
-"en": "Slash his tires?",
-"uk": "Порізати йому шини?"
-},
-"STB_Choices_E02_04A|E02_04A_ChiefApology__SoTessaCameToYou_9DF588E553A342C0A708045CB2272389": {
-"en": "So Tessa came to you?",
-"uk": "Отже, Тесса приходить до тебе?"
-},
-"STB_Choices_E02_04A|E02_04A_ChiefApology__SoTessaCameToYou_E8D8E66BADC24C90B435D204099340A5": {
-"en": "So Tessa came to you?",
-"uk": "Отже, Тесса приходить до тебе?"
-},
-"STB_Choices_E02_04A|E02_04A_ChiefApology__YouTookHerOnHerWord_F4639F5F74B4435ABC738D4B4C4794F0": {
-"en": "So you called child services…",
-"uk": "І тому ти дзвониш у соцслужбу…"
-},
-"STB_Choices_E02_04A|E02_04A_TalkPoliceWoman_HubCasualConvo_SledDogRaces_E527FE98EEDF44C48205B5299A0A042C": {
-"en": "Sorry about your dog",
-"uk": "Співчуваю щодо собаки"
-},
-"STB_Choices_E02_04A|E02_04A_AfterDismissalTwins_ChoiceAngry_Sorry_B015A787F63B41C2B2E3A7662ABE3C04": {
-"en": "Sorry.",
-"uk": "Вибач."
-},
-"STB_Choices_E02_04A|E02_04A_SisterPressureBarks_StallingChiefOne_StallHim_E91EB0097EAA4E06A1FDF964EA3ACA0C": {
-"en": "Stall him!",
-"uk": "Затримай його!"
-},
-"STB_Choices_E02_04A|E02_04A_AfterDismissalTwins_ChoiceNotAngry_YouCallThatStubborn_2A41190F023748FAA603B55C32E0B8E9": {
-"en": "Stubborn's not the word…",
-"uk": "«Упертість» — це м’яко сказано…"
-},
-"STB_Choices_E02_04A|E02_04A_TalkPoliceMan_CasualConvo_TalkToYouLater_58CC82E05DC142FD83EC8FFBDEDF23E6": {
-"en": "Talk to you later",
-"uk": "Поговоримо пізніше"
-},
-"STB_Choices_E02_04A|E02_04A_SearchRequest__TessaVecchi_DA7C4DD565F34806A445B0AD3E9242B4": {
-"en": "Tessa Vecchi",
-"uk": "Тесса Веккі"
-},
-"STB_Choices_E02_04A|E02_04A_ChiefApology__ThatSnake_8ACD91B78C3F4AB0B7EF30FE0747D1A6": {
-"en": "Tessa stabbed her in the back!",
-"uk": "Тесса встромила їй ніж у спину!"
-},
-"STB_Choices_E02_04A|E02_04A_ChitChatOfficers_PoliceWorkReply_ThanksButNoThanks_BE377927A8874D34AFA3DA6A5E969493": {
-"en": "Thanks, but no thanks.",
-"uk": "Дякую, але ні."
-},
-"STB_Choices_E02_04A|E02_04A_TalkPoliceMan_PoliceWorkReply_ThanksButNoThanks_C4C322CAD309493B8C66292FADD7C3AA": {
-"en": "Thanks, but no thanks.",
-"uk": "Дякую, але ні."
-},
-"STB_Choices_E02_04A|E02_04A_ChiefApology__ThatSnake_F2F45998092D4BC98564B63590CBB070": {
-"en": "That snake.",
-"uk": "От змія."
-},
-"STB_Choices_E02_04A|E02_04A_TalkPoliceWoman_JLCReply_Really_A92A553FCEA542E59F5636BA614F40F7": {
-"en": "That's awesome!",
-"uk": "Це чудово!"
-},
-"STB_Choices_E02_04A|E02_04A_ChiefApology__Bullshit_245EAECD3C274D53AE4D972D2B3E850E": {
-"en": "That's bullshit, Alyson!",
-"uk": "Це маячня, Елісон!"
-},
-"STB_Choices_E02_04A|E02_04A_PoliceWomanSisterChat__Yup_64F71D34F0724A8483789199C93222F4": {
-"en": "That's me",
-"uk": "Це я"
-},
-"STB_Choices_E02_04A|E02_04A_SearchRequest__TomVecchi_BEA1E48FAC02415BBAF9E18C67689209": {
-"en": "Tom Vecchi",
-"uk": "Том Веккі"
-},
-"STB_Choices_E02_04A|E02_04A_AfterDismissalTwins__WaitWhat_44E3E70570A14E95944BAB493EFE3FA1": {
-"en": "Wait, what?",
-"uk": "Стоп, що?"
-},
-"STB_Choices_E02_04A|E02_04A_AfterDismissalTwins__IDontKnow_4B6E782E677B4570B245986CE84F559B": {
-"en": "We can't do much",
-"uk": "Ми мало що можемо"
-},
-"STB_Choices_E02_04A|E02_04A_ChiefApology__AlrightButOneStepAtATime_B33B54B818B44771ABF51C78254277C2": {
-"en": "We could get there with time",
-"uk": "З часом і це вийде"
-},
-"STB_Choices_E02_04A|E02_04A_AfterDismissalTwins__IDontTrustHim_167EDCA7F2FE4BEFA41963582D63FE9B": {
-"en": "We get the truth ourselves.",
-"uk": "Самі дізнаємося правду."
-},
-"STB_Choices_E02_04A|E02_04A_ChiefDismissal_ChoiceTone_WeHaveMoreQuestionsAboutOurMother_3CD414F81D2748CBABE8C23703633E83": {
-"en": "We have more questions about our mother.",
-"uk": "У нас є ще питання про нашу маму."
-},
-"STB_Choices_E02_04A|E02_04A_TalkPoliceMan_VisitReasonTwo_WeShouldGoSeeHim_0552590CF92848538B7737CDBF6FAB9D": {
-"en": "We should go see him.",
-"uk": "Треба його навідати."
-},
-"STB_Choices_E02_04A|E02_04A_ChiefDismissal_ChoiceTone_WeWantTheFuckingTruth_C81F39ED488E4DC2A27C9CD3705FF28E": {
-"en": "We want the fucking truth.",
-"uk": "Нам потрібна клята правда."
-},
-"STB_Choices_E02_04A|E02_04A_TalkPoliceMan_VisitReason_WereHereForChiefBrown_EE0E260A45F64944804441197206380B": {
-"en": "We want to see the Chief",
-"uk": "Ми хочемо бачити шефа"
-},
-"STB_Choices_E02_04A|E02_04A_TalkPoliceMan_VisitReasonOne_WereHereForChiefBrown_64601142128F41B78F1879A0CC270D38": {
-"en": "We're here for Chief Brown.",
-"uk": "Ми до шефа Брауна."
-},
-"STB_Choices_E02_04A|E02_04A_AfterDismissalTwins_ChoiceNotAngry_HeKeepsLying_6B8262B277CA4A909FD7395780A047A7": {
-"en": "What's he hiding?",
-"uk": "Що він приховує?"
-},
-"STB_Choices_E02_04A|E02_04A_TalkPoliceWoman_JLCReply_JCE_436B4AB9CC554FB0A846CC3F87A8F2F7": {
-"en": "What's the JCE?",
-"uk": "Що таке JCE?"
-},
-"STB_Choices_E02_04A|E02_04A_AfterDismissalTwins__WhatsYourPlan_7A836C286B3C4944A75A53317DBB8F32": {
-"en": "What's your plan?",
-"uk": "Який у тебе план?"
-},
-"STB_Choices_E02_04A|E02_04A_TalkPoliceMan_FirstMeeting_WithMySister_F70E1E36FC3449F196038B376D960D5D": {
-"en": "With my sister",
-"uk": "Із сестрою"
-},
-"STB_Choices_E02_04A|E02_04A_TalkPoliceMan_FirstMeetingTwo_NotPlanningOnStaying_C7C71DED26514B6CBC5F65FE52D70BC3": {
-"en": "Won't be around long",
-"uk": "Це ненадовго"
-},
-"STB_Choices_E02_04A|E02_04A_AfterDismissalTwins_ChoiceNotAngry_YouCallThatStubborn_378F1635210C4D7DB50ECDA48458F0AE": {
-"en": "You call that stubborn?",
-"uk": "Оце, по-твоєму, впертість?"
-},
-"STB_Choices_E02_04A|E02_04A_ChiefApology__YouTookHerOnHerWord_75F8AA37A0444BDEBBD6E06DD1C841D8": {
-"en": "You took her on her word?",
-"uk": "Ти віриш їй на слово?"
-},
-"STB_Choices_E02_05A|E02_05A_BrotherGuessesFinalPart__11_565BB67E8B4347A4869C766EBC752C1A": {
-"en": "11",
-"uk": "11"
-},
-"STB_Choices_E02_05A|E02_05A_BrotherGuessesPart1__12_DE2088F1359F443A8911B36D7C3C4B40": {
-"en": "12",
-"uk": "12"
-},
-"STB_Choices_E02_05A|E02_05A_BrotherGuessesPart1__14_67111082AD9646E1A0757BA973E223DF": {
-"en": "14",
-"uk": "14"
-},
-"STB_Choices_E02_05A|E02_05A_BrotherGuessesPart1__16_F6B88FD83F9845F98194004799776ABF": {
-"en": "16",
-"uk": "16"
-},
-"STB_Choices_E02_05A|E02_05A_BrotherGuessesPart2__4_D708A11CAFCB49F1AC85C1C11E7DEE8A": {
-"en": "4",
-"uk": "4"
-},
-"STB_Choices_E02_05A|E02_05A_BrotherGuessesPart2__7_6C749FF7AF9742AAA72D2B32E17581E9": {
-"en": "5",
-"uk": "5"
-},
-"STB_Choices_E02_05A|E02_05A_BrotherGuessesFinalPart__6_6C706026DC8D4B368550B9E0B988E0E1": {
-"en": "6",
-"uk": "6"
-},
-"STB_Choices_E02_05A|E02_05A_BrotherGuessesPart2__6_6C3FF105EC5A421EB33B5DB03495A340": {
-"en": "6",
-"uk": "6"
-},
-"STB_Choices_E02_05A|E02_05A_BrotherGuessesFinalPart__8_0A71BD29ED514754BE11FE043E4C919C": {
-"en": "8",
-"uk": "8"
-},
-"STB_Choices_E02_05A|E02_05A_TalkToFerryGuy__AboutYourHuntingStory_5DB204AE17EA4A6CB1D41684ACA22276": {
-"en": "About your hunting story…",
-"uk": "Щодо твоєї мисливської історії…"
-},
-"STB_Choices_E02_05A|E02_05A_ChillSpotMayorCampaign__exit_1AA30A291E0A4ADB998D3C014E1FDCA8": {
-"en": "Alright…",
-"uk": "Гаразд…"
-},
-"STB_Choices_E02_05A|E02_05A_ChillSpotMayorCampaign__exit_7A0CA6991C6C4DF18D9474AA6B6930BF": {
-"en": "Alright…",
-"uk": "Гаразд…"
-},
-"STB_Choices_E02_05A|E02_05A_ChillSpotPosterLGBTCharity__Anyway_DB90B94A88FA4FEF8B3A8010DDA528CA": {
-"en": "Anyway…",
-"uk": "Хай там як…"
-},
-"STB_Choices_E02_05A|E02_05A_ChillSpotPosterLGBTCharity__exit_81FF80445BB24C59AA7C52B67F86A69E": {
-"en": "Anyway…",
-"uk": "Хай там як…"
-},
-"STB_Choices_E02_05A|E02_05A_ChillSpotPosterLGBTCharity__DoYouEverGetLonelyInDelosCrossing_865ECAF78F654413A775BB52F500586C": {
-"en": "Do you ever get lonely here?",
-"uk": "Тобі тут не буває самотньо?"
-},
-"STB_Choices_E02_05A|E02_05A_ChillSpotPosterLGBTCharity__DoYouEverGetLonelyInDelosCrossing_A66B6D7874C1449E854566CF7C4929EB": {
-"en": "Do you ever get lonely here?",
-"uk": "Тобі тут не буває самотньо?"
-},
-"STB_Choices_E02_05A|E02_05A_ChillSpotMayorCampaign__HaveYouEverTalkedToHerAboutIt_DEFDDAEEC72B451EBE679192EC564B05": {
-"en": "Ever confronted her?",
-"uk": "Ви з нею про це говорили відверто?"
-},
-"STB_Choices_E02_05A|E02_05A_ChillSpotTalk_Choice01_Flirty_0B26D75D675F4572AE561263BF578F29": {
-"en": "Flirty",
-"uk": "Фліртувати"
-},
-"STB_Choices_E02_05A|E02_05A_TalkToFerryGuy__HaveANiceDay_D8D7E60D645E455780068689B3CBB053": {
-"en": "Have a nice day",
-"uk": "Гарного дня"
-},
-"STB_Choices_E02_05A|E02_05A_ChillSpotPosterLGBTCharity__HaveYouEverBeenWithAnyoneHere_69FC1369D6484EA3B2ECFD222632B55D": {
-"en": "Have you ever been with anyone here?",
-"uk": "У тебе тут уже хтось був?"
-},
-"STB_Choices_E02_05A|E02_05A_ChillSpotPosterLGBTCharity__HaveYouEverBeenWithAnyoneHere_B3E0BDC405394F40BEFE5609B152AF8C": {
-"en": "Have you ever been with anyone here?",
-"uk": "У тебе тут уже хтось був?"
-},
-"STB_Choices_E02_05A|E02_05A_ChillSpotMayorCampaign__HaveYouEverTalkedToHerAboutIt_5E975D37B12145ECB64ECF258BF9E5B3": {
-"en": "Have you ever talked to her about it?",
-"uk": "Ви з нею колись про це говорили?"
-},
-"STB_Choices_E02_05A|E02_05A_ShopManBusy__HowDidSheHearAboutIt_4B6DA850FEAA41858C7550014473284B": {
-"en": "How did she hear about it?",
-"uk": "Звідки вона про це дізнається?"
-},
-"STB_Choices_E02_05A|E02_05A_ChillSpotMayorCampaign__HowDoYouFeelAboutTomsIdeas_1F8DE654AA954A0D9404E17AB32438EE": {
-"en": "How do you feel about Tom's ideas?",
-"uk": "Як тобі ідеї Тома?"
-},
-"STB_Choices_E02_05A|E02_05A_SisterReluctant__Nowhere_A1A80287DE5F43239EF67C20D9485E8F": {
-"en": "I have no idea",
-"uk": "Без поняття"
-},
-"STB_Choices_E02_05A|E02_05A_TalkToFerryGuy__IOwnIt_3ECAF5B27EFB4585A39E1605C2E57C93": {
-"en": "I own it",
-"uk": "Моя провина"
-},
-"STB_Choices_E02_05A|E02_05A_BattleConversation__ISuckAtThis_B21268E616DA4A8EACA086CD7AD60FCF": {
-"en": "I suck at this",
-"uk": "У мене це кепсько виходить"
-},
-"STB_Choices_E02_05A|E02_05A_SisterReluctant__WonderingWhatHeKnows_681C83F398DC48BEA609B346708F819F": {
-"en": "I'm curious what he knows",
-"uk": "Цікаво, що йому відомо"
-},
-"STB_Choices_E02_05A|E02_05A_BattleConversation__ImCuteCompany_591E59915E9B4324AFCC18BA585A14CA": {
-"en": "I'm good looking?",
-"uk": "У мене гарна зовнішність?"
-},
-"STB_Choices_E02_05A|E02_05A_BestFriendHelpPart1__ImJustClowning_F76C63AA5C72445D8364C5F39F6381F1": {
-"en": "I'm just clowning",
-"uk": "Це я дурію"
-},
-"STB_Choices_E02_05A|E02_05A_TalkToFerryGuy__LookingForTessa_4DBE3D16F4F1481B9254EF4B58376808": {
-"en": "I'm looking for Tessa",
-"uk": "Я шукаю Тессу"
-},
-"STB_Choices_E02_05A|E02_05A_BattleConversation__ImTellingAlyson_C3442745E0BF4A68B7141E166A13E8F3": {
-"en": "I'm telling Alyson!",
-"uk": "Я все розповім Елісон!"
-},
-"STB_Choices_E02_05A|E02_05A_TalkToBestFriendFirst__IsTomBusy_DA86B3B5004348648FDF1263648D3866": {
-"en": "Is Tom busy?",
-"uk": "Том зайнятий?"
-},
-"STB_Choices_E02_05A|E02_05A_TalkToBestFriendFirst__IsTomBusy_E48C952B2CBD426D8D63BFC37FADF646": {
-"en": "Is Tom busy?",
-"uk": "Том зайнятий?"
-},
-"STB_Choices_E02_05A|E02_05A_TalkToFerryGuy__ItWasSelfdefense_034D2EDD8F0841498629030D20528F66": {
-"en": "It was self-defense!",
-"uk": "Це була самооборона!"
-},
-"STB_Choices_E02_05A|E02_05A_TalkToBestFriendGEN__JustCleaningUpTheHouse_9947D51D62994239B6EEDB13C662C8AE": {
-"en": "Just cleaning up the house",
-"uk": "Просто прибираємо в домі"
-},
-"STB_Choices_E02_05A|E02_05A_TalkToBestFriend_Questions_JustShopping_5BE11EA8C7724C96A16382C8A11BF9D7": {
-"en": "Just shopping.",
-"uk": "Просто закупи."
-},
-"STB_Choices_E02_05A|E02_05A_TalkToBestFriend_Questions_LookingForTessa_5174D4B2195747FC9228CBFA63585984": {
-"en": "Looking for Tessa.",
-"uk": "Шукаю Тессу."
-},
-"STB_Choices_E02_05A|E02_05A_ChillSpotPosterLGBTCharity__NeverMetTheRightPerson_8645F148F1AF4109B5D83D91FC291FEF": {
-"en": "Never met the right person",
-"uk": "Ще не трапляється та людина"
-},
-"STB_Choices_E02_05A|E02_05A_ChillSpotPosterLGBTCharity__NeverMetTheRightPerson_977B75E56193449499940A1AC829E47E": {
-"en": "Never met the right person",
-"uk": "Ще не трапляється та людина"
-},
-"STB_Choices_E02_05A|E02_05A_ChillSpotTalk_Choice01_NoFlirty_A75D3F62496447EC97E18CA5F04C872D": {
-"en": "No Flirty",
-"uk": "Не фліртувати"
-},
-"STB_Choices_E02_05A|E02_05A_BestFriendHelpPart3__StillNotGivingMeAnyClue_94D3F761081E4606B3091D27CC20EF14": {
-"en": "No clues?",
-"uk": "Жодних зачіпок?"
-},
-"STB_Choices_E02_05A|E02_05A_ChillSpotMayorCampaign__YouWouldntVoteForTessa_8A09A38FF2B845319DA0E7581700FB6A": {
-"en": "Not a big fan of Tessa?",
-"uk": "Тесса тобі не дуже?"
-},
-"STB_Choices_E02_05A|E02_05A_TalkToBestFriendGEN__NotReally_2116B7FE850849B8B9A1BBF570C82221": {
-"en": "Not really",
-"uk": "Не дуже"
-},
-"STB_Choices_E02_05A|E02_05A_BestFriendHelpPart3__SureThing_69192DD69EFD4D13988F324E10F8A630": {
-"en": "Okay",
-"uk": "Добре"
-},
-"STB_Choices_E02_05A|E02_05A_TalkToBestFriendFirst__OkThanks_4963FCEEB250448AA8D8075496EB3C65": {
-"en": "Okay, thanks",
-"uk": "Добре, дякую"
-},
-"STB_Choices_E02_05A|E02_05A_TalkToBestFriendFirst__OkThanks_F8C5240313F443EC988C47E0134612B9": {
-"en": "Okay, thanks",
-"uk": "Добре, дякую"
-},
-"STB_Choices_E02_05A|E02_05A_TalkToBestFriendFirst__OkayThanks_30D44F678EEB45158D4D605A72EDAB95": {
-"en": "Okay, thanks",
-"uk": "Добре, дякую"
-},
-"STB_Choices_E02_05A|E02_05A_BestFriendHelpPart2__OnIt_9ED79FD88A86484E87297D82BA7A2A2B": {
-"en": "On it",
-"uk": "Уже роблю"
-},
-"STB_Choices_E02_05A|E02_05A_TalkToBestFriendGEN__SheAlreadyHasADad_BC38B3E846D5467EA927232CAB340EF9": {
-"en": "She already has a dad",
-"uk": "У неї вже є тато"
-},
-"STB_Choices_E02_05A|E02_05A_SisterReluctant__WhenAreYouGoingToGetOverThis_EBC20FE24D0148A882D6F26186302E2A": {
-"en": "Should we just not go?",
-"uk": "Може, просто не йти?"
-},
-"STB_Choices_E02_05A|E02_05A_ChillSpotPosterLGBTCharity__IDontReallyKnowHowIFeel_CB7B98377752419A81251A99D8E869EC": {
-"en": "Still figuring my shit out",
-"uk": "Ще розбираюся зі своїм бардаком"
-},
-"STB_Choices_E02_05A|E02_05A_ChillSpotPosterLGBTCharity__NotSureIfImRelationshipMaterial_A426F0BFBE3348A09A016650404D37DB": {
-"en": "Still figuring my shit out",
-"uk": "Ще розбираюся зі своїм бардаком"
-},
-"STB_Choices_E02_05A|E02_05A_InspectorShopMan_Choice01_TessaReportedMaryAnn_6F13544DD78A49AAB1469B5909CEC5FE": {
-"en": "Tessa reported Mary-Ann",
-"uk": "Тесса доносить на Мері-Енн"
-},
-"STB_Choices_E02_05A|E02_05A_TalkToBestFriendGEN__TessaReportedMaryAnn_0376D1CE442A4E73B61B3A6F8BB7096B": {
-"en": "Tessa reported Mary-Ann",
-"uk": "Тесса доносить на Мері-Енн"
-},
-"STB_Choices_E02_05A|E02_05A_InspectorShopMan_Choice01_ThankYouTom_115FD50C31E2463CAD2D2CA6F0B439D4": {
-"en": "Thank you, Tom",
-"uk": "Дякую, Томе"
-},
-"STB_Choices_E02_05A|E02_05A_BestFriendHelpPart3__ThatsBeautiful_8A3E9ACDE2E7443A8500F1EBD7EC3BC1": {
-"en": "That's beautiful",
-"uk": "Це прекрасно"
-},
-"STB_Choices_E02_05A|E02_05A_ChillSpotMayorCampaign__ThatsFucked_52C213BEE6DB49DB8D77557BE67D8C88": {
-"en": "That's fucked",
-"uk": "Це жесть"
-},
-"STB_Choices_E02_05A|E02_05A_ChillSpotMayorCampaign__ThatsFucked_885EC02ACE924CD494FB45648D4EF6C8": {
-"en": "That's fucked.",
-"uk": "Це жесть."
-},
-"STB_Choices_E02_05A|E02_05A_BestFriendHelpPart3__TheProportionsAreWayOff_B5A42EE1B1A046238F23DC5621802780": {
-"en": "The proportions are way off!",
-"uk": "Пропорції зовсім не ті!"
-},
-"STB_Choices_E02_05A|E02_05A_BestFriendHelpPart3__TheresRoomForImprovement_3F6A8B3AE3F64E3F9AB24719BE1947B4": {
-"en": "There's… room for improvement",
-"uk": "Є… куди рости"
-},
-"STB_Choices_E02_05A|E02_05A_ChillSpotTalkInspector_FlirtChoice_UmThanks_BD658583B8314DA3BD8B699171A4E418": {
-"en": "Um, thanks",
-"uk": "Гм, дякую"
-},
-"STB_Choices_E02_05A|E02_05A_ShopManBusy__WasSheFeelingResponsibleForWhatHappened_1FDF4DE786154FB88698E604FAF876F5": {
-"en": "Was she feeling responsible for what happened?",
-"uk": "Вона почувалася винною в тому, що сталося?"
-},
-"STB_Choices_E02_05A|E02_05A_TalkToBestFriendGEN__WeDontTalkAboutThat_94A17062430645A2879960F0B5DDF906": {
-"en": "We don't talk about that",
-"uk": "Ми про це не говоримо"
-},
-"STB_Choices_E02_05A|E02_05A_InspectorShopMan__FacingTheTruthIsTheOnlyWayToHeal_71AD6D53BBC84FB8A9957F58927FA9D5": {
-"en": "We need the truth to heal",
-"uk": "Нам потрібна правда, щоб загоїтися"
-},
-"STB_Choices_E02_05A|E02_05A_InspectorShopMan__WeUnderstandThat_4E32B3DFA12F4F7AA03FA0AC209227D9": {
-"en": "We understand that",
-"uk": "Ми це розуміємо"
-},
-"STB_Choices_E02_05A|E02_05A_TalkToBestFriendGEN__WeWentToThePoliceStation_9EFB38A93D0142B0913B9F3C23733E94": {
-"en": "We went to the police station",
-"uk": "Ми йдемо в поліцію"
-},
-"STB_Choices_E02_05A|E02_05A_ChillSpotTalk__ImFlatteredBut_1D2EDA1611AE45D88D7968E7B8BC58C6": {
-"en": "We're not looking for the same thing",
-"uk": "Ми шукаємо різного"
-},
-"STB_Choices_E02_05A|E02_05A_ChillSpotMayorCampaign__HowDoYouFeelAboutHisIdeas_5C9B70D2DF1345C0BB98F712BEA804D3": {
-"en": "What about Tom's politics?",
-"uk": "Що з політикою Тома?"
-},
-"STB_Choices_E02_05A|E02_05A_TalkAboutChief__WhatDoYouThinkOfEddy_68C7D4BE15EF4C6684907FAC99061702": {
-"en": "What do you think of Eddy?",
-"uk": "Що ти думаєш про Едді?"
-},
-"STB_Choices_E02_05A|E02_05A_TalkAboutChief__WhatDoYouThinkOfEddy_8585386BA21A4C65A46596DCAB85F394": {
-"en": "What do you think of Eddy?",
-"uk": "Що ти думаєш про Едді?"
-},
-"STB_Choices_E02_05A|E02_05A_ChillSpotMayorCampaign__WhatDoYouThinkOfTessa_91E8FA3B200042BE83DF0D82F6C81268": {
-"en": "What do you think of Tessa?",
-"uk": "Що ти думаєш про Тессу?"
-},
-"STB_Choices_E02_05A|E02_05A_ChillSpotDuplexDuo__WhatHappened_603C28CE7953408E87AED2917CDAB2FC": {
-"en": "What happened?",
-"uk": "Що сталося?"
-},
-"STB_Choices_E02_05A|E02_05A_ChillSpotMayorCampaign__WhatKindOfBossIsHe_B6AEB9CD22CB457AB81DAA3282419099": {
-"en": "What kind of boss is Tom?",
-"uk": "Який із Тома начальник?"
-},
-"STB_Choices_E02_05A|E02_05A_ChillSpotMayorCampaign__WhatKindOfBossIsTom_3EF989172AE348E28EE5E29160178F04": {
-"en": "What kind of boss is Tom?",
-"uk": "Який із Тома начальник?"
-},
-"STB_Choices_E02_05A|E02_05A_TalkAboutChief__TellMeAboutYourClan_30CA4996C97F454192E09EDB414C9CFE": {
-"en": "What's your clan?",
-"uk": "З якого ти клану?"
-},
-"STB_Choices_E02_05A|E02_05A_TalkAboutChief__TellMeAboutYourClan_6579304AE63F4583B0544E074B132551": {
-"en": "What's your clan?",
-"uk": "З якого ти клану?"
-},
-"STB_Choices_E02_05A|E02_05A_BestFriendHelpPart2__WhereIsThat_267EE4064B664CA0BE3847EE276F873A": {
-"en": "Where is that?",
-"uk": "Де це?"
-},
-"STB_Choices_E02_05A|E02_05A_ShopManBusy_Choice01_WhyDidTessaReportMaryAnn_889762B663DD4E9B8DA19542239E9583": {
-"en": "Why did Tessa report Mary-Ann?",
-"uk": "Чому Тесса доносить на Мері-Енн?"
-},
-"STB_Choices_E02_05A|E02_05A_ShopManBusy_Choice02_WhyDidntYouMentionIt_FEA5D30D3CD34D369C2943538409D8DC": {
-"en": "Why didn't you mention it?",
-"uk": "Чому ти про це мовчиш?"
-},
-"STB_Choices_E02_05A|E02_05A_ShopManBusy_Choice01_WhyWasTessaAtThePoliceStationThatNight_257473FA37B04D819B4BB41ECE81F890": {
-"en": "Why was Tessa at the police station that night?",
-"uk": "Чому тієї ночі Тесса була у відділку?"
-},
-"STB_Choices_E02_05A|E02_05A_InspectorShopMan_Choice01_TessaWasAtThePoliceStationTheNightMaryAnnDied_6008A7DCF895422589ADAF4E3CFBBA43": {
-"en": "Why was Tessa at the station?",
-"uk": "Чому Тесса була у відділку?"
-},
-"STB_Choices_E02_05A|E02_05A_TalkToBestFriendFirst__DoYouKnowIfTessasGonnaBeBackSoon_5ADFBE82B1804AA1AD06818C799A296C": {
-"en": "Will Tessa be back soon?",
-"uk": "Тесса скоро повернеться?"
-},
-"STB_Choices_E02_05A|E02_05A_TalkToBestFriendFirst__DoYouKnowIfShesGonnaBeBackSoon_C142C74388C04688A7684C342E26D826": {
-"en": "Will she be back soon?",
-"uk": "Вона скоро повернеться?"
-},
-"STB_Choices_E02_05A|E02_05A_OpenFridge__Thanks_78CE63FC80114CD8A771546ECFB5CADD": {
-"en": "World-renowed marinade?",
-"uk": "Всесвітньо відомий маринад?"
-},
-"STB_Choices_E02_05A|E02_05A_TalkToFerryGuy__Yup_3ABE50A380434F65BFEFA0F7F7912EBB": {
-"en": "Yep, just the essentials",
-"uk": "Так, лише найнеобхідніше"
-},
-"STB_Choices_E02_05A|E02_05A_BattleConversation__YouJustWait_665CB17CD73F49E8B087742207503BEF": {
-"en": "You just wait",
-"uk": "Зачекай-но"
-},
-"STB_Choices_E02_05A|E02_05A_ChillSpotDuplexDuo__ManWeHaveTheSameTastes_0D3E3C5CCF124FD5B8B1298840C82588": {
-"en": "You know what's up!",
-"uk": "Ти ж розумієш, що й до чого!"
-},
-"STB_Choices_E02_05A|E02_05A_ShopManBusy_Choice02_YouLiedToUs_A4E6DDB393A8440F8E122A24FE6B8C64": {
-"en": "You lied to us.",
-"uk": "Ти брешеш нам."
-},
-"STB_Choices_E02_05A|E02_05A_SisterReluctant__WereNotGoingAlone_785F1A1462414C00BE70F9F4355A5609": {
-"en": "You won't be alone",
-"uk": "Самотності не буде"
-},
-"STB_Choices_E02_05A|E02_05A_ChillSpotTalkInspector_FlirtChoice_YoureNotTooBadYourself_6FD508DCE10643BC86C169C921430E4E": {
-"en": "You're not too bad yourself…",
-"uk": "Ти теж нічогенький…"
-},
-"STB_Choices_E02_05A|E02_05A_OpenFridge__YoureVeryThoughtful_C90B2F9CD0AE4067912AC7D5B41B1AB9": {
-"en": "You're super thoughtful",
-"uk": "Ти дуже уважний"
-},
-"STB_Choices_E02_05A|E02_05A_ChillSpotTalk__ThankYouMichael_3693AE1068054415AC80C80DDA769EA0": {
-"en": "You're swell too",
-"uk": "Ти теж класний"
-},
-"STB_Choices_E02_05A|E02_05A_BestFriendHelpPart1__ImAnInventoryConnoisseur_989878BBC1834618A2BE3F5D75DD22FC": {
-"en": "Your job's not that hard",
-"uk": "Твоя робота не така вже й важка"
-},
-"STB_Choices_E02_06A|E02_06A_BestFriend__WellSeeYouLater_AB21464665574130A80A8E087F1EE931": {
-"en": "About this place…",
-"uk": "Про це місце…"
-},
-"STB_Choices_E02_06A|E02_06A_ConfrontShopWifeArgument__WeDeserveAnAnswer_E1C54EF0D8314162BD0EF9D48FA7F906": {
-"en": "Answer the question.",
-"uk": "Відповідай на питання."
-},
-"STB_Choices_E02_06A|E02_06A_ConfrontShopWifeConclusion__Alyson_65FBEFDE17A4408E8B2288868A7EA7FD": {
-"en": "Are you sure you want to forgive her?",
-"uk": "Справді хочеш їй пробачити?"
-},
-"STB_Choices_E02_06A|E02_06A_ShopWifeRedemptionArgument__BecauseYouDumpedHer_04CF4EEC37FB44A4A04CB7FA34AF04C9": {
-"en": "Because you dumped her.",
-"uk": "Бо ти її кидаєш."
-},
-"STB_Choices_E02_06A|E02_06A_BestFriend__YouStillHaventToldMeAboutYourMarinade_9C171B03642E47738EE3DA242268C91F": {
-"en": "Can't wait to try that marinade",
-"uk": "Кортить скуштувати той маринад"
-},
-"STB_Choices_E02_06A|E02_06A_ScenicRouteHeadingBack__HardToBelieveTheyreTheSamePeople_192FF9500EE9469FA9BDB146FD01B8E2": {
-"en": "Everything's so different…",
-"uk": "Усе так змінилося…"
-},
-"STB_Choices_E02_06A|E02_06A_ScenicRouteIntimateSequence__FireweedHelpedMeBecomeWhoIAm_523CBDFBAE064C9588F8ED7D31A7D38B": {
-"en": "Fireweed helped me become who I am",
-"uk": "Fireweed допомагає мені стати собою"
-},
-"STB_Choices_E02_06A|E02_06A_GrievingWoman__WhatMadeYouMove_6D326171C5CB46F58F06F5BFCE6D1AE4": {
-"en": "From Georgia to Delos Crossing?",
-"uk": "З Джорджії в Делос-Кросингу?"
-},
-"STB_Choices_E02_06A|E02_06A_ConfrontShopWifeConclusion__ICantTrustYou_31A77A45C6A04B808C3D8D8A7564C64F": {
-"en": "I can't forgive you",
-"uk": "Я не можу тобі пробачити"
-},
-"STB_Choices_E02_06A|E02_06A_GrievingWoman__IDontReallyKnow_FDF625239D884F81B72D82FBDAC5D1DB": {
-"en": "I can't make that call",
-"uk": "Не мені це вирішувати"
-},
-"STB_Choices_E02_06A|E02_06A_ScenicRouteHeadingBack__IGetWhyYoureLeavingForJuneau_B75C4DEDEE52400E883A4F77F944CAF1": {
-"en": "I get why you wanna leave",
-"uk": "Розумію, чому ти хочеш поїхати"
-},
-"STB_Choices_E02_06A|E02_06A_BestFriend__IThinkmGettingThePicture_CA1923B8408B4ABC832F290F8CF4B934": {
-"en": "I think I'm getting the picture",
-"uk": "Здається, картина прояснюється"
-},
-"STB_Choices_E02_06A|E02_06A_BestFriend__IdLikeToTryYourCooking_29343D1016A24D81A252019EF9034301": {
-"en": "I volunteer for taste testing",
-"uk": "Зголошуюся дегустувати"
-},
-"STB_Choices_E02_06A|E02_06A_GrievingWoman__IWasInAResidentialCenter_CE4E97C526884F60BAE34EE506C40A6D": {
-"en": "I was in a residential center.",
-"uk": "Я з реабілітаційного центру."
-},
-"STB_Choices_E02_06A|E02_06A_GrievingWoman__IWasInCollege_483920BE9CC3439B856A5C5BDE6E913C": {
-"en": "I was in college.",
-"uk": "Я з коледжу."
-},
-"STB_Choices_E02_06A|E02_06A_ScenicRouteIntimateSequence__IWouldntBeHereWithoutYou_6DD35EA152A2473B9B2ED08A1FF312D5": {
-"en": "I wouldn't be here without you",
-"uk": "Без тебе мене б тут не було"
-},
-"STB_Choices_E02_06A|E02_06A_BestFriend__ImNotSoSureAboutThatAlyson_AFCD1C9FA743441495318893C486CDB2": {
-"en": "I wouldn't be so sure…",
-"uk": "Я б не поспішав із висновками…"
-},
-"STB_Choices_E02_06A|E02_06A_BestFriend_Hub3_IllStopBuggingYou_C61A0FCB730B4721835375D71FFE09FF": {
-"en": "I'll stop bugging you",
-"uk": "Більше не набридатиму"
-},
-"STB_Choices_E02_06A|E02_06A_ConfrontShopWifeConclusion__IDontWantToLoseAnyMore_D7B261284E8B40B485FEDBC642848A1D": {
-"en": "I'm done losing people",
-"uk": "Досить із мене втрат"
-},
-"STB_Choices_E02_06A|E02_06A_ChitChatCemetery__ImNotTastingYourFoodNow_8902F66A317C42C991480E18FF304D29": {
-"en": "I'm not tasting your food now",
-"uk": "Тепер я не куштуватиму твою їжу"
-},
-"STB_Choices_E02_06A|E02_06A_GrievingWoman__ImSorryIDidntKnow_AE32F7B6E42C49089D8B5133B4F11824": {
-"en": "I'm sorry, I didn't know.",
-"uk": "Вибач, я не знаю про це."
-},
-"STB_Choices_E02_06A|E02_06A_ConfrontShopWifeArgument__PleaseItsImportantForUs_5B908541C70F4F709185552C088F79DC": {
-"en": "It's important for us.",
-"uk": "Це важливо для нас."
-},
-"STB_Choices_E02_06A|E02_06A_BestFriend__KnowAnythingAboutTheMemorial_511744BB98624EB6BE7CC48B1682758D": {
-"en": "Know anything about the memorial?",
-"uk": "Знаєш щось про меморіал?"
-},
-"STB_Choices_E02_06A|E02_06A_ConfrontShopWifeArgument__SheWasJustACharityCaseToYou_31591A678A7B4042883C8A0D684AE1B2": {
-"en": "Mary-Ann was just a charity case to you.",
-"uk": "Мері-Енн була для тебе лише благодійною справою."
-},
-"STB_Choices_E02_06A|E02_06A_GrievingWoman__MaybeYouCouldTravel_73E4EFF39812437397EA22F065EFE2BF": {
-"en": "Maybe travel around?",
-"uk": "Може, помандрувати?"
-},
-"STB_Choices_E02_06A|E02_06A_BestFriend__NeverMind_1F227C5A2DFC46D5A545768403E30683": {
-"en": "Nevermind…",
-"uk": "Пусте…"
-},
-"STB_Choices_E02_06A|E02_06A_ScenicRouteHeadingBack__NoWonderYoureLeavingForJuneau_3AF99B8C55A1432BB481FE101FCB35FC": {
-"en": "No wonder you're leaving for Juneau",
-"uk": "Не дивно, що ти їдеш у Джуно"
-},
-"STB_Choices_E02_06A|E02_06A_ConfrontShopWifeArgument__WhyDidYouAllTurnOnHer_BD7CD50FBAA948719059BBE1F233F66F": {
-"en": "Now you're sorry?",
-"uk": "Тепер тобі шкода?"
-},
-"STB_Choices_E02_06A|E02_06A_ScenicRouteIntimateSequence_Hub1_OurReunionHasntGoneAsPlanned_DEDE288ECE094A2BBCF545416F586321": {
-"en": "Our reunion hasn't gone as planned",
-"uk": "Наша зустріч іде не за планом"
-},
-"STB_Choices_E02_06A|E02_06A_ScenicRouteHeadingBack__YouWereStraightUpSavage_BD345C2B9F124F369D5186E51E6307F8": {
-"en": "She needed to hear all that",
-"uk": "Їй треба було це все почути"
-},
-"STB_Choices_E02_06A|E02_06A_ScenicRouteHeadingBack__AnEyeForAnEye_A1FE37F5078843D59A41ADA66A72C275": {
-"en": "She probably feels the same",
-"uk": "Вона, мабуть, відчуває те саме"
-},
-"STB_Choices_E02_06A|E02_06A_ChitChatCemetery__AlysonsAlwaysBeingJealousOfMe_134B8D15F0FB4C0E8747A6CD01B39019": {
-"en": "She's jealous I got the looks",
-"uk": "Вона заздрить, що краса дісталася мені"
-},
-"STB_Choices_E02_06A|E02_06A_GrievingWoman__SorryWeHaveToGo_0067DD1DC0514A5FB32EE9EE127FFD98": {
-"en": "Sorry, we have to go.",
-"uk": "Вибач, нам пора."
-},
-"STB_Choices_E02_06A|E02_06A_ScenicRouteIntimateSequence_Hub2_StopPuttingYourselfDown_5AF10A9279794FF6B80CDC2EDE3C593C": {
-"en": "Stop putting yourself down",
-"uk": "Досить себе принижувати"
-},
-"STB_Choices_E02_06A|E02_06A_ConfrontShopWifeArgument__YouCouldHaveHelpedHer_022D8FA9F573410A80400E01C7C25228": {
-"en": "Stop shifting the blame on Mary-Ann.",
-"uk": "Досить перекладати провину на Мері-Енн."
-},
-"STB_Choices_E02_06A|E02_06A_BestFriend_BestFriendCemeteryChoiceHub_TalkToYouLater_80C96AFBCD62444F88C9C0DA685CE98C": {
-"en": "Talk to you later",
-"uk": "Поговоримо пізніше"
-},
-"STB_Choices_E02_06A|E02_06A_BestFriend__SoYourTlingitCodeTalkers_4FC09E1323D642AAB3343FC025198D0F": {
-"en": "Tell me about that soldier's grave?",
-"uk": "Розкажеш про могилу того солдата?"
-},
-"STB_Choices_E02_06A|E02_06A_BestFriend_BestFriendCemeteryChoiceHub_IllSeeYouLater_80EC11C3C7E14FD9B131A614E83BC490": {
-"en": "Tell me about your Tlingit Code Talkers?",
-"uk": "Розкажеш про ваших тлінгітських шифрувальників?"
-},
-"STB_Choices_E02_06A|E02_06A_ScenicRouteIntimateSequence__ThankYou_26825091C26047D5B244C136750E3644": {
-"en": "Thank you",
-"uk": "Дякую"
-},
-"STB_Choices_E02_06A|E02_06A_ScenicRouteIntimateSequence_Hub1_ThanksForComingWithMe_7AE43E05CA78460F8FAE0FE0C6574674": {
-"en": "Thanks for coming with me",
-"uk": "Дякую, що ти зі мною"
-},
-"STB_Choices_E02_06A|E02_06A_ShopWifeRedemptionArgument__ThenWhyLeaveUs_44F3FA509B784276941017271AF88056": {
-"en": "Then why leave us?",
-"uk": "Тоді чому ти нас залишаєш?"
-},
-"STB_Choices_E02_06A|E02_06A_GrievingWoman__DoWhatFeelsRight_05EE623D32EE44CA9B4083F1D8087633": {
-"en": "Thinking about staying here?",
-"uk": "Думаєш лишитися тут?"
-},
-"STB_Choices_E02_06A|E02_06A_GrievingWoman__YouShouldGoHome_8B95D5EA74F34F98BA90C0963E291407": {
-"en": "This town is a dead end",
-"uk": "Це місто — глухий кут"
-},
-"STB_Choices_E02_06A|E02_06A_BestFriend__TypingLikeATRex_39CD42813BFA4A869E373DB40412DC04": {
-"en": "Type like a T.rex?",
-"uk": "Друкуєш, як тиранозавр?"
-},
-"STB_Choices_E02_06A|E02_06A_GrievingWoman__AreYouGoingBackToGeorgia_39D36292D3B24B9E9BD4917ED5F697A9": {
-"en": "Wanna go back to Georgia?",
-"uk": "Хочеш назад у Джорджію?"
-},
-"STB_Choices_E02_06A|E02_06A_GrievingWoman__WeHaveToGetGoing_9D050806FCD94193A5D83D6C3B5709DD": {
-"en": "We have to get going",
-"uk": "Нам треба йти"
-},
-"STB_Choices_E02_06A|E02_06A_GrievingWoman__WeHaveToGetGoing_FCE42C7525F841F7BE1DEFAB1ADBB499": {
-"en": "We have to get going.",
-"uk": "Нам треба йти."
-},
-"STB_Choices_E02_06A|E02_06A_ConfrontShopWifeArgument__YouTriedToHelpHer_5E7710DFA92A444B9560522C05BEDE76": {
-"en": "Were you ever going to tell us?",
-"uk": "Ти взагалі збираєшся нам розповісти?"
-},
-"STB_Choices_E02_06A|E02_06A_BestFriend__KnowAnythingAboutTheTlingitMemorial_B263C96EA3634727A8F13FEC01AD64AE": {
-"en": "What about the Tlingit memorial?",
-"uk": "А тлінгітський меморіал?"
-},
-"STB_Choices_E02_06A|E02_06A_ShopWifeRedemptionConclusion_TessaCemeteryChoice5_WhatChangedYourMind_CA1C6EC7447B46DE912C07050109999A": {
-"en": "What changed your mind?",
-"uk": "Чому ти передумуєш?"
-},
-"STB_Choices_E02_06A|E02_06A_BestFriend__OnSecondThoughtNeverMind_30B6B17C07574D9A989E283ABFED671C": {
-"en": "What does it say on your uncle's grave?",
-"uk": "Що написано на могилі твого дядька?"
-},
-"STB_Choices_E02_06A|E02_06A_ConfrontShopWifeArgument__WhatHappenedBetweenYouTwo_0F876938376B46248511DA05C3269368": {
-"en": "What happened between you two?",
-"uk": "Що між вами сталося?"
-},
-"STB_Choices_E02_06A|E02_06A_GrievingWoman__WhatHappenedToHim_57A76A4EFB3C43D6B7B5595C901D510A": {
-"en": "What happened to him?",
-"uk": "Що з ним сталося?"
-},
-"STB_Choices_E02_06A|E02_06A_GrievingWoman__WhatHappenedToYourHusband_A57463BEE9B94F1A91567775542F22E2": {
-"en": "What happened to your husband?",
-"uk": "Що сталося з твоїм чоловіком?"
-},
-"STB_Choices_E02_06A|E02_06A_ConfrontShopWifeArgument__WhyWasMaryAnnUnstable_96EE8E5DB425499C97BC2711B1D1296A": {
-"en": "What was Mary-Ann like before?",
-"uk": "Якою була Мері-Енн раніше?"
-},
-"STB_Choices_E02_06A|E02_06A_BestFriend__WhatWasYourUncleLike_4A17100A1E9D4775A709381F4FE536F9": {
-"en": "What was your uncle like?",
-"uk": "Яким був твій дядько?"
-},
-"STB_Choices_E02_06A|E02_06A_GrievingWoman__Blabla_C37CFF5ADD2F4617822552EBBFFD03D1": {
-"en": "What will you do?",
-"uk": "Що ти робитимеш?"
-},
-"STB_Choices_E02_06A|E02_06A_BestFriend__HaveYouSeenTessa_D8E5546ADAD9405BA5B8815025450BA0": {
-"en": "Where did you say the grave was?",
-"uk": "Де, кажеш, та могила?"
-},
-"STB_Choices_E02_06A|E02_06A_GrievingWoman__WhereAreYouFrom_1325FE048AD04D25806B50C2DA906E7B": {
-"en": "Where is your accent from?",
-"uk": "Звідки в тебе акцент?"
-},
-"STB_Choices_E02_06A|E02_06A_ConfrontShopWifeArgument__YouAbandonedMaryAnn_1AB4207FB914478AA3818B70EB09C922": {
-"en": "You abandoned Mary-Ann.",
-"uk": "Ти кидаєш Мері-Енн."
-},
-"STB_Choices_E02_06A|E02_06A_ShopWifeRedemptionArgument__YouCouldveDoneBetter_1F493A2C720E4FDA8EE2841344A5A432": {
-"en": "You could've done better",
-"uk": "Ти можеш краще"
-},
-"STB_Choices_E02_06A|E02_06A_ShopWifeRedemptionArgument__YouDestroyedOurFamily_12FACB8C030D495BB0DF76D3E1A3549B": {
-"en": "You destroyed our family",
-"uk": "Ти руйнуєш нашу сім’ю"
-},
-"STB_Choices_E02_06A|E02_06A_ShopWifeRedemptionArgument__YouStillCareAboutHer_19EABDD4463841E5BFC5DA49A5BE838D": {
-"en": "You did what you had to",
-"uk": "Ти робиш те, що мусиш"
-},
-"STB_Choices_E02_06A|E02_06A_ChitChatCemetery__YouDoHaveTheLookOfAKiller_43187442B5CF4AE8805696F7FFB63FCE": {
-"en": "You do look like a killer",
-"uk": "Ти й справді скидаєшся на вбивцю"
-},
-"STB_Choices_E02_06A|E02_06A_ScenicRouteIntimateSequence__YouKnowWhatIMean_A9E62AFA4C0145909B10DF3DFB30F128": {
-"en": "You know what I mean",
-"uk": "Ти знаєш, про що я"
-},
-"STB_Choices_E02_06A|E02_06A_ScenicRouteIntimateSequence_Hub2_YouWereDealing_0FF62E645BD44EF2B218852C3F99A8AE": {
-"en": "You needed time to heal",
-"uk": "Тобі потрібен час, щоб загоїтися"
-},
-"STB_Choices_E02_06A|E02_06A_ConfrontShopWifeArgument__YouNeverEvenApologized_53B1C239922C451299E99F6C880014D1": {
-"en": "You never even had the decency to apologize.",
-"uk": "Тобі навіть бракує совісті вибачитися."
-},
-"STB_Choices_E02_06A|E02_06A_ChitChatCemetery__YouRealizeICanHearYouRight_0C7C3A34C18245DE87106D9095E418B0": {
-"en": "You realize I can hear you right?",
-"uk": "Ти ж розумієш, що я тебе чую?"
-},
-"STB_Choices_E02_06A|E02_06A_GrievingWoman__YouShouldStay_EF989A2C233E4E27AECC6BD7352CED20": {
-"en": "You should stay",
-"uk": "Залишайся"
-},
-"STB_Choices_E02_06A|E02_06A_ConfrontShopWifeArgument__ButYouStillCameToHerFuneral_A716B4042C7343BE8190D583BE2F1F11": {
-"en": "You still care about her.",
-"uk": "Вона тобі досі небайдужа."
-},
-"STB_Choices_E02_06A|E02_06A_BestFriend__SoundsLikeYouAndYourUncleWereClose_7B143E5504A648F4A0BB01C58C90A289": {
-"en": "You were close to your uncle, huh?",
-"uk": "У вас із дядьком була близькість, га?"
-},
-"STB_Choices_E02_06A|E02_06A_ConfrontShopWifeArgument__YouUsedToBeThereForHer_3A6E7666C4164CE98AF5CAF00CD91718": {
-"en": "You weren't always like that.",
-"uk": "Ти не завжди така людина."
-},
-"STB_Choices_E02_06A|E02_06A_GrievingWoman__YoureThinkingOfStayingInDelos_6990AE31266A433A8F6AB62A35B5E229": {
-"en": "You're thinking of staying in Delos?",
-"uk": "Думаєш лишитися в Делосі?"
-},
-"STB_Choices_E02_07A|E02_07A_Intro__ChaseTheStranger_E4443CF4DE2744FBB03F6F3DF3CAE7AE": {
-"en": "Chase the stranger",
-"uk": "Гнатися за незнайомцем"
-},
-"STB_Choices_E02_07A|E02_07A_RonanPierReluctantSister_ReactionBondOliviaRunningAwayChoice_YouOweMe_AFCD3E0230404C3EA6296D5EB863FE2A": {
-"en": "Even after what I did for you?",
-"uk": "Після всього, що я для тебе роблю?"
-},
-"STB_Choices_E02_07A|E02_07A_FiguringOutStrangerIdentity__HeCameForTheLetters_234621F6EAA340A986D9956079B466DA": {
-"en": "He came for these letters",
-"uk": "Він приходить по ці листи"
-},
-"STB_Choices_E02_07A|E02_07A_FiguringOutStrangerIdentity__HeKnewToLookInTheBarn_842A44CAAD7C4FDAB6E8B4D65A1E5730": {
-"en": "He knew where to look",
-"uk": "Він знає, де шукати"
-},
-"STB_Choices_E02_07A|E02_07A_FiguringOutStrangerIdentity__HeWasWearingFishingGear_E03CB7D1250A4083ACE59E641FBF6ADF": {
-"en": "He was wearing fishing gear…",
-"uk": "На ньому рибальське спорядження…"
-},
-"STB_Choices_E02_07A|E02_07A_FiguringOutStrangerIdentity__ItsPrettyClear_9E70B23882BD4AAA8311CC94B4683AD9": {
-"en": "It's pretty clear",
-"uk": "Все доволі ясно"
-},
-"STB_Choices_E02_07A|E02_07A_RonanPierReluctantSister_ReactionBondOliviaRunningAwayChoice_OneLastTime_063083AB01FD4B71A41796EF77995227": {
-"en": "Just one more time",
-"uk": "Ще разочок"
-},
-"STB_Choices_E02_07A|E02_07A_ReluctantAlysonPierTest_ReactionBondOliviaRunningAwayChoice_OneLastTime_18A47EC475E349438684009710958232": {
-"en": "One last time.",
-"uk": "Востаннє."
-},
-"STB_Choices_E02_07A|E02_07A_Intro__PutTheFireOut_908ADAB8B0AE40B6901ADA91BB6A06DA": {
-"en": "Put the fire out",
-"uk": "Загасити вогонь"
-},
-"STB_Choices_E02_07A|E02_07A_ReluctantAlysonPierTest_ReactionBondOliviaRunningAwayChoice_YouOweItToMe_7079984C03D74C73BE56B40B97152F23": {
-"en": "You owe it to me.",
-"uk": "Ти мені це винен."
-},
-"STB_GameTexts_E02_02A_BondChoices|Brother_ChiefArgument_f2613eae-ecff-4608-a7ad-4ef51d4c724d": {
-"en": "Mary-Ann was angry",
-"uk": "Мері-Енн злилася"
-},
-"STB_GameTexts_E02_02A_BondChoices|Sister_ChiefArgument_7963642d-9776-45ec-ae0b-8a7e2e5c500b": {
-"en": "Mary-Ann was sad",
-"uk": "Мері-Енн сумувала"
-},
-"STB_GameTexts_E02_06A_BondChoices|Brother_BrotherChoice_dcd054d0-abd1-46c5-a0c5-2634953f417a": {
-"en": "Alyson promised to visit",
-"uk": "Елісон обіцяє навідуватися"
-},
-"STB_GameTexts_E02_06A_BondChoices|Sister_SisterChoice_66de8843-ad2e-4907-894d-8ab3a086c357": {
-"en": "Tyler promised to return",
-"uk": "Тайлер обіцяє повернутися"
-}
+  "STB_Choices_E02_02A|E02_02A_FurniturePostIt_FurnitureChoice7_AndYetKindaCharming_B796999F9E8B448A8A307063620DC2C0": {
+    "en": "And yet, kinda charming?",
+    "uk": "І все ж по-своєму мило?"
+  },
+  "STB_Choices_E02_02A|E02_02A_ChiefArgumentSisterVersionReact_Choice2_AreYouSureHeWasThatCold_BBD75E0B0EE5427DA235746CC49CB61B": {
+    "en": "Are you sure he was that cold?",
+    "uk": "Він справді був такий холодний?"
+  },
+  "STB_Choices_E02_02A|E02_02A_OldCar_Choice1_BeMyGuest_50A3D300B0844A9D9BF2A5D68B3286B2": {
+    "en": "Be my guest",
+    "uk": "Прошу"
+  },
+  "STB_Choices_E02_02A|E02_02A_PictureWall_Choice3_BookOfGloblinsAgain_C8BA00A41E834FA5BFB671B1CF805B3B": {
+    "en": "Book of Globlins. Again.",
+    "uk": "«Книга гоблінів». Знову."
+  },
+  "STB_Choices_E02_02A|E02_02A_PostItStove_FurnitureChoice2_BulkyWaste_BE671717D20F4A82A365CDFF9C5D1BEE": {
+    "en": "Bulky waste",
+    "uk": "Великогабаритне сміття"
+  },
+  "STB_Choices_E02_02A|E02_02A_PictureWall_Choice2_WhatDoYouMean_54DE5E50A07A46379346191E9DC3D8F2": {
+    "en": "But what?",
+    "uk": "Але що?"
+  },
+  "STB_Choices_E02_02A|E02_02A_PuzzleSelectFuse_ChoiceFuseSlot1_Cancel_B7BEDA3563CA4234B9FCC8139A3D3C9C": {
+    "en": "Cancel",
+    "uk": "Скасувати"
+  },
+  "STB_Choices_E02_02A|E02_02A_PuzzleSelectFuse_ChoiceFuseSlot2_Cancel_B6DBC5F923954AC386B43B5216EDFFAC": {
+    "en": "Cancel",
+    "uk": "Скасувати"
+  },
+  "STB_Choices_E02_02A|E02_02A_PuzzleSelectFuse_ChoiceFuseSlot3_Cancel_7836F7C63F70464A8B2B32255882E92F": {
+    "en": "Cancel",
+    "uk": "Скасувати"
+  },
+  "STB_Choices_E02_02A|E02_02A_PuzzleSelectFuse_ChoiceFuseSlot4_Cancel_D1466DCECAAB4812BB1CC96013B19F4A": {
+    "en": "Cancel",
+    "uk": "Скасувати"
+  },
+  "STB_Choices_E02_02A|E02_02A_PuzzleSelectFuse_ChoiceFuseSlot5_Cancel_2F503788D89A43FC8799AE5523B2BAC3": {
+    "en": "Cancel",
+    "uk": "Скасувати"
+  },
+  "STB_Choices_E02_02A|E02_02A_BoGClues_PuzzleValidation_Yes_E20530AA5F0F45A790397341FAB1EA35": {
+    "en": "Definitely",
+    "uk": "Однозначно"
+  },
+  "STB_Choices_E02_02A|E02_02A_PictureWall_Choice4_DidntTherapyHelp_38A11CB562B7472B9F48C2EBAACFBB86": {
+    "en": "Did therapy help?",
+    "uk": "Терапія допомогла?"
+  },
+  "STB_Choices_E02_02A|E02_02A_PictureWall_Choice2_ButNotReally_5CB31A2172DF44AD964BE8B2C333A4DE": {
+    "en": "Don't worry, I get it…",
+    "uk": "Не хвилюйся, все ясно…"
+  },
+  "STB_Choices_E02_02A|E02_02A_PostItMoldyDresser__FairEnough_FA2C3D84E16746A8A33F5183D9F66110": {
+    "en": "Fair enough",
+    "uk": "Ну, гаразд"
+  },
+  "STB_Choices_E02_02A|E02_02A_FurniturePostIt_ChoiceClean_Fine_27BB0A9F321A443CB2D57BDA59E0AE0C": {
+    "en": "Fine",
+    "uk": "Гаразд"
+  },
+  "STB_Choices_E02_02A|E02_02A_FurniturePostIt_Choice1_ForYourForestShack_1F70F8B570B34A6F8FAB3C51F0F1DBD2": {
+    "en": "For your forest shack?",
+    "uk": "Для твоєї лісової хатини?"
+  },
+  "STB_Choices_E02_02A|E02_02A_ChiefArgumentSisterVersionReact_Choice1_ThereMustBeAnExplanation_FCA8AE6E79494B11A34D3C10B55DDEF8": {
+    "en": "He must have had reasons",
+    "uk": "Мабуть, були причини"
+  },
+  "STB_Choices_E02_02A|E02_02A_PictureWall_Choice1_IDontWantThem_A3EB5A8E94FD4D5BBBDE89E26E71DDCF": {
+    "en": "I don't want them",
+    "uk": "Мені вони не потрібні"
+  },
+  "STB_Choices_E02_02A|E02_02A_Spiderwebs_Choice1_Gross_264EB1D83D35433B8ADFBABAA692F80E": {
+    "en": "I hate spiders",
+    "uk": "Ненавиджу павуків"
+  },
+  "STB_Choices_E02_02A|E02_02A_ChiefArgumentSisterVersionReact_Choice1_IDontKnow_EA90360093864DBFAB826150FEC33622": {
+    "en": "I have no idea",
+    "uk": "Без поняття"
+  },
+  "STB_Choices_E02_02A|E02_02A_WolfPee_Choice2_ISenseAStory_D9605B87B70A4893B48433D1979A158B": {
+    "en": "I sense a story here…",
+    "uk": "Тут явно є історія…"
+  },
+  "STB_Choices_E02_02A|E02_02A_ChiefArgumentSisterVersionReact_Choice2_IThoughtIRememberedMaryAnnCrying_F2C1CEE61815412A85A5F17DD5F7C974": {
+    "en": "I thought I remembered Mary-Ann crying…",
+    "uk": "Здається, Мері-Енн плакала…"
+  },
+  "STB_Choices_E02_02A|E02_02A_CarpetStain__IWasSoAfraidOfMaryAnn_914B8CC22C0D47078138CE79B3852807": {
+    "en": "I was scared…",
+    "uk": "Було страшно…"
+  },
+  "STB_Choices_E02_02A|E02_02A_PictureWall_Choice4_YouGettingTopSurgerySoon_D40013B15C244299AD9E005FB0BB1CE0": {
+    "en": "I'm sorry about that",
+    "uk": "Мені шкода"
+  },
+  "STB_Choices_E02_02A|E02_02A_OldCar_Choice1_YoudWasteYourTime_E37E57952B5D4ABFBF9FC372B795FDCB": {
+    "en": "It's a waste of time",
+    "uk": "Це марна трата часу"
+  },
+  "STB_Choices_E02_02A|E02_02A_EmptyPot_Choice3_ButItsEmpty_2064D3AE9D944E148977FECB4CD182BB": {
+    "en": "It's empty",
+    "uk": "Тут порожньо"
+  },
+  "STB_Choices_E02_02A|E02_02A_BarnDoorPartOne_ChoiceKey_JustOpenTheDoor_55979AE07F1A471F905965FB2C785088": {
+    "en": "Just open the door",
+    "uk": "Просто відчини двері"
+  },
+  "STB_Choices_E02_02A|E02_02A_DiningTable_FurnitureChoiceTable_Keep_29CD60DBB6CA47D9A7514D2625DD1BDF": {
+    "en": "Keep",
+    "uk": "Залишити"
+  },
+  "STB_Choices_E02_02A|E02_02A_FurniturePostIt_FurnitureChoice6_Keep_751AA1E4665D4A60A0C856C69BCB0020": {
+    "en": "Keep",
+    "uk": "Залишити"
+  },
+  "STB_Choices_E02_02A|E02_02A_PostItMoldyDresser_KeepOrTrash_Keep_12BA9865081B4F338F3B532B76FEE594": {
+    "en": "Keep",
+    "uk": "Залишити"
+  },
+  "STB_Choices_E02_02A|E02_02A_PostItStove_FurnitureChoice2_Keep_B30A97905786475DB69DBE805609F245": {
+    "en": "Keep",
+    "uk": "Залишити"
+  },
+  "STB_Choices_E02_02A|E02_02A_PostItTableChairs_FurnitureChoice3_Keep_1841F119911C4F3C94ADE6C594E12DFC": {
+    "en": "Keep",
+    "uk": "Залишити"
+  },
+  "STB_Choices_E02_02A|E02_02A_Guardrail_ChoiceThrow_Leave_0FA84AE8620A45DCAF81D9C029BCA66C": {
+    "en": "Leave",
+    "uk": "Вийти"
+  },
+  "STB_Choices_E02_02A|E02_02A_EmptyPot_Choice2_PreposterousAccusation_58FB549283B543A3ABE570FFD681AF35": {
+    "en": "Liar!",
+    "uk": "Брешеш!"
+  },
+  "STB_Choices_E02_02A|E02_02A_MadeUpSandwiches_Choice1_AllOutOfPickles_79D870C74B22428D8050B2D136CC39DA": {
+    "en": "No pickles, ketchup maybe?",
+    "uk": "Без огірків, може, з кетчупом?"
+  },
+  "STB_Choices_E02_02A|E02_02A_BoGClues_PuzzleValidation_OnSecondThought_F06ADE6F6F144F65AC4C24069B8A3331": {
+    "en": "On second thought…",
+    "uk": "Хоча, якщо подумати…"
+  },
+  "STB_Choices_E02_02A|E02_02A_PuzzleSelectFuse_ChoiceFuseSlot1_Place15AmpFuse_774DDC536FE3487585D6D33731E97859": {
+    "en": "Place 15 Amp fuse",
+    "uk": "Вставити запобіжник 15 А"
+  },
+  "STB_Choices_E02_02A|E02_02A_PuzzleSelectFuse_ChoiceFuseSlot2_Place15AmpFuse_3CF8C295FA9D4613AA7CAB8562089DE8": {
+    "en": "Place 15 Amp fuse",
+    "uk": "Вставити запобіжник 15 А"
+  },
+  "STB_Choices_E02_02A|E02_02A_PuzzleSelectFuse_ChoiceFuseSlot3_Place15AmpFuse_559BADBFCB8C4ADA8B1AA50950F9FBA9": {
+    "en": "Place 15 Amp fuse",
+    "uk": "Вставити запобіжник 15 А"
+  },
+  "STB_Choices_E02_02A|E02_02A_PuzzleSelectFuse_ChoiceFuseSlot4_Place15AmpFuse_6F08B9F13EE54834B6656170CB3191F7": {
+    "en": "Place 15 Amp fuse",
+    "uk": "Вставити запобіжник 15 А"
+  },
+  "STB_Choices_E02_02A|E02_02A_PuzzleSelectFuse_ChoiceFuseSlot5_Place15AmpFuse_3DC5EC8DE1DA41D8A599AAA917290C1D": {
+    "en": "Place 15 Amp fuse",
+    "uk": "Вставити запобіжник 15 А"
+  },
+  "STB_Choices_E02_02A|E02_02A_PuzzleSelectFuse_ChoiceFuseSlot1_Place20AmpFuse_15A52700C0F944808CA346AC3E239950": {
+    "en": "Place 20 Amp fuse",
+    "uk": "Вставити запобіжник 20 А"
+  },
+  "STB_Choices_E02_02A|E02_02A_PuzzleSelectFuse_ChoiceFuseSlot2_Place20AmpFuse_FC1E495DE7484823B65B69493F088338": {
+    "en": "Place 20 Amp fuse",
+    "uk": "Вставити запобіжник 20 А"
+  },
+  "STB_Choices_E02_02A|E02_02A_PuzzleSelectFuse_ChoiceFuseSlot3_Place20AmpFuse_F4DBB75C572A474E9940D995B78D3125": {
+    "en": "Place 20 Amp fuse",
+    "uk": "Вставити запобіжник 20 А"
+  },
+  "STB_Choices_E02_02A|E02_02A_PuzzleSelectFuse_ChoiceFuseSlot4_Place20AmpFuse_FFB21B079D4946DDB0794C1FC48FE3A8": {
+    "en": "Place 20 Amp fuse",
+    "uk": "Вставити запобіжник 20 А"
+  },
+  "STB_Choices_E02_02A|E02_02A_PuzzleSelectFuse_ChoiceFuseSlot5_Place20AmpFuse_82D8D99C2C62494886DCFF765ECFCA22": {
+    "en": "Place 20 Amp fuse",
+    "uk": "Вставити запобіжник 20 А"
+  },
+  "STB_Choices_E02_02A|E02_02A_PuzzleSelectFuse_ChoiceFuseSlot1_Place30AmpFuse_70C22751B4A54AD68DFCE44BC45EA101": {
+    "en": "Place 30 Amp fuse",
+    "uk": "Вставити запобіжник 30 А"
+  },
+  "STB_Choices_E02_02A|E02_02A_PuzzleSelectFuse_ChoiceFuseSlot2_Place30AmpFuse_9462EB4401AF4D39B070B7D628747378": {
+    "en": "Place 30 Amp fuse",
+    "uk": "Вставити запобіжник 30 А"
+  },
+  "STB_Choices_E02_02A|E02_02A_PuzzleSelectFuse_ChoiceFuseSlot3_Place30AmpFuse_595B810605AE4E72820C866F6361D4E6": {
+    "en": "Place 30 Amp fuse",
+    "uk": "Вставити запобіжник 30 А"
+  },
+  "STB_Choices_E02_02A|E02_02A_PuzzleSelectFuse_ChoiceFuseSlot4_Place30AmpFuse_7BA939F71FFB477FAB01B60C0ADC097E": {
+    "en": "Place 30 Amp fuse",
+    "uk": "Вставити запобіжник 30 А"
+  },
+  "STB_Choices_E02_02A|E02_02A_PuzzleSelectFuse_ChoiceFuseSlot5_Place30AmpFuse_FC90FED37EA3486E8AD2A02C347D25E1": {
+    "en": "Place 30 Amp fuse",
+    "uk": "Вставити запобіжник 30 А"
+  },
+  "STB_Choices_E02_02A|E02_02A_Spiderwebs_Choice1_AreYouCooingAtASpider_99225944DD1F48F7B651E0154E3F69B9": {
+    "en": "Really?…",
+    "uk": "Справді?…"
+  },
+  "STB_Choices_E02_02A|E02_02A_Aquarium_Choice1_RememberThatSparrow_291AB98D906942BFAFAE6AD76EEA7617": {
+    "en": "Remember that sparrow?",
+    "uk": "Пам’ятаєш того горобчика?"
+  },
+  "STB_Choices_E02_02A|E02_02A_DiningTable_FurnitureChoiceTable_Donate_162CCC9CEC144DC79572F512A0E74355": {
+    "en": "Sell",
+    "uk": "Продати"
+  },
+  "STB_Choices_E02_02A|E02_02A_DiningTable_FurnitureChoiceTable_Sell_52754144BBA34EB89FE23B8E76760B2A": {
+    "en": "Sell",
+    "uk": "Продати"
+  },
+  "STB_Choices_E02_02A|E02_02A_PostItTableChairs_FurnitureChoice3_Sell_42AA2472F06D433C941004C619A0E343": {
+    "en": "Sell",
+    "uk": "Продати"
+  },
+  "STB_Choices_E02_02A|E02_02A_FurniturePostIt_ChoiceClean_Now_8AE4084472934B5B8BE3ADDFEA0282E1": {
+    "en": "Seriously?",
+    "uk": "Серйозно?"
+  },
+  "STB_Choices_E02_02A|E02_02A_Aquarium_Choice1_SheLovedAnimals_011FDCBA802B4D1C8A45A3240FEF5552": {
+    "en": "She loved animals.",
+    "uk": "Вона любила тварин."
+  },
+  "STB_Choices_E02_02A|E02_02A_GunMount_FishermanReaction_HeSeemedSoSad_D87AF76257C046CB8B99B1FADCA19819": {
+    "en": "Something got to him",
+    "uk": "Щось його дістало"
+  },
+  "STB_Choices_E02_02A|E02_02A_PictureWall_Choice3_ThankGodForSecondPuberty_5A0FB89A2957460992D6AB71D1AB29D0": {
+    "en": "Thank god for second puberty!",
+    "uk": "Слава богу за другий пубертат!"
+  },
+  "STB_Choices_E02_02A|E02_02A_CarpetStain_CarpetStainReply_ThatWouldBeMine_2E89BFA76D9C454697F0D9515FB2D10B": {
+    "en": "That would be mine.",
+    "uk": "Це моє."
+  },
+  "STB_Choices_E02_02A|E02_02A_GunMount_FishermanReaction_CmonStopThat_B72F5375FF6B47108A200383C6A166D8": {
+    "en": "That's not cool",
+    "uk": "Це негарно"
+  },
+  "STB_Choices_E02_02A|E02_02A_PictureWall_Choice1_TheyreHappyMemories_DA66DD833C5F4662832E5D9182760875": {
+    "en": "They're happy memories",
+    "uk": "Це щасливі спогади"
+  },
+  "STB_Choices_E02_02A|E02_02A_Guardrail_ChoiceThrow_ThrowAtPaperPlane_25367D84461547D4B563E32306C3F731": {
+    "en": "Throw at Paper Plane",
+    "uk": "Кинути в літачок"
+  },
+  "STB_Choices_E02_02A|E02_02A_Guardrail_ChoiceThrow_ThrowAtTyler_7309AA9AC8FB4EF8B235DC100F1001C7": {
+    "en": "Throw at Tyler",
+    "uk": "Кинути в Тайлера"
+  },
+  "STB_Choices_E02_02A|E02_02A_FurniturePostIt_FurnitureChoice7_TooBig_A54046BC35544CFA8727BE4D761AD356": {
+    "en": "Too big for city life",
+    "uk": "Для міста замалий розмах"
+  },
+  "STB_Choices_E02_02A|E02_02A_DiningTable_FurnitureChoiceTable_Throw_6454A5EA34DA4866825B226757F1B20D": {
+    "en": "Trash",
+    "uk": "Викинути"
+  },
+  "STB_Choices_E02_02A|E02_02A_FurniturePostIt_FurnitureChoice6_Trash_293F8025A2F6430D910E927F2D971681": {
+    "en": "Trash",
+    "uk": "Викинути"
+  },
+  "STB_Choices_E02_02A|E02_02A_PostItMoldyDresser_KeepOrTrash_Trash_4ADDE919EFB54D6B8B0C24D20261BCEB": {
+    "en": "Trash",
+    "uk": "Викинути"
+  },
+  "STB_Choices_E02_02A|E02_02A_PostItTableChairs_FurnitureChoice3_Donate_A885AB6D6D19441580F5D144B87D2AF1": {
+    "en": "Trash",
+    "uk": "Викинути"
+  },
+  "STB_Choices_E02_02A|E02_02A_PostItMoldyDresser__WeCouldCleanItUp_A7E07AD7051D43049C2302662675C5D9": {
+    "en": "We could clean it up",
+    "uk": "Можна це прибрати"
+  },
+  "STB_Choices_E02_02A|E02_02A_PictureWall_Choice3_WereSoLittle_5F333F9650D740479AD6DCBB739A4512": {
+    "en": "We're so little.",
+    "uk": "Ми такі маленькі."
+  },
+  "STB_Choices_E02_02A|E02_02A_FurniturePostIt_FurnitureChoice4_UnlessYouWantIt_FFDCD0B11374439388BDBD613FE42230": {
+    "en": "What about you?",
+    "uk": "А ти?"
+  },
+  "STB_Choices_E02_02A|E02_02A_WolfPee_Choice2_WhyIsThereWolfPeeInOurGarage_249E48C6D8CA4DCCAF9693CD5B207827": {
+    "en": "What's it doing here?!",
+    "uk": "Що воно тут робить?!"
+  },
+  "STB_Choices_E02_02A|E02_02A_BarnDoorPartOne_ChoiceChores_WhatsWrongWithTheBox_1BB02A03AB7D4BBCA09069BE232E7E92": {
+    "en": "What's wrong with the fuse box?",
+    "uk": "Що не так зі щитком?"
+  },
+  "STB_Choices_E02_02A|E02_02A_EmptyPot_Choice2_WhateverYouSayHorseFace_70E62D89EFD941DE80CD76D6A896AEE4": {
+    "en": "Whatever you say",
+    "uk": "Як скажеш"
+  },
+  "STB_Choices_E02_02A|E02_02A_MadeUpSandwiches_Choice1_ErhGross_D44EB4B9E9F54AADB60DA82D52B723A0": {
+    "en": "Why'd you remind me?",
+    "uk": "Навіщо це нагадувати?"
+  },
+  "STB_Choices_E02_02A|E02_02A_FurniturePostIt_FurnitureChoice4_Yes_C7CEA25763F2420DA0B4D4F986FB21B9": {
+    "en": "Yes",
+    "uk": "Так"
+  },
+  "STB_Choices_E02_02A|E02_02A_FurniturePostIt_Choice1_YouSureAboutThat_287CAF6D4CEE4ED58C644E9B21BCE7F8": {
+    "en": "You like the mold smell?",
+    "uk": "Тобі подобається запах цвілі?"
+  },
+  "STB_Choices_E02_02A|E02_02A_BarnDoorPartOne_ChoiceChores_YouDidALotAroundHere_2D299F764338418C80824428E0D07CFA": {
+    "en": "You really helped Mary-Ann",
+    "uk": "Ти дуже допомагаєш Мері-Енн"
+  },
+  "STB_Choices_E02_02A|E02_02A_BarnDoorPartOne_ChoiceKey_YouStillHaveOurKeys_7CE56E4B09CC42A89C70A19483C7729F": {
+    "en": "You still have our keys?!",
+    "uk": "У тебе досі є наші ключі?!"
+  },
+  "STB_Choices_E02_02A|E02_02A_PictureWall_Choice3_YouStillStruggleWithThat_2A194FB50E3742BE876143282251EC2F": {
+    "en": "You still struggle with that?",
+    "uk": "Тебе це досі мучить?"
+  },
+  "STB_Choices_E02_02A|E02_02A_CarpetStain__YoureNoBetter_5971AEE611C94EB4B84CFC843B8F6D6B": {
+    "en": "You were no better!",
+    "uk": "Ти не краще!"
+  },
+  "STB_Choices_E02_02A|E02_02A_EmptyPot_Choice3_YoureADork_A1858F2178444D438ECE89FA138EF040": {
+    "en": "You're no wizard",
+    "uk": "Чарівник із тебе ніякий"
+  },
+  "STB_Choices_E02_02A|E02_02A_EmptyPot_Choice1_YoureWelcomeToCheck_C9CEA5BE7D744AD6B7EE262008FA31C0": {
+    "en": "You're welcome to check",
+    "uk": "Можеш перевірити"
+  },
+  "STB_Choices_E02_02A|E02_02A_EmptyPot_Choice1_YourWhatNow_FCBCCBFA953F46E695A35EDB47CFE781": {
+    "en": "Your what now?",
+    "uk": "Твій хто?"
+  },
+  "STB_Choices_E02_03A|E02_03A_MoodInspector__AboutTheHouseSale_5228B4081D5A4015BACC346930043190": {
+    "en": "About the house sale…",
+    "uk": "Щодо продажу будинку…"
+  },
+  "STB_Choices_E02_03A|E02_03A_MoodInspector__AboutTheHouseSale_A76444580A4441E2A7A65BD511F7B831": {
+    "en": "About the house sale…",
+    "uk": "Щодо продажу будинку…"
+  },
+  "STB_Choices_E02_03A|E02_03A_MoodInspector__AboutTheHouseSale_BF43AFD647C34243AA4C0A6896B8BB77": {
+    "en": "About the house sale…",
+    "uk": "Щодо продажу будинку…"
+  },
+  "STB_Choices_E02_03A|E02_03A_PhoneCall__AcceptTheAppointment_29BAEB6F39074F538B552CA5B516C440": {
+    "en": "Accept The appointment",
+    "uk": "Прийти на зустріч"
+  },
+  "STB_Choices_E02_03A|E02_03A_MoodInspector__AreYouGonnaSulkAllDay_FEAEE4DE980644BB80C5B1C1F9A27C9F": {
+    "en": "Are you gonna sulk all day?",
+    "uk": "Цілий день дутимешся?"
+  },
+  "STB_Choices_E02_03A|E02_03A_MoodInspector__CallMichael_9BE9235FE7E0410B83DFF5A49BC69127": {
+    "en": "Call Michael?",
+    "uk": "Подзвонити Майклу?"
+  },
+  "STB_Choices_E02_03A|E02_03A_MoodInspector__ComeOnHelpMeOut_09D7ED03258E4E2EAC69BAF0C02EC818": {
+    "en": "Come on, help me out…",
+    "uk": "Ну ж бо, допоможи…"
+  },
+  "STB_Choices_E02_03A|E02_03A_MoodInspector__ComeOnHelpMeOut_D1454EA12A294401AD70E01940DA5F04": {
+    "en": "Come on, help me out…",
+    "uk": "Ну ж бо, допоможи…"
+  },
+  "STB_Choices_E02_03A|E02_03A_MoodInspector__DidntKnowYouWereALoner_6E84192C0602403E9610B62815FE797B": {
+    "en": "Didn't know you were a loner",
+    "uk": "Не знала, що ти одинак"
+  },
+  "STB_Choices_E02_03A|E02_03A_MoodInspector__EddyWarnedMeAboutYouComingBack_7B8AACBA13634056A8C01C04290BA280": {
+    "en": "Eddy warned me about this",
+    "uk": "Едді мене про це попереджав"
+  },
+  "STB_Choices_E02_03A|E02_03A_BackToCar__HellSayHesBusy_D63E10D839B64E94929EA53449C2FB43": {
+    "en": "He'll say he's too busy",
+    "uk": "Скаже, що зайнятий"
+  },
+  "STB_Choices_E02_03A|E02_03A_BackToCar__HesOverprotective_B44A3E2AEED44CA58D70D0E36BDB65FE": {
+    "en": "He's overprotective",
+    "uk": "Він надто опікується"
+  },
+  "STB_Choices_E02_03A|E02_03A_MoodInspector__ILikeThisViewOfOurHometown_7C9BD959B7BC4DEBA3C9F1313D398DB3": {
+    "en": "I like this view",
+    "uk": "Мені подобається цей краєвид"
+  },
+  "STB_Choices_E02_03A|E02_03A_PhoneCall__RefuseTheAppointment_8FDD73CEB16F4B6FA059DCAD732D12EC": {
+    "en": "It's not the right time",
+    "uk": "Зараз не час"
+  },
+  "STB_Choices_E02_03A|E02_03A_PhoneCall__AcceptTheAppointment_B9968D27B08A47A6801D8357EBEA6569": {
+    "en": "Let's do it",
+    "uk": "Зробімо це"
+  },
+  "STB_Choices_E02_03A|E02_03A_MoodInspector__NeverMind_E6C044720E144BF380F23E755D14345F": {
+    "en": "Never mind…",
+    "uk": "Забудь…"
+  },
+  "STB_Choices_E02_03A|E02_03A_PlayingSnowReact__NoOneElseCouldPlayWithUs_73DC37D625AC455BBA2133CB628DC584": {
+    "en": "No one else could play with us",
+    "uk": "Більше ніхто не міг із нами гратися"
+  },
+  "STB_Choices_E02_03A|E02_03A_MoodInspector__ReallyWannaLiveInTheWild_7D6784B3013E48098D290599056D76EE": {
+    "en": "Really wanna live in the wild?",
+    "uk": "Справді хочеш жити в глушині?"
+  },
+  "STB_Choices_E02_03A|E02_03A_PhoneCall__RefuseTheAppointment_A59300F92ADC4E35B159BF017976BF61": {
+    "en": "Refuse The appointment",
+    "uk": "Відмовитися від зустрічі"
+  },
+  "STB_Choices_E02_03A|E02_03A_ArrivalViewpoint__ShehadabuyerbutIsaidnoLie_F7299410DE7F4B53B1396551BF4FE131": {
+    "en": "She had a buyer but I said no. (Lie)",
+    "uk": "У неї був покупець, але я кажу «ні». (Брехня)"
+  },
+  "STB_Choices_E02_03A|E02_03A_ArrivalViewpoint__ShellShowTheHouseToABuyer_4DD0C6204EC74227870E4AB0777F0963": {
+    "en": "She'll show the house to a buyer.",
+    "uk": "Вона покаже будинок покупцю."
+  },
+  "STB_Choices_E02_03A|E02_03A_MoodInspector__ThatWeWouldntGetEachOther_D83799A0659F41FD9CC66B8BE73928B7": {
+    "en": "That we wouldn't get along",
+    "uk": "Що ми не поладнаємо"
+  },
+  "STB_Choices_E02_03A|E02_03A_MoodInspector__ThatReallyWhatYouThink_5F77D35B992647A1A8E7ED64F7E8C893": {
+    "en": "That's what you think?",
+    "uk": "Отже, ти так думаєш?"
+  },
+  "STB_Choices_E02_03A|E02_03A_MoodInspector__WannaLeave_55918B4F80C84873B1AEEC7830D6E256": {
+    "en": "Wanna leave?",
+    "uk": "Хочеш піти?"
+  },
+  "STB_Choices_E02_03A|E02_03A_PlayingSnowReact__WeLookedLikeTinyFreaks_DF355C50957B43BF8E5C7BB24362DA4A": {
+    "en": "We looked like little freaks",
+    "uk": "Ми були як малі диваки"
+  },
+  "STB_Choices_E02_03A|E02_03A_MoodInspector__WhosGonnaVisitYou_5B26AB2CF9F14BE39F98F487712E354C": {
+    "en": "Who's gonna visit you?",
+    "uk": "Хто тебе провідуватиме?"
+  },
+  "STB_Choices_E02_03A|E02_03A_MoodInspector__BONDYouGonnaSulkAllDay_B2660877487A4060AC21A3C14D6DEAD8": {
+    "en": "You gonna sulk all day?",
+    "uk": "Цілий день дутимешся?"
+  },
+  "STB_Choices_E02_03A|E02_03A_MoodInspector__YouJustShutPeopleOut_5296735AC8984921AA63034C5223BDA9": {
+    "en": "You shut people out",
+    "uk": "Ти відгороджуєшся від людей"
+  },
+  "STB_Choices_E02_03A|E02_03A_MoodInspector__ReallyWannaLiveInTheWild_D9275A18DCCF420F95AC132F427536C7": {
+    "en": "You still wanna live in the wild?",
+    "uk": "Досі хочеш жити в глушині?"
+  },
+  "STB_Choices_E02_03A|E02_03A_MoodInspector__YouStillWannaLiveInTheWild_5AE63B78C8F14D15A3620BCA9615DEC5": {
+    "en": "You still wanna live in the wild?",
+    "uk": "Досі хочеш жити в глушині?"
+  },
+  "STB_Choices_E02_04A|E02_04A_ChiefDismissal_ChoiceTone_TalkedToGreggsWereHereForOurCaseFile_A75503985E434C51B1DB50C6C7E7E884": {
+    "en": "(Talked to Greggs) We're here for our case file.",
+    "uk": "(Після розмови з Ґреґґсом) Ми по нашу справу."
+  },
+  "STB_Choices_E02_04A|E02_04A_LookingForRefBox_RefOne_ReferenceNumber_854032506B1843098680D945DBC81904": {
+    "en": "About that file number?",
+    "uk": "Щодо номера справи…"
+  },
+  "STB_Choices_E02_04A|E02_04A_LookingForRefBox_RefTwo_ReferenceNumber_03D951AA10F54CA4B8938919C9D9156B": {
+    "en": "About that file number?",
+    "uk": "Щодо номера справи…"
+  },
+  "STB_Choices_E02_04A|E02_04A_TalkPoliceWoman_HubCasualConvo_TheJCE_6F4820B9D25D4F7D9A99DD4BC6481EC8": {
+    "en": "About the JCE…",
+    "uk": "Щодо JCE…"
+  },
+  "STB_Choices_E02_04A|E02_04A_TalkPoliceMan_CasualConvo_Actually_BD29D8640FEF47E4A71D7FF5BD36B2D5": {
+    "en": "Access to Mary-Ann's file?",
+    "uk": "Доступ до справи Мері-Енн?"
+  },
+  "STB_Choices_E02_04A|E02_04A_ExitBrother_LeavingExcuseOne_StayInside_4B0A873E00BA4210993E8E0C38430833": {
+    "en": "Actually no",
+    "uk": "Власне, ні"
+  },
+  "STB_Choices_E02_04A|E02_04A_PoliceWomanSisterChat__ActuallyImOskar_91CD8CB09A114E5DBE170EB344F55411": {
+    "en": "Actually, it's Bernard",
+    "uk": "Власне, це Бернард"
+  },
+  "STB_Choices_E02_04A|E02_04A_TalkPoliceMan__Actually_D022FA8622D344E6A767A65C063C8BBD": {
+    "en": "Actually…",
+    "uk": "Власне…"
+  },
+  "STB_Choices_E02_04A|E02_04A_ChiefApology__AlrightButOneStepAtATime_B90057B6E0144F4889BC3E615E6E0508": {
+    "en": "Alright. But one step at a time.",
+    "uk": "Гаразд. Але крок за кроком."
+  },
+  "STB_Choices_E02_04A|E02_04A_ChiefApology__Alyson_1B92FF3A1875480899CDF2C576CBB464": {
+    "en": "Alyson?",
+    "uk": "Елісон?"
+  },
+  "STB_Choices_E02_04A|E02_04A_AccessDoorLocked__AnyIdea_BDC1673CAAED40CB87B8B6E717C22F2D": {
+    "en": "Any Idea?",
+    "uk": "Є ідеї?"
+  },
+  "STB_Choices_E02_04A|E02_04A_FindingAnotherWayUp_BrotherPlan_FiredrillNote_A569119A20DF41FCBF0D9AEE27F38282": {
+    "en": "Any fire exits?",
+    "uk": "Є пожежні виходи?"
+  },
+  "STB_Choices_E02_04A|E02_04A_TalkPoliceManDynDial__Apparently_CFC8BAABEEBB4E2DBDDB6B1433E1A148": {
+    "en": "Apparently.",
+    "uk": "Схоже на те."
+  },
+  "STB_Choices_E02_04A|E02_04A_TalkPoliceMan__Apparently_0E8B292FFB254EC89EAAB55FAA66D6AC": {
+    "en": "Apparently.",
+    "uk": "Схоже на те."
+  },
+  "STB_Choices_E02_04A|E02_04A_AfterDismissalTwins_ChoiceObjective_ArchiveRoom_63BEE23BB379459F912F0A3A2EB6D55E": {
+    "en": "Archive Room",
+    "uk": "Архів"
+  },
+  "STB_Choices_E02_04A|E02_04A_AfterDismissalTwins_ChoiceObjective_ArchiveRoom_AB7A3E563E31482F869632BEA6F21BED": {
+    "en": "Archive Room",
+    "uk": "Архів"
+  },
+  "STB_Choices_E02_04A|E02_04A_CaughtByChief__Assertive_29B933AF7D6C463E86BA2B2DAE3DC384": {
+    "en": "Are you kidding me?!",
+    "uk": "Ви знущаєтеся?!"
+  },
+  "STB_Choices_E02_04A|E02_04A_BuildingMap__BackToSquareOne_584B6DA05801480B80ABFAFCBF5CAF1C": {
+    "en": "Back to square one.",
+    "uk": "Знову на старті."
+  },
+  "STB_Choices_E02_04A|E02_04A_ChiefApology__Bullshit_BCAA030DFEA84B5087539699063E5749": {
+    "en": "Bullshit!",
+    "uk": "Маячня!"
+  },
+  "STB_Choices_E02_04A|E02_04A_AccessDoorLocked__CanYouHumTheTuneAgain_E1E793A7DA96428799ACD67483E1A4B5": {
+    "en": "Can you hum the tune again?",
+    "uk": "Можеш ще раз наспівати?"
+  },
+  "STB_Choices_E02_04A|E02_04A_TalkPoliceWoman_DelosReply_CantWaitToLeave_2D4238085FD84F32A939AC5DFC849A3C": {
+    "en": "Can't wait to leave",
+    "uk": "Не терпиться поїхати"
+  },
+  "STB_Choices_E02_04A|E02_04A_FindingAnotherWayUp_BrotherPlan_MapOfTheBuilding_724CA474E9E34699A34BE677BDEC14F3": {
+    "en": "Check the building map?",
+    "uk": "Глянути план будівлі?"
+  },
+  "STB_Choices_E02_04A|E02_04A_TalkPoliceWoman_HubCasualConvo_PoliceWork_50A35E1784AD4D39AA94B7B58971C839": {
+    "en": "Do you like being a cop?",
+    "uk": "Тобі подобається служити в поліції?"
+  },
+  "STB_Choices_E02_04A|E02_04A_TalkPoliceWoman_JLCReply_HowIsThatTakenAroundHere_C56A3F3D5E214A899DF2016FEC5BE05A": {
+    "en": "Do your colleagues know?",
+    "uk": "Твої колеги знають?"
+  },
+  "STB_Choices_E02_04A|E02_04A_EmailReaction__DoesHeSupportTom_C8A05391A8DB4C88A03F69D9D67A45A1": {
+    "en": "Does Eddy support him?",
+    "uk": "Едді його підтримує?"
+  },
+  "STB_Choices_E02_04A|E02_04A_TalkPoliceWoman_FuturePlans_DreamingOfDenali_E8F022A509694427ACB158FDDCC1E2F5": {
+    "en": "Dreaming of Denali",
+    "uk": "Мрії про Деналі"
+  },
+  "STB_Choices_E02_04A|E02_04A_SearchRequest__EddyBrownSocial_2363DC784045485DA1AA59EFE4E6F171": {
+    "en": "Eddy Brown Social",
+    "uk": "Соцмережі Едді Брауна"
+  },
+  "STB_Choices_E02_04A|E02_04A_AfterDismissalTwins_ChoiceObjective_EddysOffice_365D035D893D47029512AC9DCAF72037": {
+    "en": "Eddy's office",
+    "uk": "Кабінет Едді"
+  },
+  "STB_Choices_E02_04A|E02_04A_AfterDismissalTwins_ChoiceObjective_EddysOffice_EC6F76AB17E249FBA91E49C97484D80D": {
+    "en": "Eddy's office",
+    "uk": "Кабінет Едді"
+  },
+  "STB_Choices_E02_04A|E02_04A_ChiefDismissal_ChoiceToneTwo_FineWellWait_7E61C7A17D514EF49389F4212E7BCE1B": {
+    "en": "Fine. We'll wait.",
+    "uk": "Гаразд. Ми почекаємо."
+  },
+  "STB_Choices_E02_04A|E02_04A_SearchRequest__Fireweed_D5FC76E52AC8476BA049F0C86C074BB2": {
+    "en": "Fireweed",
+    "uk": "Fireweed"
+  },
+  "STB_Choices_E02_04A|E02_04A_SisterPressureBarks_StallingChiefTwo_GetHimIntoHisOffice_7516235C0A1F47B4B1406430BD177078": {
+    "en": "Get him into his office",
+    "uk": "Заманити його в кабінет"
+  },
+  "STB_Choices_E02_04A|E02_04A_LookingForRefBox_RefOne_GiveMeAMinute_EE31C69C60CF487D9734D23946F44D93": {
+    "en": "Give me a minute",
+    "uk": "Дайте хвилинку"
+  },
+  "STB_Choices_E02_04A|E02_04A_ChiefDismissal_ChoicePaperwork_GotBetterThingsToDo_ACE722FE152E46DB8D84A78795B68233": {
+    "en": "Got better things to do?",
+    "uk": "Немає цікавіших справ?"
+  },
+  "STB_Choices_E02_04A|E02_04A_ExitBrother_LeavingExcuseOne_Leaving_76B1C51DA6AD41E280D2D76F67F9ED77": {
+    "en": "Gotta get going",
+    "uk": "Мушу йти"
+  },
+  "STB_Choices_E02_04A|E02_04A_TalkPoliceMan_VisitReason_GottaGetGoing_6D1FD28CFE574F58A98116C58ACFF515": {
+    "en": "Gotta get going",
+    "uk": "Мушу йти"
+  },
+  "STB_Choices_E02_04A|E02_04A_FindingAnotherWayUp_BrotherPlan_Greggs_F3FFE52472E547D7885CE8D15FE2C1FF": {
+    "en": "Greggs mentioned something",
+    "uk": "Ґреґґс дещо згадує"
+  },
+  "STB_Choices_E02_04A|E02_04A_TalkPoliceWoman_DelosReply_HappyToBeBack_5E133D54871440519573275956AE0753": {
+    "en": "Happy to see Alyson",
+    "uk": "Радий бачити Елісон"
+  },
+  "STB_Choices_E02_04A|E02_04A_TalkPoliceWoman_FuturePlans_HardToPlanAnything_EC00F81ACA1948899CA1B7F078AB29D7": {
+    "en": "Hard to plan anything",
+    "uk": "Важко щось планувати"
+  },
+  "STB_Choices_E02_04A|E02_04A_AfterDismissalTwins_ChoiceNotAngry_HeKeepsLying_7A014580A172446A8EDDE8555BFC95AA": {
+    "en": "He keeps lying!",
+    "uk": "Він і далі бреше!"
+  },
+  "STB_Choices_E02_04A|E02_04A_EmailReaction__Figures_40CEF008E44A46AEBE91807CAEC72FEA": {
+    "en": "He wants the police vote, huh?",
+    "uk": "Йому потрібні голоси поліції, га?"
+  },
+  "STB_Choices_E02_04A|E02_04A_PoliceWomanSisterChat__Hello_69147F6BFC5247D58D428849D628D7E6": {
+    "en": "Hello!",
+    "uk": "Привіт!"
+  },
+  "STB_Choices_E02_04A|E02_04A_TalkPoliceWoman_JCEReaction_Why_8539F3B1A09240EC9A832F4827396203": {
+    "en": "How come?",
+    "uk": "Чому так?"
+  },
+  "STB_Choices_E02_04A|E02_04A_AccessDoorLocked__HowDidThatTuneGo_892037497E534436B69464A16A386540": {
+    "en": "How did that tune go?",
+    "uk": "Як там та мелодія?"
+  },
+  "STB_Choices_E02_04A|E02_04A_TalkPoliceWoman_JLCReply_HowIsThatTakenAroundHere_4E069B2F76EC4AFDAE641406BF0685CA": {
+    "en": "How is that taken around here?",
+    "uk": "Як тут до цього ставляться?"
+  },
+  "STB_Choices_E02_04A|E02_04A_ChiefDismissal_ChoicePaperwork_HowLongExactly_6F8248D6B2C947EFACA6C0B65AFBD0F4": {
+    "en": "How long exactly?",
+    "uk": "Скільки саме?"
+  },
+  "STB_Choices_E02_04A|E02_04A_TalkPoliceMan_CasualConvo_BusyDay_E28B9D126E394830AB8BB8AE4CFB9B5B": {
+    "en": "How's your day?",
+    "uk": "Як минає день?"
+  },
+  "STB_Choices_E02_04A|E02_04A_TalkPoliceWoman_JCEReaction_IdBeTerrifiedToo_A72C441B131B46BF85B4A10A6686AD7C": {
+    "en": "I can relate",
+    "uk": "Мені це знайоме"
+  },
+  "STB_Choices_E02_04A|E02_04A_TalkPoliceWoman_FireweedReply_ILovedWorkingWithThoseKids_50EC8AF193B247DC98B7ADD2CD4A0EBF": {
+    "en": "I loved working with those kids",
+    "uk": "Мені подобалося працювати з тими дітьми"
+  },
+  "STB_Choices_E02_04A|E02_04A_TalkPoliceWoman_FireweedReply_ILovedWorkingWithThoseKids_BBD2EBEA8D5D4165AD908ECD71DC2F74": {
+    "en": "I loved working with those kids.",
+    "uk": "Мені подобалося працювати з тими дітьми."
+  },
+  "STB_Choices_E02_04A|E02_04A_ExitBrother_LeavingExcuseOne_CigBreak_1E636D2E14654B19B3151B323D75EE5B": {
+    "en": "I need a smoke",
+    "uk": "Треба покурити"
+  },
+  "STB_Choices_E02_04A|E02_04A_TalkChiefAfterApology__ISawTheFireweedInvoice_4A794D658FD44692AD1AF3E108539623": {
+    "en": "I saw the Fireweed invoice",
+    "uk": "Мені трапляється рахунок із Fireweed"
+  },
+  "STB_Choices_E02_04A|E02_04A_TalkPoliceWoman_FireweedReply_IShouldGo_095EB3B2B44846169E7B2CD9269E2F18": {
+    "en": "I should go",
+    "uk": "Мені пора"
+  },
+  "STB_Choices_E02_04A|E02_04A_TalkChiefAfterApology__IShouldApologizeToo_0B5A8EA83FBB410C88C773306E803B38": {
+    "en": "I wanna apologize",
+    "uk": "Хочу вибачитися"
+  },
+  "STB_Choices_E02_04A|E02_04A_TalkChiefAfterApology__WillSeeYouAround_0BCFB3AEB5C540F2AD1823A000C733C8": {
+    "en": "I'll see you around…",
+    "uk": "Побачимося…"
+  },
+  "STB_Choices_E02_04A|E02_04A_BuildingMap__WereSurroundedByCops_D1715BDDEA184AE9B3EFB66A275EF672": {
+    "en": "I'm a bad actor",
+    "uk": "Актор із мене поганий"
+  },
+  "STB_Choices_E02_04A|E02_04A_SisterPressureBarks_StallingChiefOne_ImComingOut_426E2F260C594B41844E698BB38F52F0": {
+    "en": "I'm coming out",
+    "uk": "Я зізнаюся"
+  },
+  "STB_Choices_E02_04A|E02_04A_PoliceWomanSisterChat__ImNotHovering_CD2D9FFFD13B4D48A6AFABC119533C3E": {
+    "en": "I'm not hovering!",
+    "uk": "Я не стою над душею!"
+  },
+  "STB_Choices_E02_04A|E02_04A_ExitBrother_LeavingExcuseTwo_Dunno_F4A231FB9A1E4B8D97B00644357FE685": {
+    "en": "I'm not sure",
+    "uk": "Важко сказати"
+  },
+  "STB_Choices_E02_04A|E02_04A_AfterDismissalTwins__ImNotWaitingAround_D56F32FE5DF242ABA1892CC16BF1262E": {
+    "en": "I'm not waiting around.",
+    "uk": "Я не чекатиму."
+  },
+  "STB_Choices_E02_04A|E02_04A_ChiefApology__ImSorryItsNotThatEasy_52317B2492C84320839E54EBD1A60797": {
+    "en": "I'm sorry. It's not that easy.",
+    "uk": "Вибач. Це не так просто."
+  },
+  "STB_Choices_E02_04A|E02_04A_TalkPoliceMan_VisitReasonTwo_InformationAboutRecords_23860A54E9724041BE9EF14F4020509C": {
+    "en": "Information about records",
+    "uk": "Відомості про архіви"
+  },
+  "STB_Choices_E02_04A|E02_04A_BuildingMap__IsntThereAKeyThatOpensIt_CFA15172DD83430881B506837E02025F": {
+    "en": "Isn't there a key that opens it?",
+    "uk": "Хіба немає ключа, який це відчиняє?"
+  },
+  "STB_Choices_E02_04A|E02_04A_PersonalCorrespondance_SummerProgram_ItSaysHereBrownDeclinedYourAcceptance_4D54E7A315714FE7ACA80066098DDB2C": {
+    "en": "It says here Brown declined your acceptance.",
+    "uk": "Тут сказано, що Браун відхиляє твою заяву."
+  },
+  "STB_Choices_E02_04A|E02_04A_TalkPoliceWoman_FireweedReply_ItWasntMuch_86480DBBE024476DBD52223D05A6999D": {
+    "en": "It was tough work",
+    "uk": "Робота була важка"
+  },
+  "STB_Choices_E02_04A|E02_04A_TalkPoliceWoman_FireweedReply_ItWasntMuch_41444B42DE8C4A53BA87095402DD9509": {
+    "en": "It wasn't much.",
+    "uk": "Нічого особливого."
+  },
+  "STB_Choices_E02_04A|E02_04A_LookingForRefBox_RefTwo_ItdBeEasierWithYouHere_E16F01CE438A4B58B1931C3550350E5B": {
+    "en": "It'd be easier with you here",
+    "uk": "З тобою тут було б легше"
+  },
+  "STB_Choices_E02_04A|E02_04A_TalkPoliceMan_FirstMeetingTwo_Thanks_12AF8A80C9F2433AA4CC835251BC9E65": {
+    "en": "It's been a while",
+    "uk": "Давно не бачилися"
+  },
+  "STB_Choices_E02_04A|E02_04A_AfterDismissalTwins_ChoiceAngry_ItsHim_9C1F2703E06C4BB795647754C2A73B8F": {
+    "en": "It's him!",
+    "uk": "Це він!"
+  },
+  "STB_Choices_E02_04A|E02_04A_TalkPoliceWoman_JLCReply_JLC_9B37D8C8732D4ECC95AD6CAE5F145944": {
+    "en": "JLC?",
+    "uk": "JLC?"
+  },
+  "STB_Choices_E02_04A|E02_04A_ChiefCar__PlantIncriminatingProof_3A40C08A5D1F41339423872ABE6018DE": {
+    "en": "Just curious",
+    "uk": "Просто цікаво"
+  },
+  "STB_Choices_E02_04A|E02_04A_Entering_ChoiceOfficeStart_JustHelpMe_12156532834148FFA5C859A9D755B29B": {
+    "en": "Just help me.",
+    "uk": "Просто допоможи."
+  },
+  "STB_Choices_E02_04A|E02_04A_ChiefApology__JustLikeThatHuh_7A0208CA79C3495F86BE8758F7B307F7": {
+    "en": "Just like that, huh?",
+    "uk": "Отак просто, га?"
+  },
+  "STB_Choices_E02_04A|E02_04A_ChiefApology__JustLikeThatHuh_E5FE6FEA300549A3922354494CA6870B": {
+    "en": "Just like that, huh?",
+    "uk": "Отак просто, га?"
+  },
+  "STB_Choices_E02_04A|E02_04A_Entering_ChoiceOfficeStart_KeepWatchThen_B28C3EB72D43417B84D72C800AF6BA92": {
+    "en": "Keep watch, then.",
+    "uk": "Тоді вартуй."
+  },
+  "STB_Choices_E02_04A|E02_04A_Diversions__LetsDoIt_28BE2D4B6A1340F983495BF7B64443D6": {
+    "en": "Let's do it.",
+    "uk": "Зробімо це."
+  },
+  "STB_Choices_E02_04A|E02_04A_Diversions__LetsDoIt_64EC11FB01FC4C77A78F34D38F8F4163": {
+    "en": "Let's do it.",
+    "uk": "Зробімо це."
+  },
+  "STB_Choices_E02_04A|E02_04A_Diversions__LetsDoIt_725C0B229CBE4D179591D19AB28FC81E": {
+    "en": "Let's do it.",
+    "uk": "Зробімо це."
+  },
+  "STB_Choices_E02_04A|E02_04A_Diversions__LetsDoIt_DB12C5709240403EA303058A144C681B": {
+    "en": "Let's do it.",
+    "uk": "Зробімо це."
+  },
+  "STB_Choices_E02_04A|E02_04A_CaughtByChief__Conciliatory_854874EF94FD4A1C880F442DDD7FB89E": {
+    "en": "Let's talk in private",
+    "uk": "Поговорімо наодинці"
+  },
+  "STB_Choices_E02_04A|E02_04A_AccessDoorLocked_CasefileObjective_LetsTryTheArchives_66E35524CB694973AA0F3C8F79A11E0D": {
+    "en": "Let's try the archives.",
+    "uk": "Спробуймо архів."
+  },
+  "STB_Choices_E02_04A|E02_04A_TalkPoliceMan_FirstMeeting_LongTimeNoSee_9FD8530CEE584319A591C49F94156D82": {
+    "en": "Long time no see",
+    "uk": "Скільки літ, скільки зим"
+  },
+  "STB_Choices_E02_04A|E02_04A_SearchRequest__MaryAnnComplaints_5A5BE09C8D4A4CD29108D7AD78FEE3FB": {
+    "en": "Mary Ann Complaints",
+    "uk": "Скарги на Мері-Енн"
+  },
+  "STB_Choices_E02_04A|E02_04A_SearchRequest__MaryAnnDeath_1A63E7CFFB2944D6A71108AB19638475": {
+    "en": "Mary Ann Death",
+    "uk": "Смерть Мері-Енн"
+  },
+  "STB_Choices_E02_04A|E02_04A_SearchRequest__MaryAnnMentalHealth_F8FD44082CDE4F6F9A030FE04D7B0DEE": {
+    "en": "Mary Ann Mental Health",
+    "uk": "Психічне здоров’я Мері-Енн"
+  },
+  "STB_Choices_E02_04A|E02_04A_SearchRequest__MaryAnnMurderNight_1C7623A6031941258D9CAF18A2EDA5B1": {
+    "en": "Mary Ann Murder Night",
+    "uk": "Ніч убивства Мері-Енн"
+  },
+  "STB_Choices_E02_04A|E02_04A_EnterArchive__MaryAnnRonanDeath_D226879C5DF649F7883A2E5747E7997B": {
+    "en": "Mary-Ann Ronan, Death.",
+    "uk": "Мері-Енн Ронан, смерть."
+  },
+  "STB_Choices_E02_04A|E02_04A_SearchRequest__MaryAnnRonanDeath_4FCD9D6851DD488098C0B7558DFC423E": {
+    "en": "Mary-Ann Ronan, Death.",
+    "uk": "Мері-Енн Ронан, смерть."
+  },
+  "STB_Choices_E02_04A|E02_04A_EnterArchive__MaryAnnRonanMarch1st2005_ED9C65C8EA0F4DEFBFB84059DEA961BA": {
+    "en": "Mary-Ann Ronan, March 1st 2005",
+    "uk": "Мері-Енн Ронан, 1 березня 2005"
+  },
+  "STB_Choices_E02_04A|E02_04A_SearchRequest__MaryAnnRonanMarch1st2005_778D9200349548DA94E42BF5EF859926": {
+    "en": "Mary-Ann Ronan, March 1st 2005",
+    "uk": "Мері-Енн Ронан, 1 березня 2005"
+  },
+  "STB_Choices_E02_04A|E02_04A_TurnBack__MyStomach_DB08496E9E0347A1B8559779CF503E65": {
+    "en": "My guts…",
+    "uk": "Мене аж вивертає…"
+  },
+  "STB_Choices_E02_04A|E02_04A_TalkPoliceMan_VisitReasonOne_NeonLightsAndStuffyOdor_CD2EC88E4BE54395A12E5FB0E47B3843": {
+    "en": "Neon lights and musky smell.",
+    "uk": "Неонові вогні й мускусний запах."
+  },
+  "STB_Choices_E02_04A|E02_04A_TalkPoliceMan_VisitReason_NeonLightsAndMuskySmell_0CD25E304AE349069D75D33CF52B2C09": {
+    "en": "Neon lights and smelly food",
+    "uk": "Неонові вогні й смердюча їжа"
+  },
+  "STB_Choices_E02_04A|E02_04A_AccessDoorLocked__Nevermind_954911068AFE4B3DA4DC4D88E7E7154F": {
+    "en": "Nevermind",
+    "uk": "Пусте"
+  },
+  "STB_Choices_E02_04A|E02_04A_Diversions__Nevermind_1C1751D2A75A4342AF6E8E5DBFBBFFB1": {
+    "en": "Nevermind",
+    "uk": "Пусте"
+  },
+  "STB_Choices_E02_04A|E02_04A_Diversions__Nevermind_96D6FDF47B034D39A19FB0D9CAD060AF": {
+    "en": "Nevermind",
+    "uk": "Пусте"
+  },
+  "STB_Choices_E02_04A|E02_04A_Diversions__Nevermind_D47563AC373B4DF894F44721D6B7A17E": {
+    "en": "Nevermind",
+    "uk": "Пусте"
+  },
+  "STB_Choices_E02_04A|E02_04A_Diversions__Nevermind_E06EFE348273430DAC8E0AD4BD6EC334": {
+    "en": "Nevermind",
+    "uk": "Пусте"
+  },
+  "STB_Choices_E02_04A|E02_04A_AccessDoorLocked_CasefileObjective_Nevermind_C37A71BB1CAA495FB0D0D78C1D195816": {
+    "en": "Nevermind.",
+    "uk": "Пусте."
+  },
+  "STB_Choices_E02_04A|E02_04A_TalkPoliceMan__NoButThankYou_F551A7451B734B14A2D03CC67B853025": {
+    "en": "No, but thank you.",
+    "uk": "Ні, але дякую."
+  },
+  "STB_Choices_E02_04A|E02_04A_ChiefApology__ImSorryItsNotThatEasy_9C4FC752C79B404480D530500D8D58C7": {
+    "en": "No, its not that easy",
+    "uk": "Ні, все не так просто"
+  },
+  "STB_Choices_E02_04A|E02_04A_TalkPoliceManWithSister_JoinigPoliceChoice_NotMyThing_A62437861E0745709B6C027C71BF5733": {
+    "en": "Not my thing",
+    "uk": "Це не моє"
+  },
+  "STB_Choices_E02_04A|E02_04A_TalkPoliceMan__NotMyThing_9E74470E205449728C5039F5DFDCF9F4": {
+    "en": "Not my thing",
+    "uk": "Це не моє"
+  },
+  "STB_Choices_E02_04A|E02_04A_TalkPoliceMan__NotMyThing_BF4729516AC84F91A1E04D9D39B2633A": {
+    "en": "Not my thing",
+    "uk": "Це не моє"
+  },
+  "STB_Choices_E02_04A|E02_04A_ChiefDismissal_ChoiceToneTwo_NotOurProblem_695F732303BA422DA022D8BC79AD1DC0": {
+    "en": "Not our problem.",
+    "uk": "Не наша проблема."
+  },
+  "STB_Choices_E02_04A|E02_04A_BuildingMap__NotReally_718F2AF834A34E0CACF8BB472878DC71": {
+    "en": "Not really…",
+    "uk": "Не дуже…"
+  },
+  "STB_Choices_E02_04A|E02_04A_PersonalCorrespondance_SummerProgram_NothingJustTheRejectionLetter_22655291B02843D9BCDB51FD877964A3": {
+    "en": "Nothing. Just the rejection letter.",
+    "uk": "Нічого. Лише лист із відмовою."
+  },
+  "STB_Choices_E02_04A|E02_04A_SearchRequest__OCS_DB131352730748539CDC4DD2F9187281": {
+    "en": "OCS",
+    "uk": "OCS"
+  },
+  "STB_Choices_E02_04A|E02_04A_TalkPoliceMan_VisitReasonOne_OfficialRecordsActually_D6D8C696E24D45BDA6D20D09A188DD7E": {
+    "en": "Official records, actually.",
+    "uk": "Власне, офіційні записи."
+  },
+  "STB_Choices_E02_04A|E02_04A_TalkPoliceManDynDial__OurCasefile_F04DAE4C99074DF78394C9BB033EECE2": {
+    "en": "Our casefile.",
+    "uk": "Наша справа."
+  },
+  "STB_Choices_E02_04A|E02_04A_TalkPoliceMan__OurCasefile_6A507AF57FA742F187FD6F032BD9B88B": {
+    "en": "Our casefile.",
+    "uk": "Наша справа."
+  },
+  "STB_Choices_E02_04A|E02_04A_TurnBack__Peachy_29EAA6390AF045CAACED045C965B9C46": {
+    "en": "Peachy!",
+    "uk": "Чудово!"
+  },
+  "STB_Choices_E02_04A|E02_04A_ChitChatOfficers_PoliceWorkReply_PeopleLikeMe_FA516F3CAA104E7AB126769D395A7DE8": {
+    "en": "People like me?",
+    "uk": "Таких, як я?"
+  },
+  "STB_Choices_E02_04A|E02_04A_TalkPoliceManWithSister_JoinigPoliceChoice_PeopleLikeMe_8961DF65E98A409E80B79FE290DEEDDC": {
+    "en": "People like me?",
+    "uk": "Таких, як я?"
+  },
+  "STB_Choices_E02_04A|E02_04A_TalkPoliceMan_PoliceWorkReply_PeopleLikeMe_E4F5D28BEB22437084FD0DE3505EA10A": {
+    "en": "People like me?",
+    "uk": "Таких, як я?"
+  },
+  "STB_Choices_E02_04A|E02_04A_TalkPoliceMan__PoepleLikeMe_37B715FCABA145CD9A7DA5FA533E56B3": {
+    "en": "People like me?",
+    "uk": "Таких, як я?"
+  },
+  "STB_Choices_E02_04A|E02_04A_TalkPoliceMan__PoepleLikeMe_55E3E46850B843D9A63F46F31F43BE09": {
+    "en": "Poeple like me?",
+    "uk": "Таких, як я?"
+  },
+  "STB_Choices_E02_04A|E02_04A_TalkPoliceWoman_JLCReply_Really_984655C119D14F84A12600EC871EC6E7": {
+    "en": "Really?!",
+    "uk": "Справді?!"
+  },
+  "STB_Choices_E02_04A|E02_04A_SearchRequest__RecordedCallsToStation_C2D86FD4F07040A79F8979C366D20EAC": {
+    "en": "Recorded Calls To Station",
+    "uk": "Записи дзвінків у відділок"
+  },
+  "STB_Choices_E02_04A|E02_04A_SearchRequest__SamKanski_4FDFA9E7EE1142778718BF294AB1BCDF": {
+    "en": "Sam Kanski",
+    "uk": "Сем Кенскі"
+  },
+  "STB_Choices_E02_04A|E02_04A_SisterPressureBarks_StallingChiefTwo_SayIWentForASmoke_5B6A40D369714825AA6898CFE200EC53": {
+    "en": "Say I went for a smoke",
+    "uk": "Сказати, що я на перекурі"
+  },
+  "STB_Choices_E02_04A|E02_04A_SisterPressureBarks_StallingChiefTwo_TellHimImInTheBathroom_D5B7168F8ACF4ECCA2CBFD6FB07FE185": {
+    "en": "Say I'm in the bathroom",
+    "uk": "Сказати, що я у вбиральні"
+  },
+  "STB_Choices_E02_04A|E02_04A_TalkPoliceWoman_JCEReply_SeeYouAround_360A35B4ED704379B87143DA66A46F64": {
+    "en": "See you around",
+    "uk": "Побачимося"
+  },
+  "STB_Choices_E02_04A|E02_04A_TalkPoliceWoman_HubCasualConvo_SeeYouAround_0F9654423A0843D49F0E57D58B3DD08D": {
+    "en": "See you!",
+    "uk": "До зустрічі!"
+  },
+  "STB_Choices_E02_04A|E02_04A_ChiefApology__SheWasStrugglingAndYouReportedHer_6D67DAF563D648E6AD5C9A279572377E": {
+    "en": "She was struggling and you reported her!",
+    "uk": "Їй було важко, а ти на неї доносиш!"
+  },
+  "STB_Choices_E02_04A|E02_04A_ChiefApology__SheWasStrugglingAndYouReportedHer_6F7341718F834F48B80EF8DB14F8F29B": {
+    "en": "She was struggling!",
+    "uk": "Їй було важко!"
+  },
+  "STB_Choices_E02_04A|E02_04A_ExitBrother_LeavingExcuseTwo_Bathroom_6BD8B19657314B0BA7BBF3A76A2C1079": {
+    "en": "She's in the bathroom",
+    "uk": "Вона у вбиральні"
+  },
+  "STB_Choices_E02_04A|E02_04A_ChiefCar__SlashHisTires_F50DE3BE35D740AFB8AFEEAF99C501C2": {
+    "en": "Slash his tires?",
+    "uk": "Порізати йому шини?"
+  },
+  "STB_Choices_E02_04A|E02_04A_ChiefApology__SoTessaCameToYou_9DF588E553A342C0A708045CB2272389": {
+    "en": "So Tessa came to you?",
+    "uk": "Отже, Тесса приходить до тебе?"
+  },
+  "STB_Choices_E02_04A|E02_04A_ChiefApology__SoTessaCameToYou_E8D8E66BADC24C90B435D204099340A5": {
+    "en": "So Tessa came to you?",
+    "uk": "Отже, Тесса приходить до тебе?"
+  },
+  "STB_Choices_E02_04A|E02_04A_ChiefApology__YouTookHerOnHerWord_F4639F5F74B4435ABC738D4B4C4794F0": {
+    "en": "So you called child services…",
+    "uk": "І тому ти дзвониш у соцслужбу…"
+  },
+  "STB_Choices_E02_04A|E02_04A_TalkPoliceWoman_HubCasualConvo_SledDogRaces_E527FE98EEDF44C48205B5299A0A042C": {
+    "en": "Sorry about your dog",
+    "uk": "Співчуваю щодо собаки"
+  },
+  "STB_Choices_E02_04A|E02_04A_AfterDismissalTwins_ChoiceAngry_Sorry_B015A787F63B41C2B2E3A7662ABE3C04": {
+    "en": "Sorry.",
+    "uk": "Вибач."
+  },
+  "STB_Choices_E02_04A|E02_04A_SisterPressureBarks_StallingChiefOne_StallHim_E91EB0097EAA4E06A1FDF964EA3ACA0C": {
+    "en": "Stall him!",
+    "uk": "Затримай його!"
+  },
+  "STB_Choices_E02_04A|E02_04A_AfterDismissalTwins_ChoiceNotAngry_YouCallThatStubborn_2A41190F023748FAA603B55C32E0B8E9": {
+    "en": "Stubborn's not the word…",
+    "uk": "«Упертість» — це м’яко сказано…"
+  },
+  "STB_Choices_E02_04A|E02_04A_TalkPoliceMan_CasualConvo_TalkToYouLater_58CC82E05DC142FD83EC8FFBDEDF23E6": {
+    "en": "Talk to you later",
+    "uk": "Поговоримо пізніше"
+  },
+  "STB_Choices_E02_04A|E02_04A_SearchRequest__TessaVecchi_DA7C4DD565F34806A445B0AD3E9242B4": {
+    "en": "Tessa Vecchi",
+    "uk": "Тесса Веккі"
+  },
+  "STB_Choices_E02_04A|E02_04A_ChiefApology__ThatSnake_8ACD91B78C3F4AB0B7EF30FE0747D1A6": {
+    "en": "Tessa stabbed her in the back!",
+    "uk": "Тесса встромила їй ніж у спину!"
+  },
+  "STB_Choices_E02_04A|E02_04A_ChitChatOfficers_PoliceWorkReply_ThanksButNoThanks_BE377927A8874D34AFA3DA6A5E969493": {
+    "en": "Thanks, but no thanks.",
+    "uk": "Дякую, але ні."
+  },
+  "STB_Choices_E02_04A|E02_04A_TalkPoliceMan_PoliceWorkReply_ThanksButNoThanks_C4C322CAD309493B8C66292FADD7C3AA": {
+    "en": "Thanks, but no thanks.",
+    "uk": "Дякую, але ні."
+  },
+  "STB_Choices_E02_04A|E02_04A_ChiefApology__ThatSnake_F2F45998092D4BC98564B63590CBB070": {
+    "en": "That snake.",
+    "uk": "От змія."
+  },
+  "STB_Choices_E02_04A|E02_04A_TalkPoliceWoman_JLCReply_Really_A92A553FCEA542E59F5636BA614F40F7": {
+    "en": "That's awesome!",
+    "uk": "Це чудово!"
+  },
+  "STB_Choices_E02_04A|E02_04A_ChiefApology__Bullshit_245EAECD3C274D53AE4D972D2B3E850E": {
+    "en": "That's bullshit, Alyson!",
+    "uk": "Це маячня, Елісон!"
+  },
+  "STB_Choices_E02_04A|E02_04A_PoliceWomanSisterChat__Yup_64F71D34F0724A8483789199C93222F4": {
+    "en": "That's me",
+    "uk": "Це я"
+  },
+  "STB_Choices_E02_04A|E02_04A_SearchRequest__TomVecchi_BEA1E48FAC02415BBAF9E18C67689209": {
+    "en": "Tom Vecchi",
+    "uk": "Том Веккі"
+  },
+  "STB_Choices_E02_04A|E02_04A_AfterDismissalTwins__WaitWhat_44E3E70570A14E95944BAB493EFE3FA1": {
+    "en": "Wait, what?",
+    "uk": "Стоп, що?"
+  },
+  "STB_Choices_E02_04A|E02_04A_AfterDismissalTwins__IDontKnow_4B6E782E677B4570B245986CE84F559B": {
+    "en": "We can't do much",
+    "uk": "Ми мало що можемо"
+  },
+  "STB_Choices_E02_04A|E02_04A_ChiefApology__AlrightButOneStepAtATime_B33B54B818B44771ABF51C78254277C2": {
+    "en": "We could get there with time",
+    "uk": "З часом і це вийде"
+  },
+  "STB_Choices_E02_04A|E02_04A_AfterDismissalTwins__IDontTrustHim_167EDCA7F2FE4BEFA41963582D63FE9B": {
+    "en": "We get the truth ourselves.",
+    "uk": "Самі дізнаємося правду."
+  },
+  "STB_Choices_E02_04A|E02_04A_ChiefDismissal_ChoiceTone_WeHaveMoreQuestionsAboutOurMother_3CD414F81D2748CBABE8C23703633E83": {
+    "en": "We have more questions about our mother.",
+    "uk": "У нас є ще питання про нашу маму."
+  },
+  "STB_Choices_E02_04A|E02_04A_TalkPoliceMan_VisitReasonTwo_WeShouldGoSeeHim_0552590CF92848538B7737CDBF6FAB9D": {
+    "en": "We should go see him.",
+    "uk": "Треба його навідати."
+  },
+  "STB_Choices_E02_04A|E02_04A_ChiefDismissal_ChoiceTone_WeWantTheFuckingTruth_C81F39ED488E4DC2A27C9CD3705FF28E": {
+    "en": "We want the fucking truth.",
+    "uk": "Нам потрібна клята правда."
+  },
+  "STB_Choices_E02_04A|E02_04A_TalkPoliceMan_VisitReason_WereHereForChiefBrown_EE0E260A45F64944804441197206380B": {
+    "en": "We want to see the Chief",
+    "uk": "Ми хочемо бачити шефа"
+  },
+  "STB_Choices_E02_04A|E02_04A_TalkPoliceMan_VisitReasonOne_WereHereForChiefBrown_64601142128F41B78F1879A0CC270D38": {
+    "en": "We're here for Chief Brown.",
+    "uk": "Ми до шефа Брауна."
+  },
+  "STB_Choices_E02_04A|E02_04A_AfterDismissalTwins_ChoiceNotAngry_HeKeepsLying_6B8262B277CA4A909FD7395780A047A7": {
+    "en": "What's he hiding?",
+    "uk": "Що він приховує?"
+  },
+  "STB_Choices_E02_04A|E02_04A_TalkPoliceWoman_JLCReply_JCE_436B4AB9CC554FB0A846CC3F87A8F2F7": {
+    "en": "What's the JCE?",
+    "uk": "Що таке JCE?"
+  },
+  "STB_Choices_E02_04A|E02_04A_AfterDismissalTwins__WhatsYourPlan_7A836C286B3C4944A75A53317DBB8F32": {
+    "en": "What's your plan?",
+    "uk": "Який у тебе план?"
+  },
+  "STB_Choices_E02_04A|E02_04A_TalkPoliceMan_FirstMeeting_WithMySister_F70E1E36FC3449F196038B376D960D5D": {
+    "en": "With my sister",
+    "uk": "Із сестрою"
+  },
+  "STB_Choices_E02_04A|E02_04A_TalkPoliceMan_FirstMeetingTwo_NotPlanningOnStaying_C7C71DED26514B6CBC5F65FE52D70BC3": {
+    "en": "Won't be around long",
+    "uk": "Це ненадовго"
+  },
+  "STB_Choices_E02_04A|E02_04A_AfterDismissalTwins_ChoiceNotAngry_YouCallThatStubborn_378F1635210C4D7DB50ECDA48458F0AE": {
+    "en": "You call that stubborn?",
+    "uk": "Оце, по-твоєму, впертість?"
+  },
+  "STB_Choices_E02_04A|E02_04A_ChiefApology__YouTookHerOnHerWord_75F8AA37A0444BDEBBD6E06DD1C841D8": {
+    "en": "You took her on her word?",
+    "uk": "Ти віриш їй на слово?"
+  },
+  "STB_Choices_E02_05A|E02_05A_BrotherGuessesFinalPart__11_565BB67E8B4347A4869C766EBC752C1A": {
+    "en": "11",
+    "uk": "11"
+  },
+  "STB_Choices_E02_05A|E02_05A_BrotherGuessesPart1__12_DE2088F1359F443A8911B36D7C3C4B40": {
+    "en": "12",
+    "uk": "12"
+  },
+  "STB_Choices_E02_05A|E02_05A_BrotherGuessesPart1__14_67111082AD9646E1A0757BA973E223DF": {
+    "en": "14",
+    "uk": "14"
+  },
+  "STB_Choices_E02_05A|E02_05A_BrotherGuessesPart1__16_F6B88FD83F9845F98194004799776ABF": {
+    "en": "16",
+    "uk": "16"
+  },
+  "STB_Choices_E02_05A|E02_05A_BrotherGuessesPart2__4_D708A11CAFCB49F1AC85C1C11E7DEE8A": {
+    "en": "4",
+    "uk": "4"
+  },
+  "STB_Choices_E02_05A|E02_05A_BrotherGuessesPart2__7_6C749FF7AF9742AAA72D2B32E17581E9": {
+    "en": "5",
+    "uk": "5"
+  },
+  "STB_Choices_E02_05A|E02_05A_BrotherGuessesFinalPart__6_6C706026DC8D4B368550B9E0B988E0E1": {
+    "en": "6",
+    "uk": "6"
+  },
+  "STB_Choices_E02_05A|E02_05A_BrotherGuessesPart2__6_6C3FF105EC5A421EB33B5DB03495A340": {
+    "en": "6",
+    "uk": "6"
+  },
+  "STB_Choices_E02_05A|E02_05A_BrotherGuessesFinalPart__8_0A71BD29ED514754BE11FE043E4C919C": {
+    "en": "8",
+    "uk": "8"
+  },
+  "STB_Choices_E02_05A|E02_05A_TalkToFerryGuy__AboutYourHuntingStory_5DB204AE17EA4A6CB1D41684ACA22276": {
+    "en": "About your hunting story…",
+    "uk": "Щодо твоєї мисливської історії…"
+  },
+  "STB_Choices_E02_05A|E02_05A_ChillSpotMayorCampaign__exit_1AA30A291E0A4ADB998D3C014E1FDCA8": {
+    "en": "Alright…",
+    "uk": "Гаразд…"
+  },
+  "STB_Choices_E02_05A|E02_05A_ChillSpotMayorCampaign__exit_7A0CA6991C6C4DF18D9474AA6B6930BF": {
+    "en": "Alright…",
+    "uk": "Гаразд…"
+  },
+  "STB_Choices_E02_05A|E02_05A_ChillSpotPosterLGBTCharity__Anyway_DB90B94A88FA4FEF8B3A8010DDA528CA": {
+    "en": "Anyway…",
+    "uk": "Хай там як…"
+  },
+  "STB_Choices_E02_05A|E02_05A_ChillSpotPosterLGBTCharity__exit_81FF80445BB24C59AA7C52B67F86A69E": {
+    "en": "Anyway…",
+    "uk": "Хай там як…"
+  },
+  "STB_Choices_E02_05A|E02_05A_ChillSpotPosterLGBTCharity__DoYouEverGetLonelyInDelosCrossing_865ECAF78F654413A775BB52F500586C": {
+    "en": "Do you ever get lonely here?",
+    "uk": "Тобі тут не буває самотньо?"
+  },
+  "STB_Choices_E02_05A|E02_05A_ChillSpotPosterLGBTCharity__DoYouEverGetLonelyInDelosCrossing_A66B6D7874C1449E854566CF7C4929EB": {
+    "en": "Do you ever get lonely here?",
+    "uk": "Тобі тут не буває самотньо?"
+  },
+  "STB_Choices_E02_05A|E02_05A_ChillSpotMayorCampaign__HaveYouEverTalkedToHerAboutIt_DEFDDAEEC72B451EBE679192EC564B05": {
+    "en": "Ever confronted her?",
+    "uk": "Ви з нею про це говорили відверто?"
+  },
+  "STB_Choices_E02_05A|E02_05A_ChillSpotTalk_Choice01_Flirty_0B26D75D675F4572AE561263BF578F29": {
+    "en": "Flirty",
+    "uk": "Фліртувати"
+  },
+  "STB_Choices_E02_05A|E02_05A_TalkToFerryGuy__HaveANiceDay_D8D7E60D645E455780068689B3CBB053": {
+    "en": "Have a nice day",
+    "uk": "Гарного дня"
+  },
+  "STB_Choices_E02_05A|E02_05A_ChillSpotPosterLGBTCharity__HaveYouEverBeenWithAnyoneHere_69FC1369D6484EA3B2ECFD222632B55D": {
+    "en": "Have you ever been with anyone here?",
+    "uk": "У тебе тут уже хтось був?"
+  },
+  "STB_Choices_E02_05A|E02_05A_ChillSpotPosterLGBTCharity__HaveYouEverBeenWithAnyoneHere_B3E0BDC405394F40BEFE5609B152AF8C": {
+    "en": "Have you ever been with anyone here?",
+    "uk": "У тебе тут уже хтось був?"
+  },
+  "STB_Choices_E02_05A|E02_05A_ChillSpotMayorCampaign__HaveYouEverTalkedToHerAboutIt_5E975D37B12145ECB64ECF258BF9E5B3": {
+    "en": "Have you ever talked to her about it?",
+    "uk": "Ви з нею колись про це говорили?"
+  },
+  "STB_Choices_E02_05A|E02_05A_ShopManBusy__HowDidSheHearAboutIt_4B6DA850FEAA41858C7550014473284B": {
+    "en": "How did she hear about it?",
+    "uk": "Звідки вона про це дізнається?"
+  },
+  "STB_Choices_E02_05A|E02_05A_ChillSpotMayorCampaign__HowDoYouFeelAboutTomsIdeas_1F8DE654AA954A0D9404E17AB32438EE": {
+    "en": "How do you feel about Tom's ideas?",
+    "uk": "Як тобі ідеї Тома?"
+  },
+  "STB_Choices_E02_05A|E02_05A_SisterReluctant__Nowhere_A1A80287DE5F43239EF67C20D9485E8F": {
+    "en": "I have no idea",
+    "uk": "Без поняття"
+  },
+  "STB_Choices_E02_05A|E02_05A_TalkToFerryGuy__IOwnIt_3ECAF5B27EFB4585A39E1605C2E57C93": {
+    "en": "I own it",
+    "uk": "Моя провина"
+  },
+  "STB_Choices_E02_05A|E02_05A_BattleConversation__ISuckAtThis_B21268E616DA4A8EACA086CD7AD60FCF": {
+    "en": "I suck at this",
+    "uk": "У мене це кепсько виходить"
+  },
+  "STB_Choices_E02_05A|E02_05A_SisterReluctant__WonderingWhatHeKnows_681C83F398DC48BEA609B346708F819F": {
+    "en": "I'm curious what he knows",
+    "uk": "Цікаво, що йому відомо"
+  },
+  "STB_Choices_E02_05A|E02_05A_BattleConversation__ImCuteCompany_591E59915E9B4324AFCC18BA585A14CA": {
+    "en": "I'm good looking?",
+    "uk": "У мене гарна зовнішність?"
+  },
+  "STB_Choices_E02_05A|E02_05A_BestFriendHelpPart1__ImJustClowning_F76C63AA5C72445D8364C5F39F6381F1": {
+    "en": "I'm just clowning",
+    "uk": "Це я дурію"
+  },
+  "STB_Choices_E02_05A|E02_05A_TalkToFerryGuy__LookingForTessa_4DBE3D16F4F1481B9254EF4B58376808": {
+    "en": "I'm looking for Tessa",
+    "uk": "Я шукаю Тессу"
+  },
+  "STB_Choices_E02_05A|E02_05A_BattleConversation__ImTellingAlyson_C3442745E0BF4A68B7141E166A13E8F3": {
+    "en": "I'm telling Alyson!",
+    "uk": "Я все розповім Елісон!"
+  },
+  "STB_Choices_E02_05A|E02_05A_TalkToBestFriendFirst__IsTomBusy_DA86B3B5004348648FDF1263648D3866": {
+    "en": "Is Tom busy?",
+    "uk": "Том зайнятий?"
+  },
+  "STB_Choices_E02_05A|E02_05A_TalkToBestFriendFirst__IsTomBusy_E48C952B2CBD426D8D63BFC37FADF646": {
+    "en": "Is Tom busy?",
+    "uk": "Том зайнятий?"
+  },
+  "STB_Choices_E02_05A|E02_05A_TalkToFerryGuy__ItWasSelfdefense_034D2EDD8F0841498629030D20528F66": {
+    "en": "It was self-defense!",
+    "uk": "Це була самооборона!"
+  },
+  "STB_Choices_E02_05A|E02_05A_TalkToBestFriendGEN__JustCleaningUpTheHouse_9947D51D62994239B6EEDB13C662C8AE": {
+    "en": "Just cleaning up the house",
+    "uk": "Просто прибираємо в домі"
+  },
+  "STB_Choices_E02_05A|E02_05A_TalkToBestFriend_Questions_JustShopping_5BE11EA8C7724C96A16382C8A11BF9D7": {
+    "en": "Just shopping.",
+    "uk": "Просто закупи."
+  },
+  "STB_Choices_E02_05A|E02_05A_TalkToBestFriend_Questions_LookingForTessa_5174D4B2195747FC9228CBFA63585984": {
+    "en": "Looking for Tessa.",
+    "uk": "Шукаю Тессу."
+  },
+  "STB_Choices_E02_05A|E02_05A_ChillSpotPosterLGBTCharity__NeverMetTheRightPerson_8645F148F1AF4109B5D83D91FC291FEF": {
+    "en": "Never met the right person",
+    "uk": "Ще не трапляється та людина"
+  },
+  "STB_Choices_E02_05A|E02_05A_ChillSpotPosterLGBTCharity__NeverMetTheRightPerson_977B75E56193449499940A1AC829E47E": {
+    "en": "Never met the right person",
+    "uk": "Ще не трапляється та людина"
+  },
+  "STB_Choices_E02_05A|E02_05A_ChillSpotTalk_Choice01_NoFlirty_A75D3F62496447EC97E18CA5F04C872D": {
+    "en": "No Flirty",
+    "uk": "Не фліртувати"
+  },
+  "STB_Choices_E02_05A|E02_05A_BestFriendHelpPart3__StillNotGivingMeAnyClue_94D3F761081E4606B3091D27CC20EF14": {
+    "en": "No clues?",
+    "uk": "Жодних зачіпок?"
+  },
+  "STB_Choices_E02_05A|E02_05A_ChillSpotMayorCampaign__YouWouldntVoteForTessa_8A09A38FF2B845319DA0E7581700FB6A": {
+    "en": "Not a big fan of Tessa?",
+    "uk": "Тесса тобі не дуже?"
+  },
+  "STB_Choices_E02_05A|E02_05A_TalkToBestFriendGEN__NotReally_2116B7FE850849B8B9A1BBF570C82221": {
+    "en": "Not really",
+    "uk": "Не дуже"
+  },
+  "STB_Choices_E02_05A|E02_05A_BestFriendHelpPart3__SureThing_69192DD69EFD4D13988F324E10F8A630": {
+    "en": "Okay",
+    "uk": "Добре"
+  },
+  "STB_Choices_E02_05A|E02_05A_TalkToBestFriendFirst__OkThanks_4963FCEEB250448AA8D8075496EB3C65": {
+    "en": "Okay, thanks",
+    "uk": "Добре, дякую"
+  },
+  "STB_Choices_E02_05A|E02_05A_TalkToBestFriendFirst__OkThanks_F8C5240313F443EC988C47E0134612B9": {
+    "en": "Okay, thanks",
+    "uk": "Добре, дякую"
+  },
+  "STB_Choices_E02_05A|E02_05A_TalkToBestFriendFirst__OkayThanks_30D44F678EEB45158D4D605A72EDAB95": {
+    "en": "Okay, thanks",
+    "uk": "Добре, дякую"
+  },
+  "STB_Choices_E02_05A|E02_05A_BestFriendHelpPart2__OnIt_9ED79FD88A86484E87297D82BA7A2A2B": {
+    "en": "On it",
+    "uk": "Уже роблю"
+  },
+  "STB_Choices_E02_05A|E02_05A_TalkToBestFriendGEN__SheAlreadyHasADad_BC38B3E846D5467EA927232CAB340EF9": {
+    "en": "She already has a dad",
+    "uk": "У неї вже є тато"
+  },
+  "STB_Choices_E02_05A|E02_05A_SisterReluctant__WhenAreYouGoingToGetOverThis_EBC20FE24D0148A882D6F26186302E2A": {
+    "en": "Should we just not go?",
+    "uk": "Може, просто не йти?"
+  },
+  "STB_Choices_E02_05A|E02_05A_ChillSpotPosterLGBTCharity__IDontReallyKnowHowIFeel_CB7B98377752419A81251A99D8E869EC": {
+    "en": "Still figuring my shit out",
+    "uk": "Ще розбираюся зі своїм бардаком"
+  },
+  "STB_Choices_E02_05A|E02_05A_ChillSpotPosterLGBTCharity__NotSureIfImRelationshipMaterial_A426F0BFBE3348A09A016650404D37DB": {
+    "en": "Still figuring my shit out",
+    "uk": "Ще розбираюся зі своїм бардаком"
+  },
+  "STB_Choices_E02_05A|E02_05A_InspectorShopMan_Choice01_TessaReportedMaryAnn_6F13544DD78A49AAB1469B5909CEC5FE": {
+    "en": "Tessa reported Mary-Ann",
+    "uk": "Тесса доносить на Мері-Енн"
+  },
+  "STB_Choices_E02_05A|E02_05A_TalkToBestFriendGEN__TessaReportedMaryAnn_0376D1CE442A4E73B61B3A6F8BB7096B": {
+    "en": "Tessa reported Mary-Ann",
+    "uk": "Тесса доносить на Мері-Енн"
+  },
+  "STB_Choices_E02_05A|E02_05A_InspectorShopMan_Choice01_ThankYouTom_115FD50C31E2463CAD2D2CA6F0B439D4": {
+    "en": "Thank you, Tom",
+    "uk": "Дякую, Томе"
+  },
+  "STB_Choices_E02_05A|E02_05A_BestFriendHelpPart3__ThatsBeautiful_8A3E9ACDE2E7443A8500F1EBD7EC3BC1": {
+    "en": "That's beautiful",
+    "uk": "Це прекрасно"
+  },
+  "STB_Choices_E02_05A|E02_05A_ChillSpotMayorCampaign__ThatsFucked_52C213BEE6DB49DB8D77557BE67D8C88": {
+    "en": "That's fucked",
+    "uk": "Це жесть"
+  },
+  "STB_Choices_E02_05A|E02_05A_ChillSpotMayorCampaign__ThatsFucked_885EC02ACE924CD494FB45648D4EF6C8": {
+    "en": "That's fucked.",
+    "uk": "Це жесть."
+  },
+  "STB_Choices_E02_05A|E02_05A_BestFriendHelpPart3__TheProportionsAreWayOff_B5A42EE1B1A046238F23DC5621802780": {
+    "en": "The proportions are way off!",
+    "uk": "Пропорції зовсім не ті!"
+  },
+  "STB_Choices_E02_05A|E02_05A_BestFriendHelpPart3__TheresRoomForImprovement_3F6A8B3AE3F64E3F9AB24719BE1947B4": {
+    "en": "There's… room for improvement",
+    "uk": "Є… куди рости"
+  },
+  "STB_Choices_E02_05A|E02_05A_ChillSpotTalkInspector_FlirtChoice_UmThanks_BD658583B8314DA3BD8B699171A4E418": {
+    "en": "Um, thanks",
+    "uk": "Гм, дякую"
+  },
+  "STB_Choices_E02_05A|E02_05A_ShopManBusy__WasSheFeelingResponsibleForWhatHappened_1FDF4DE786154FB88698E604FAF876F5": {
+    "en": "Was she feeling responsible for what happened?",
+    "uk": "Вона почувалася винною в тому, що сталося?"
+  },
+  "STB_Choices_E02_05A|E02_05A_TalkToBestFriendGEN__WeDontTalkAboutThat_94A17062430645A2879960F0B5DDF906": {
+    "en": "We don't talk about that",
+    "uk": "Ми про це не говоримо"
+  },
+  "STB_Choices_E02_05A|E02_05A_InspectorShopMan__FacingTheTruthIsTheOnlyWayToHeal_71AD6D53BBC84FB8A9957F58927FA9D5": {
+    "en": "We need the truth to heal",
+    "uk": "Нам потрібна правда, щоб загоїтися"
+  },
+  "STB_Choices_E02_05A|E02_05A_InspectorShopMan__WeUnderstandThat_4E32B3DFA12F4F7AA03FA0AC209227D9": {
+    "en": "We understand that",
+    "uk": "Ми це розуміємо"
+  },
+  "STB_Choices_E02_05A|E02_05A_TalkToBestFriendGEN__WeWentToThePoliceStation_9EFB38A93D0142B0913B9F3C23733E94": {
+    "en": "We went to the police station",
+    "uk": "Ми йдемо в поліцію"
+  },
+  "STB_Choices_E02_05A|E02_05A_ChillSpotTalk__ImFlatteredBut_1D2EDA1611AE45D88D7968E7B8BC58C6": {
+    "en": "We're not looking for the same thing",
+    "uk": "Ми шукаємо різного"
+  },
+  "STB_Choices_E02_05A|E02_05A_ChillSpotMayorCampaign__HowDoYouFeelAboutHisIdeas_5C9B70D2DF1345C0BB98F712BEA804D3": {
+    "en": "What about Tom's politics?",
+    "uk": "Що з політикою Тома?"
+  },
+  "STB_Choices_E02_05A|E02_05A_TalkAboutChief__WhatDoYouThinkOfEddy_68C7D4BE15EF4C6684907FAC99061702": {
+    "en": "What do you think of Eddy?",
+    "uk": "Що ти думаєш про Едді?"
+  },
+  "STB_Choices_E02_05A|E02_05A_TalkAboutChief__WhatDoYouThinkOfEddy_8585386BA21A4C65A46596DCAB85F394": {
+    "en": "What do you think of Eddy?",
+    "uk": "Що ти думаєш про Едді?"
+  },
+  "STB_Choices_E02_05A|E02_05A_ChillSpotMayorCampaign__WhatDoYouThinkOfTessa_91E8FA3B200042BE83DF0D82F6C81268": {
+    "en": "What do you think of Tessa?",
+    "uk": "Що ти думаєш про Тессу?"
+  },
+  "STB_Choices_E02_05A|E02_05A_ChillSpotDuplexDuo__WhatHappened_603C28CE7953408E87AED2917CDAB2FC": {
+    "en": "What happened?",
+    "uk": "Що сталося?"
+  },
+  "STB_Choices_E02_05A|E02_05A_ChillSpotMayorCampaign__WhatKindOfBossIsHe_B6AEB9CD22CB457AB81DAA3282419099": {
+    "en": "What kind of boss is Tom?",
+    "uk": "Який із Тома начальник?"
+  },
+  "STB_Choices_E02_05A|E02_05A_ChillSpotMayorCampaign__WhatKindOfBossIsTom_3EF989172AE348E28EE5E29160178F04": {
+    "en": "What kind of boss is Tom?",
+    "uk": "Який із Тома начальник?"
+  },
+  "STB_Choices_E02_05A|E02_05A_TalkAboutChief__TellMeAboutYourClan_30CA4996C97F454192E09EDB414C9CFE": {
+    "en": "What's your clan?",
+    "uk": "З якого ти клану?"
+  },
+  "STB_Choices_E02_05A|E02_05A_TalkAboutChief__TellMeAboutYourClan_6579304AE63F4583B0544E074B132551": {
+    "en": "What's your clan?",
+    "uk": "З якого ти клану?"
+  },
+  "STB_Choices_E02_05A|E02_05A_BestFriendHelpPart2__WhereIsThat_267EE4064B664CA0BE3847EE276F873A": {
+    "en": "Where is that?",
+    "uk": "Де це?"
+  },
+  "STB_Choices_E02_05A|E02_05A_ShopManBusy_Choice01_WhyDidTessaReportMaryAnn_889762B663DD4E9B8DA19542239E9583": {
+    "en": "Why did Tessa report Mary-Ann?",
+    "uk": "Чому Тесса доносить на Мері-Енн?"
+  },
+  "STB_Choices_E02_05A|E02_05A_ShopManBusy_Choice02_WhyDidntYouMentionIt_FEA5D30D3CD34D369C2943538409D8DC": {
+    "en": "Why didn't you mention it?",
+    "uk": "Чому ти про це мовчиш?"
+  },
+  "STB_Choices_E02_05A|E02_05A_ShopManBusy_Choice01_WhyWasTessaAtThePoliceStationThatNight_257473FA37B04D819B4BB41ECE81F890": {
+    "en": "Why was Tessa at the police station that night?",
+    "uk": "Чому тієї ночі Тесса була у відділку?"
+  },
+  "STB_Choices_E02_05A|E02_05A_InspectorShopMan_Choice01_TessaWasAtThePoliceStationTheNightMaryAnnDied_6008A7DCF895422589ADAF4E3CFBBA43": {
+    "en": "Why was Tessa at the station?",
+    "uk": "Чому Тесса була у відділку?"
+  },
+  "STB_Choices_E02_05A|E02_05A_TalkToBestFriendFirst__DoYouKnowIfTessasGonnaBeBackSoon_5ADFBE82B1804AA1AD06818C799A296C": {
+    "en": "Will Tessa be back soon?",
+    "uk": "Тесса скоро повернеться?"
+  },
+  "STB_Choices_E02_05A|E02_05A_TalkToBestFriendFirst__DoYouKnowIfShesGonnaBeBackSoon_C142C74388C04688A7684C342E26D826": {
+    "en": "Will she be back soon?",
+    "uk": "Вона скоро повернеться?"
+  },
+  "STB_Choices_E02_05A|E02_05A_OpenFridge__Thanks_78CE63FC80114CD8A771546ECFB5CADD": {
+    "en": "World-renowed marinade?",
+    "uk": "Всесвітньо відомий маринад?"
+  },
+  "STB_Choices_E02_05A|E02_05A_TalkToFerryGuy__Yup_3ABE50A380434F65BFEFA0F7F7912EBB": {
+    "en": "Yep, just the essentials",
+    "uk": "Так, лише найнеобхідніше"
+  },
+  "STB_Choices_E02_05A|E02_05A_BattleConversation__YouJustWait_665CB17CD73F49E8B087742207503BEF": {
+    "en": "You just wait",
+    "uk": "Зачекай-но"
+  },
+  "STB_Choices_E02_05A|E02_05A_ChillSpotDuplexDuo__ManWeHaveTheSameTastes_0D3E3C5CCF124FD5B8B1298840C82588": {
+    "en": "You know what's up!",
+    "uk": "Ти ж розумієш, що й до чого!"
+  },
+  "STB_Choices_E02_05A|E02_05A_ShopManBusy_Choice02_YouLiedToUs_A4E6DDB393A8440F8E122A24FE6B8C64": {
+    "en": "You lied to us.",
+    "uk": "Ти брешеш нам."
+  },
+  "STB_Choices_E02_05A|E02_05A_SisterReluctant__WereNotGoingAlone_785F1A1462414C00BE70F9F4355A5609": {
+    "en": "You won't be alone",
+    "uk": "Самотності не буде"
+  },
+  "STB_Choices_E02_05A|E02_05A_ChillSpotTalkInspector_FlirtChoice_YoureNotTooBadYourself_6FD508DCE10643BC86C169C921430E4E": {
+    "en": "You're not too bad yourself…",
+    "uk": "Ти теж нічогенький…"
+  },
+  "STB_Choices_E02_05A|E02_05A_OpenFridge__YoureVeryThoughtful_C90B2F9CD0AE4067912AC7D5B41B1AB9": {
+    "en": "You're super thoughtful",
+    "uk": "Ти дуже уважний"
+  },
+  "STB_Choices_E02_05A|E02_05A_ChillSpotTalk__ThankYouMichael_3693AE1068054415AC80C80DDA769EA0": {
+    "en": "You're swell too",
+    "uk": "Ти теж класний"
+  },
+  "STB_Choices_E02_05A|E02_05A_BestFriendHelpPart1__ImAnInventoryConnoisseur_989878BBC1834618A2BE3F5D75DD22FC": {
+    "en": "Your job's not that hard",
+    "uk": "Твоя робота не така вже й важка"
+  },
+  "STB_Choices_E02_06A|E02_06A_BestFriend__WellSeeYouLater_AB21464665574130A80A8E087F1EE931": {
+    "en": "About this place…",
+    "uk": "Про це місце…"
+  },
+  "STB_Choices_E02_06A|E02_06A_ConfrontShopWifeArgument__WeDeserveAnAnswer_E1C54EF0D8314162BD0EF9D48FA7F906": {
+    "en": "Answer the question.",
+    "uk": "Відповідай на питання."
+  },
+  "STB_Choices_E02_06A|E02_06A_ConfrontShopWifeConclusion__Alyson_65FBEFDE17A4408E8B2288868A7EA7FD": {
+    "en": "Are you sure you want to forgive her?",
+    "uk": "Справді хочеш їй пробачити?"
+  },
+  "STB_Choices_E02_06A|E02_06A_ShopWifeRedemptionArgument__BecauseYouDumpedHer_04CF4EEC37FB44A4A04CB7FA34AF04C9": {
+    "en": "Because you dumped her.",
+    "uk": "Бо ти її кидаєш."
+  },
+  "STB_Choices_E02_06A|E02_06A_BestFriend__YouStillHaventToldMeAboutYourMarinade_9C171B03642E47738EE3DA242268C91F": {
+    "en": "Can't wait to try that marinade",
+    "uk": "Кортить скуштувати той маринад"
+  },
+  "STB_Choices_E02_06A|E02_06A_ScenicRouteHeadingBack__HardToBelieveTheyreTheSamePeople_192FF9500EE9469FA9BDB146FD01B8E2": {
+    "en": "Everything's so different…",
+    "uk": "Усе так змінилося…"
+  },
+  "STB_Choices_E02_06A|E02_06A_ScenicRouteIntimateSequence__FireweedHelpedMeBecomeWhoIAm_523CBDFBAE064C9588F8ED7D31A7D38B": {
+    "en": "Fireweed helped me become who I am",
+    "uk": "Fireweed допомагає мені стати собою"
+  },
+  "STB_Choices_E02_06A|E02_06A_GrievingWoman__WhatMadeYouMove_6D326171C5CB46F58F06F5BFCE6D1AE4": {
+    "en": "From Georgia to Delos Crossing?",
+    "uk": "З Джорджії в Делос-Кросингу?"
+  },
+  "STB_Choices_E02_06A|E02_06A_ConfrontShopWifeConclusion__ICantTrustYou_31A77A45C6A04B808C3D8D8A7564C64F": {
+    "en": "I can't forgive you",
+    "uk": "Я не можу тобі пробачити"
+  },
+  "STB_Choices_E02_06A|E02_06A_GrievingWoman__IDontReallyKnow_FDF625239D884F81B72D82FBDAC5D1DB": {
+    "en": "I can't make that call",
+    "uk": "Не мені це вирішувати"
+  },
+  "STB_Choices_E02_06A|E02_06A_ScenicRouteHeadingBack__IGetWhyYoureLeavingForJuneau_B75C4DEDEE52400E883A4F77F944CAF1": {
+    "en": "I get why you wanna leave",
+    "uk": "Розумію, чому ти хочеш поїхати"
+  },
+  "STB_Choices_E02_06A|E02_06A_BestFriend__IThinkmGettingThePicture_CA1923B8408B4ABC832F290F8CF4B934": {
+    "en": "I think I'm getting the picture",
+    "uk": "Здається, картина прояснюється"
+  },
+  "STB_Choices_E02_06A|E02_06A_BestFriend__IdLikeToTryYourCooking_29343D1016A24D81A252019EF9034301": {
+    "en": "I volunteer for taste testing",
+    "uk": "Зголошуюся дегустувати"
+  },
+  "STB_Choices_E02_06A|E02_06A_GrievingWoman__IWasInAResidentialCenter_CE4E97C526884F60BAE34EE506C40A6D": {
+    "en": "I was in a residential center.",
+    "uk": "Я з реабілітаційного центру."
+  },
+  "STB_Choices_E02_06A|E02_06A_GrievingWoman__IWasInCollege_483920BE9CC3439B856A5C5BDE6E913C": {
+    "en": "I was in college.",
+    "uk": "Я з коледжу."
+  },
+  "STB_Choices_E02_06A|E02_06A_ScenicRouteIntimateSequence__IWouldntBeHereWithoutYou_6DD35EA152A2473B9B2ED08A1FF312D5": {
+    "en": "I wouldn't be here without you",
+    "uk": "Без тебе мене б тут не було"
+  },
+  "STB_Choices_E02_06A|E02_06A_BestFriend__ImNotSoSureAboutThatAlyson_AFCD1C9FA743441495318893C486CDB2": {
+    "en": "I wouldn't be so sure…",
+    "uk": "Я б не поспішав із висновками…"
+  },
+  "STB_Choices_E02_06A|E02_06A_BestFriend_Hub3_IllStopBuggingYou_C61A0FCB730B4721835375D71FFE09FF": {
+    "en": "I'll stop bugging you",
+    "uk": "Більше не набридатиму"
+  },
+  "STB_Choices_E02_06A|E02_06A_ConfrontShopWifeConclusion__IDontWantToLoseAnyMore_D7B261284E8B40B485FEDBC642848A1D": {
+    "en": "I'm done losing people",
+    "uk": "Досить із мене втрат"
+  },
+  "STB_Choices_E02_06A|E02_06A_ChitChatCemetery__ImNotTastingYourFoodNow_8902F66A317C42C991480E18FF304D29": {
+    "en": "I'm not tasting your food now",
+    "uk": "Тепер я не куштуватиму твою їжу"
+  },
+  "STB_Choices_E02_06A|E02_06A_GrievingWoman__ImSorryIDidntKnow_AE32F7B6E42C49089D8B5133B4F11824": {
+    "en": "I'm sorry, I didn't know.",
+    "uk": "Вибач, я не знаю про це."
+  },
+  "STB_Choices_E02_06A|E02_06A_ConfrontShopWifeArgument__PleaseItsImportantForUs_5B908541C70F4F709185552C088F79DC": {
+    "en": "It's important for us.",
+    "uk": "Це важливо для нас."
+  },
+  "STB_Choices_E02_06A|E02_06A_BestFriend__KnowAnythingAboutTheMemorial_511744BB98624EB6BE7CC48B1682758D": {
+    "en": "Know anything about the memorial?",
+    "uk": "Знаєш щось про меморіал?"
+  },
+  "STB_Choices_E02_06A|E02_06A_ConfrontShopWifeArgument__SheWasJustACharityCaseToYou_31591A678A7B4042883C8A0D684AE1B2": {
+    "en": "Mary-Ann was just a charity case to you.",
+    "uk": "Мері-Енн була для тебе лише благодійною справою."
+  },
+  "STB_Choices_E02_06A|E02_06A_GrievingWoman__MaybeYouCouldTravel_73E4EFF39812437397EA22F065EFE2BF": {
+    "en": "Maybe travel around?",
+    "uk": "Може, помандрувати?"
+  },
+  "STB_Choices_E02_06A|E02_06A_BestFriend__NeverMind_1F227C5A2DFC46D5A545768403E30683": {
+    "en": "Nevermind…",
+    "uk": "Пусте…"
+  },
+  "STB_Choices_E02_06A|E02_06A_ScenicRouteHeadingBack__NoWonderYoureLeavingForJuneau_3AF99B8C55A1432BB481FE101FCB35FC": {
+    "en": "No wonder you're leaving for Juneau",
+    "uk": "Не дивно, що ти їдеш у Джуно"
+  },
+  "STB_Choices_E02_06A|E02_06A_ConfrontShopWifeArgument__WhyDidYouAllTurnOnHer_BD7CD50FBAA948719059BBE1F233F66F": {
+    "en": "Now you're sorry?",
+    "uk": "Тепер тобі шкода?"
+  },
+  "STB_Choices_E02_06A|E02_06A_ScenicRouteIntimateSequence_Hub1_OurReunionHasntGoneAsPlanned_DEDE288ECE094A2BBCF545416F586321": {
+    "en": "Our reunion hasn't gone as planned",
+    "uk": "Наша зустріч іде не за планом"
+  },
+  "STB_Choices_E02_06A|E02_06A_ScenicRouteHeadingBack__YouWereStraightUpSavage_BD345C2B9F124F369D5186E51E6307F8": {
+    "en": "She needed to hear all that",
+    "uk": "Їй треба було це все почути"
+  },
+  "STB_Choices_E02_06A|E02_06A_ScenicRouteHeadingBack__AnEyeForAnEye_A1FE37F5078843D59A41ADA66A72C275": {
+    "en": "She probably feels the same",
+    "uk": "Вона, мабуть, відчуває те саме"
+  },
+  "STB_Choices_E02_06A|E02_06A_ChitChatCemetery__AlysonsAlwaysBeingJealousOfMe_134B8D15F0FB4C0E8747A6CD01B39019": {
+    "en": "She's jealous I got the looks",
+    "uk": "Вона заздрить, що краса дісталася мені"
+  },
+  "STB_Choices_E02_06A|E02_06A_GrievingWoman__SorryWeHaveToGo_0067DD1DC0514A5FB32EE9EE127FFD98": {
+    "en": "Sorry, we have to go.",
+    "uk": "Вибач, нам пора."
+  },
+  "STB_Choices_E02_06A|E02_06A_ScenicRouteIntimateSequence_Hub2_StopPuttingYourselfDown_5AF10A9279794FF6B80CDC2EDE3C593C": {
+    "en": "Stop putting yourself down",
+    "uk": "Досить себе принижувати"
+  },
+  "STB_Choices_E02_06A|E02_06A_ConfrontShopWifeArgument__YouCouldHaveHelpedHer_022D8FA9F573410A80400E01C7C25228": {
+    "en": "Stop shifting the blame on Mary-Ann.",
+    "uk": "Досить перекладати провину на Мері-Енн."
+  },
+  "STB_Choices_E02_06A|E02_06A_BestFriend_BestFriendCemeteryChoiceHub_TalkToYouLater_80C96AFBCD62444F88C9C0DA685CE98C": {
+    "en": "Talk to you later",
+    "uk": "Поговоримо пізніше"
+  },
+  "STB_Choices_E02_06A|E02_06A_BestFriend__SoYourTlingitCodeTalkers_4FC09E1323D642AAB3343FC025198D0F": {
+    "en": "Tell me about that soldier's grave?",
+    "uk": "Розкажеш про могилу того солдата?"
+  },
+  "STB_Choices_E02_06A|E02_06A_BestFriend_BestFriendCemeteryChoiceHub_IllSeeYouLater_80EC11C3C7E14FD9B131A614E83BC490": {
+    "en": "Tell me about your Tlingit Code Talkers?",
+    "uk": "Розкажеш про ваших тлінгітських шифрувальників?"
+  },
+  "STB_Choices_E02_06A|E02_06A_ScenicRouteIntimateSequence__ThankYou_26825091C26047D5B244C136750E3644": {
+    "en": "Thank you",
+    "uk": "Дякую"
+  },
+  "STB_Choices_E02_06A|E02_06A_ScenicRouteIntimateSequence_Hub1_ThanksForComingWithMe_7AE43E05CA78460F8FAE0FE0C6574674": {
+    "en": "Thanks for coming with me",
+    "uk": "Дякую, що ти зі мною"
+  },
+  "STB_Choices_E02_06A|E02_06A_ShopWifeRedemptionArgument__ThenWhyLeaveUs_44F3FA509B784276941017271AF88056": {
+    "en": "Then why leave us?",
+    "uk": "Тоді чому ти нас залишаєш?"
+  },
+  "STB_Choices_E02_06A|E02_06A_GrievingWoman__DoWhatFeelsRight_05EE623D32EE44CA9B4083F1D8087633": {
+    "en": "Thinking about staying here?",
+    "uk": "Думаєш лишитися тут?"
+  },
+  "STB_Choices_E02_06A|E02_06A_GrievingWoman__YouShouldGoHome_8B95D5EA74F34F98BA90C0963E291407": {
+    "en": "This town is a dead end",
+    "uk": "Це місто — глухий кут"
+  },
+  "STB_Choices_E02_06A|E02_06A_BestFriend__TypingLikeATRex_39CD42813BFA4A869E373DB40412DC04": {
+    "en": "Type like a T.rex?",
+    "uk": "Друкуєш, як тиранозавр?"
+  },
+  "STB_Choices_E02_06A|E02_06A_GrievingWoman__AreYouGoingBackToGeorgia_39D36292D3B24B9E9BD4917ED5F697A9": {
+    "en": "Wanna go back to Georgia?",
+    "uk": "Хочеш назад у Джорджію?"
+  },
+  "STB_Choices_E02_06A|E02_06A_GrievingWoman__WeHaveToGetGoing_9D050806FCD94193A5D83D6C3B5709DD": {
+    "en": "We have to get going",
+    "uk": "Нам треба йти"
+  },
+  "STB_Choices_E02_06A|E02_06A_GrievingWoman__WeHaveToGetGoing_FCE42C7525F841F7BE1DEFAB1ADBB499": {
+    "en": "We have to get going.",
+    "uk": "Нам треба йти."
+  },
+  "STB_Choices_E02_06A|E02_06A_ConfrontShopWifeArgument__YouTriedToHelpHer_5E7710DFA92A444B9560522C05BEDE76": {
+    "en": "Were you ever going to tell us?",
+    "uk": "Ти взагалі збираєшся нам розповісти?"
+  },
+  "STB_Choices_E02_06A|E02_06A_BestFriend__KnowAnythingAboutTheTlingitMemorial_B263C96EA3634727A8F13FEC01AD64AE": {
+    "en": "What about the Tlingit memorial?",
+    "uk": "А тлінгітський меморіал?"
+  },
+  "STB_Choices_E02_06A|E02_06A_ShopWifeRedemptionConclusion_TessaCemeteryChoice5_WhatChangedYourMind_CA1C6EC7447B46DE912C07050109999A": {
+    "en": "What changed your mind?",
+    "uk": "Чому ти передумуєш?"
+  },
+  "STB_Choices_E02_06A|E02_06A_BestFriend__OnSecondThoughtNeverMind_30B6B17C07574D9A989E283ABFED671C": {
+    "en": "What does it say on your uncle's grave?",
+    "uk": "Що написано на могилі твого дядька?"
+  },
+  "STB_Choices_E02_06A|E02_06A_ConfrontShopWifeArgument__WhatHappenedBetweenYouTwo_0F876938376B46248511DA05C3269368": {
+    "en": "What happened between you two?",
+    "uk": "Що між вами сталося?"
+  },
+  "STB_Choices_E02_06A|E02_06A_GrievingWoman__WhatHappenedToHim_57A76A4EFB3C43D6B7B5595C901D510A": {
+    "en": "What happened to him?",
+    "uk": "Що з ним сталося?"
+  },
+  "STB_Choices_E02_06A|E02_06A_GrievingWoman__WhatHappenedToYourHusband_A57463BEE9B94F1A91567775542F22E2": {
+    "en": "What happened to your husband?",
+    "uk": "Що сталося з твоїм чоловіком?"
+  },
+  "STB_Choices_E02_06A|E02_06A_ConfrontShopWifeArgument__WhyWasMaryAnnUnstable_96EE8E5DB425499C97BC2711B1D1296A": {
+    "en": "What was Mary-Ann like before?",
+    "uk": "Якою була Мері-Енн раніше?"
+  },
+  "STB_Choices_E02_06A|E02_06A_BestFriend__WhatWasYourUncleLike_4A17100A1E9D4775A709381F4FE536F9": {
+    "en": "What was your uncle like?",
+    "uk": "Яким був твій дядько?"
+  },
+  "STB_Choices_E02_06A|E02_06A_GrievingWoman__Blabla_C37CFF5ADD2F4617822552EBBFFD03D1": {
+    "en": "What will you do?",
+    "uk": "Що ти робитимеш?"
+  },
+  "STB_Choices_E02_06A|E02_06A_BestFriend__HaveYouSeenTessa_D8E5546ADAD9405BA5B8815025450BA0": {
+    "en": "Where did you say the grave was?",
+    "uk": "Де, кажеш, та могила?"
+  },
+  "STB_Choices_E02_06A|E02_06A_GrievingWoman__WhereAreYouFrom_1325FE048AD04D25806B50C2DA906E7B": {
+    "en": "Where is your accent from?",
+    "uk": "Звідки в тебе акцент?"
+  },
+  "STB_Choices_E02_06A|E02_06A_ConfrontShopWifeArgument__YouAbandonedMaryAnn_1AB4207FB914478AA3818B70EB09C922": {
+    "en": "You abandoned Mary-Ann.",
+    "uk": "Ти кидаєш Мері-Енн."
+  },
+  "STB_Choices_E02_06A|E02_06A_ShopWifeRedemptionArgument__YouCouldveDoneBetter_1F493A2C720E4FDA8EE2841344A5A432": {
+    "en": "You could've done better",
+    "uk": "Ти можеш краще"
+  },
+  "STB_Choices_E02_06A|E02_06A_ShopWifeRedemptionArgument__YouDestroyedOurFamily_12FACB8C030D495BB0DF76D3E1A3549B": {
+    "en": "You destroyed our family",
+    "uk": "Ти руйнуєш нашу сім’ю"
+  },
+  "STB_Choices_E02_06A|E02_06A_ShopWifeRedemptionArgument__YouStillCareAboutHer_19EABDD4463841E5BFC5DA49A5BE838D": {
+    "en": "You did what you had to",
+    "uk": "Ти робиш те, що мусиш"
+  },
+  "STB_Choices_E02_06A|E02_06A_ChitChatCemetery__YouDoHaveTheLookOfAKiller_43187442B5CF4AE8805696F7FFB63FCE": {
+    "en": "You do look like a killer",
+    "uk": "Ти й справді скидаєшся на вбивцю"
+  },
+  "STB_Choices_E02_06A|E02_06A_ScenicRouteIntimateSequence__YouKnowWhatIMean_A9E62AFA4C0145909B10DF3DFB30F128": {
+    "en": "You know what I mean",
+    "uk": "Ти знаєш, про що я"
+  },
+  "STB_Choices_E02_06A|E02_06A_ScenicRouteIntimateSequence_Hub2_YouWereDealing_0FF62E645BD44EF2B218852C3F99A8AE": {
+    "en": "You needed time to heal",
+    "uk": "Тобі потрібен час, щоб загоїтися"
+  },
+  "STB_Choices_E02_06A|E02_06A_ConfrontShopWifeArgument__YouNeverEvenApologized_53B1C239922C451299E99F6C880014D1": {
+    "en": "You never even had the decency to apologize.",
+    "uk": "Тобі навіть бракує совісті вибачитися."
+  },
+  "STB_Choices_E02_06A|E02_06A_ChitChatCemetery__YouRealizeICanHearYouRight_0C7C3A34C18245DE87106D9095E418B0": {
+    "en": "You realize I can hear you right?",
+    "uk": "Ти ж розумієш, що я тебе чую?"
+  },
+  "STB_Choices_E02_06A|E02_06A_GrievingWoman__YouShouldStay_EF989A2C233E4E27AECC6BD7352CED20": {
+    "en": "You should stay",
+    "uk": "Залишайся"
+  },
+  "STB_Choices_E02_06A|E02_06A_ConfrontShopWifeArgument__ButYouStillCameToHerFuneral_A716B4042C7343BE8190D583BE2F1F11": {
+    "en": "You still care about her.",
+    "uk": "Вона тобі досі небайдужа."
+  },
+  "STB_Choices_E02_06A|E02_06A_BestFriend__SoundsLikeYouAndYourUncleWereClose_7B143E5504A648F4A0BB01C58C90A289": {
+    "en": "You were close to your uncle, huh?",
+    "uk": "У вас із дядьком була близькість, га?"
+  },
+  "STB_Choices_E02_06A|E02_06A_ConfrontShopWifeArgument__YouUsedToBeThereForHer_3A6E7666C4164CE98AF5CAF00CD91718": {
+    "en": "You weren't always like that.",
+    "uk": "Ти не завжди така людина."
+  },
+  "STB_Choices_E02_06A|E02_06A_GrievingWoman__YoureThinkingOfStayingInDelos_6990AE31266A433A8F6AB62A35B5E229": {
+    "en": "You're thinking of staying in Delos?",
+    "uk": "Думаєш лишитися в Делосі?"
+  },
+  "STB_Choices_E02_07A|E02_07A_Intro__ChaseTheStranger_E4443CF4DE2744FBB03F6F3DF3CAE7AE": {
+    "en": "Chase the stranger",
+    "uk": "Гнатися за незнайомцем"
+  },
+  "STB_Choices_E02_07A|E02_07A_RonanPierReluctantSister_ReactionBondOliviaRunningAwayChoice_YouOweMe_AFCD3E0230404C3EA6296D5EB863FE2A": {
+    "en": "Even after what I did for you?",
+    "uk": "Після всього, що я для тебе роблю?"
+  },
+  "STB_Choices_E02_07A|E02_07A_FiguringOutStrangerIdentity__HeCameForTheLetters_234621F6EAA340A986D9956079B466DA": {
+    "en": "He came for these letters",
+    "uk": "Він приходить по ці листи"
+  },
+  "STB_Choices_E02_07A|E02_07A_FiguringOutStrangerIdentity__HeKnewToLookInTheBarn_842A44CAAD7C4FDAB6E8B4D65A1E5730": {
+    "en": "He knew where to look",
+    "uk": "Він знає, де шукати"
+  },
+  "STB_Choices_E02_07A|E02_07A_FiguringOutStrangerIdentity__HeWasWearingFishingGear_E03CB7D1250A4083ACE59E641FBF6ADF": {
+    "en": "He was wearing fishing gear…",
+    "uk": "На ньому рибальське спорядження…"
+  },
+  "STB_Choices_E02_07A|E02_07A_FiguringOutStrangerIdentity__ItsPrettyClear_9E70B23882BD4AAA8311CC94B4683AD9": {
+    "en": "It's pretty clear",
+    "uk": "Все доволі ясно"
+  },
+  "STB_Choices_E02_07A|E02_07A_RonanPierReluctantSister_ReactionBondOliviaRunningAwayChoice_OneLastTime_063083AB01FD4B71A41796EF77995227": {
+    "en": "Just one more time",
+    "uk": "Ще разочок"
+  },
+  "STB_Choices_E02_07A|E02_07A_ReluctantAlysonPierTest_ReactionBondOliviaRunningAwayChoice_OneLastTime_18A47EC475E349438684009710958232": {
+    "en": "One last time.",
+    "uk": "Востаннє."
+  },
+  "STB_Choices_E02_07A|E02_07A_Intro__PutTheFireOut_908ADAB8B0AE40B6901ADA91BB6A06DA": {
+    "en": "Put the fire out",
+    "uk": "Загасити вогонь"
+  },
+  "STB_Choices_E02_07A|E02_07A_ReluctantAlysonPierTest_ReactionBondOliviaRunningAwayChoice_YouOweItToMe_7079984C03D74C73BE56B40B97152F23": {
+    "en": "You owe it to me.",
+    "uk": "Ти мені це винен."
+  },
+  "STB_GameTexts_E02_02A_BondChoices|Brother_ChiefArgument_f2613eae-ecff-4608-a7ad-4ef51d4c724d": {
+    "en": "Mary-Ann was angry",
+    "uk": "Мері-Енн злилася"
+  },
+  "STB_GameTexts_E02_02A_BondChoices|Sister_ChiefArgument_7963642d-9776-45ec-ae0b-8a7e2e5c500b": {
+    "en": "Mary-Ann was sad",
+    "uk": "Мері-Енн сумувала"
+  },
+  "STB_GameTexts_E02_06A_BondChoices|Brother_BrotherChoice_dcd054d0-abd1-46c5-a0c5-2634953f417a": {
+    "en": "Alyson promised to visit",
+    "uk": "Елісон обіцяє навідуватися"
+  },
+  "STB_GameTexts_E02_06A_BondChoices|Sister_SisterChoice_66de8843-ad2e-4907-894d-8ab3a086c357": {
+    "en": "Tyler promised to return",
+    "uk": "Тайлер обіцяє повернутися"
+  }
 }
