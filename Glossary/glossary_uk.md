@@ -46,6 +46,7 @@
 | storage room | комора |
 | boathouse | елінг |
 | dock (by a lake) | причал |
+| police chief | начальник поліції |
 | Voice (ability) | Голос | Надприродна здатність персонажів |
 | Rashomon | Расьомон |
 | Camp of the Graced Waters | Табір Благодатних Вод |
