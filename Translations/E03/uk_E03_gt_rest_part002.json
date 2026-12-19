@@ -9,7 +9,7 @@
   },
   "STB_GameTexts_E03_03A_Quests|Main_ObjectiveDescription_BreathingApp_4a68dc83-fd13-4172-8166-911f5e90d87f": {
     "en": "Stop your panick attack",
-    "uk": "Впорайся з панічною атакою."
+    "uk": "Подолай панічну атаку."
   },
   "STB_GameTexts_E03_03A_Quests|Main_ObjectiveDescription_EatAndWait_080abde3-5a90-4fad-a432-514630f73920": {
     "en": "Wait for Dee in the break room",
@@ -57,6 +57,6 @@
   },
   "STB_GameTexts_E03_03A_BreathingGameplay|InputKeyboard_Tutorial_6d5e61ec-c15f-4026-94ee-2beadb58fe21": {
     "en": "Time your hold and release to help Alyson breathe",
-    "uk": "Своєчасно натискай і відпускай кнопку, щоб допомогти Елісон відновити дихання."
+    "uk": "Вчасно натискай і відпускай кнопку, щоб допомогти Елісон вирівняти дихання."
   }
 }
