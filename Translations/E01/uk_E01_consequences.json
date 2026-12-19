@@ -49,7 +49,7 @@
   },
   "STB_GameTexts_E01_GEN_Consequences|E01_05A_BondChoice_Disappointed_DescriptionNoStat_3956942e-85a5-44d8-b00d-e3ef16e94eff": {
     "en": "Tyler felt unrecognized by Alyson's lack of trust at the store.",
-    "uk": "Тайлер відчув, що Елісон не визнає його заслуг, бо не довіряє йому в крамниці."
+    "uk": "Тайлер відчув, що Елісон не цінує його внеску, бо не довіряє йому в крамниці."
   },
   "STB_GameTexts_E01_GEN_Consequences|E01_04B_Sam_Misunderstand_DescriptionNoStat_4ac4de7d-3f88-4a4a-a336-394eaeb45dc0": {
     "en": "Tyler protected himself against Sam's aggression.",
@@ -73,7 +73,7 @@
   },
   "STB_GameTexts_E01_GEN_Consequences|E01_04A_Puzzle_Disappointed_Description_8e511127-da52-4d29-b589-6dc17c0c0c5a": {
     "en": "You and {Percentage} % busted open the door puzzle",
-    "uk": "Ти та ще {Percentage} % гравців силоміць відчинили двері з головоломкою"
+    "uk": "Ти й ще {Percentage} % гравців виламали двері замість того, щоб розгадати загадку"
   },
   "STB_GameTexts_E01_GEN_Consequences|E01_04B_Sam_FeelBad_Description_da87f2d1-1742-4d8c-aaa9-6511c0989302": {
     "en": "You and {Percentage} % called out Sam",
@@ -137,7 +137,7 @@
   },
   "STB_GameTexts_E01_GEN_Consequences|E01_04A_Puzzle_Disappointed_DescriptionOther_ee54ad64-7624-4adb-9725-1ac654c66a9c": {
     "en": "{Percentage} % busted open the door puzzle",
-    "uk": "{Percentage} % гравців силоміць відчинили двері з головоломкою"
+    "uk": "{Percentage} % гравців виламали двері замість того, щоб розгадати загадку"
   },
   "STB_GameTexts_E01_GEN_Consequences|E01_04B_Sam_FeelBad_DescriptionOther_268dde39-adc5-46fb-9fd6-fb1301cda410": {
     "en": "{Percentage} % called out Sam",
