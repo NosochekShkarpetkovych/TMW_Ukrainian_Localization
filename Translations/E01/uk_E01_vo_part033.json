@@ -5,7 +5,7 @@
   },
   "|CD6939994418B11B47C19ABF828E2D52": {
     "en": "Mary-Ann thought sports were too aggressive,  [|2335] too competitive, and too 'group thinky.'",
-    "uk": "Мері-Енн вважала спорт надто агресивним,  [|2335] надто змагальним і таким, що надто нав’язує колективне мислення."
+    "uk": "Мері-Енн вважала спорт надто агресивним, [|2335] надто змагальним і таким, що привчає всіх думати однаково."
   },
   "|B8BEF88445262490195C92BC426E6337": {
     "en": "Mary-Ann was having one of her days.",
@@ -217,7 +217,7 @@
   },
   "|B17498244D92B90A15C82EA554AFE152": {
     "en": "Mmm, I think that's the brain injury talking.",
-    "uk": "М-м, здається, це говорить струс мозку."
+    "uk": "М-м, здається, це струс мозку дається взнаки."
   },
   "|7CBFBAB247B69A85DE5D94A6B036DAC8": {
     "en": "Mmm, nice try… But, not today. [|3879] Maybe another time though.",
@@ -353,7 +353,7 @@
   },
   "|8D11C34645FD8A1AF5D3C190E8330FB6": {
     "en": "My platform calls for sensible regulations,  [|2300] but folks around here need guns for safety.",
-    "uk": "Моя програма передбачає розумне регулювання,  [|2300] але людям тут потрібна зброя для самозахисту."
+    "uk": "Моя програма передбачає розумні обмеження на зброю, [|2300] але людям тут вона потрібна для самозахисту."
   },
   "|68A5703041ADF9223320DB9E9BD7180A": {
     "en": "My sister's planning to move to Juneau.",
