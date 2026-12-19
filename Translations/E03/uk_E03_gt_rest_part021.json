@@ -109,7 +109,7 @@
   },
   "STB_GameTexts_E03_GEN_Consequences|E03_05C_MurderChoice_Twins_Description_1ace5334-314d-4233-a410-d18d7244ebaa": {
     "en": "You and {Percentage} % believed in the twins memory",
-    "uk": "Ви та ще {Percentage} % гравців повірили спогадам близнюків"
+    "uk": "Ви та ще {Percentage} % гравців повірили Спогаду близнюків"
   },
   "STB_GameTexts_E03_GEN_Consequences|E03_05B_AtticPuzzle_Solve_Description_5af5a3ac-d0ca-4d6a-b0fc-2aa57e199c22": {
     "en": "You and {Percentage} % completed the puzzle",
