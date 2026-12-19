@@ -1521,7 +1521,7 @@
   },
   "STB_GameTexts_E02_GEN_Consequences|E02_02A_BondChoice_Alyson_DescriptionNoStat_e2d0f655-62e3-4fcf-b178-426da33eae54": {
     "en": "Tyler felt Alyson discarded his feelings when choosing her memory at the house.",
-    "uk": "Тайлер відчув, що Елісон знехтувала його почуттями, обравши в будинку свій спогад."
+    "uk": "Тайлер відчув, що Елісон знехтувала його почуттями, коли в будинку обрала власний Спогад."
   },
   "STB_GameTexts_E02_GEN_Consequences|E02_03A_HouseShowing_Refuse_DescriptionNoStat_cae486db-68cb-4252-be9a-5a126f077c95": {
     "en": "Tyler felt heard about needing time when Alyson refused the house showing.",
@@ -1529,7 +1529,7 @@
   },
   "STB_GameTexts_E02_GEN_Consequences|E02_02A_BondChoice_Tyler_DescriptionNoStat_294fa339-6d51-45c3-90ae-5846e85bd2ec": {
     "en": "Tyler felt relied on when Alyson chose his memory at the house.",
-    "uk": "Тайлер відчув, що на нього покладаються, коли Елісон обрала в будинку його спогад."
+    "uk": "Тайлер відчув, що на нього покладаються, коли Елісон обрала в будинку його Спогад."
   },
   "STB_GameTexts_E02_GEN_Consequences|E02_05A_Michael_Accept_Description_395b0782-1a18-4dba-802e-2d6b01b7e9fa": {
     "en": "You and {Percentage} % accepted Michael's compliment ",
@@ -1541,11 +1541,11 @@
   },
   "STB_GameTexts_E02_GEN_Consequences|E02_02A_BondChoice_Alyson_Description_d6d1dea8-bcad-427d-8c13-ff949a70da80": {
     "en": "You and {Percentage} % chose Alyson's memory ",
-    "uk": "Ви та {Percentage} % обрали спогад Елісон "
+    "uk": "Ви та {Percentage} % обрали Спогад Елісон "
   },
   "STB_GameTexts_E02_GEN_Consequences|E02_02A_BondChoice_Tyler_Description_d75b243e-5433-4510-bcb6-d6e76ec56bcd": {
     "en": "You and {Percentage} % chose Tyler's memory ",
-    "uk": "Ви та {Percentage} % обрали спогад Тайлера "
+    "uk": "Ви та {Percentage} % обрали Спогад Тайлера "
   },
   "STB_GameTexts_E02_GEN_Consequences|E02_04A_ForgiveEddy_Eddy_Refuse_Description_2af8ed70-6741-4a32-b519-4e675e50e31d": {
     "en": "You and {Percentage} % didn't forgive Eddy",
@@ -1589,11 +1589,11 @@
   },
   "STB_GameTexts_E02_GEN_Consequences|E02_02A_BondChoice_Alyson_DescriptionOther_da28ecd3-d30c-4f45-be1b-908103d0b90b": {
     "en": "{Percentage} % chose Alyson's memory ",
-    "uk": "{Percentage} % обрали спогад Елісон "
+    "uk": "{Percentage} % обрали Спогад Елісон "
   },
   "STB_GameTexts_E02_GEN_Consequences|E02_02A_BondChoice_Tyler_DescriptionOther_dd6f7a1f-cf67-4715-a592-ea3075028a7e": {
     "en": "{Percentage} % chose Tyler's memory ",
-    "uk": "{Percentage} % обрали спогад Тайлера "
+    "uk": "{Percentage} % обрали Спогад Тайлера "
   },
   "STB_GameTexts_E02_GEN_Consequences|E02_04A_ForgiveEddy_Eddy_Refuse_DescriptionOther_eb19c79e-4957-4cdf-ae66-2c26c5a3a989": {
     "en": "{Percentage} % didn't forgive Eddy",
