@@ -6,7 +6,7 @@
 - lr.py — парсер LOCRES v1.
 - build.py — старий експериментальний збирач; не використовувати для релізів без окремої перевірки.
 - build_e01_release.py — перевірений збирач повного E01 PAK і ZIP: перевіряє оригінальні PAK v5, читає LOCRES v1, зіставляє GT/VO, створює чотири LOCRES для `en` та `en-US`, додає сім шрифтів і повторно перевіряє всі файли.
-- build_e03_release.py — аналогічний перевірений збирач E03; очікує 54 JSON-файли перекладу та створює один PAK із чотирма ресурсами E03 і сімома шрифтами.
+- build_e03_release.py — аналогічний перевірений збирач E03; очікує повний набір JSON-перекладу та створює один PAK із чотирма ресурсами E03 і сімома шрифтами. Для релізного PAK слід використовувати суфікс `_P.pak`, щоб пакет мав пріоритет під час завантаження.
 - tme_pak_tool.py — індексація PAK і вибіркове витягування файлів за ключовими словами.
 
 Потрібен Python 3. Перевіряйте скрипти на копіях файлів і не запускайте запис поверх оригінальних PAK.
@@ -49,7 +49,7 @@ python Scripts/build_e03_release.py `
   --source-pak "TME-WindowsNoEditor-E3-Localization.pak" `
   --fonts-pak "TME-WindowsNoEditor-ZZZ_Ukrainian_P.pak" `
   --translations "Translations/E03" `
-  --output "Build/TME-WindowsNoEditor-ZZZ_Ukrainian_E03.pak" `
+  --output "Build/TME-WindowsNoEditor-ZZZ_Ukrainian_E03_P.pak" `
   --zip "Build/TellMeWhy_Ukrainian_E03_Windows_Steam.zip"
 ```
 
