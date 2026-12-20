@@ -17,19 +17,19 @@
   },
   "STB_GameTexts_E01_GEN_Online|PC_SignInWithWrongProfile_7ff4fd2c-071a-468d-b323-73d6472e183b": {
     "en": "Active profile was signed out. Please sign in to the active profile to resume gameplay.",
-    "uk": "З активного профілю вийшли. Увійдіть у нього, щоб продовжити гру."
+    "uk": "Сеанс активного профілю завершено. Щоб продовжити гру, увійдіть до цього профілю."
   },
   "STB_GameTexts_E01_GEN_Online|XBoxOne_SignInWithWrongProfile_779f769e-efa4-44a2-99f5-c1b44fef4ce0": {
     "en": "Active profile was signed out. Please sign in to the active profile to resume gameplay.",
-    "uk": "З активного профілю вийшли. Увійдіть у нього, щоб продовжити гру."
+    "uk": "Сеанс активного профілю завершено. Щоб продовжити гру, увійдіть до цього профілю."
   },
   "STB_GameTexts_E01_GEN_Online|PC_SignInChange_a957f919-efc9-4a6d-b19d-8aa4150297b6": {
     "en": "Active profile was signed out. Returning to the Title Screen.",
-    "uk": "З активного профілю вийшли. Повернення на титульний екран."
+    "uk": "Сеанс активного профілю завершено. Повернення на титульний екран."
   },
   "STB_GameTexts_E01_GEN_Online|XBoxOne_SignInChange_6ef690da-8752-49d8-b6c0-b1836464cb82": {
     "en": "Active profile was signed out. Returning to the Title Screen.",
-    "uk": "З активного профілю вийшли. Повернення на титульний екран."
+    "uk": "Сеанс активного профілю завершено. Повернення на титульний екран."
   },
   "STB_GameTexts_E01_GEN_Online|PC_ButCancel_1560e3c7-a639-4551-a50b-b79d8bef6654": {
     "en": "Cancel",
